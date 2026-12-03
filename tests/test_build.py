@@ -90,7 +90,7 @@ class Build(unittest.TestCase):
             Path(r, "emc2.json").write_text(json.dumps(rec))
             self.assertEqual(run(recipes=r, fixtures=False)[0], 2)
         with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as f:
-            json.dump({"C03": "https://fr.wikipedia.org/wiki/E%3Dmc2"}, f)
+            json.dump({"C03": "https://fr.wikipedia.org/wiki/E%3Dmc2", "C04": None}, f)
         code, d, _ = run("--wikipedia", f.name)
         self.assertEqual(d["milestones"]["C03"]["wikipedia"], "https://fr.wikipedia.org/wiki/E%3Dmc2")
         for bad in ("http://fr.wikipedia.org/wiki/X", "https://evil.example/wiki/X", "javascript:alert(1)"):

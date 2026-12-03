@@ -257,6 +257,7 @@ def build(a):
     for lot in a.discoveries or []:
         corpus.add_discoveries(lot)
     wiki = json.loads(Path(a.wikipedia).read_text()) if a.wikipedia else {}
+    wiki = {i: u for i, u in wiki.items() if u is not None}      # null : pas d'article
     for i, url in wiki.items():
         if not WIKI.match(url):
             raise BuildError(f"{i} : lien Wikipédia refusé {url!r}")
