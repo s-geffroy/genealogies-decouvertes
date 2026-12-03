@@ -1,0 +1,21 @@
+{
+ "id": "emc2",
+ "title": "E = mc²",
+ "question": "Comment l’énergie intervient-elle dans l’inertie et la masse ?",
+ "discipline": "Physique",
+ "target": "C03",
+ "status": "candidat",
+ "branches": [
+  {"id": "maths", "label": "Mathématiques", "discipline": "Mathématiques"},
+  {"id": "mouvement", "label": "Mouvement et relativité", "discipline": "Mouvement et relativité"},
+  {"id": "lumiere", "label": "Lumière", "discipline": "Lumière"},
+  {"id": "em", "label": "Électromagnétisme", "discipline": "Électromagnétisme"},
+  {"id": "energie", "label": "Énergie", "discipline": "Énergie"},
+  {"id": "masse", "label": "Masse et matière", "discipline": "Masse et matière"}
+ ],
+ "selection": {
+  "kind": "disciplines_before_target",
+  "origins": ["corpus v2"],
+  "note": "Travaux du corpus qualifié (lot v2) des six familles, publiés avant l’article cible. Sélection non exhaustive : une branche peut être vide tant que l’équipe scientifique n’a pas qualifié ses jalons."
+ }
+}

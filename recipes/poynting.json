@@ -1,0 +1,11 @@
+{
+ "id": "poynting",
+ "title": "Flux d’énergie électromagnétique",
+ "discipline": "Physique",
+ "target": "C05",
+ "status": "candidat",
+ "selection": {
+  "kind": "documented_ancestors",
+  "note": "Antécédents reliés à la cible par une filiation ou une antériorité documentée dans les lots."
+ }
+}

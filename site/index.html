@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Généalogies des découvertes</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="top">
+  <a class="brand" href="#/">Généalogies des découvertes</a>
+  <p id="trail" class="trail" hidden></p>
+</header>
+<p id="notice" class="notice" hidden></p>
+
+<main id="main">
+  <!-- accueil : choisir une découverte -->
+  <section id="home" hidden>
+    <h1 class="home-title">D’où viennent les grandes découvertes&nbsp;?</h1>
+    <p class="lead">Chaque frise remonte le temps à partir d’une découverte et montre, famille par famille, les travaux qui l’ont précédée.</p>
+    <label class="search">Chercher une découverte
+      <input id="q" type="search" placeholder="E = mc², ADN, Transformer…" autocomplete="off">
+    </label>
+    <div id="catalog"></div>
+  </section>
+
+  <!-- une frise -->
+  <section id="frise" hidden>
+    <header class="frise-head">
+      <h1 id="g-title"></h1>
+      <p id="g-sub" class="g-sub"></p>
+    </header>
+    <div class="tools">
+      <button type="button" id="zin" aria-label="Agrandir">+</button>
+      <button type="button" id="zout" aria-label="Réduire">−</button>
+      <button type="button" id="zfit">Tout voir</button>
+      <span class="hint">Cliquez sur un jalon pour sa fiche. Ctrl + molette pour zoomer, glisser pour se déplacer.</span>
+    </div>
+    <div class="plate" id="plate" tabindex="-1">
+      <svg id="svg" role="group"></svg>
+    </div>
+    <ul class="legend" aria-label="Légende">
+      <li><span class="pt doc"></span>lien documenté avec la découverte (dépendance ou influence)</li>
+      <li><span class="pt near"></span>rapprochement documenté, sans filiation</li>
+      <li><span class="pt prior"></span>antériorité seule : aucune influence affirmée</li>
+      <li><span class="pt none"></span>aucun lien qualifié avec la découverte</li>
+      <li><span class="pt has"></span>a sa propre généalogie</li>
+    </ul>
+    <p class="caveat">Les familles et leur convergence sont un regroupement éditorial : elles ne prouvent pas que chaque travail a conduit à la découverte.</p>
+    <p id="g-note" class="caveat"></p>
+    <details class="as-list"><summary>La frise en liste</summary><ol id="g-list"></ol></details>
+  </section>
+</main>
+
+<aside id="card" class="card" hidden aria-labelledby="c-title" tabindex="-1">
+  <button id="c-close" class="close" type="button" aria-label="Fermer la fiche">×</button>
+  <div id="c-body"></div>
+</aside>
+
+<footer class="foot"><p id="foot"></p></footer>
+<script src="app.js"></script>
+</body>
+</html>

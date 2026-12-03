@@ -1,0 +1,145 @@
+"""Frises dans un vrai navigateur (Chromium headless), sur l'aperçu servi par `app`."""
+import os
+import re
+import unittest
+from pathlib import Path
+
+from playwright.sync_api import sync_playwright
+
+BASE = os.environ.get("SITE_URL", "http://app:8080/")
+OUT = Path(os.environ.get("EVIDENCE_DIR", "/tmp/evidence"))
+
+
+class Frise(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.pw = sync_playwright().start()
+        cls.browser = cls.pw.chromium.launch()
+        OUT.mkdir(parents=True, exist_ok=True)
+
+    @classmethod
+    def tearDownClass(cls):
+        cls.browser.close(); cls.pw.stop()
+
+    def page(self, **kw):
+        ctx = self.browser.new_context(**({"viewport": {"width": 1440, "height": 1000}} | kw))
+        p = ctx.new_page()
+        p.requests, p.errors = [], []
+        p.on("request", lambda r: p.requests.append(r.url))
+        p.on("console", lambda m: m.type == "error" and p.errors.append(m.text))
+        p.on("pageerror", lambda e: p.errors.append(str(e)))
+        return p
+
+    def frise(self, gid, p=None, **kw):
+        p = p or self.page(**kw)
+        p.goto(f"{BASE}#/g/{gid}"); p.wait_for_selector("#svg .target")
+        return p
+
+    def test_accueil_catalogue_et_recherche(self):
+        p = self.page()
+        p.goto(BASE); p.wait_for_selector("#catalog .entries a")
+        self.assertEqual(p.locator("#catalog .entries a").count(), 5)
+        self.assertIn("données fictives", p.locator("#catalog").inner_text())
+        p.fill("#q", "transformer")
+        self.assertEqual([a.inner_text() for a in p.locator("#catalog .entries a").all()], ["Préentraînement génératif (GPT)"])
+        p.fill("#q", "")
+        p.click("#catalog a:has-text('E = mc²')")
+        p.wait_for_selector("#svg .target")
+        self.assertEqual(p.errors, [])
+        p.goto(BASE); p.wait_for_selector("#catalog .entries a")
+        p.screenshot(path=str(OUT / "accueil.png"), full_page=True)
+
+    def test_emc2_composition_familles_convergence(self):
+        p = self.frise("emc2")
+        fams = [t.text_content() for t in p.locator("#svg .fam").all()]
+        self.assertEqual(fams, ["Mathématiques", "Mouvement et relativité", "Lumière", "Électromagnétisme", "Énergie", "Masse et matière"])
+        self.assertEqual(p.locator("#svg .fam-line").count(), 6)
+        self.assertEqual(p.locator("#svg .fam-line.empty").count(), 1)                 # mathématiques : vide, signalé
+        self.assertIn("aucun jalon qualifié", p.locator("#svg .empty-note").text_content())
+        self.assertEqual(p.locator("#svg .ms").count(), 8)
+        # toutes les lignes finissent au point de la découverte
+        tx = float(p.locator("#svg .target circle").get_attribute("cx")); ty = float(p.locator("#svg .target circle").get_attribute("cy"))
+        for d in [x.get_attribute("d") for x in p.locator("#svg .fam-line").all()]:
+            ex, ey = map(float, d.rsplit(" ", 1)[1].split(","))
+            self.assertAlmostEqual(ex, tx, 3); self.assertAlmostEqual(ey, ty, 3)
+        # ordre chronologique respecté sur l'axe
+        xs = {i: float(p.locator(f'#svg .ms[data-id="{i}"] .dot').get_attribute("cx")) for i in ("C04", "C05", "C06", "C07", "C08", "C01", "C09", "C02")}
+        order = sorted(xs, key=xs.get)
+        self.assertEqual(order, ["C06", "C07", "C04", "C05", "C08", "C01", "C09", "C02"])
+        self.assertLess(xs["C02"], tx)
+        # marqueurs de preuve : C02 dépendance documentée (plein), C01 antériorité seule, C08 aucun lien
+        self.assertIn("doc", p.locator('#svg .ms[data-id="C02"]').get_attribute("class"))
+        self.assertIn("prior", p.locator('#svg .ms[data-id="C01"]').get_attribute("class"))
+        self.assertIn("none", p.locator('#svg .ms[data-id="C08"]').get_attribute("class"))
+        self.assertIn("21 novembre 1905", p.locator("#svg .target").text_content())
+        self.assertIn("27 septembre 1905", p.locator("#svg .target").text_content())
+        # libellés lisibles sans ouvrir de fiche : auteur + année + intitulé
+        self.assertIn("Poynting 1884", p.locator('#svg .ms[data-id="C05"] .lbl').text_content())
+        self.assertEqual(p.errors, [])
+        p.screenshot(path=str(OUT / "frise_emc2.png"), full_page=True)
+
+    def test_libelles_sans_collision(self):
+        p = self.frise("emc2")
+        boxes = [b.bounding_box() for b in p.locator("#svg .ms .lbl").all()]
+        for i, a in enumerate(boxes):
+            for b in boxes[i + 1:]:
+                overlap = not (a["x"] + a["width"] <= b["x"] or b["x"] + b["width"] <= a["x"] or
+                               a["y"] + a["height"] <= b["y"] or b["y"] + b["height"] <= a["y"])
+                self.assertFalse(overlap, (a, b))
+
+    def test_fiche_une_reference_et_lien_vers_sa_genealogie(self):
+        p = self.page()
+        p.goto(f"{BASE}#/g/emc2/C05"); p.wait_for_selector("#card:not([hidden])")
+        body = p.locator("#c-body")
+        self.assertEqual(body.locator("a[rel~=external]").count(), 1)
+        txt = body.inner_text()
+        self.assertIn("Poynting", txt); self.assertIn("Texte d’origine", txt)
+        self.assertIn("influence attestée", txt)                      # R01 avec Maxwell
+        p.wait_for_timeout(300); p.screenshot(path=str(OUT / "fiche_C05.png"))
+        p.click("#c-body a:has-text('Voir la généalogie de ce travail')")
+        p.wait_for_function("location.hash === '#/g/poynting'")
+        self.assertIn("Revenir à E = mc²", p.locator("#trail").inner_text())
+        p.click("#trail a"); p.wait_for_function("location.hash === '#/g/emc2'")
+        self.assertEqual(p.errors, [])
+
+    def test_jalon_partage_figure_aussi_dans(self):
+        p = self.page()
+        p.goto(f"{BASE}#/g/emc2/C04"); p.wait_for_selector("#card:not([hidden])")
+        self.assertIn("Flux d’énergie électromagnétique", p.locator("#c-body").inner_text())
+        p.goto(f"{BASE}#/g/FIX-A/FX2"); p.wait_for_selector("#card:not([hidden])")
+        self.assertIn("Donnée fictive", p.locator("#c-body").inner_text())
+        self.assertIn("Généalogie fictive B", p.locator("#c-body").inner_text())
+
+    def test_cible_dependance_orientee_et_anteriorite(self):
+        p = self.page()
+        p.goto(f"{BASE}#/g/emc2/C03"); p.wait_for_selector("#card:not([hidden])")
+        txt = p.locator("#c-body").inner_text()
+        self.assertIn("dépendance documentée", txt); self.assertIn("antériorité seule", txt)
+        self.assertGreaterEqual(p.locator("#svg .rel").count(), 2)       # liens du jalon sélectionné tracés
+        self.assertEqual(p.locator("#svg .rel.anteriorite").count(), 1)
+
+    def test_clavier_zoom_mobile_et_aucune_requete_externe(self):
+        p = self.frise("emc2")
+        p.locator('#svg .ms[data-id="C09"]').focus(); p.keyboard.press("Enter")
+        p.wait_for_selector("#card:not([hidden])")
+        self.assertIn("Lorentz", p.locator("#c-body").inner_text())
+        p.keyboard.press("Escape"); p.wait_for_selector("#card", state="hidden")
+        before = p.locator("#root").get_attribute("transform")
+        p.click("#zin"); self.assertNotEqual(p.locator("#root").get_attribute("transform"), before)
+        p.click("#zfit"); self.assertEqual(p.locator("#root").get_attribute("transform"), "translate(0,0) scale(1)")
+        bad = [u for u in p.requests if not u.startswith(BASE) and not u.startswith("data:")]
+        self.assertEqual(bad, [])
+        m = self.frise("emc2", viewport={"width": 390, "height": 844}, is_mobile=True, has_touch=True)
+        self.assertGreaterEqual(m.locator("#svg").bounding_box()["width"], 1000)
+        m.screenshot(path=str(OUT / "frise_mobile.png"))
+        self.assertEqual(p.errors + m.errors, [])
+
+    def test_aucun_innerHTML_ni_eval(self):
+        src = Path("/g/site/app.js").read_text()
+        for bad in ("innerHTML", "eval(", "new Function", "insertAdjacentHTML", "document.write"):
+            self.assertNotIn(bad, src, bad)
+        self.assertTrue(re.search(r"Content-Security-Policy", Path("/g/site/index.html").read_text()))
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)

@@ -1,0 +1,11 @@
+{
+ "id": "gpt",
+ "title": "Préentraînement génératif (GPT)",
+ "discipline": "Intelligence artificielle",
+ "target": "DEC018",
+ "status": "candidat",
+ "selection": {
+  "kind": "documented_ancestors",
+  "note": "Antécédents reliés à la cible par une filiation ou une antériorité documentée dans les lots."
+ }
+}

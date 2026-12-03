@@ -1,0 +1,23 @@
+{
+ "fictive": true,
+ "note": "Données FICTIVES pour tester le moteur (jalons partagés, navigation entre généalogies). Jamais publiées.",
+ "milestones": [
+  {"id": "FX1", "label": "Jalon fictif 1", "summary": "Donnée fictive de test.", "authors": ["Auteur fictif A"], "date": {"year": 1750, "precision": "year", "kind": "publication"}, "discipline": "Discipline fictive α"},
+  {"id": "FX2", "label": "Jalon fictif 2", "summary": "Donnée fictive de test, cible de la généalogie FIX-B.", "authors": ["Auteur fictif B"], "date": {"year": 1820, "precision": "year", "kind": "publication"}, "discipline": "Discipline fictive β"},
+  {"id": "FX3", "label": "Découverte fictive", "summary": "Donnée fictive de test, cible de la généalogie FIX-A.", "authors": ["Auteur fictif C"], "date": {"year": 1900, "precision": "year", "kind": "publication"}, "discipline": "Discipline fictive α"},
+  {"id": "FX0", "label": "Jalon fictif 0", "summary": "Donnée fictive de test.", "authors": ["Auteur fictif D"], "date": {"year": 1700, "precision": "approx", "kind": "publication"}, "discipline": "Discipline fictive γ"}
+ ],
+ "genealogies": [
+  {"id": "FIX-A", "title": "Généalogie fictive A", "discipline": "Démonstration", "target": "FX3",
+   "target_date": {"year": 1900, "precision": "year", "kind": "publication"},
+   "selection_note": "Données fictives de test.",
+   "branches": [{"id": "a", "label": "Branche fictive α", "milestones": ["FX1"]}, {"id": "b", "label": "Branche fictive β", "milestones": ["FX2"]}],
+   "links": [{"id": "FXL1", "source": "FX3", "target": "FX2", "type": "DEPENDS_ON", "evidence": "dependance", "justification": "Lien fictif de test.", "origin": "données fictives de test"},
+             {"id": "FXL2", "source": "FX1", "target": "FX3", "type": "PRECEDES", "evidence": "anteriorite", "justification": "Lien fictif de test.", "origin": "données fictives de test"}]},
+  {"id": "FIX-B", "title": "Généalogie fictive B", "discipline": "Démonstration", "target": "FX2",
+   "target_date": {"year": 1820, "precision": "year", "kind": "publication"},
+   "selection_note": "Données fictives de test.",
+   "branches": [{"id": "g", "label": "Branche fictive γ", "milestones": ["FX0"]}, {"id": "a", "label": "Branche fictive α", "milestones": ["FX1"]}],
+   "links": [{"id": "FXL3", "source": "FX1", "target": "FX2", "type": "INFLUENCES", "evidence": "influence", "justification": "Lien fictif de test.", "origin": "données fictives de test"}]}
+ ]
+}
