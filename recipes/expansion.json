@@ -1,0 +1,27 @@
+{
+ "id": "expansion",
+ "title": "Expansion de l’Univers",
+ "target": "DEC015",
+ "status": "candidat",
+ "source_recipe": "GEN-EXPANSION",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Relativité générale",
+   "milestones": [
+    "C15"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Cosmologie mathématique",
+   "milestones": [
+    "DEC031"
+   ]
+  }
+ ],
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite de l’équipe scientifique : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

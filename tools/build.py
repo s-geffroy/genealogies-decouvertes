@@ -6,8 +6,12 @@ les jalons, dates, auteurs, références et liens viennent des lots fournis par
 l'équipe scientifique ; les « recettes » ne font que choisir une cible, ses
 branches (familles) et une règle de sélection explicite.
 
-  python build.py --recipes DIR --v2 LOT.zip --discoveries LOT.zip --out DIR
-                  [--mode preview|publish] [--decision FILE] [--fixtures FILE]
+  python build.py --recipes DIR --v2 LOT.zip --discoveries LOT01.zip [--discoveries LOT02.zip ...]
+                  --out DIR [--mode preview|publish] [--decision FILE] [--fixtures FILE]
+                  [--wikipedia FILE]
+
+Les lots de découvertes sont lus dans l'ordre (lot additif après sa base) et les
+liens sont résolus sur leur union.
 
 - preview : objets public_candidate ou public ; fixtures fictives permises.
 - publish : uniquement les généalogies listées dans une décision APPROVED, objets
@@ -18,6 +22,7 @@ import argparse
 import datetime
 import hashlib
 import json
+import re
 import sys
 import zipfile
 from pathlib import Path
@@ -28,6 +33,10 @@ EVIDENCE = {"DEPENDS_ON": "dependance", "INFLUENCES": "influence", "PRECEDES": "
             "GENERALIZES": "rapprochement", "SUPPORTS": "rapprochement", "ANALOGOUS_TO": "rapprochement",
             "EQUIVALENT_TO": "rapprochement", "CONTRADICTS": "contradiction"}
 STRENGTH = {"influence": 3, "dependance": 3, "rapprochement": 2, "contradiction": 2, "anteriorite": 1}
+
+
+PRECISION = {"approximate": "approx", "approx": "approx", "year": "year", "day": "day", "month": "month"}
+WIKI = re.compile(r"^https://(fr|en)\.wikipedia\.org/wiki/[^\s?#]+$")
 
 
 class BuildError(Exception):
@@ -87,7 +96,7 @@ class Corpus:
 
     def __init__(self, mode):
         self.mode = mode
-        self.milestones, self.decimal, self.links, self.gaps = {}, {}, {}, []
+        self.milestones, self.decimal, self.links, self.gaps, self.alias = {}, {}, {}, [], {}
 
     def ok(self, rec):
         return rec.get("visibility") in ALLOWED[self.mode]
@@ -115,7 +124,7 @@ class Corpus:
 
     def add_discoveries(self, path):
         files, coll = read_lot(path)
-        self.alias = {}
+        origin = Path(path).stem
         for d in coll("discoveries.json"):
             if not self.ok(d):
                 continue
@@ -125,14 +134,19 @@ class Corpus:
                 continue
             ref = {k: v for k, v in d["reference"].items() if k in ("title", "url", "locator")}
             m = {"id": d["id"], "label": d["name"], "summary": d["summary"], "authors": d["authors"],
-                 "date": {"year": d["year"], "precision": d.get("date_precision", "year"), "kind": "publication"},
-                 "discipline": d["discipline"], "origin": "lot de découvertes 01", "status": d["visibility"],
+                 "date": {"year": d["year"], "precision": PRECISION[d.get("date_precision", "year")], "kind": "publication"},
+                 "discipline": d["discipline"], "origin": origin, "status": d["visibility"],
                  "reference": ref}
             self.milestones[d["id"]], self.decimal[d["id"]] = m, d["year"] + 0.5
         for x in coll("links.json"):
             s, t = self.alias.get(x["source"], x["source"]), self.alias.get(x["target"], x["target"])
             if s in self.milestones and t in self.milestones:
-                self.add_link(x["id"], s, t, x["type"], x["justification"], "lot de découvertes 01")
+                self.add_link(x["id"], s, t, x["type"], x["justification"], origin)
+            else:
+                self.gaps.append(f"{x['id']} : extrémité non visible ou inconnue ({x['source']} -> {x['target']})")
+
+    def resolve(self, i):
+        return self.alias.get(i, i)
 
     def add_link(self, lid, s, t, typ, just, origin):
         if typ not in EVIDENCE:
@@ -172,6 +186,17 @@ def build_genealogy(recipe, corpus):
                   and m["origin"] in rule.get("origins", [m["origin"]])}
     elif rule["kind"] == "documented_ancestors":
         picked = ancestors(target, corpus.links.values())
+    elif rule["kind"] == "explicit":           # familles et jalons choisis par l'équipe scientifique
+        picked, seen = set(), set()
+        for b in recipe["branches"]:
+            b["members"] = [corpus.resolve(i) for i in b["milestones"]]
+            for i in b["members"]:
+                if i not in corpus.milestones:
+                    raise BuildError(f"{recipe['id']} : jalon {i} absent ou non visible")
+                if i in seen or i == target:
+                    raise BuildError(f"{recipe['id']} : jalon {i} en double ou égal à la cible")
+                seen.add(i)
+            picked |= set(b["members"])
     else:
         raise BuildError(f"{recipe['id']} : règle inconnue {rule['kind']}")
     after = sorted(i for i in picked if corpus.decimal[i] >= t_dec)
@@ -181,25 +206,36 @@ def build_genealogy(recipe, corpus):
     specs = recipe.get("branches") or [{"id": d, "label": d, "discipline": d}
                                        for d in sorted({corpus.milestones[i]["discipline"] for i in picked})]
     for b in specs:
-        ids = sorted((i for i in picked if corpus.milestones[i]["discipline"] == b["discipline"]),
-                     key=lambda i: (corpus.decimal[i], i))
+        pool = b["members"] if "members" in b else [i for i in picked if corpus.milestones[i]["discipline"] == b["discipline"]]
+        ids = sorted(pool, key=lambda i: (corpus.decimal[i], i))
         placed |= set(ids)
         branches.append({"id": b["id"], "label": b["label"], "milestones": ids})
     unplaced = sorted(picked - placed)
     if unplaced:
         raise BuildError(f"{recipe['id']} : jalons sans branche {unplaced}")
-    nodes = picked | {target}
+    assoc = [corpus.resolve(i) for i in recipe.get("associated", [])]
+    for i in assoc:
+        if i not in corpus.milestones or i in picked:
+            raise BuildError(f"{recipe['id']} : contribution associée {i} absente ou déjà dans une famille")
+    nodes = picked | {target} | set(assoc)
     links = sorted((dict(l) for l in corpus.links.values() if l["source"] in nodes and l["target"] in nodes),
                    key=lambda l: l["id"])
     tm = corpus.milestones[target]
     g = {"id": recipe["id"], "title": recipe["title"], "target": target, "status": recipe.get("status", "candidat"),
          "target_date": tm["date"], "selection_note": rule["note"], "branches": branches, "links": links}
+    if assoc:
+        g["associated"] = assoc
     for k in ("question", "discipline", "scale"):
         if recipe.get(k):
             g[k] = recipe[k]
     empty = [b["label"] for b in branches if not b["milestones"]]
     gaps = [f"{recipe['id']} : branche sans jalon qualifié : {e}" for e in empty]
     gaps += [f"{recipe['id']} : {i} sans référence originale" for i in sorted(nodes) if "reference" not in corpus.milestones[i]]
+    n = len(picked)
+    if n < 5:
+        gaps.append(f"{recipe['id']} : frise peu dense ({n} jalon{'s' if n > 1 else ''})")
+    if recipe.get("editorial_notes"):
+        gaps.append(f"{recipe['id']} : note éditoriale : {recipe['editorial_notes']}")
     return g, nodes, gaps
 
 
@@ -218,8 +254,12 @@ def load_decision(path):
 def build(a):
     corpus = Corpus(a.mode)
     corpus.add_v2(a.v2)
-    if a.discoveries:
-        corpus.add_discoveries(a.discoveries)
+    for lot in a.discoveries or []:
+        corpus.add_discoveries(lot)
+    wiki = json.loads(Path(a.wikipedia).read_text()) if a.wikipedia else {}
+    for i, url in wiki.items():
+        if not WIKI.match(url):
+            raise BuildError(f"{i} : lien Wikipédia refusé {url!r}")
     recipes = [json.loads(p.read_text()) for p in sorted(Path(a.recipes).glob("*.json"))]
     approved = None
     if a.mode == "publish":
@@ -234,6 +274,10 @@ def build(a):
         g, nodes, gg = build_genealogy(r, corpus)
         genealogies.append(g); used |= nodes; gaps += gg
     milestones = {i: corpus.milestones[i] for i in sorted(used)}
+    for i, url in wiki.items():
+        i = corpus.resolve(i)
+        if i in milestones:
+            milestones[i] = dict(milestones[i], wikipedia=url)
     if a.fixtures:
         fx = json.loads(Path(a.fixtures).read_text())
         if fx.get("fictive") is not True:
@@ -264,7 +308,8 @@ def main(argv=None):
     p = argparse.ArgumentParser()
     p.add_argument("--recipes", required=True)
     p.add_argument("--v2", required=True)
-    p.add_argument("--discoveries")
+    p.add_argument("--discoveries", action="append", help="lot de découvertes ; répéter, base d'abord")
+    p.add_argument("--wikipedia", help="correspondance {jalon: URL Wikipédia} fournie par l'équipe scientifique")
     p.add_argument("--fixtures")
     p.add_argument("--mode", choices=["preview", "publish"], default="preview")
     p.add_argument("--decision")

@@ -1,0 +1,20 @@
+{
+ "id": "chimie",
+ "title": "Chimie quantitative et bilan de matière",
+ "target": "DEC006",
+ "status": "candidat",
+ "source_recipe": "GEN-CHIMIE",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Chimie des gaz",
+   "milestones": [
+    "DEC034"
+   ]
+  }
+ ],
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite de l’équipe scientifique : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

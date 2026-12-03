@@ -38,7 +38,10 @@ class Frise(unittest.TestCase):
     def test_accueil_catalogue_et_recherche(self):
         p = self.page()
         p.goto(BASE); p.wait_for_selector("#catalog .entries a")
-        self.assertEqual(p.locator("#catalog .entries a").count(), 5)
+        self.assertEqual(p.locator("#catalog .entries a").count(), 14)
+        groups = [x.inner_text() for x in p.locator("#catalog .group h2").all()]
+        for disc in ("Physique", "Biologie", "Médecine", "Économie", "Sciences de la Terre", "Mathématiques"):
+            self.assertIn(disc, groups)
         self.assertIn("données fictives", p.locator("#catalog").inner_text())
         p.fill("#q", "transformer")
         self.assertEqual([a.inner_text() for a in p.locator("#catalog .entries a").all()], ["Préentraînement génératif (GPT)"])
@@ -54,18 +57,20 @@ class Frise(unittest.TestCase):
         fams = [t.text_content() for t in p.locator("#svg .fam").all()]
         self.assertEqual(fams, ["Mathématiques", "Mouvement et relativité", "Lumière", "Électromagnétisme", "Énergie", "Masse et matière"])
         self.assertEqual(p.locator("#svg .fam-line").count(), 6)
-        self.assertEqual(p.locator("#svg .fam-line.empty").count(), 1)                 # mathématiques : vide, signalé
-        self.assertIn("aucun jalon qualifié", p.locator("#svg .empty-note").text_content())
-        self.assertEqual(p.locator("#svg .ms").count(), 8)
+        self.assertEqual(p.locator("#svg .fam-line.empty").count(), 0)
+        self.assertEqual(p.locator("#svg .ms").count(), 16)
+        self.assertTrue(p.locator("#g-partial").is_hidden())
         # toutes les lignes finissent au point de la découverte
         tx = float(p.locator("#svg .target circle").get_attribute("cx")); ty = float(p.locator("#svg .target circle").get_attribute("cy"))
         for d in [x.get_attribute("d") for x in p.locator("#svg .fam-line").all()]:
             ex, ey = map(float, d.rsplit(" ", 1)[1].split(","))
             self.assertAlmostEqual(ex, tx, 3); self.assertAlmostEqual(ey, ty, 3)
         # ordre chronologique respecté sur l'axe
-        xs = {i: float(p.locator(f'#svg .ms[data-id="{i}"] .dot').get_attribute("cx")) for i in ("C04", "C05", "C06", "C07", "C08", "C01", "C09", "C02")}
-        order = sorted(xs, key=xs.get)
-        self.assertEqual(order, ["C06", "C07", "C04", "C05", "C08", "C01", "C09", "C02"])
+        ids = ("DEC019", "DEC022", "DEC020", "DEC021", "DEC023", "DEC006", "DEC025", "C06", "DEC024", "C07", "C04", "C05", "C08", "C01", "C09", "C02")
+        xs = {i: float(p.locator(f'#svg .ms[data-id="{i}"] .dot').get_attribute("cx")) for i in ids}
+        self.assertEqual(sorted(xs, key=xs.get), list(ids))
+        self.assertIn("Euclide vers 300 av. J.-C.", p.locator('#svg .ms[data-id="DEC019"] .lbl').text_content())
+        self.assertIn("none", p.locator('#svg .ms[data-id="DEC023"]').get_attribute("class"))     # Newton : aucune flèche
         self.assertLess(xs["C02"], tx)
         # marqueurs de preuve : C02 dépendance documentée (plein), C01 antériorité seule, C08 aucun lien
         self.assertIn("doc", p.locator('#svg .ms[data-id="C02"]').get_attribute("class"))
@@ -133,6 +138,21 @@ class Frise(unittest.TestCase):
         self.assertGreaterEqual(m.locator("#svg").bounding_box()["width"], 1000)
         m.screenshot(path=str(OUT / "frise_mobile.png"))
         self.assertEqual(p.errors + m.errors, [])
+
+    def test_frise_peu_dense_et_contributions_associees(self):
+        p = self.frise("penicilline")
+        self.assertIn("Frise en cours de constitution : 1 jalon", p.locator("#g-partial").inner_text())
+        p.goto(f"{BASE}#/g/adn/DEC012"); p.wait_for_selector("#card:not([hidden])")
+        body = p.locator("#c-body")
+        self.assertIn("Contributions associées (même date)", body.inner_text())
+        self.assertEqual(p.locator("#svg .ms").count(), 2)                         # DEC013/014 pas sur la frise
+        body.locator("a[href='#/g/adn/DEC013']").click()
+        p.wait_for_function("location.hash === '#/g/adn/DEC013'")
+        self.assertIn("publiée en même temps", p.locator("#c-body .kind").inner_text())
+        p.goto(f"{BASE}#/g/information/DEC010"); p.wait_for_selector("#card:not([hidden])")
+        self.assertEqual(p.locator("#c-body").inner_text().count("influence attestée"), 2)
+        p.screenshot(path=str(OUT / "frise_information.png"), full_page=True)
+        self.assertEqual(p.errors, [])
 
     def test_aucun_innerHTML_ni_eval(self):
         src = Path("/g/site/app.js").read_text()

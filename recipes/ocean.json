@@ -1,0 +1,21 @@
+{
+ "id": "ocean",
+ "title": "Expansion des fonds océaniques et anomalies magnétiques",
+ "target": "DEC037",
+ "status": "candidat",
+ "source_recipe": "GEN-OCEAN",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Expansion des fonds océaniques",
+   "milestones": [
+    "DEC035",
+    "DEC036"
+   ]
+  }
+ ],
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite de l’équipe scientifique : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

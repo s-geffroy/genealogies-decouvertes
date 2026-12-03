@@ -1,0 +1,31 @@
+{
+ "id": "adn",
+ "title": "Structure de l’ADN",
+ "target": "DEC012",
+ "status": "candidat",
+ "source_recipe": "GEN-ADN",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Transmission héréditaire",
+   "milestones": [
+    "DEC008"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Biochimie et transformation",
+   "milestones": [
+    "DEC027"
+   ]
+  }
+ ],
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite de l’équipe scientifique : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ },
+ "associated": [
+  "DEC013",
+  "DEC014"
+ ]
+}

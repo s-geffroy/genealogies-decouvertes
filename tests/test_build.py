@@ -11,11 +11,12 @@ import build  # noqa: E402
 
 V2 = "/specs/archives/atlas_handoff_20261202_v2.zip"
 DEC = "/specs/archives/decouvertes_lot01_20261203.zip"
+DEC2 = "/specs/archives/genealogies_lot02_20261203.zip"
 
 
 def run(*extra, fixtures=True, mode="preview", recipes=None):
     t = tempfile.mkdtemp()
-    args = ["--recipes", str(recipes or G / "recipes"), "--v2", V2, "--discoveries", DEC, "--mode", mode, "--out", t,
+    args = ["--recipes", str(recipes or G / "recipes"), "--v2", V2, "--discoveries", DEC, "--discoveries", DEC2, "--mode", mode, "--out", t,
             "--gaps", f"{t}/gaps.txt", *extra]
     if fixtures:
         args += ["--fixtures", str(G / "fixtures/demo_fictive.json")]
@@ -32,14 +33,18 @@ class Build(unittest.TestCase):
 
     def test_genealogies_et_jalons(self):
         self.assertEqual(self.code, 0)
-        self.assertEqual(sorted(self.g), ["FIX-A", "FIX-B", "emc2", "gpt", "poynting"])
+        self.assertEqual(sorted(self.g), ["FIX-A", "FIX-B", "adn", "calcul", "chimie", "economie", "emc2", "evolution",
+                                          "expansion", "gpt", "information", "ocean", "penicilline", "poynting"])
+        self.assertEqual(len([g for g in self.g.values() if g["status"] != "fictif"]), 12)
         e = self.g["emc2"]
         self.assertEqual(e["target"], "C03")
         self.assertEqual([b["label"] for b in e["branches"]], ["Mathématiques", "Mouvement et relativité", "Lumière",
                                                               "Électromagnétisme", "Énergie", "Masse et matière"])
-        self.assertEqual({b["id"]: b["milestones"] for b in e["branches"]},
-                         {"maths": [], "mouvement": ["C09", "C02"], "lumiere": ["C08"], "em": ["C04", "C05"],
-                          "energie": ["C06", "C07"], "masse": ["C01"]})
+        self.assertEqual({b["label"]: b["milestones"] for b in e["branches"]},
+                         {"Mathématiques": ["DEC019", "DEC020", "DEC021"], "Mouvement et relativité": ["DEC022", "DEC023", "C09", "C02"],
+                          "Lumière": ["DEC024", "C08"], "Électromagnétisme": ["DEC025", "C04", "C05"],
+                          "Énergie": ["C06", "C07"], "Masse et matière": ["DEC006", "C01"]})
+        self.assertEqual(sum(len(b["milestones"]) for b in e["branches"]), 16)
         self.assertEqual(e["target_date"], {"year": 1905, "month": 11, "day": 21, "precision": "day",
                                             "kind": "publication", "received": "1905-09-27"})
 
@@ -47,16 +52,51 @@ class Build(unittest.TestCase):
         e = self.g["emc2"]
         ids = {i for b in e["branches"] for i in b["milestones"]}
         self.assertFalse(ids & {"C10", "C11", "C12", "C13", "C14", "C15"})     # familles absentes ou après 1905
+        self.assertNotIn("DEC016", self.d["milestones"])                         # Wegener : réservé
         blob = (Path(self.t) / "genealogies.json").read_text()
         for bad in ("R14", "internal_only", "drive", "sha256\": \"", "access_status", "rights", "qualification", "EC-", "OPS-"):
             self.assertNotIn(bad, blob, bad)
-        self.assertEqual(sorted(l["id"] for l in e["links"]), ["R01", "R02", "R03", "R04"])
+        self.assertEqual(sorted(l["id"] for l in e["links"]), ["R01", "R02", "R03", "R04"])   # aucune filiation nouvelle
+        lot2 = build.read_lot(DEC2)[0]
+        for n in json.loads(lot2["recipes_editorial.json"]):
+            self.assertNotIn(n["notes"][:50], blob)                              # notes éditoriales internes
+        for q in json.loads(lot2["qualification_interne.json"]):
+            self.assertNotIn(q["notes"][:50], blob)
 
     def test_identifiants_stables_partages(self):
         self.assertIn("C04", self.g["poynting"]["branches"][0]["milestones"])     # même Maxwell que dans E = mc²
         self.assertEqual(self.g["poynting"]["target"], "C05")
         self.assertNotIn("DEC004", self.d["milestones"]); self.assertNotIn("DEC005", self.d["milestones"])
         self.assertEqual(self.g["gpt"]["branches"][0]["milestones"], ["DEC017"])
+
+    def test_lot02_union_associees_dates(self):
+        self.assertEqual(sorted(l["id"] for l in self.g["information"]["links"]), ["DL005", "DL006"])   # vers DEC010 (lot 01)
+        self.assertEqual({l["evidence"] for l in self.g["information"]["links"]}, {"influence"})
+        self.assertEqual([l["id"] for l in self.g["evolution"]["links"]], ["DL007"])
+        self.assertEqual(self.g["adn"]["associated"], ["DEC013", "DEC014"])
+        self.assertNotIn("DEC013", [i for b in self.g["adn"]["branches"] for i in b["milestones"]])
+        self.assertEqual(self.d["milestones"]["DEC019"]["date"], {"year": -300, "precision": "approx", "kind": "publication"})
+        self.assertIn("C15", self.g["expansion"]["branches"][0]["milestones"])          # identifiant v2 réutilisé
+        for g in self.g.values():                                                        # aucun doublon dans une frise
+            ids = [i for b in g["branches"] for i in b["milestones"]]
+            self.assertEqual(len(ids), len(set(ids)), g["id"])
+
+    def test_alias_en_double_refuse_et_wikipedia(self):
+        with tempfile.TemporaryDirectory() as r:
+            rec = json.loads((G / "recipes/emc2.json").read_text())
+            Path(r, "emc2.json").write_text(json.dumps(rec))
+            self.assertEqual(run(recipes=r, fixtures=False)[0], 0)
+            rec["branches"][1]["milestones"].append("DEC002")          # DEC002 = C02 (maps_to) : doublon
+            Path(r, "emc2.json").write_text(json.dumps(rec))
+            self.assertEqual(run(recipes=r, fixtures=False)[0], 2)
+        with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as f:
+            json.dump({"C03": "https://fr.wikipedia.org/wiki/E%3Dmc2"}, f)
+        code, d, _ = run("--wikipedia", f.name)
+        self.assertEqual(d["milestones"]["C03"]["wikipedia"], "https://fr.wikipedia.org/wiki/E%3Dmc2")
+        for bad in ("http://fr.wikipedia.org/wiki/X", "https://evil.example/wiki/X", "javascript:alert(1)"):
+            with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as f:
+                json.dump({"C03": bad}, f)
+            self.assertEqual(run("--wikipedia", f.name)[0], 2, bad)
 
     def test_une_reference_originale_par_jalon(self):
         for i, m in self.d["milestones"].items():
@@ -73,7 +113,9 @@ class Build(unittest.TestCase):
         self.assertEqual(ev["R01"][2], "influence")
 
     def test_lacunes_signalees(self):
-        self.assertIn("emc2 : branche sans jalon qualifié : Mathématiques", Path(self.t, "gaps.txt").read_text())
+        gaps = Path(self.t, "gaps.txt").read_text()
+        self.assertNotIn("branche sans jalon", gaps)
+        self.assertIn("penicilline : frise peu dense (1 jalon)", gaps)
 
     def test_publish_refuse_sans_decision_et_sans_fictif(self):
         self.assertEqual(run(mode="publish")[0], 2)                                  # fixtures refusées

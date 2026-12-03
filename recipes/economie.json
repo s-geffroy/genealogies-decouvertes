@@ -1,0 +1,20 @@
+{
+ "id": "economie",
+ "title": "Avantage comparatif",
+ "target": "DEC030",
+ "status": "candidat",
+ "source_recipe": "GEN-ECONOMIE",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Économie politique et échanges",
+   "milestones": [
+    "DEC029"
+   ]
+  }
+ ],
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite de l’équipe scientifique : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "id": "information",
+ "title": "Théorie de l’information",
+ "target": "DEC010",
+ "status": "candidat",
+ "source_recipe": "GEN-INFORMATION",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Télégraphie et transmission",
+   "milestones": [
+    "DEC033"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Mesure de l’information",
+   "milestones": [
+    "DEC028"
+   ]
+  }
+ ],
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite de l’équipe scientifique : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

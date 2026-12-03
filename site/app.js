@@ -40,8 +40,7 @@
   const surname = (a) => (a.length > 2 ? `${last(a[0])} et al.` : a.map(last).join(" et "));
   function last(n) {
     const p = n.replace(/\(.*?\)/g, "").trim().split(/\s+/);
-    const i = p.findIndex((w, j) => j > 0 && /^(de|von|van|du|le)$/i.test(w));
-    return i > 0 ? p.slice(i).join(" ") : p[p.length - 1];
+    return p[p.length - 1];                 // nom d'usage court : Lavoisier, Helmholtz
   }
   function fmtDate(d) {
     if (!d) return "";
@@ -50,6 +49,7 @@
     const y = d.year < 0 ? `${-d.year} av. J.-C.` : d.year;
     return d.precision === "approx" ? `vers ${y}` : String(y);
   }
+  const yearTxt = (d) => (d.precision === "approx" ? "vers " : "") + (d.year < 0 ? `${-d.year} av. J.-C.` : d.year);
   const dec = (d) => d.precision === "day" ? d.year + ((d.month - 1) * 30.4 + d.day) / 365.25
     : d.precision === "month" ? d.year + (d.month - 0.5) / 12 : d.year + 0.5;
   const shortLabel = (t, n = 44) => (t.length > n ? t.slice(0, n - 1).replace(/\s+\S*$/, "") + "…" : t);
@@ -102,7 +102,7 @@
         const fams = g.branches.filter((b) => b.milestones.length).length;
         return h("li", { class: g.status === "fictif" ? "fictive" : "" },
           h("a", { href: `#/g/${g.id}` }, g.title),
-          h("span", { class: "meta" }, `${surname(t.authors)}, ${t.date.year}. ${n} jalon${n > 1 ? "s" : ""} dans ${fams} famille${fams > 1 ? "s" : ""}.`));
+          h("span", { class: "meta" }, `${surname(t.authors)}, ${yearTxt(t.date)}. ${n} jalon${n > 1 ? "s" : ""} dans ${fams} famille${fams > 1 ? "s" : ""}.`));
       })))) : [h("p", { class: "empty" }, "Aucune découverte ne correspond à cette recherche.")]));
   }
 
@@ -122,7 +122,7 @@
       const occ = {};                                   // niveau -> intervalles occupés
       for (const p of pts) {
         const m = M(p.id);
-        p.head = `${surname(m.authors)} ${m.date.precision === "approx" ? "vers " : ""}${m.date.year}`;
+        p.head = `${surname(m.authors)} ${yearTxt(m.date)}`;
         p.text = shortLabel(m.label);
         const w = (p.head.length + p.text.length + 1) * 6.4 + 14;
         p.left = p.x + w > xEnd;                        // près de la cible : libellé à gauche du point
@@ -165,8 +165,8 @@
       const yr = Math.floor(Ly.T - d);
       root.append(s("text", { class: "tick-b", x: tx, y: Ly.H - 10, "text-anchor": "middle" }, yr < 0 ? `${-yr} av. J.-C.` : yr));
     }
-    root.append(s("text", { class: "axis-note", x: Ly.L - 8, y: Ly.H - 26, "text-anchor": "end" }, "avant la découverte"));
-    root.append(s("text", { class: "axis-note", x: Ly.L - 8, y: Ly.H - 10, "text-anchor": "end" }, "année"));
+    root.append(s("text", { class: "axis-note", x: 18, y: Ly.H - 26 }, "avant la découverte"));
+    root.append(s("text", { class: "axis-note", x: 18, y: Ly.H - 10 }, "année"));
 
     // familles et convergence
     for (const band of Ly.bands) {
@@ -268,8 +268,11 @@
     const ref = m.reference, url = ref && safeUrl(ref.url);
     const own = S.gOf[S.sel] && S.gOf[S.sel] !== g ? S.gOf[S.sel] : null;
     const also = (S.inG[S.sel] || []).filter((x) => x !== g && x !== own);
+    const isAssoc = (g.associated || []).includes(S.sel);
+    const assoc = isTarget ? (g.associated || []) : [];
+    const wiki = m.wikipedia && safeUrl(m.wikipedia);
     $("c-body").replaceChildren(
-      h("p", { class: "kind" }, isTarget ? "La découverte" : branch ? branch.label : m.discipline),
+      h("p", { class: "kind" }, isTarget ? "La découverte" : isAssoc ? "Contribution associée, publiée en même temps que la découverte" : branch ? branch.label : m.discipline),
       h("h2", { id: "c-title" }, m.label),
       h("p", { class: "who" }, `${m.authors.join(", ")}. ${fmtDate(m.date)}${m.date.received ? ` (manuscrit reçu le ${fmtIso(m.date.received)})` : ""}.`),
       h("p", {}, m.summary),
@@ -280,6 +283,9 @@
       ref ? h("p", { class: "ref" }, url ? h("a", { href: url, rel: "noopener noreferrer external" }, ref.title) : ref.title,
         ref.note ? ` (${ref.note})` : "", ref.locator ? h("span", { class: "loc" }, ` ${ref.locator}`) : null)
         : h("p", { class: "muted" }, "Référence originale à qualifier par l’équipe scientifique."),
+      ...(wiki ? [h("p", { class: "wiki" }, h("a", { href: wiki, rel: "noopener noreferrer external" }, "Lire l’article Wikipédia"))] : []),
+      ...(assoc.length ? [h("h3", {}, "Contributions associées (même date)"), h("ul", { class: "rels" }, assoc.map((i) =>
+        h("li", {}, h("a", { href: `#/g/${g.id}/${i}` }, `${surname(M(i).authors)} : ${M(i).label}`))))] : []),
       ...(own ? [h("p", { class: "go" }, h("a", { href: `#/g/${own.id}`, "data-from": g.id }, `Voir la généalogie de ce travail : ${own.title}`))] : []),
       ...(also.length ? [h("h3", {}, "Figure aussi dans"), h("ul", { class: "rels" }, also.map((x) => h("li", {}, h("a", { href: `#/g/${x.id}/${S.sel}` }, x.title))))] : []),
     );
@@ -345,6 +351,9 @@
     $("g-title").textContent = g.title;
     const t = M(g.target);
     $("g-sub").textContent = g.question || `${t.label}, ${surname(t.authors)}, ${fmtDate(g.target_date)}`;
+    const n = g.branches.reduce((a, b) => a + b.milestones.length, 0);
+    $("g-partial").hidden = n >= 5 || g.status === "fictif";
+    $("g-partial").textContent = `Frise en cours de constitution : ${n} jalon${n > 1 ? "s" : ""} pour l’instant. Elle ne montre pas encore toute l’histoire de cette découverte.`;
     $("g-note").textContent = g.selection_note + (g.status === "fictif" ? " Toutes les données de cette frise sont fictives." : "");
     const prev = S.trail[S.trail.length - 1] && S.data.genealogies.find((x) => x.id === S.trail[S.trail.length - 1]);
     $("trail").hidden = !prev;

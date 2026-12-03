@@ -1,0 +1,20 @@
+{
+ "id": "evolution",
+ "title": "Sélection naturelle et évolution",
+ "target": "DEC007",
+ "status": "candidat",
+ "source_recipe": "GEN-EVOLUTION",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Sélection naturelle",
+   "milestones": [
+    "DEC026"
+   ]
+  }
+ ],
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite de l’équipe scientifique : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

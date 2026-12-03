@@ -5,17 +5,63 @@
  "discipline": "Physique",
  "target": "C03",
  "status": "candidat",
+ "source_recipe": "GEN-AT01-EXT",
  "branches": [
-  {"id": "maths", "label": "Mathématiques", "discipline": "Mathématiques"},
-  {"id": "mouvement", "label": "Mouvement et relativité", "discipline": "Mouvement et relativité"},
-  {"id": "lumiere", "label": "Lumière", "discipline": "Lumière"},
-  {"id": "em", "label": "Électromagnétisme", "discipline": "Électromagnétisme"},
-  {"id": "energie", "label": "Énergie", "discipline": "Énergie"},
-  {"id": "masse", "label": "Masse et matière", "discipline": "Masse et matière"}
+  {
+   "id": "f1",
+   "label": "Mathématiques",
+   "milestones": [
+    "DEC019",
+    "DEC020",
+    "DEC021"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Mouvement et relativité",
+   "milestones": [
+    "DEC022",
+    "DEC023",
+    "C09",
+    "C02"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Lumière",
+   "milestones": [
+    "DEC024",
+    "C08"
+   ]
+  },
+  {
+   "id": "f4",
+   "label": "Électromagnétisme",
+   "milestones": [
+    "DEC025",
+    "C04",
+    "C05"
+   ]
+  },
+  {
+   "id": "f5",
+   "label": "Énergie",
+   "milestones": [
+    "C06",
+    "C07"
+   ]
+  },
+  {
+   "id": "f6",
+   "label": "Masse et matière",
+   "milestones": [
+    "DEC006",
+    "C01"
+   ]
+  }
  ],
  "selection": {
-  "kind": "disciplines_before_target",
-  "origins": ["corpus v2"],
-  "note": "Travaux du corpus qualifié (lot v2) des six familles, publiés avant l’article cible. Sélection non exhaustive : une branche peut être vide tant que l’équipe scientifique n’a pas qualifié ses jalons."
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite de l’équipe scientifique : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
  }
 }
