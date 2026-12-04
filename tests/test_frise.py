@@ -38,13 +38,13 @@ class Frise(unittest.TestCase):
     def test_accueil_catalogue_et_recherche(self):
         p = self.page()
         p.goto(BASE); p.wait_for_selector("#catalog .entries a")
-        self.assertEqual(p.locator("#catalog .entries a").count(), 14)
+        self.assertEqual(p.locator("#catalog .entries a").count(), 19)
         cat = p.locator("#catalog").inner_text()
         for disc in ("Physique", "Biologie", "Médecine", "Économie", "Sciences de la Terre", "Mathématiques"):
             self.assertIn(disc, cat)
         years = [int(y.inner_text()) for y in p.locator("#catalog > .entries .year").all()]
         self.assertEqual(years, sorted(years))                                   # le catalogue est une chronologie
-        self.assertEqual(p.locator("#catalog .sig").count(), 14)                 # une signature par généalogie
+        self.assertEqual(p.locator("#catalog .sig").count(), 19)                 # une signature par généalogie
         p.locator("#catalog li:has-text('Calcul différentiel')").click(position={"x": 30, "y": 20})   # toute la ligne ouvre la frise
         p.wait_for_function("location.hash === '#/g/calcul'")
         p.goto(BASE); p.wait_for_selector("#catalog .entries a")
@@ -148,16 +148,31 @@ class Frise(unittest.TestCase):
     def test_passer_d_une_genealogie_a_l_autre(self):
         p = self.frise("emc2")
         rel = p.locator("#g-rel").inner_text()
-        for t in ("Remonter plus loin", "Calcul différentiel", "Flux d’énergie électromagnétique", "Chimie quantitative"):
+        for t in ("Remonter plus loin", "Calcul différentiel", "Flux d’énergie électromagnétique", "Chimie quantitative",
+                  "Gravitation universelle", "Théorie électromagnétique"):
             self.assertIn(t, rel)                                                # les jalons qui ont leur propre généalogie
         nav = p.locator("#g-nav")
-        self.assertIn("1884", nav.locator(".prev").inner_text()); self.assertIn("1927", nav.locator(".next").inner_text())
+        self.assertIn("1884", nav.locator(".prev").inner_text()); self.assertIn("1916", nav.locator(".next").inner_text())
         p.click("#g-rel a:has-text('Calcul différentiel')"); p.wait_for_function("location.hash === '#/g/calcul'")
         self.assertIn("Revenir à E = mc²", p.locator("#trail").inner_text())
         self.assertIn("E = mc²", p.locator("#g-rel").inner_text())               # « figure dans »
         p.select_option("#g-select", "information"); p.wait_for_function("location.hash === '#/g/information'")
         self.assertIn("Préentraînement génératif", p.locator("#g-rel").inner_text())
         p.click("#g-nav .next"); p.wait_for_function("location.hash === '#/g/adn'")
+        self.assertEqual(p.errors, [])
+
+    def test_apercu_prive_de_la_version_publique(self):
+        p = self.page()
+        p.goto(f"{BASE}apercu/#/g/emc2"); p.wait_for_selector("#svg .target")
+        self.assertIn("non approuvé", p.locator("#notice").inner_text())
+        self.assertEqual(p.locator("#svg .ms").count(), 16)                        # 16 jalons + la cible
+        p.goto(f"{BASE}apercu/#/g/emc2/DEC023"); p.wait_for_selector("#card:not([hidden])")
+        self.assertIn("Réserve", p.locator("#c-body .reserve").inner_text())
+        p.goto(f"{BASE}apercu/#/g/emc2/C05"); p.wait_for_selector("#card:not([hidden])")
+        txt = p.locator("#c-body").inner_text()
+        self.assertIn("Traité de 1873", txt)                                      # réserve sur R01
+        self.assertNotIn("Faraday", txt)                                           # DL014 retiré
+        p.wait_for_timeout(300); p.screenshot(path=str(OUT / "apercu_C05.png"))
         self.assertEqual(p.errors, [])
 
     def test_jalon_partage_figure_aussi_dans(self):

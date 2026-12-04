@@ -253,11 +253,20 @@ def canonical(obj):
     return (json.dumps(obj, ensure_ascii=False, indent=1, sort_keys=True) + "\n").encode()
 
 
-def load_decision(path):
+def load_decision(path, trial=False):
+    """Décision de publication. En essai (--trial), une proposition non approuvée est lue pour
+    construire un aperçu privé de la version publique, marqué comme tel dans le manifeste."""
     d = json.loads(Path(path).read_text())
-    if d.get("schema") != "genealogy-publication-decision/1" or d.get("status") != "APPROVED" \
-            or d.get("apply_allowed") is not True or not d.get("approved_by") or not d.get("approved_at"):
+    if d.get("schema") != "genealogy-publication-decision/1":
+        raise BuildError("décision : schéma inattendu")
+    if not trial and (d.get("status") != "APPROVED" or d.get("apply_allowed") is not True
+                      or not d.get("approved_by") or not d.get("approved_at")):
         raise BuildError("décision de publication non approuvée : rien n'est publié")
+    res = d.get("reserves") or {}
+    if not isinstance(res, dict) or any(not isinstance(t, str) or not t.strip() for t in res.values()):
+        raise BuildError("décision : réserves mal formées")
+    if set(res) - set(d.get("objects", [])):
+        raise BuildError(f"décision : réserve sur un objet non publié {sorted(set(res) - set(d['objects']))}")
     return d
 
 
@@ -302,7 +311,9 @@ def build(a):
             raise BuildError("les données fictives ne sont jamais publiées")
         if not a.decision:
             raise BuildError("mode publish : une décision approuvée est requise")
-        decision = load_decision(a.decision)
+        decision = load_decision(a.decision, a.trial)
+    elif a.trial:
+        raise BuildError("--trial ne s'emploie qu'en mode publish")
     corpus = Corpus(a.mode, (decision or {}).get("objects", []))
     corpus.add_v2(a.v2)
     for lot in a.discoveries or []:
@@ -346,8 +357,10 @@ def build(a):
             if m not in milestones:
                 raise BuildError(f"{g['id']} : jalon {m} absent")
     if decision:                                  # export public : statut public, rien sur l'origine interne
-        milestones = {i: {k: v for k, v in dict(m, status="public").items() if k != "origin"} for i, m in milestones.items()}
-        genealogies = [dict(g, status="public", links=[{k: v for k, v in l.items() if k != "origin"} for l in g["links"]])
+        res = decision.get("reserves") or {}      # réserve de l'équipe scientifique, affichée telle quelle
+        with_res = lambda o: dict(o, reserve=res[o["id"]]) if o["id"] in res else o
+        milestones = {i: with_res({k: v for k, v in dict(m, status="public").items() if k != "origin"}) for i, m in milestones.items()}
+        genealogies = [dict(g, status="public", links=[with_res({k: v for k, v in l.items() if k != "origin"}) for l in g["links"]])
                        for g in genealogies]
     data = {"genealogies": sorted(genealogies, key=lambda g: g["id"]), "milestones": milestones}
     out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
@@ -356,7 +369,7 @@ def build(a):
     manifest = {"schema": "genealogies/1", "mode": a.mode, **({} if decision else {"v2_manifest_sha256": corpus.v2_manifest}),
                 "counts": {"genealogies": len(genealogies), "milestones": len(milestones)},
                 "sha256": {"genealogies.json": hashlib.sha256(body).hexdigest()},
-                "fixtures": bool(a.fixtures)}
+                "fixtures": bool(a.fixtures), **({"trial": True} if a.trial else {})}
     for k in ("scope_notice", "credit", "license"):            # portée, crédit et licence décidés par l'utilisateur
         if decision and decision.get(k):
             manifest[k] = decision[k]
@@ -375,6 +388,7 @@ def main(argv=None):
     p.add_argument("--fixtures")
     p.add_argument("--mode", choices=["preview", "publish"], default="preview")
     p.add_argument("--decision")
+    p.add_argument("--trial", action="store_true", help="publish : aperçu privé d'une décision non approuvée")
     p.add_argument("--out", required=True)
     p.add_argument("--gaps", help="fichier où écrire les lacunes de données (hors site)")
     a = p.parse_args(argv)

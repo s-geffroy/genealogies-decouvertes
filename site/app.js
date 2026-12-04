@@ -329,7 +329,8 @@
       const om = M(other);
       return h("li", {}, h("span", { class: "ev" }, EVID[l.evidence]), " avec ",
         h("a", { href: `#/g/${g.id}/${other}` }, other === g.target ? `la découverte (${g.title})` : `${surname(om.authors)}, ${om.date.year}`),
-        h("p", { class: "just" }, l.justification));
+        h("p", { class: "just" }, l.justification),
+        l.reserve ? h("p", { class: "reserve" }, h("strong", {}, "Réserve : "), l.reserve) : null);
     });
     const ref = m.reference, url = ref && safeUrl(ref.url);
     const own = S.gOf[S.sel] && S.gOf[S.sel] !== g ? S.gOf[S.sel] : null;
@@ -343,6 +344,7 @@
       h("p", { class: "who" }, `${m.authors.join(", ")}. ${fmtDate(m.date)}${m.date.received ? ` (manuscrit reçu le ${fmtIso(m.date.received)})` : ""}.`),
       ...(own ? [h("p", { class: "go" }, h("a", { href: `#/g/${own.id}`, "data-from": g.id }, `Ouvrir sa généalogie : ${own.title}`))] : []),
       h("p", {}, m.summary),
+      ...(m.reserve ? [h("p", { class: "reserve" }, h("strong", {}, "Réserve : "), m.reserve)] : []),
       ...(m.status === "fictif" ? [h("p", { class: "fict" }, "Donnée fictive de test : ce jalon n’existe pas.")] : []),
       h("h3", {}, isTarget ? "Liens documentés" : "Lien avec la découverte"),
       rels.length ? h("ul", { class: "rels" }, rels) : h("p", { class: "muted" }, "Aucun lien qualifié pour l’instant : ce travail figure dans la frise par sa famille et sa date, sans filiation affirmée."),
@@ -473,6 +475,10 @@
       $("notice").hidden = false;
       $("notice").textContent = "Aperçu de travail : ces frises sont des propositions, pas encore approuvées pour publication." +
         (mf.fixtures ? " Les démonstrations marquées « données fictives » ne contiennent aucun fait réel." : "");
+    } else if (mf.trial) {
+      $("notice").hidden = false;
+      $("notice").textContent = "Aperçu privé de la version publique, non approuvé : rien de cette page n’est publié." +
+        (mf.scope_notice ? ` Avertissement prévu : ${mf.scope_notice}` : "");
     } else if (mf.scope_notice) {
       $("notice").hidden = false; $("notice").textContent = mf.scope_notice;
     }

@@ -1,0 +1,58 @@
+{
+ "id": "relativite",
+ "title": "Relativité générale",
+ "discipline": "Physique",
+ "target": "C15",
+ "status": "candidat",
+ "source_recipe": "GEN-RELATIVITE_GENERALE-04",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Géométrie",
+   "milestones": [
+    "DEC167",
+    "DEC128"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Calcul différentiel absolu",
+   "milestones": [
+    "DEC168",
+    "DEC169"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Relativité et espace-temps",
+   "milestones": [
+    "C09",
+    "C02",
+    "DEC170",
+    "C03"
+   ]
+  },
+  {
+   "id": "f4",
+   "label": "Gravitation et équivalence",
+   "milestones": [
+    "DEC023",
+    "DEC149",
+    "DEC171",
+    "DEC172"
+   ]
+  },
+  {
+   "id": "f5",
+   "label": "Équations du champ",
+   "milestones": [
+    "DEC173",
+    "DEC174"
+   ]
+  }
+ ],
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite de l’équipe scientifique : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

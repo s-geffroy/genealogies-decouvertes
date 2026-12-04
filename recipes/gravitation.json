@@ -1,0 +1,51 @@
+{
+ "id": "gravitation",
+ "title": "Gravitation universelle",
+ "discipline": "Physique",
+ "target": "DEC023",
+ "status": "candidat",
+ "source_recipe": "GEN-GRAVITATION-04",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Géométrie",
+   "milestones": [
+    "DEC019",
+    "DEC090"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Algèbre et analyse",
+   "milestones": [
+    "DEC091",
+    "DEC020",
+    "DEC098",
+    "DEC021"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Astronomie",
+   "milestones": [
+    "DEC146",
+    "DEC147",
+    "DEC148"
+   ]
+  },
+  {
+   "id": "f4",
+   "label": "Mécanique",
+   "milestones": [
+    "DEC022",
+    "DEC149",
+    "DEC150",
+    "DEC151"
+   ]
+  }
+ ],
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite de l’équipe scientifique : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

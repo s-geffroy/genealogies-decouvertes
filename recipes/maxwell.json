@@ -1,0 +1,57 @@
+{
+ "id": "maxwell",
+ "title": "Théorie électromagnétique",
+ "discipline": "Physique",
+ "target": "C04",
+ "status": "candidat",
+ "source_recipe": "GEN-MAXWELL-04",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Charges et magnétisme",
+   "milestones": [
+    "DEC138",
+    "DEC122"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Courants et circuits",
+   "milestones": [
+    "DEC123",
+    "DEC124",
+    "DEC125",
+    "DEC126"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Champs et lignes de force",
+   "milestones": [
+    "DEC025",
+    "DEC127",
+    "DEC152"
+   ]
+  },
+  {
+   "id": "f4",
+   "label": "Lumière",
+   "milestones": [
+    "DEC153",
+    "DEC024"
+   ]
+  },
+  {
+   "id": "f5",
+   "label": "Conservation et énergie",
+   "milestones": [
+    "C06",
+    "C07"
+   ]
+  }
+ ],
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite de l’équipe scientifique : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

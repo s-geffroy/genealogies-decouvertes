@@ -114,6 +114,8 @@ main { padding: 0 clamp(1rem, 3vw, 2.4rem) 2rem; }
 .rels li { margin: 0 0 .7rem; }
 .ev { font: 13px var(--sans); color: var(--muted); }
 .just { margin: .15rem 0 0; font-size: .93rem; color: var(--muted); }
+.reserve { margin: .5rem 0; padding: .45rem .7rem; border-left: 3px solid #a06a1b; background: #fbf5ea; font-size: .93rem; }
+.rels .reserve { margin-top: .3rem; }
 .ref .loc { color: var(--muted); font-size: .9rem; }
 .wiki { margin: .5rem 0 0; font: 15px var(--sans); }
 .go { margin: .2rem 0 1rem; font: 15px var(--sans); }

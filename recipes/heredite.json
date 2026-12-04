@@ -1,0 +1,50 @@
+{
+ "id": "heredite",
+ "title": "Hérédité mendélienne",
+ "discipline": "Biologie",
+ "target": "DEC008",
+ "status": "candidat",
+ "source_recipe": "GEN-HEREDITE-04",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Hybridation végétale",
+   "milestones": [
+    "DEC154",
+    "DEC155",
+    "DEC156",
+    "DEC157"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Microscopie et cellule",
+   "milestones": [
+    "DEC056",
+    "DEC057"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Classification et variation",
+   "milestones": [
+    "DEC068",
+    "DEC074",
+    "DEC007"
+   ]
+  },
+  {
+   "id": "f4",
+   "label": "Combinatoire et probabilités",
+   "milestones": [
+    "DEC158",
+    "DEC038",
+    "DEC039"
+   ]
+  }
+ ],
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite de l’équipe scientifique : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

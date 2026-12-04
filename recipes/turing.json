@@ -1,0 +1,56 @@
+{
+ "id": "turing",
+ "title": "Calculabilité et machine universelle",
+ "discipline": "Informatique",
+ "target": "DEC009",
+ "status": "candidat",
+ "source_recipe": "GEN-TURING-04",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Calcul symbolique",
+   "milestones": [
+    "DEC091",
+    "DEC019"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Représentation numérique",
+   "milestones": [
+    "DEC092",
+    "DEC160"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Calcul mécanisé",
+   "milestones": [
+    "DEC159",
+    "DEC161"
+   ]
+  },
+  {
+   "id": "f4",
+   "label": "Logique formelle",
+   "milestones": [
+    "DEC041",
+    "DEC162",
+    "DEC163"
+   ]
+  },
+  {
+   "id": "f5",
+   "label": "Limites et décision",
+   "milestones": [
+    "DEC164",
+    "DEC165",
+    "DEC166"
+   ]
+  }
+ ],
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite de l’équipe scientifique : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

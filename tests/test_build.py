@@ -16,12 +16,14 @@ DEC3 = "/specs/archives/genealogies_lot03a_20261204.zip"
 DEC3B = "/specs/archives/genealogies_lot03b_20261204.zip"
 DEC3C = "/specs/archives/genealogies_lot03c_20261204.zip"
 DEC3D = "/specs/archives/genealogies_lot03d_20261204.zip"
+DEC4 = "/specs/archives/genealogies_lot04_20261204.zip"
+EMC2_V2 = "/curation/decision_publication_emc2_PROPOSITION_v2.json"
 DATES = "/specs/archives/dates_20261204_proposition.json"
 
 
 def run(*extra, fixtures=True, mode="preview", recipes=None):
     t = tempfile.mkdtemp()
-    args = ["--recipes", str(recipes or G / "recipes"), "--v2", V2, "--discoveries", DEC, "--discoveries", DEC2, "--discoveries", DEC3, "--discoveries", DEC3B, "--discoveries", DEC3C, "--discoveries", DEC3D, "--mode", mode, "--out", t,
+    args = ["--recipes", str(recipes or G / "recipes"), "--v2", V2, "--discoveries", DEC, "--discoveries", DEC2, "--discoveries", DEC3, "--discoveries", DEC3B, "--discoveries", DEC3C, "--discoveries", DEC3D, "--discoveries", DEC4, "--mode", mode, "--out", t,
             "--gaps", f"{t}/gaps.txt", *extra]
     if fixtures:
         args += ["--fixtures", str(G / "fixtures/demo_fictive.json")]
@@ -39,8 +41,9 @@ class Build(unittest.TestCase):
     def test_genealogies_et_jalons(self):
         self.assertEqual(self.code, 0)
         self.assertEqual(sorted(self.g), ["FIX-A", "FIX-B", "adn", "calcul", "chimie", "economie", "emc2", "evolution",
-                                          "expansion", "gpt", "information", "ocean", "penicilline", "poynting"])
-        self.assertEqual(len([g for g in self.g.values() if g["status"] != "fictif"]), 12)
+                                          "expansion", "gpt", "gravitation", "heredite", "information", "maxwell", "ocean",
+                                          "penicilline", "poynting", "relativite", "turing"])
+        self.assertEqual(len([g for g in self.g.values() if g["status"] != "fictif"]), 17)
         e = self.g["emc2"]
         self.assertEqual(e["target"], "C03")
         self.assertEqual([b["label"] for b in e["branches"]], ["Mathématiques", "Mouvement et relativité", "Lumière",
@@ -231,3 +234,46 @@ class Build(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Lot04EtApercu(unittest.TestCase):
+    """Lot 04 (cinq frises nouvelles) et aperçu privé de la version publique d'E = mc² (--trial)."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.code, cls.d, _ = run()
+        cls.g = {g["id"]: g for g in cls.d["genealogies"]}
+
+    def test_cinq_frises_du_lot04(self):
+        want = {"gravitation": ("DEC023", 13), "maxwell": ("C04", 13), "heredite": ("DEC008", 12),
+                "turing": ("DEC009", 12), "relativite": ("C15", 14)}
+        for gid, (target, n) in want.items():
+            g = self.g[gid]
+            self.assertEqual(g["target"], target)
+            self.assertEqual(sum(len(b["milestones"]) for b in g["branches"]), n, gid)
+            self.assertTrue(all(len(b["milestones"]) >= 2 for b in g["branches"]), gid)
+        self.assertEqual(self.g["relativite"]["target_date"]["year"], 1916)        # C15 garde 1916 ; 1915 = DEC174
+        self.assertEqual(self.d["milestones"]["DEC174"]["date"]["year"], 1915)
+        self.assertEqual(sorted(l["id"] for l in self.g["turing"]["links"]), ["DL024", "DL025"])
+        self.assertIn("DL023", [l["id"] for l in self.g["chimie"]["links"]])       # nomenclature 1787 -> Traité 1789
+
+    def test_apercu_trial(self):
+        code, d, t = run("--decision", EMC2_V2, "--trial", mode="publish", fixtures=False)
+        self.assertEqual(code, 0)
+        mf = json.loads(Path(t, "manifest.json").read_text())
+        self.assertIs(mf["trial"], True)
+        g = d["genealogies"][0]
+        self.assertEqual(sorted(l["id"] for l in g["links"]), ["R01", "R02", "R03", "R04"])   # DL014 exclu
+        self.assertIn("Maxwell", next(l for l in g["links"] if l["id"] == "R01")["reserve"])
+        self.assertEqual(sorted(i for i, m in d["milestones"].items() if m.get("reserve")),
+                         ["C06", "C07", "C08", "DEC019", "DEC021", "DEC023", "DEC025"])
+        # sans --trial, la même proposition est refusée ; --trial hors publish aussi
+        self.assertEqual(run("--decision", EMC2_V2, mode="publish", fixtures=False)[0], 2)
+        self.assertEqual(run("--trial")[0], 2)
+
+    def test_reserve_sur_objet_non_publie_refusee(self):
+        dec = json.loads(Path(EMC2_V2).read_text())
+        dec["reserves"]["DL014"] = "lien exclu"
+        with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as f:
+            json.dump(dec, f)
+        self.assertEqual(run("--decision", f.name, "--trial", mode="publish", fixtures=False)[0], 2)
