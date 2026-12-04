@@ -12,11 +12,12 @@ import build  # noqa: E402
 V2 = "/specs/archives/atlas_handoff_20261202_v2.zip"
 DEC = "/specs/archives/decouvertes_lot01_20261203.zip"
 DEC2 = "/specs/archives/genealogies_lot02_20261203.zip"
+DEC3 = "/specs/archives/genealogies_lot03a_20261204.zip"
 
 
 def run(*extra, fixtures=True, mode="preview", recipes=None):
     t = tempfile.mkdtemp()
-    args = ["--recipes", str(recipes or G / "recipes"), "--v2", V2, "--discoveries", DEC, "--discoveries", DEC2, "--mode", mode, "--out", t,
+    args = ["--recipes", str(recipes or G / "recipes"), "--v2", V2, "--discoveries", DEC, "--discoveries", DEC2, "--discoveries", DEC3, "--mode", mode, "--out", t,
             "--gaps", f"{t}/gaps.txt", *extra]
     if fixtures:
         args += ["--fixtures", str(G / "fixtures/demo_fictive.json")]
@@ -57,17 +58,39 @@ class Build(unittest.TestCase):
         for bad in ("R14", "internal_only", "drive", "sha256\": \"", "access_status", "rights", "qualification", "EC-", "OPS-"):
             self.assertNotIn(bad, blob, bad)
         self.assertEqual(sorted(l["id"] for l in e["links"]), ["R01", "R02", "R03", "R04"])   # aucune filiation nouvelle
-        lot2 = build.read_lot(DEC2)[0]
-        for n in json.loads(lot2["recipes_editorial.json"]):
-            self.assertNotIn(n["notes"][:50], blob)                              # notes éditoriales internes
-        for q in json.loads(lot2["qualification_interne.json"]):
-            self.assertNotIn(q["notes"][:50], blob)
+        for lot in (DEC2, DEC3):
+            files = build.read_lot(lot)[0]
+            for n in json.loads(files["recipes_editorial.json"]):
+                if n.get("notes"):
+                    self.assertNotIn(n["notes"][:50], blob)                      # notes éditoriales internes
+            q = json.loads(files["qualification_interne.json"])
+            for x in (q if isinstance(q, list) else [v for v in q.values() if isinstance(v, dict)]):
+                if x.get("notes"):
+                    self.assertNotIn(x["notes"][:50], blob)
 
     def test_identifiants_stables_partages(self):
         self.assertIn("C04", self.g["poynting"]["branches"][0]["milestones"])     # même Maxwell que dans E = mc²
         self.assertEqual(self.g["poynting"]["target"], "C05")
         self.assertNotIn("DEC004", self.d["milestones"]); self.assertNotIn("DEC005", self.d["milestones"])
-        self.assertEqual(self.g["gpt"]["branches"][0]["milestones"], ["DEC017"])
+        self.assertIn("DEC017", self.g["gpt"]["branches"][-1]["milestones"])      # même Transformer, branche attention
+
+    def test_lot03a_densite_et_wikipedia_du_lot(self):
+        code, d, _ = run("--wikipedia", DEC3)
+        self.assertEqual(code, 0)
+        n = {g["id"]: sum(len(b["milestones"]) for b in g["branches"]) for g in d["genealogies"]}
+        fam = {g["id"]: len(g["branches"]) for g in d["genealogies"]}
+        self.assertEqual((n["information"], fam["information"]), (13, 4))
+        self.assertEqual((n["gpt"], fam["gpt"]), (16, 5))
+        wiki = [m for m in d["milestones"].values() if m.get("wikipedia")]
+        self.assertTrue(wiki)
+        self.assertTrue(all(build.WIKI.match(m["wikipedia"]) for m in wiki))
+        # un lot ultérieur à null n'efface pas une correspondance déjà connue
+        with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as f:
+            json.dump({"C03": "https://fr.wikipedia.org/wiki/E%3Dmc2"}, f)
+        with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as g:
+            json.dump({"C03": None}, g)
+        self.assertEqual(run("--wikipedia", f.name, "--wikipedia", g.name)[1]["milestones"]["C03"]["wikipedia"],
+                         "https://fr.wikipedia.org/wiki/E%3Dmc2")
 
     def test_lot02_union_associees_dates(self):
         self.assertEqual(sorted(l["id"] for l in self.g["information"]["links"]), ["DL005", "DL006"])   # vers DEC010 (lot 01)

@@ -8,7 +8,7 @@ branches (familles) et une règle de sélection explicite.
 
   python build.py --recipes DIR --v2 LOT.zip --discoveries LOT01.zip [--discoveries LOT02.zip ...]
                   --out DIR [--mode preview|publish] [--decision FILE] [--fixtures FILE]
-                  [--wikipedia FILE]
+                  [--wikipedia FILE|LOT.zip ...]
 
 Les lots de découvertes sont lus dans l'ordre (lot additif après sa base) et les
 liens sont résolus sur leur union.
@@ -256,7 +256,10 @@ def build(a):
     corpus.add_v2(a.v2)
     for lot in a.discoveries or []:
         corpus.add_discoveries(lot)
-    wiki = json.loads(Path(a.wikipedia).read_text()) if a.wikipedia else {}
+    wiki = {}
+    for w in a.wikipedia or []:               # dans l'ordre : un lot ultérieur complète, null n'efface pas
+        raw = read_lot(w)[0]["wikipedia.json"] if w.endswith(".zip") else Path(w).read_bytes()
+        wiki |= {i: u for i, u in json.loads(raw).items() if u is not None or i not in wiki}
     wiki = {i: u for i, u in wiki.items() if u is not None}      # null : pas d'article
     for i, url in wiki.items():
         if not WIKI.match(url):
@@ -310,7 +313,8 @@ def main(argv=None):
     p.add_argument("--recipes", required=True)
     p.add_argument("--v2", required=True)
     p.add_argument("--discoveries", action="append", help="lot de découvertes ; répéter, base d'abord")
-    p.add_argument("--wikipedia", help="correspondance {jalon: URL Wikipédia} fournie par l'équipe scientifique")
+    p.add_argument("--wikipedia", action="append",
+                   help="correspondance {jalon: URL Wikipédia} (JSON, ou lot .zip contenant wikipedia.json) ; répéter")
     p.add_argument("--fixtures")
     p.add_argument("--mode", choices=["preview", "publish"], default="preview")
     p.add_argument("--decision")

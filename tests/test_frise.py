@@ -83,6 +83,26 @@ class Frise(unittest.TestCase):
         self.assertEqual(p.errors, [])
         p.screenshot(path=str(OUT / "frise_emc2.png"), full_page=True)
 
+    def test_gpt_et_information_au_niveau_emc2(self):
+        for gid, n, fams in (("gpt", 16, 5), ("information", 13, 4)):
+            p = self.frise(gid)
+            self.assertEqual(p.locator("#svg .ms").count(), n)
+            self.assertEqual(p.locator("#svg .fam-line").count(), fams)
+            self.assertTrue(p.locator("#g-partial").is_hidden())
+            svg = p.locator("#svg").bounding_box()
+            for t in p.locator("#svg .target .t-title").all():                  # titre de la cible non coupé
+                b = t.bounding_box(); self.assertLessEqual(b["x"] + b["width"], svg["x"] + svg["width"], gid)
+            for fam, line in zip(p.locator("#svg .fam").all(), p.locator("#svg .fam-line").all()):
+                start = float(line.get_attribute("d")[1:].split(",")[0])        # nom de famille avant sa ligne
+                self.assertLessEqual(fam.bounding_box()["x"] + fam.bounding_box()["width"], svg["x"] + start, (gid, fam.text_content()))
+            boxes = [b.bounding_box() for b in p.locator("#svg .ms .lbl").all()]
+            for i, a in enumerate(boxes):
+                for b in boxes[i + 1:]:
+                    self.assertFalse(not (a["x"] + a["width"] <= b["x"] or b["x"] + b["width"] <= a["x"] or
+                                          a["y"] + a["height"] <= b["y"] or b["y"] + b["height"] <= a["y"]), (gid, a, b))
+            self.assertEqual(p.errors, [])
+            p.screenshot(path=str(OUT / f"frise_{gid}_dense.png"), full_page=True)
+
     def test_libelles_sans_collision(self):
         p = self.frise("emc2")
         boxes = [b.bounding_box() for b in p.locator("#svg .ms .lbl").all()]
@@ -96,7 +116,8 @@ class Frise(unittest.TestCase):
         p = self.page()
         p.goto(f"{BASE}#/g/emc2/C05"); p.wait_for_selector("#card:not([hidden])")
         body = p.locator("#c-body")
-        self.assertEqual(body.locator("a[rel~=external]").count(), 1)
+        self.assertEqual(body.locator(".ref a[rel~=external]").count(), 1)      # une seule référence d'origine
+        self.assertLessEqual(body.locator(".wiki a").count(), 1)
         txt = body.inner_text()
         self.assertIn("Poynting", txt); self.assertIn("Texte d’origine", txt)
         self.assertIn("influence attestée", txt)                      # R01 avec Maxwell

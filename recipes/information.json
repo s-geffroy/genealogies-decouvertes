@@ -3,20 +3,43 @@
  "title": "Théorie de l’information",
  "target": "DEC010",
  "status": "candidat",
- "source_recipe": "GEN-INFORMATION",
+ "source_recipe": "GEN-INFORMATION-03A",
  "branches": [
   {
    "id": "f1",
-   "label": "Télégraphie et transmission",
+   "label": "Probabilités et suites statistiques",
    "milestones": [
-    "DEC033"
+    "DEC038",
+    "DEC039",
+    "DEC040"
    ]
   },
   {
    "id": "f2",
-   "label": "Mesure de l’information",
+   "label": "Logique et calcul",
    "milestones": [
+    "DEC041",
+    "DEC009",
+    "DEC042"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Télécommunications et mesure",
+   "milestones": [
+    "DEC043",
+    "DEC044",
+    "DEC033",
     "DEC028"
+   ]
+  },
+  {
+   "id": "f4",
+   "label": "Thermodynamique et mécanique statistique",
+   "milestones": [
+    "C13",
+    "DEC045",
+    "DEC046"
    ]
   }
  ],

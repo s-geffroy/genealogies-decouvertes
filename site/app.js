@@ -107,9 +107,21 @@
   }
 
   // ---------- frise ----------
+  function wrap(text, max) {
+    const out = [];
+    for (const w of text.split(/\s+/)) {
+      const last = out.length ? out[out.length - 1] : null;
+      if (last !== null && (last + " " + w).length <= max) out[out.length - 1] = last + " " + w;
+      else out.push(w);
+    }
+    return out;
+  }
+
   function layout(g) {
     const W = Math.max(1100, $("plate").clientWidth || 1100);
-    const L = 200, R = 340, xEnd = W - R - 30, tx = W - R + 30;
+    // marge gauche : assez large pour le nom de famille le plus long (600 14px ≈ 7,9 px par signe)
+    const L = Math.max(200, 18 + 24 + 20 + Math.max(...g.branches.map((b) => b.label.length)) * 7.9);
+    const R = 340, xEnd = W - R - 30, tx = W - R + 30;
     const T = dec(g.target_date);
     const ids = g.branches.flatMap((b) => b.milestones);
     const span = Math.max(20, ...ids.map((i) => T - dec(M(i).date))) * 1.12;
@@ -222,7 +234,9 @@
     const tg = s("g", { class: `target${S.sel === g.target ? " selected" : ""}`, tabindex: 0, role: "button", "data-id": g.target,
       "aria-label": `Découverte : ${g.title}, ${surname(tm.authors)}, ${fmtDate(g.target_date)}` });
     tg.append(s("circle", { cx: Ly.tx, cy: Ly.ty, r: 11 }));
-    tg.append(s("text", { class: "t-title", x: Ly.tx + 22, y: Ly.ty - 4 }, g.title));
+    // titre de la cible coupé en lignes (serif 30px ≈ 14,5 px par signe) pour tenir dans la marge droite
+    const tLines = wrap(g.title, Math.max(10, Math.floor((Ly.W - Ly.tx - 32) / 14.5)));
+    tLines.forEach((ln, i) => tg.append(s("text", { class: "t-title", x: Ly.tx + 22, y: Ly.ty - 4 - (tLines.length - 1 - i) * 32 }, ln)));
     tg.append(s("text", { class: "t-sub", x: Ly.tx + 22, y: Ly.ty + 18 }, `${surname(tm.authors)}, ${fmtDate(g.target_date)}`));
     if (g.target_date.received) tg.append(s("text", { class: "t-note", x: Ly.tx + 22, y: Ly.ty + 36 }, `manuscrit reçu le ${fmtIso(g.target_date.received)}`));
     tg.addEventListener("click", (e) => { if (!S.dragged) open(g.target); e.stopPropagation(); });

@@ -4,8 +4,57 @@
  "discipline": "Intelligence artificielle",
  "target": "DEC018",
  "status": "candidat",
+ "source_recipe": "GEN-GPT-03A",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Probabilités et séquences",
+   "milestones": [
+    "DEC038",
+    "DEC039",
+    "DEC040"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Logique et calculabilité",
+   "milestones": [
+    "DEC041",
+    "DEC009"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Réseaux neuronaux et apprentissage",
+   "milestones": [
+    "DEC047",
+    "DEC048",
+    "DEC049",
+    "DEC050"
+   ]
+  },
+  {
+   "id": "f4",
+   "label": "Information et modèles de langage",
+   "milestones": [
+    "DEC010",
+    "DEC051",
+    "DEC052",
+    "DEC053"
+   ]
+  },
+  {
+   "id": "f5",
+   "label": "Traduction neuronale et attention",
+   "milestones": [
+    "DEC054",
+    "DEC055",
+    "DEC017"
+   ]
+  }
+ ],
  "selection": {
-  "kind": "documented_ancestors",
-  "note": "Antécédents reliés à la cible par une filiation ou une antériorité documentée dans les lots."
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite de l’équipe scientifique : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
  }
 }
