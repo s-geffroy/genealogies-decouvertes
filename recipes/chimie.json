@@ -3,13 +3,43 @@
  "title": "Chimie quantitative et bilan de matière",
  "target": "DEC006",
  "status": "candidat",
- "source_recipe": "GEN-CHIMIE",
+ "source_recipe": "GEN-CHIMIE-03D",
  "branches": [
   {
    "id": "f1",
-   "label": "Chimie des gaz",
+   "label": "Méthodes expérimentales et gaz",
    "milestones": [
-    "DEC034"
+    "DEC110",
+    "DEC111",
+    "DEC112",
+    "DEC113"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Identification des gaz",
+   "milestones": [
+    "DEC114",
+    "DEC115",
+    "DEC034",
+    "DEC116"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Combustion et bilan de matière",
+   "milestones": [
+    "DEC117",
+    "DEC118",
+    "DEC119"
+   ]
+  },
+  {
+   "id": "f4",
+   "label": "Mesure et langage chimique",
+   "milestones": [
+    "DEC120",
+    "DEC121"
    ]
   }
  ],

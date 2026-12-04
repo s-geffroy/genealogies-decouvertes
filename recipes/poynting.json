@@ -4,8 +4,47 @@
  "discipline": "Physique",
  "target": "C05",
  "status": "candidat",
+ "source_recipe": "GEN-POYNTING-03D",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Charges et sources électriques",
+   "milestones": [
+    "DEC122",
+    "DEC123"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Courants et circuits",
+   "milestones": [
+    "DEC124",
+    "DEC125",
+    "DEC126"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Induction et champ",
+   "milestones": [
+    "DEC025",
+    "DEC127",
+    "C04"
+   ]
+  },
+  {
+   "id": "f4",
+   "label": "Énergie et chaleur",
+   "milestones": [
+    "C12",
+    "C06",
+    "C07",
+    "C13"
+   ]
+  }
+ ],
  "selection": {
-  "kind": "documented_ancestors",
-  "note": "Antécédents reliés à la cible par une filiation ou une antériorité documentée dans les lots."
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite de l’équipe scientifique : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
  }
 }

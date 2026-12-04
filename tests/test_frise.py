@@ -85,7 +85,8 @@ class Frise(unittest.TestCase):
 
     def test_gpt_et_information_au_niveau_emc2(self):
         for gid, n, fams in (("gpt", 16, 5), ("information", 13, 4), ("adn", 14, 5), ("evolution", 12, 5),
-                             ("penicilline", 13, 4), ("calcul", 12, 4), ("economie", 12, 4)):
+                             ("penicilline", 13, 4), ("calcul", 12, 4), ("economie", 12, 4),
+                             ("chimie", 13, 4), ("poynting", 12, 4), ("expansion", 13, 4), ("ocean", 12, 5)):
             p = self.frise(gid)
             self.assertEqual(p.locator("#svg .ms").count(), n)
             self.assertEqual(p.locator("#svg .fam-line").count(), fams)
@@ -162,14 +163,12 @@ class Frise(unittest.TestCase):
         self.assertEqual(p.errors + m.errors, [])
 
     def test_frise_peu_dense_et_contributions_associees(self):
-        p = self.frise("chimie")
-        self.assertTrue(p.locator("#g-partial").is_visible())
-        self.assertIn("Frise en cours de constitution : 1 jalon", p.locator("#g-partial").inner_text())
-        p = self.frise("penicilline", p)
+        p = self.frise("penicilline")
         self.assertTrue(p.locator("#g-partial").is_hidden())
         p.goto(f"{BASE}#/g/adn/DEC012"); p.wait_for_selector("#card:not([hidden])")
         body = p.locator("#c-body")
         self.assertIn("Contributions associées (même date)", body.inner_text())
+        self.assertIn("25 avril 1953", body.inner_text())                         # date précisée au jour
         self.assertEqual(p.locator("#svg .ms").count(), 14)                        # DEC013/014 pas sur la frise
         self.assertEqual(p.locator('#svg .ms[data-id="DEC013"]').count(), 0)
         body.locator("a[href='#/g/adn/DEC013']").click()

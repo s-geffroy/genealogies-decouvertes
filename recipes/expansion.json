@@ -3,20 +3,43 @@
  "title": "Expansion de l’Univers",
  "target": "DEC015",
  "status": "candidat",
- "source_recipe": "GEN-EXPANSION",
+ "source_recipe": "GEN-EXPANSION-03D",
  "branches": [
   {
    "id": "f1",
-   "label": "Relativité générale",
+   "label": "Géométrie et gravitation",
    "milestones": [
+    "DEC023",
+    "DEC128",
     "C15"
    ]
   },
   {
    "id": "f2",
-   "label": "Cosmologie mathématique",
+   "label": "Modèles cosmologiques",
    "milestones": [
+    "DEC135",
+    "DEC136",
     "DEC031"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Spectroscopie et vitesses",
+   "milestones": [
+    "DEC129",
+    "DEC130",
+    "DEC133",
+    "DEC137"
+   ]
+  },
+  {
+   "id": "f4",
+   "label": "Échelles de distance",
+   "milestones": [
+    "DEC131",
+    "DEC132",
+    "DEC134"
    ]
   }
  ],

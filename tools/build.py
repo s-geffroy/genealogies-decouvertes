@@ -8,7 +8,7 @@ branches (familles) et une règle de sélection explicite.
 
   python build.py --recipes DIR --v2 LOT.zip --discoveries LOT01.zip [--discoveries LOT02.zip ...]
                   --out DIR [--mode preview|publish] [--decision FILE] [--fixtures FILE]
-                  [--wikipedia FILE|LOT.zip ...]
+                  [--wikipedia FILE|LOT.zip ...] [--dates FILE ...]
 
 Les lots de découvertes sont lus dans l'ordre (lot additif après sa base) et les
 liens sont résolus sur leur union.
@@ -256,11 +256,45 @@ def load_decision(path):
     return set(d["genealogies"])
 
 
+def apply_dates(corpus, doc):
+    """Précise au mois ou au jour la date d'une fiche (proposition de l'équipe scientifique).
+
+    Les lots ne sont pas modifiés. Refus si la date actuelle n'est pas celle attendue ou si
+    l'année change : une qualification précise une date, elle ne la corrige pas en silence."""
+    if doc.get("schema") != "date-qualification-proposal/1":
+        raise BuildError("dates : schéma inattendu")
+    for u in doc["updates"]:
+        i = corpus.resolve(u["id"])
+        if i not in corpus.milestones:
+            raise BuildError(f"dates : {u['id']} inconnu")
+        cur = corpus.milestones[i]["date"]
+        exp = u.get("expected")
+        if exp and (cur["year"] != exp["year"] or cur["precision"] != PRECISION[exp["date_precision"]]):
+            raise BuildError(f"dates : {u['id']} ne correspond pas à la date attendue")
+        prec, pub = u["proposed"]["date_precision"], u["proposed"]["publication_date"]
+        if prec == "day":
+            d = datetime.date.fromisoformat(pub)
+            date, dec = {"year": d.year, "month": d.month, "day": d.day}, d.year + (d.timetuple().tm_yday - 0.5) / 366
+        elif prec == "month":
+            y, mo = map(int, pub.split("-"))
+            if not 1 <= mo <= 12:
+                raise BuildError(f"dates : {u['id']} mois invalide")
+            date, dec = {"year": y, "month": mo}, y + (mo - 0.5) / 12
+        else:
+            raise BuildError(f"dates : {u['id']} précision {prec!r} non gérée")
+        if date["year"] != cur["year"]:
+            raise BuildError(f"dates : {u['id']} changerait d'année ({cur['year']} -> {date['year']})")
+        corpus.milestones[i] = dict(corpus.milestones[i], date=dict(cur, precision=prec, **date))
+        corpus.decimal[i] = dec
+
+
 def build(a):
     corpus = Corpus(a.mode)
     corpus.add_v2(a.v2)
     for lot in a.discoveries or []:
         corpus.add_discoveries(lot)
+    for f in a.dates or []:
+        apply_dates(corpus, json.loads(Path(f).read_text()))
     wiki = {}
     for w in a.wikipedia or []:               # dans l'ordre : un lot ultérieur complète, null n'efface pas
         raw = read_lot(w)[0]["wikipedia.json"] if w.endswith(".zip") else Path(w).read_bytes()
@@ -320,6 +354,7 @@ def main(argv=None):
     p.add_argument("--discoveries", action="append", help="lot de découvertes ; répéter, base d'abord")
     p.add_argument("--wikipedia", action="append",
                    help="correspondance {jalon: URL Wikipédia} (JSON, ou lot .zip contenant wikipedia.json) ; répéter")
+    p.add_argument("--dates", action="append", help="qualification de dates (date-qualification-proposal/1) ; répéter")
     p.add_argument("--fixtures")
     p.add_argument("--mode", choices=["preview", "publish"], default="preview")
     p.add_argument("--decision")

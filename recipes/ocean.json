@@ -3,11 +3,45 @@
  "title": "Expansion des fonds océaniques et anomalies magnétiques",
  "target": "DEC037",
  "status": "candidat",
- "source_recipe": "GEN-OCEAN",
+ "source_recipe": "GEN-OCEAN-03D",
  "branches": [
   {
    "id": "f1",
-   "label": "Expansion des fonds océaniques",
+   "label": "Temps et transformations géologiques",
+   "milestones": [
+    "DEC071",
+    "DEC072"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Champ terrestre et paléomagnétisme",
+   "milestones": [
+    "DEC138",
+    "DEC141",
+    "DEC145"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Chaleur interne et dynamique",
+   "milestones": [
+    "DEC139",
+    "DEC140"
+   ]
+  },
+  {
+   "id": "f4",
+   "label": "Cartographie des fonds océaniques",
+   "milestones": [
+    "DEC142",
+    "DEC143",
+    "DEC144"
+   ]
+  },
+  {
+   "id": "f5",
+   "label": "Renouvellement océanique",
    "milestones": [
     "DEC035",
     "DEC036"

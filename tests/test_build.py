@@ -15,11 +15,13 @@ DEC2 = "/specs/archives/genealogies_lot02_20261203.zip"
 DEC3 = "/specs/archives/genealogies_lot03a_20261204.zip"
 DEC3B = "/specs/archives/genealogies_lot03b_20261204.zip"
 DEC3C = "/specs/archives/genealogies_lot03c_20261204.zip"
+DEC3D = "/specs/archives/genealogies_lot03d_20261204.zip"
+DATES = "/specs/archives/dates_20261204_proposition.json"
 
 
 def run(*extra, fixtures=True, mode="preview", recipes=None):
     t = tempfile.mkdtemp()
-    args = ["--recipes", str(recipes or G / "recipes"), "--v2", V2, "--discoveries", DEC, "--discoveries", DEC2, "--discoveries", DEC3, "--discoveries", DEC3B, "--discoveries", DEC3C, "--mode", mode, "--out", t,
+    args = ["--recipes", str(recipes or G / "recipes"), "--v2", V2, "--discoveries", DEC, "--discoveries", DEC2, "--discoveries", DEC3, "--discoveries", DEC3B, "--discoveries", DEC3C, "--discoveries", DEC3D, "--mode", mode, "--out", t,
             "--gaps", f"{t}/gaps.txt", *extra]
     if fixtures:
         args += ["--fixtures", str(G / "fixtures/demo_fictive.json")]
@@ -59,8 +61,8 @@ class Build(unittest.TestCase):
         blob = (Path(self.t) / "genealogies.json").read_text()
         for bad in ("R14", "internal_only", "drive", "sha256\": \"", "access_status", "rights", "qualification", "EC-", "OPS-"):
             self.assertNotIn(bad, blob, bad)
-        self.assertEqual(sorted(l["id"] for l in e["links"]), ["R01", "R02", "R03", "R04"])   # aucune filiation nouvelle
-        for lot in (DEC2, DEC3, DEC3B, DEC3C):
+        self.assertEqual(sorted(l["id"] for l in e["links"]), ["DL014", "R01", "R02", "R03", "R04"])   # DL014 : Faraday -> Poynting (lot 03d)
+        for lot in (DEC2, DEC3, DEC3B, DEC3C, DEC3D):
             files = build.read_lot(lot)[0]
             for n in json.loads(files["recipes_editorial.json"]):
                 if n.get("notes"):
@@ -71,7 +73,7 @@ class Build(unittest.TestCase):
                     self.assertNotIn(x["notes"][:50], blob)
 
     def test_identifiants_stables_partages(self):
-        self.assertIn("C04", self.g["poynting"]["branches"][0]["milestones"])     # même Maxwell que dans E = mc²
+        self.assertIn("C04", [i for b in self.g["poynting"]["branches"] for i in b["milestones"]])   # même Maxwell que dans E = mc²
         self.assertEqual(self.g["poynting"]["target"], "C05")
         self.assertNotIn("DEC004", self.d["milestones"]); self.assertNotIn("DEC005", self.d["milestones"])
         self.assertIn("DEC017", self.g["gpt"]["branches"][-1]["milestones"])      # même Transformer, branche attention
@@ -83,7 +85,8 @@ class Build(unittest.TestCase):
         fam = {g["id"]: len(g["branches"]) for g in d["genealogies"]}
         self.assertEqual((n["information"], fam["information"]), (13, 4))
         self.assertEqual((n["gpt"], fam["gpt"]), (16, 5))
-        for gid, nn, ff in (("adn", 14, 5), ("evolution", 12, 5), ("penicilline", 13, 4), ("calcul", 12, 4), ("economie", 12, 4)):
+        for gid, nn, ff in (("adn", 14, 5), ("evolution", 12, 5), ("penicilline", 13, 4), ("calcul", 12, 4), ("economie", 12, 4),
+                            ("chimie", 13, 4), ("poynting", 12, 4), ("expansion", 13, 4), ("ocean", 12, 5)):
             self.assertEqual((n[gid], fam[gid]), (nn, ff), gid)
         adn = next(g for g in d["genealogies"] if g["id"] == "adn")
         self.assertIn("DEC066", [i for b in adn["branches"] for i in b["milestones"]])   # même année : admis
@@ -147,8 +150,22 @@ class Build(unittest.TestCase):
     def test_lacunes_signalees(self):
         gaps = Path(self.t, "gaps.txt").read_text()
         self.assertNotIn("branche sans jalon", gaps)
-        self.assertIn("chimie : frise peu dense (1 jalon)", gaps)
-        self.assertNotIn("penicilline : frise peu dense", gaps)
+        self.assertNotIn("frise peu dense", gaps)                                # les 12 frises réelles sont denses
+
+    def test_dates_precisees_sans_toucher_aux_lots(self):
+        code, d, t = run("--dates", DATES)
+        self.assertEqual(code, 0)
+        M = d["milestones"]
+        self.assertEqual((M["DEC066"]["date"]["precision"], M["DEC066"]["date"]["month"]), ("month", 2))
+        self.assertEqual((M["DEC012"]["date"]["month"], M["DEC012"]["date"]["day"]), (4, 25))
+        self.assertNotIn("ordre non établi", Path(f"{t}/gaps.txt").read_text())  # Pauling-Corey avant Watson-Crick
+        doc = json.loads(Path(DATES).read_text())
+        for patch in ({"expected": {"year": 1952, "date_precision": "year"}},
+                      {"proposed": {"publication_date": "1954-02", "date_precision": "month"}}):
+            bad = json.loads(json.dumps(doc)); bad["updates"][0].update(patch)
+            with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as f:
+                json.dump(bad, f)
+            self.assertEqual(run("--dates", f.name)[0], 2, patch)
 
     def test_publish_refuse_sans_decision_et_sans_fictif(self):
         self.assertEqual(run(mode="publish")[0], 2)                                  # fixtures refusées
