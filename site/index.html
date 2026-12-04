@@ -20,11 +20,13 @@
 <main id="main">
   <!-- accueil : choisir une découverte -->
   <section id="home" hidden>
-    <h1 class="home-title">D’où viennent les grandes découvertes&nbsp;?</h1>
-    <p class="lead">Chaque frise remonte le temps à partir d’une découverte et montre, famille par famille, les travaux qui l’ont précédée.</p>
-    <label class="search">Chercher une découverte
-      <input id="q" type="search" placeholder="E = mc², ADN, Transformer…" autocomplete="off">
-    </label>
+    <div class="home-top">
+      <h1 class="home-title">D’où viennent les grandes découvertes&nbsp;?</h1>
+      <p class="lead">Chaque frise remonte le temps à partir d’une découverte et montre, famille par famille, les travaux qui l’ont précédée. Les lignes convergent vers la découverte ; plus un point est à gauche, plus le travail est ancien.</p>
+      <label class="search">Chercher une découverte
+        <input id="q" type="search" placeholder="E = mc², ADN, Transformer…" autocomplete="off">
+      </label>
+    </div>
     <div id="catalog"></div>
   </section>
 
@@ -34,6 +36,8 @@
       <h1 id="g-title"></h1>
       <p id="g-sub" class="g-sub"></p>
       <p id="g-partial" class="partial" hidden></p>
+      <nav id="g-nav" class="g-nav" aria-label="Changer de généalogie"></nav>
+      <nav id="g-rel" class="g-rel" aria-label="Généalogies reliées"></nav>
     </header>
     <div class="tools">
       <button type="button" id="zin" aria-label="Agrandir">+</button>
@@ -49,7 +53,7 @@
       <li><span class="pt near"></span>rapprochement ou contradiction documentés, sans filiation</li>
       <li><span class="pt prior"></span>antériorité seule : aucune influence affirmée</li>
       <li><span class="pt none"></span>aucun lien qualifié avec la découverte</li>
-      <li><span class="pt has"></span>a sa propre généalogie</li>
+      <li><span class="pt has"></span>a sa propre généalogie (voir « Remonter plus loin » ou sa fiche)</li>
     </ul>
     <p class="caveat">Les familles et leur convergence sont un regroupement éditorial : elles ne prouvent pas que chaque travail a conduit à la découverte.</p>
     <p id="g-note" class="caveat"></p>

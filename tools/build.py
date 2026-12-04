@@ -94,11 +94,14 @@ def original_reference(src_ids, sources):
 class Corpus:
     """Jalons et liens disponibles, à identifiants stables (ceux du corpus v2 quand ils existent)."""
 
-    def __init__(self, mode):
+    def __init__(self, mode, promoted=()):
         self.mode = mode
+        self.promoted = set(promoted)       # objets nommés par une décision de publication approuvée
         self.milestones, self.decimal, self.links, self.gaps, self.alias = {}, {}, {}, [], {}
 
     def ok(self, rec):
+        if self.mode == "publish" and rec.get("id") in self.promoted and rec.get("visibility") == "public_candidate":
+            return True                     # promu par l'utilisateur, objet par objet
         return rec.get("visibility") in ALLOWED[self.mode]
 
     def add_v2(self, path):
@@ -126,11 +129,11 @@ class Corpus:
         files, coll = read_lot(path)
         origin = Path(path).stem
         for d in coll("discoveries.json"):
-            if not self.ok(d):
-                continue
             mapped = next((m for m in d["maps_to"] if m in self.milestones and m.startswith("C")), None)
-            if mapped:                       # même travail : identifiant stable du corpus v2
-                self.alias[d["id"]] = mapped
+            if mapped:                       # même travail : identifiant stable du corpus v2, visible ou non
+                self.alias[d["id"]] = mapped     # selon son propre statut, quel que soit celui de la fiche
+                continue
+            if not self.ok(d):
                 continue
             ref = {k: v for k, v in d["reference"].items() if k in ("title", "url", "locator")}
             m = {"id": d["id"], "label": d["name"], "summary": d["summary"], "authors": d["authors"],
@@ -140,6 +143,8 @@ class Corpus:
             self.milestones[d["id"]], self.decimal[d["id"]] = m, d["year"] + 0.5
         for x in coll("links.json"):
             s, t = self.alias.get(x["source"], x["source"]), self.alias.get(x["target"], x["target"])
+            if self.mode == "publish" and x["id"] not in self.promoted:
+                continue                    # lien de lot : publié seulement s'il est nommé dans la décision
             if s in self.milestones and t in self.milestones:
                 self.add_link(x["id"], s, t, x["type"], x["justification"], origin)
             else:
@@ -253,7 +258,7 @@ def load_decision(path):
     if d.get("schema") != "genealogy-publication-decision/1" or d.get("status") != "APPROVED" \
             or d.get("apply_allowed") is not True or not d.get("approved_by") or not d.get("approved_at"):
         raise BuildError("décision de publication non approuvée : rien n'est publié")
-    return set(d["genealogies"])
+    return d
 
 
 def apply_dates(corpus, doc):
@@ -266,6 +271,8 @@ def apply_dates(corpus, doc):
     for u in doc["updates"]:
         i = corpus.resolve(u["id"])
         if i not in corpus.milestones:
+            if corpus.mode == "publish":
+                continue                    # objet non publié : sa date n'a pas à être précisée ici
             raise BuildError(f"dates : {u['id']} inconnu")
         cur = corpus.milestones[i]["date"]
         exp = u.get("expected")
@@ -289,7 +296,14 @@ def apply_dates(corpus, doc):
 
 
 def build(a):
-    corpus = Corpus(a.mode)
+    decision = None
+    if a.mode == "publish":
+        if a.fixtures:
+            raise BuildError("les données fictives ne sont jamais publiées")
+        if not a.decision:
+            raise BuildError("mode publish : une décision approuvée est requise")
+        decision = load_decision(a.decision)
+    corpus = Corpus(a.mode, (decision or {}).get("objects", []))
     corpus.add_v2(a.v2)
     for lot in a.discoveries or []:
         corpus.add_discoveries(lot)
@@ -304,14 +318,10 @@ def build(a):
         if not WIKI.match(url):
             raise BuildError(f"{i} : lien Wikipédia refusé {url!r}")
     recipes = [json.loads(p.read_text()) for p in sorted(Path(a.recipes).glob("*.json"))]
-    approved = None
-    if a.mode == "publish":
-        if a.fixtures:
-            raise BuildError("les données fictives ne sont jamais publiées")
-        if not a.decision:
-            raise BuildError("mode publish : une décision approuvée est requise")
-        approved = load_decision(a.decision)
-        recipes = [r for r in recipes if r["id"] in approved]
+    if decision:
+        recipes = [r for r in recipes if r["id"] in set(decision["genealogies"])]
+        # n'est publié qu'un lien Wikipédia approuvé tel quel dans la décision
+        wiki = {i: u for i, u in wiki.items() if (decision.get("wikipedia") or {}).get(i) == u}
     genealogies, used, gaps = [], set(), []
     for r in recipes:
         g, nodes, gg = build_genealogy(r, corpus)
@@ -335,14 +345,21 @@ def build(a):
         for m in [g["target"]] + [i for b in g["branches"] for i in b["milestones"]]:
             if m not in milestones:
                 raise BuildError(f"{g['id']} : jalon {m} absent")
+    if decision:                                  # export public : statut public, rien sur l'origine interne
+        milestones = {i: {k: v for k, v in dict(m, status="public").items() if k != "origin"} for i, m in milestones.items()}
+        genealogies = [dict(g, status="public", links=[{k: v for k, v in l.items() if k != "origin"} for l in g["links"]])
+                       for g in genealogies]
     data = {"genealogies": sorted(genealogies, key=lambda g: g["id"]), "milestones": milestones}
     out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
     body = canonical(data)
     (out / "genealogies.json").write_bytes(body)
-    manifest = {"schema": "genealogies/1", "mode": a.mode, "v2_manifest_sha256": corpus.v2_manifest,
+    manifest = {"schema": "genealogies/1", "mode": a.mode, **({} if decision else {"v2_manifest_sha256": corpus.v2_manifest}),
                 "counts": {"genealogies": len(genealogies), "milestones": len(milestones)},
                 "sha256": {"genealogies.json": hashlib.sha256(body).hexdigest()},
                 "fixtures": bool(a.fixtures)}
+    for k in ("scope_notice", "credit", "license"):            # portée, crédit et licence décidés par l'utilisateur
+        if decision and decision.get(k):
+            manifest[k] = decision[k]
     (out / "manifest.json").write_bytes(canonical(manifest))
     return manifest, gaps
 

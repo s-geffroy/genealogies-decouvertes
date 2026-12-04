@@ -53,6 +53,15 @@
   const dec = (d) => d.precision === "day" ? d.year + ((d.month - 1) * 30.4 + d.day) / 365.25
     : d.precision === "month" ? d.year + (d.month - 0.5) / 12 : d.year + 0.5;
   const shortLabel = (t, n = 44) => (t.length > n ? t.slice(0, n - 1).replace(/\s+\S*$/, "") + "…" : t);
+  const LINE = 58, GAP = 12;
+  // libellé « Auteur année intitulé » : une ligne si possible, sinon la suite de l'intitulé sur une deuxième
+  function splitLabel(head, label) {
+    if (head.length + 1 + label.length <= LINE) return [label, ""];
+    const words = label.split(/\s+/), first = [];
+    while (words.length && head.length + 1 + [...first, words[0]].join(" ").length <= LINE) first.push(words.shift());
+    if (!first.length) first.push(words.shift());
+    return [first.join(" "), shortLabel(words.join(" "), LINE)];
+  }
 
   // ---------- données ----------
   async function load() {
@@ -82,28 +91,62 @@
   const markClass = (l) => !l ? "none" : STRENGTH[l.evidence] >= 3 ? "doc" : l.evidence === "anteriorite" ? "prior" : "near";
 
   // ---------- accueil ----------
+  // Signature d'une généalogie : ses familles convergent vers la découverte, sur la même
+  // échelle de temps logarithmique que la frise. Dessin tiré des données, rien d'autre.
+  const spanOf = (g) => Math.max(20, ...g.branches.flatMap((b) => b.milestones.map((i) => dec(g.target_date) - dec(M(i).date)))) * 1.12;
+  function signature(g, w, hgt, sharedSpan) {
+    const T = dec(g.target_date), bands = g.branches.filter((b) => b.milestones.length);
+    const span = sharedSpan || spanOf(g), lmax = Math.log(span + C), lmin = Math.log(C);
+    const pad = 5, L = 5, tx = w - 5, xEnd = tx - 26, ty = hgt / 2;
+    const x = (d) => xEnd - ((Math.log(Math.max(0.02, T - d) + C) - lmin) / (lmax - lmin)) * (xEnd - L);
+    const fict = g.status === "fictif";
+    const svg = s("svg", { viewBox: `0 0 ${w} ${hgt}`, width: w, height: hgt, class: "sig", "aria-hidden": "true", focusable: "false" });
+    bands.forEach((b, i) => {
+      const y = bands.length === 1 ? ty : pad + (i * (hgt - 2 * pad)) / (bands.length - 1);
+      const col = fict ? "#9aa3ad" : PALETTE[g.branches.indexOf(b) % PALETTE.length];
+      const x0 = Math.max(L, Math.min(...b.milestones.map((id) => x(dec(M(id).date)))) - 5);   // la famille commence à son premier travail
+      svg.append(s("path", { d: `M${x0},${y} H${xEnd} C${xEnd + (tx - xEnd) * 0.75},${y} ${xEnd + (tx - xEnd) * 0.35},${ty} ${tx},${ty}`,
+        fill: "none", stroke: col, "stroke-width": 1.4 }));
+      for (const id of b.milestones) {
+        svg.append(s("circle", { cx: x(dec(M(id).date)), cy: y, r: 2.2, fill: "#fdfdfc", stroke: col, "stroke-width": 1.2 }));
+      }
+    });
+    svg.append(s("circle", { cx: tx, cy: ty, r: 3.4, class: "sig-target" }));
+    return svg;
+  }
+
+  const byDate = (a, b) => dec(a.target_date) - dec(b.target_date);
+  const ordered = () => [...S.data.genealogies.filter((g) => g.status !== "fictif").sort(byDate),
+                         ...S.data.genealogies.filter((g) => g.status === "fictif").sort(byDate)];
+
+  function counts(g) {
+    const n = g.branches.reduce((a, b) => a + b.milestones.length, 0), f = g.branches.filter((b) => b.milestones.length).length;
+    return `${n} travau${n > 1 ? "x" : ""} en ${f} famille${f > 1 ? "s" : ""}`;
+  }
+
   function renderHome() {
     const q = norm($("q").value.trim());
-    const all = S.data.genealogies.filter((g) => {
+    const match = (g) => {
       const t = M(g.target);
       return !q || norm([g.title, g.question, g.discipline, t.label, t.authors.join(" "), t.date.year].join(" ")).includes(q);
-    });
-    const groups = new Map();
-    for (const g of all) {
-      const key = g.status === "fictif" ? "Démonstrations du moteur (données fictives)" : g.discipline || M(g.target).discipline;
-      if (!groups.has(key)) groups.set(key, []);
-      groups.get(key).push(g);
-    }
-    const keys = [...groups.keys()].sort((a, b) => (a.startsWith("Démonstrations") ? 1 : 0) - (b.startsWith("Démonstrations") ? 1 : 0) || a.localeCompare(b));
-    $("catalog").replaceChildren(...(keys.length ? keys.map((k) => h("section", { class: "group" },
-      h("h2", {}, k),
-      h("ul", { class: "entries" }, groups.get(k).map((g) => {
-        const t = M(g.target), n = g.branches.reduce((a, b) => a + b.milestones.length, 0);
-        const fams = g.branches.filter((b) => b.milestones.length).length;
-        return h("li", { class: g.status === "fictif" ? "fictive" : "" },
+    };
+    const real = S.data.genealogies.filter((g) => g.status !== "fictif" && match(g)).sort(byDate);
+    const shared = Math.max(...S.data.genealogies.filter((g) => g.status !== "fictif").map(spanOf));   // profondeurs comparables
+    const demo = S.data.genealogies.filter((g) => g.status === "fictif" && match(g)).sort(byDate);
+    const entry = (g) => {
+      const t = M(g.target);
+      return h("li", { class: g.status === "fictif" ? "fictive" : "" },
+        h("span", { class: "year" }, yearTxt(t.date)),
+        h("span", { class: "what" },
           h("a", { href: `#/g/${g.id}` }, g.title),
-          h("span", { class: "meta" }, `${surname(t.authors)}, ${yearTxt(t.date)}. ${n} jalon${n > 1 ? "s" : ""} dans ${fams} famille${fams > 1 ? "s" : ""}.`));
-      })))) : [h("p", { class: "empty" }, "Aucune découverte ne correspond à cette recherche.")]));
+          h("span", { class: "meta" }, `${g.status === "fictif" ? "Données fictives" : g.discipline || t.discipline}. ${surname(t.authors).replace(/\.$/, "")}. ${counts(g)}.`)),
+        signature(g, 720, 44, g.status === "fictif" ? 0 : shared));
+    };
+    const parts = [];
+    if (real.length) parts.push(h("ul", { class: "entries" }, real.map(entry)));
+    if (demo.length) parts.push(h("section", { class: "group" }, h("h2", {}, "Démonstrations du moteur (données fictives)"), h("ul", { class: "entries" }, demo.map(entry))));
+    $("catalog").replaceChildren(...(parts.length ? parts
+      : [h("p", { class: "empty" }, "Aucune découverte ne correspond à cette recherche. Essayez un nom, une discipline ou une année.")]));
   }
 
   // ---------- frise ----------
@@ -131,21 +174,27 @@
     let y = 70;
     g.branches.forEach((b, bi) => {
       const pts = b.milestones.map((id) => ({ id, x: x(dec(M(id).date)) })).sort((a, c) => a.x - c.x);
+      // points trop proches (époques anciennes tassées par l'échelle) : léger écart, l'ordre est conservé
+      for (let i = 1; i < pts.length; i++) pts[i].x = Math.max(pts[i].x, pts[i - 1].x + GAP);
       const occ = {};                                   // niveau -> intervalles occupés
+      const free = (lv, a, z) => !(occ[lv] ||= []).some(([u, v]) => a < v && u < z);
       for (const p of pts) {
         const m = M(p.id);
         p.head = `${surname(m.authors)} ${yearTxt(m.date)}`;
-        p.text = shortLabel(m.label);
-        const w = (p.head.length + p.text.length + 1) * 6.4 + 14;
+        [p.text, p.text2] = splitLabel(p.head, m.label);   // libellé complet, sur deux lignes au besoin
+        const w = Math.max(p.head.length + p.text.length + 1, p.text2.length) * 6.4 + 14;
         p.left = p.x + w > xEnd;                        // près de la cible : libellé à gauche du point
         const [a, z] = p.left ? [p.x - w, p.x + 6] : [p.x - 6, p.x + w];
-        for (let k = 1; k < 40; k++) {
+        for (let k = 1; k < 60; k++) {
           const lv = k % 2 ? -Math.ceil(k / 2) : Math.ceil(k / 2);     // -1, 1, -2, 2…
-          if (!(occ[lv] ||= []).some(([u, v]) => a < v && u < z)) { p.lv = lv; occ[lv].push([a, z]); break; }
+          const outer = p.text2 ? lv + Math.sign(lv) : lv;              // deuxième ligne : un niveau plus loin
+          if (free(lv, a, z) && free(outer, a, z)) {
+            p.lv = lv; p.outer = outer; occ[lv].push([a, z]); if (outer !== lv) occ[outer].push([a, z]); break;
+          }
         }
       }
-      const up = Math.max(1, ...pts.map((p) => -p.lv).filter((v) => v > 0));
-      const down = Math.max(0, ...pts.map((p) => p.lv).filter((v) => v > 0));
+      const up = Math.max(1, ...pts.map((p) => -p.outer).filter((v) => v > 0));
+      const down = Math.max(0, ...pts.map((p) => p.outer).filter((v) => v > 0));
       const lineY = y + up * LV + 18;
       bands.push({ b, bi, color: PALETTE[bi % PALETTE.length], lineY, pts, top: y });
       y = lineY + down * LV + 34;
@@ -212,7 +261,8 @@
     for (const band of Ly.bands) {
       for (const p of band.pts) {
         const m = M(p.id), rel = toTarget(S.g, p.id), cls = markClass(rel);
-        const ly = band.lineY + p.lv * Ly.LV + (p.lv < 0 ? -2 : 10);
+        const lyOf = (lv) => band.lineY + lv * Ly.LV + (lv < 0 ? -2 : 10);
+        const ly = lyOf(p.lv), y1 = lyOf(Math.min(p.lv, p.outer));
         const gEl = s("g", {
           class: `ms ${cls}${S.sel === p.id ? " selected" : ""}`, tabindex: 0, role: "button", "data-id": p.id,
           "aria-label": `${p.head}, ${m.label}. ${rel ? EVID[rel.evidence] : "aucun lien qualifié avec la découverte"}.`,
@@ -220,9 +270,11 @@
         gEl.append(s("line", { class: "leader", x1: p.x, x2: p.x, y1: band.lineY, y2: ly + (p.lv < 0 ? 3 : -11), stroke: band.color }));
         if (S.gOf[p.id] && S.gOf[p.id] !== S.g) gEl.append(s("circle", { class: "has", cx: p.x, cy: band.lineY, r: 9, stroke: band.color }));
         gEl.append(s("circle", { class: "dot", cx: p.x, cy: band.lineY, r: 5.5, stroke: band.color, fill: cls === "doc" ? band.color : "#fbfaf7" }));
-        const t = s("text", { class: "lbl", x: p.left ? p.x - 4 : p.x + 4, y: ly, "text-anchor": p.left ? "end" : "start" });
+        const lx = p.left ? p.x - 4 : p.x + 4;
+        const t = s("text", { class: "lbl", x: lx, y: y1, "text-anchor": p.left ? "end" : "start" });
         t.append(s("tspan", { class: "lbl-h" }, p.head));
         t.append(s("tspan", { class: "lbl-t", dx: 5 }, p.text));
+        if (p.text2) t.append(s("tspan", { class: "lbl-t", x: lx, dy: Ly.LV }, p.text2));
         gEl.append(t);
         gEl.addEventListener("click", (e) => { if (!S.dragged) open(p.id); e.stopPropagation(); });
         gEl.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(p.id); } });
@@ -289,6 +341,7 @@
       h("p", { class: "kind" }, isTarget ? "La découverte" : isAssoc ? "Contribution associée, publiée en même temps que la découverte" : branch ? branch.label : m.discipline),
       h("h2", { id: "c-title" }, m.label),
       h("p", { class: "who" }, `${m.authors.join(", ")}. ${fmtDate(m.date)}${m.date.received ? ` (manuscrit reçu le ${fmtIso(m.date.received)})` : ""}.`),
+      ...(own ? [h("p", { class: "go" }, h("a", { href: `#/g/${own.id}`, "data-from": g.id }, `Ouvrir sa généalogie : ${own.title}`))] : []),
       h("p", {}, m.summary),
       ...(m.status === "fictif" ? [h("p", { class: "fict" }, "Donnée fictive de test : ce jalon n’existe pas.")] : []),
       h("h3", {}, isTarget ? "Liens documentés" : "Lien avec la découverte"),
@@ -300,7 +353,6 @@
       ...(wiki ? [h("p", { class: "wiki" }, h("a", { href: wiki, rel: "noopener noreferrer external" }, "Lire l’article Wikipédia"))] : []),
       ...(assoc.length ? [h("h3", {}, "Contributions associées (même date)"), h("ul", { class: "rels" }, assoc.map((i) =>
         h("li", {}, h("a", { href: `#/g/${g.id}/${i}` }, `${surname(M(i).authors)} : ${M(i).label}`))))] : []),
-      ...(own ? [h("p", { class: "go" }, h("a", { href: `#/g/${own.id}`, "data-from": g.id }, `Voir la généalogie de ce travail : ${own.title}`))] : []),
       ...(also.length ? [h("h3", {}, "Figure aussi dans"), h("ul", { class: "rels" }, also.map((x) => h("li", {}, h("a", { href: `#/g/${x.id}/${S.sel}` }, x.title))))] : []),
     );
   }
@@ -343,6 +395,39 @@
     });
   }
 
+  // ---------- passer d'une généalogie à l'autre ----------
+  function renderNav(g) {
+    const all = ordered(), i = all.indexOf(g);
+    const same = (x) => (x.status === "fictif") === (g.status === "fictif");
+    const prev = i > 0 && same(all[i - 1]) ? all[i - 1] : null, next = i < all.length - 1 && same(all[i + 1]) ? all[i + 1] : null;
+    const label = (x) => `${yearTxt(M(x.target).date)} ${x.title}`;
+    const sel = h("select", { id: "g-select", "aria-label": "Aller à une autre généalogie",
+      onchange: (e) => { location.hash = `#/g/${e.target.value}`; } },
+      all.map((x) => h("option", { value: x.id, selected: x === g }, x.status === "fictif" ? `${x.title} (fictive)` : label(x))));
+    $("g-nav").replaceChildren(
+      prev ? h("a", { href: `#/g/${prev.id}`, class: "prev" }, h("span", { class: "dir" }, "Précédente"), label(prev)) : h("span", { class: "prev" }),
+      h("label", { class: "pick" }, "Aller à", sel),
+      next ? h("a", { href: `#/g/${next.id}`, class: "next" }, h("span", { class: "dir" }, "Suivante"), label(next)) : h("span", { class: "next" }));
+  }
+
+  function renderRelated(g) {
+    // les travaux de cette frise qui ont leur propre généalogie, et les frises où figure cette découverte
+    const up = [];
+    for (const b of g.branches) for (const id of b.milestones) {
+      const o = S.gOf[id];
+      if (o && o !== g) up.push(h("li", {}, h("a", { href: `#/g/${o.id}`, "data-from": g.id }, o.title),
+        h("span", { class: "meta" }, ` ${surname(M(id).authors).replace(/\.$/, "")}, ${yearTxt(M(id).date)}, famille ${b.label}`)));
+    }
+    const down = (S.inG[g.target] || []).filter((x) => x !== g).map((x) =>
+      h("li", {}, h("a", { href: `#/g/${x.id}/${g.target}`, "data-from": g.id }, x.title),
+        h("span", { class: "meta" }, ` ${yearTxt(M(x.target).date)}`)));
+    const parts = [];
+    if (up.length) parts.push(h("div", {}, h("h2", {}, "Remonter plus loin"), h("ul", {}, up)));
+    if (down.length) parts.push(h("div", {}, h("h2", {}, "Cette découverte figure dans"), h("ul", {}, down)));
+    $("g-rel").hidden = !parts.length;
+    $("g-rel").replaceChildren(...parts);
+  }
+
   // ---------- navigation ----------
   function route() {
     const m = location.hash.match(/^#\/g\/([\w-]+)(?:\/([\w-]+))?$/);
@@ -372,6 +457,7 @@
     const prev = S.trail[S.trail.length - 1] && S.data.genealogies.find((x) => x.id === S.trail[S.trail.length - 1]);
     $("trail").hidden = !prev;
     if (prev) $("trail").replaceChildren(h("a", { href: `#/g/${prev.id}` }, `← Revenir à ${prev.title}`));
+    renderNav(g); renderRelated(g);
     renderFrise(); renderList(); renderCard();
     if (S.sel) $("card").focus({ preventScroll: true });
   }

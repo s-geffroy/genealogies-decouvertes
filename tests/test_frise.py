@@ -39,9 +39,15 @@ class Frise(unittest.TestCase):
         p = self.page()
         p.goto(BASE); p.wait_for_selector("#catalog .entries a")
         self.assertEqual(p.locator("#catalog .entries a").count(), 14)
-        groups = [x.inner_text() for x in p.locator("#catalog .group h2").all()]
+        cat = p.locator("#catalog").inner_text()
         for disc in ("Physique", "Biologie", "Médecine", "Économie", "Sciences de la Terre", "Mathématiques"):
-            self.assertIn(disc, groups)
+            self.assertIn(disc, cat)
+        years = [int(y.inner_text()) for y in p.locator("#catalog > .entries .year").all()]
+        self.assertEqual(years, sorted(years))                                   # le catalogue est une chronologie
+        self.assertEqual(p.locator("#catalog .sig").count(), 14)                 # une signature par généalogie
+        p.locator("#catalog li:has-text('Calcul différentiel')").click(position={"x": 30, "y": 20})   # toute la ligne ouvre la frise
+        p.wait_for_function("location.hash === '#/g/calcul'")
+        p.goto(BASE); p.wait_for_selector("#catalog .entries a")
         self.assertIn("données fictives", p.locator("#catalog").inner_text())
         p.fill("#q", "transformer")
         self.assertEqual([a.inner_text() for a in p.locator("#catalog .entries a").all()], ["Préentraînement génératif (GPT)"])
@@ -102,8 +108,17 @@ class Frise(unittest.TestCase):
                 for b in boxes[i + 1:]:
                     self.assertFalse(not (a["x"] + a["width"] <= b["x"] or b["x"] + b["width"] <= a["x"] or
                                           a["y"] + a["height"] <= b["y"] or b["y"] + b["height"] <= a["y"]), (gid, a, b))
+            # points d'une même famille séparés (couleur de la famille)
+            dots = p.evaluate("""() => [...document.querySelectorAll('#svg .ms')].map(g => {
+                const c = g.querySelector('.dot'); return [c.getAttribute('stroke'), +c.getAttribute('cx')]; })""")
+            byband = {}
+            for col, cx in dots: byband.setdefault(col, []).append(cx)
+            for xs in byband.values():
+                xs.sort(); self.assertTrue(all(b - a >= 11.9 for a, b in zip(xs, xs[1:])), (gid, xs))
             self.assertEqual(p.errors, [])
             p.screenshot(path=str(OUT / f"frise_{gid}_dense.png"), full_page=True)
+        p = self.frise("calcul")                                              # libellé complet, sur deux lignes
+        self.assertIn("Organisation déductive de lagéométrie", p.locator('#svg .ms[data-id="DEC019"] .lbl').text_content())   # 2 lignes, sans « … »
 
     def test_libelles_sans_collision(self):
         p = self.frise("emc2")
@@ -124,10 +139,25 @@ class Frise(unittest.TestCase):
         self.assertIn("Poynting", txt); self.assertIn("Texte d’origine", txt)
         self.assertIn("influence attestée", txt)                      # R01 avec Maxwell
         p.wait_for_timeout(300); p.screenshot(path=str(OUT / "fiche_C05.png"))
-        p.click("#c-body a:has-text('Voir la généalogie de ce travail')")
+        p.click("#c-body .go a:has-text('Ouvrir sa généalogie')")
         p.wait_for_function("location.hash === '#/g/poynting'")
         self.assertIn("Revenir à E = mc²", p.locator("#trail").inner_text())
         p.click("#trail a"); p.wait_for_function("location.hash === '#/g/emc2'")
+        self.assertEqual(p.errors, [])
+
+    def test_passer_d_une_genealogie_a_l_autre(self):
+        p = self.frise("emc2")
+        rel = p.locator("#g-rel").inner_text()
+        for t in ("Remonter plus loin", "Calcul différentiel", "Flux d’énergie électromagnétique", "Chimie quantitative"):
+            self.assertIn(t, rel)                                                # les jalons qui ont leur propre généalogie
+        nav = p.locator("#g-nav")
+        self.assertIn("1884", nav.locator(".prev").inner_text()); self.assertIn("1927", nav.locator(".next").inner_text())
+        p.click("#g-rel a:has-text('Calcul différentiel')"); p.wait_for_function("location.hash === '#/g/calcul'")
+        self.assertIn("Revenir à E = mc²", p.locator("#trail").inner_text())
+        self.assertIn("E = mc²", p.locator("#g-rel").inner_text())               # « figure dans »
+        p.select_option("#g-select", "information"); p.wait_for_function("location.hash === '#/g/information'")
+        self.assertIn("Préentraînement génératif", p.locator("#g-rel").inner_text())
+        p.click("#g-nav .next"); p.wait_for_function("location.hash === '#/g/adn'")
         self.assertEqual(p.errors, [])
 
     def test_jalon_partage_figure_aussi_dans(self):

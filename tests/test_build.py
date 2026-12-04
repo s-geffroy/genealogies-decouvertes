@@ -180,6 +180,36 @@ class Build(unittest.TestCase):
                        "approved_by": "TEST", "approved_at": "2026-12-03", "genealogies": ["emc2"]}, f)
         self.assertEqual(run("--decision", f.name, mode="publish", fixtures=False)[0], 2)
 
+    def test_publication_objet_par_objet(self):
+        e = self.g["emc2"]
+        ids = [e["target"]] + [i for b in e["branches"] for i in b["milestones"]]
+        approved = {"schema": "genealogy-publication-decision/1", "status": "APPROVED", "apply_allowed": True,
+                    "approved_by": "TEST", "approved_at": "2026-12-04", "genealogies": ["emc2"],
+                    "objects": ids + ["R01", "R02", "R03", "DL014"],             # R04 non approuvé ; DL014 vise DEC005 = C05
+                    "wikipedia": {"C03": "https://fr.wikipedia.org/wiki/E%3Dmc2"}, "scope_notice": "Portée test.",
+                    "credit": "Crédit test.", "license": "CC BY 4.0"}
+        with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as f:
+            json.dump(approved, f)
+        with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as w:
+            json.dump({"C03": "https://fr.wikipedia.org/wiki/E%3Dmc2", "C04": "https://fr.wikipedia.org/wiki/X"}, w)
+        code, d, t = run("--decision", f.name, "--wikipedia", w.name, mode="publish", fixtures=False)
+        self.assertEqual(code, 0)
+        self.assertEqual([g["id"] for g in d["genealogies"]], ["emc2"])
+        g = d["genealogies"][0]
+        self.assertEqual(sorted(l["id"] for l in g["links"]), ["DL014", "R01", "R02", "R03"])
+        self.assertEqual(set(d["milestones"]), set(ids))
+        self.assertTrue(all(m["status"] == "public" and "origin" not in m for m in d["milestones"].values()))
+        self.assertTrue(all("origin" not in l for l in g["links"]))
+        self.assertEqual({i for i, m in d["milestones"].items() if m.get("wikipedia")}, {"C03"})   # URL non approuvée retirée
+        mf = json.loads(Path(t, "manifest.json").read_text())
+        self.assertEqual((mf["mode"], mf["scope_notice"], mf["credit"], mf["license"]), ("publish", "Portée test.", "Crédit test.", "CC BY 4.0"))
+        self.assertNotIn("v2_manifest_sha256", mf)
+        # un jalon de la frise non approuvé : refus (pas de frise trouée)
+        approved["objects"] = ids[:-1]
+        with open(f.name, "w") as fh:
+            json.dump(approved, fh)
+        self.assertEqual(run("--decision", f.name, mode="publish", fixtures=False)[0], 2)
+
     def test_fictif_marque_et_prefixe(self):
         for g in ("FIX-A", "FIX-B"):
             self.assertEqual(self.g[g]["status"], "fictif")
