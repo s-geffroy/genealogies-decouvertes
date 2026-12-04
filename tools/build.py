@@ -199,7 +199,11 @@ def build_genealogy(recipe, corpus):
             picked |= set(b["members"])
     else:
         raise BuildError(f"{recipe['id']} : règle inconnue {rule['kind']}")
-    after = sorted(i for i in picked if corpus.decimal[i] >= t_dec)
+    def year_only(i):
+        return corpus.milestones[i]["date"].get("precision") in ("year", "approx")
+    # même année que la cible, dates connues à l'année seulement : l'ordre n'est pas établi, admis et signalé
+    same_year = sorted(i for i in picked if corpus.decimal[i] == t_dec and year_only(i) and year_only(target))
+    after = sorted(i for i in picked if corpus.decimal[i] >= t_dec and i not in same_year)
     if after:
         raise BuildError(f"{recipe['id']} : jalons postérieurs à la cible {after}")
     branches, placed = [], set()
@@ -230,6 +234,7 @@ def build_genealogy(recipe, corpus):
             g[k] = recipe[k]
     empty = [b["label"] for b in branches if not b["milestones"]]
     gaps = [f"{recipe['id']} : branche sans jalon qualifié : {e}" for e in empty]
+    gaps += [f"{recipe['id']} : {i} de la même année que la cible (ordre non établi)" for i in same_year]
     gaps += [f"{recipe['id']} : {i} sans référence originale" for i in sorted(nodes) if "reference" not in corpus.milestones[i]]
     n = len(picked)
     if n < 5:

@@ -3,13 +3,43 @@
  "title": "Action antibactérienne de la pénicilline",
  "target": "DEC011",
  "status": "candidat",
- "source_recipe": "GEN-PENICILLINE",
+ "source_recipe": "GEN-PENICILLINE-03B",
  "branches": [
   {
    "id": "f1",
+   "label": "Microscopie et identification des germes",
+   "milestones": [
+    "DEC056",
+    "DEC079",
+    "DEC083"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Expérimentation et contamination",
+   "milestones": [
+    "DEC080",
+    "DEC081",
+    "DEC082"
+   ]
+  },
+  {
+   "id": "f3",
    "label": "Prévention des infections",
    "milestones": [
+    "DEC084",
+    "DEC085",
     "DEC032"
+   ]
+  },
+  {
+   "id": "f4",
+   "label": "Antagonismes et substances antibactériennes",
+   "milestones": [
+    "DEC086",
+    "DEC087",
+    "DEC088",
+    "DEC089"
    ]
   }
  ],

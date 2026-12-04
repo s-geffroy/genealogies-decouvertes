@@ -13,11 +13,13 @@ V2 = "/specs/archives/atlas_handoff_20261202_v2.zip"
 DEC = "/specs/archives/decouvertes_lot01_20261203.zip"
 DEC2 = "/specs/archives/genealogies_lot02_20261203.zip"
 DEC3 = "/specs/archives/genealogies_lot03a_20261204.zip"
+DEC3B = "/specs/archives/genealogies_lot03b_20261204.zip"
+DEC3C = "/specs/archives/genealogies_lot03c_20261204.zip"
 
 
 def run(*extra, fixtures=True, mode="preview", recipes=None):
     t = tempfile.mkdtemp()
-    args = ["--recipes", str(recipes or G / "recipes"), "--v2", V2, "--discoveries", DEC, "--discoveries", DEC2, "--discoveries", DEC3, "--mode", mode, "--out", t,
+    args = ["--recipes", str(recipes or G / "recipes"), "--v2", V2, "--discoveries", DEC, "--discoveries", DEC2, "--discoveries", DEC3, "--discoveries", DEC3B, "--discoveries", DEC3C, "--mode", mode, "--out", t,
             "--gaps", f"{t}/gaps.txt", *extra]
     if fixtures:
         args += ["--fixtures", str(G / "fixtures/demo_fictive.json")]
@@ -58,7 +60,7 @@ class Build(unittest.TestCase):
         for bad in ("R14", "internal_only", "drive", "sha256\": \"", "access_status", "rights", "qualification", "EC-", "OPS-"):
             self.assertNotIn(bad, blob, bad)
         self.assertEqual(sorted(l["id"] for l in e["links"]), ["R01", "R02", "R03", "R04"])   # aucune filiation nouvelle
-        for lot in (DEC2, DEC3):
+        for lot in (DEC2, DEC3, DEC3B, DEC3C):
             files = build.read_lot(lot)[0]
             for n in json.loads(files["recipes_editorial.json"]):
                 if n.get("notes"):
@@ -81,6 +83,13 @@ class Build(unittest.TestCase):
         fam = {g["id"]: len(g["branches"]) for g in d["genealogies"]}
         self.assertEqual((n["information"], fam["information"]), (13, 4))
         self.assertEqual((n["gpt"], fam["gpt"]), (16, 5))
+        for gid, nn, ff in (("adn", 14, 5), ("evolution", 12, 5), ("penicilline", 13, 4), ("calcul", 12, 4), ("economie", 12, 4)):
+            self.assertEqual((n[gid], fam[gid]), (nn, ff), gid)
+        adn = next(g for g in d["genealogies"] if g["id"] == "adn")
+        self.assertIn("DEC066", [i for b in adn["branches"] for i in b["milestones"]])   # même année : admis
+        self.assertEqual(adn.get("associated"), ["DEC013", "DEC014"])                    # conservé à la transposition
+        _, _, t = run()
+        self.assertIn("adn : DEC066 de la même année que la cible (ordre non établi)", Path(f"{t}/gaps.txt").read_text())
         wiki = [m for m in d["milestones"].values() if m.get("wikipedia")]
         self.assertTrue(wiki)
         self.assertTrue(all(build.WIKI.match(m["wikipedia"]) for m in wiki))
@@ -95,7 +104,7 @@ class Build(unittest.TestCase):
     def test_lot02_union_associees_dates(self):
         self.assertEqual(sorted(l["id"] for l in self.g["information"]["links"]), ["DL005", "DL006"])   # vers DEC010 (lot 01)
         self.assertEqual({l["evidence"] for l in self.g["information"]["links"]}, {"influence"})
-        self.assertEqual([l["id"] for l in self.g["evolution"]["links"]], ["DL007"])
+        self.assertEqual(sorted(l["id"] for l in self.g["evolution"]["links"]), ["DL007", "DL012"])
         self.assertEqual(self.g["adn"]["associated"], ["DEC013", "DEC014"])
         self.assertNotIn("DEC013", [i for b in self.g["adn"]["branches"] for i in b["milestones"]])
         self.assertEqual(self.d["milestones"]["DEC019"]["date"], {"year": -300, "precision": "approx", "kind": "publication"})
@@ -138,7 +147,8 @@ class Build(unittest.TestCase):
     def test_lacunes_signalees(self):
         gaps = Path(self.t, "gaps.txt").read_text()
         self.assertNotIn("branche sans jalon", gaps)
-        self.assertIn("penicilline : frise peu dense (1 jalon)", gaps)
+        self.assertIn("chimie : frise peu dense (1 jalon)", gaps)
+        self.assertNotIn("penicilline : frise peu dense", gaps)
 
     def test_publish_refuse_sans_decision_et_sans_fictif(self):
         self.assertEqual(run(mode="publish")[0], 2)                                  # fixtures refusées

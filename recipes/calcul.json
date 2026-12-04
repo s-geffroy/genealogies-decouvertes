@@ -3,20 +3,42 @@
  "title": "Calcul différentiel",
  "target": "DEC021",
  "status": "candidat",
- "source_recipe": "GEN-CALCUL",
+ "source_recipe": "GEN-CALCUL-03C",
  "branches": [
   {
    "id": "f1",
-   "label": "Géométrie déductive",
+   "label": "Géométrie et épuisement",
    "milestones": [
-    "DEC019"
+    "DEC019",
+    "DEC090"
    ]
   },
   {
    "id": "f2",
-   "label": "Algèbre et géométrie",
+   "label": "Algèbre, logarithmes et coordonnées",
    "milestones": [
+    "DEC091",
+    "DEC092",
     "DEC020"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Quadratures et volumes",
+   "milestones": [
+    "DEC093",
+    "DEC094",
+    "DEC095",
+    "DEC096"
+   ]
+  },
+  {
+   "id": "f4",
+   "label": "Tangentes, extrema et séries",
+   "milestones": [
+    "DEC097",
+    "DEC098",
+    "DEC099"
    ]
   }
  ],

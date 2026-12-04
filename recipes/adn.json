@@ -1,31 +1,61 @@
 {
  "id": "adn",
  "title": "Structure de l’ADN",
+ "associated": [
+  "DEC013",
+  "DEC014"
+ ],
  "target": "DEC012",
  "status": "candidat",
- "source_recipe": "GEN-ADN",
+ "source_recipe": "GEN-ADN-03B",
  "branches": [
   {
    "id": "f1",
-   "label": "Transmission héréditaire",
+   "label": "Microscopie et cellule",
    "milestones": [
-    "DEC008"
+    "DEC056",
+    "DEC057"
    ]
   },
   {
    "id": "f2",
-   "label": "Biochimie et transformation",
+   "label": "Hérédité et chromosomes",
    "milestones": [
-    "DEC027"
+    "DEC008",
+    "DEC061",
+    "DEC062"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Chimie des acides nucléiques",
+   "milestones": [
+    "DEC058",
+    "DEC059",
+    "DEC060",
+    "DEC067"
+   ]
+  },
+  {
+   "id": "f4",
+   "label": "Support de l’hérédité",
+   "milestones": [
+    "DEC063",
+    "DEC027",
+    "DEC064"
+   ]
+  },
+  {
+   "id": "f5",
+   "label": "Cristallographie et modèles moléculaires",
+   "milestones": [
+    "DEC065",
+    "DEC066"
    ]
   }
  ],
  "selection": {
   "kind": "explicit",
   "note": "Sélection éditoriale explicite de l’équipe scientifique : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
- },
- "associated": [
-  "DEC013",
-  "DEC014"
- ]
+ }
 }

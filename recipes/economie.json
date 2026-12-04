@@ -3,13 +3,42 @@
  "title": "Avantage comparatif",
  "target": "DEC030",
  "status": "candidat",
- "source_recipe": "GEN-ECONOMIE",
+ "source_recipe": "GEN-ECONOMIE-03C",
  "branches": [
   {
    "id": "f1",
-   "label": "Économie politique et échanges",
+   "label": "Commerce et monnaie",
    "milestones": [
-    "DEC029"
+    "DEC100",
+    "DEC102"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Gains de l’échange",
+   "milestones": [
+    "DEC101",
+    "DEC029",
+    "DEC106",
+    "DEC107"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Mesure et circulation de la richesse",
+   "milestones": [
+    "DEC103",
+    "DEC104",
+    "DEC105"
+   ]
+  },
+  {
+   "id": "f4",
+   "label": "Population, rente et répartition",
+   "milestones": [
+    "DEC075",
+    "DEC109",
+    "DEC108"
    ]
   }
  ],

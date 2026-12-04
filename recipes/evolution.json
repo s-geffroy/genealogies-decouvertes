@@ -3,12 +3,47 @@
  "title": "Sélection naturelle et évolution",
  "target": "DEC007",
  "status": "candidat",
- "source_recipe": "GEN-EVOLUTION",
+ "source_recipe": "GEN-EVOLUTION-03B",
  "branches": [
   {
    "id": "f1",
-   "label": "Sélection naturelle",
+   "label": "Classification et anatomie comparée",
    "milestones": [
+    "DEC068",
+    "DEC070"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Géologie et temps profond",
+   "milestones": [
+    "DEC071",
+    "DEC072"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Transformations des espèces",
+   "milestones": [
+    "DEC069",
+    "DEC073",
+    "DEC074"
+   ]
+  },
+  {
+   "id": "f4",
+   "label": "Population et écologie",
+   "milestones": [
+    "DEC075",
+    "DEC076"
+   ]
+  },
+  {
+   "id": "f5",
+   "label": "Observations naturalistes et sélection",
+   "milestones": [
+    "DEC077",
+    "DEC078",
     "DEC026"
    ]
   }

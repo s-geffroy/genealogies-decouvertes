@@ -44,7 +44,7 @@ def main(argv=None):
         name = mapping.get(e["id"], slug(e["id"]))
         path = out / f"{name}.json"
         base = json.loads(path.read_text()) if path.exists() else {"id": name, "title": e["title"]}
-        rec = {k: base[k] for k in ("id", "title", "question", "discipline") if k in base}
+        rec = {k: base[k] for k in ("id", "title", "question", "discipline", "associated") if k in base}
         rec.update({
             "target": e["target_id"],
             "status": "candidat",
