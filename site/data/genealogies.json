@@ -1,6 +1,260 @@
 {
  "genealogies": [
   {
+   "associated": [
+    "DEC013",
+    "DEC014"
+   ],
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Microscopie et cellule",
+     "milestones": [
+      "DEC056",
+      "DEC057"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Hérédité et chromosomes",
+     "milestones": [
+      "DEC008",
+      "DEC061",
+      "DEC062"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Chimie des acides nucléiques",
+     "milestones": [
+      "DEC058",
+      "DEC059",
+      "DEC060",
+      "DEC067"
+     ]
+    },
+    {
+     "id": "f4",
+     "label": "Support de l’hérédité",
+     "milestones": [
+      "DEC063",
+      "DEC027",
+      "DEC064"
+     ]
+    },
+    {
+     "id": "f5",
+     "label": "Cristallographie et modèles moléculaires",
+     "milestones": [
+      "DEC065",
+      "DEC066"
+     ]
+    }
+   ],
+   "id": "adn",
+   "links": [
+    {
+     "evidence": "dependance",
+     "id": "DL010",
+     "justification": "Avery, MacLeod et McCarty identifient le phénomène étudié comme celui décrit par Griffith et poursuivent l’identification chimique du facteur transformant.",
+     "source": "DEC027",
+     "target": "DEC063",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "contradiction",
+     "id": "DL011",
+     "justification": "Watson et Crick discutent explicitement le modèle à trois chaînes de Pauling et Corey et formulent deux objections structurales.",
+     "source": "DEC012",
+     "target": "DEC066",
+     "type": "CONTRADICTS"
+    }
+   ],
+   "selection_note": "Sélection éditoriale explicite de l’équipe scientifique : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
+   "status": "public",
+   "target": "DEC012",
+   "target_date": {
+    "day": 25,
+    "kind": "publication",
+    "month": 4,
+    "precision": "day",
+    "year": 1953
+   },
+   "title": "Structure de l’ADN"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Géométrie et épuisement",
+     "milestones": [
+      "DEC019",
+      "DEC090"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Algèbre, logarithmes et coordonnées",
+     "milestones": [
+      "DEC091",
+      "DEC092",
+      "DEC020"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Quadratures et volumes",
+     "milestones": [
+      "DEC093",
+      "DEC094",
+      "DEC095",
+      "DEC096"
+     ]
+    },
+    {
+     "id": "f4",
+     "label": "Tangentes, extrema et séries",
+     "milestones": [
+      "DEC098",
+      "DEC099",
+      "DEC097"
+     ]
+    }
+   ],
+   "id": "calcul",
+   "links": [],
+   "selection_note": "Sélection éditoriale explicite de l’équipe scientifique : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
+   "status": "public",
+   "target": "DEC021",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1684
+   },
+   "title": "Calcul différentiel"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Méthodes expérimentales et gaz",
+     "milestones": [
+      "DEC110",
+      "DEC111",
+      "DEC112",
+      "DEC113"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Identification des gaz",
+     "milestones": [
+      "DEC114",
+      "DEC115",
+      "DEC034",
+      "DEC116"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Combustion et bilan de matière",
+     "milestones": [
+      "DEC117",
+      "DEC118",
+      "DEC119"
+     ]
+    },
+    {
+     "id": "f4",
+     "label": "Mesure et langage chimique",
+     "milestones": [
+      "DEC120",
+      "DEC121"
+     ]
+    }
+   ],
+   "id": "chimie",
+   "links": [
+    {
+     "evidence": "influence",
+     "id": "DL023",
+     "justification": "La préface du Traité reconnaît la nomenclature élaborée collectivement en 1787 comme base de la présentation ; relation de méthode et de vocabulaire.",
+     "source": "DEC121",
+     "target": "DEC006",
+     "type": "INFLUENCES"
+    }
+   ],
+   "selection_note": "Sélection éditoriale explicite de l’équipe scientifique : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
+   "status": "public",
+   "target": "DEC006",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1789
+   },
+   "title": "Chimie quantitative et bilan de matière"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Commerce et monnaie",
+     "milestones": [
+      "DEC100",
+      "DEC102"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Gains de l’échange",
+     "milestones": [
+      "DEC101",
+      "DEC029",
+      "DEC106",
+      "DEC107"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Mesure et circulation de la richesse",
+     "milestones": [
+      "DEC103",
+      "DEC104",
+      "DEC105"
+     ]
+    },
+    {
+     "id": "f4",
+     "label": "Population, rente et répartition",
+     "milestones": [
+      "DEC075",
+      "DEC108",
+      "DEC109"
+     ]
+    }
+   ],
+   "id": "economie",
+   "links": [
+    {
+     "evidence": "influence",
+     "id": "DL013",
+     "justification": "Ricardo annonce dans le sous-titre de son essai qu’il discute les deux publications récentes de Malthus, dont celle sur la rente ; l’introduction éditoriale de Sraffa confirme cette reprise critique.",
+     "source": "DEC109",
+     "target": "DEC108",
+     "type": "INFLUENCES"
+    }
+   ],
+   "selection_note": "Sélection éditoriale explicite de l’équipe scientifique : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
+   "status": "public",
+   "target": "DEC030",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1817
+   },
+   "title": "Avantage comparatif"
+  },
+  {
    "branches": [
     {
      "id": "f1",
@@ -105,6 +359,884 @@
     "year": 1905
    },
    "title": "E = mc²"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Classification et anatomie comparée",
+     "milestones": [
+      "DEC068",
+      "DEC070"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Géologie et temps profond",
+     "milestones": [
+      "DEC071",
+      "DEC072"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Transformations des espèces",
+     "milestones": [
+      "DEC069",
+      "DEC073",
+      "DEC074"
+     ]
+    },
+    {
+     "id": "f4",
+     "label": "Population et écologie",
+     "milestones": [
+      "DEC075",
+      "DEC076"
+     ]
+    },
+    {
+     "id": "f5",
+     "label": "Observations naturalistes et sélection",
+     "milestones": [
+      "DEC077",
+      "DEC078",
+      "DEC026"
+     ]
+    }
+   ],
+   "id": "evolution",
+   "links": [
+    {
+     "evidence": "anteriorite",
+     "id": "DL007",
+     "justification": "La communication commune publiée en 1858 précède la synthèse de Darwin de 1859 ; la contribution indépendante de Wallace doit rester visible.",
+     "source": "DEC026",
+     "target": "DEC007",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "influence",
+     "id": "DL012",
+     "justification": "Darwin attribue explicitement à Malthus la doctrine qu’il étend à la lutte pour l’existence dans les règnes animal et végétal.",
+     "source": "DEC075",
+     "target": "DEC007",
+     "type": "INFLUENCES"
+    }
+   ],
+   "selection_note": "Sélection éditoriale explicite de l’équipe scientifique : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
+   "status": "public",
+   "target": "DEC007",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1859
+   },
+   "title": "Sélection naturelle et évolution"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Géométrie et gravitation",
+     "milestones": [
+      "DEC023",
+      "DEC128",
+      "C15"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Modèles cosmologiques",
+     "milestones": [
+      "DEC135",
+      "DEC136",
+      "DEC031"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Spectroscopie et vitesses",
+     "milestones": [
+      "DEC129",
+      "DEC130",
+      "DEC133",
+      "DEC137"
+     ]
+    },
+    {
+     "id": "f4",
+     "label": "Échelles de distance",
+     "milestones": [
+      "DEC131",
+      "DEC132",
+      "DEC134"
+     ]
+    }
+   ],
+   "id": "expansion",
+   "links": [
+    {
+     "evidence": "dependance",
+     "id": "DL016",
+     "justification": "Lemaître utilise explicitement les vitesses radiales de la compilation de Strömberg pour calculer le rapport vitesse-distance.",
+     "source": "DEC015",
+     "target": "DEC137",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL017",
+     "justification": "Lemaître emploie les magnitudes et l’estimation de luminosité absolue issues du travail de Hubble pour estimer les distances.",
+     "source": "DEC015",
+     "target": "DEC134",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "influence",
+     "id": "DL018",
+     "justification": "Lemaître examine expressément le modèle de de Sitter et cherche une solution cosmologique qui combine des propriétés des modèles précédents.",
+     "source": "DEC135",
+     "target": "DEC015",
+     "type": "INFLUENCES"
+    },
+    {
+     "evidence": "influence",
+     "id": "DL019",
+     "justification": "Le modèle statique d’Einstein est explicitement discuté dans la construction d’une solution intermédiaire non statique.",
+     "source": "DEC136",
+     "target": "DEC015",
+     "type": "INFLUENCES"
+    }
+   ],
+   "selection_note": "Sélection éditoriale explicite de l’équipe scientifique : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
+   "status": "public",
+   "target": "DEC015",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1927
+   },
+   "title": "Expansion de l’Univers"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Probabilités et séquences",
+     "milestones": [
+      "DEC038",
+      "DEC039",
+      "DEC040"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Logique et calculabilité",
+     "milestones": [
+      "DEC041",
+      "DEC009"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Réseaux neuronaux et apprentissage",
+     "milestones": [
+      "DEC047",
+      "DEC048",
+      "DEC049",
+      "DEC050"
+     ]
+    },
+    {
+     "id": "f4",
+     "label": "Information et modèles de langage",
+     "milestones": [
+      "DEC010",
+      "DEC051",
+      "DEC052",
+      "DEC053"
+     ]
+    },
+    {
+     "id": "f5",
+     "label": "Traduction neuronale et attention",
+     "milestones": [
+      "DEC054",
+      "DEC055",
+      "DEC017"
+     ]
+    }
+   ],
+   "discipline": "Intelligence artificielle",
+   "id": "gpt",
+   "links": [
+    {
+     "evidence": "dependance",
+     "id": "DL004",
+     "justification": "Le mémoire de 2018 emploie explicitement une architecture Transformer et renvoie à la publication de 2017.",
+     "source": "DEC018",
+     "target": "DEC017",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL008",
+     "justification": "Shannon définit son nouvel estimateur à partir des notions d’entropie et de redondance introduites dans son article de 1948, cité en note 1.",
+     "source": "DEC051",
+     "target": "DEC010",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL009",
+     "justification": "Le texte du Transformer cite et compare explicitement le mécanisme d’attention additive de Bahdanau et coauteurs ; cette arête ne prétend pas prouver une influence personnelle.",
+     "source": "DEC055",
+     "target": "DEC017",
+     "type": "PRECEDES"
+    }
+   ],
+   "selection_note": "Sélection éditoriale explicite de l’équipe scientifique : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
+   "status": "public",
+   "target": "DEC018",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 2018
+   },
+   "title": "Préentraînement génératif (GPT)"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Géométrie",
+     "milestones": [
+      "DEC019",
+      "DEC090"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Algèbre et analyse",
+     "milestones": [
+      "DEC091",
+      "DEC020",
+      "DEC098",
+      "DEC021"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Astronomie",
+     "milestones": [
+      "DEC146",
+      "DEC147",
+      "DEC148"
+     ]
+    },
+    {
+     "id": "f4",
+     "label": "Mécanique",
+     "milestones": [
+      "DEC022",
+      "DEC149",
+      "DEC150",
+      "DEC151"
+     ]
+    }
+   ],
+   "discipline": "Physique",
+   "id": "gravitation",
+   "links": [],
+   "selection_note": "Sélection éditoriale explicite de l’équipe scientifique : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
+   "status": "public",
+   "target": "DEC023",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1687
+   },
+   "title": "Gravitation universelle"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Hybridation végétale",
+     "milestones": [
+      "DEC154",
+      "DEC155",
+      "DEC156",
+      "DEC157"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Microscopie et cellule",
+     "milestones": [
+      "DEC056",
+      "DEC057"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Classification et variation",
+     "milestones": [
+      "DEC068",
+      "DEC074",
+      "DEC007"
+     ]
+    },
+    {
+     "id": "f4",
+     "label": "Combinatoire et probabilités",
+     "milestones": [
+      "DEC158",
+      "DEC038",
+      "DEC039"
+     ]
+    }
+   ],
+   "discipline": "Biologie",
+   "id": "heredite",
+   "links": [],
+   "selection_note": "Sélection éditoriale explicite de l’équipe scientifique : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
+   "status": "public",
+   "target": "DEC008",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1866
+   },
+   "title": "Hérédité mendélienne"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Probabilités et suites statistiques",
+     "milestones": [
+      "DEC038",
+      "DEC039",
+      "DEC040"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Logique et calcul",
+     "milestones": [
+      "DEC041",
+      "DEC009",
+      "DEC042"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Télécommunications et mesure",
+     "milestones": [
+      "DEC043",
+      "DEC044",
+      "DEC033",
+      "DEC028"
+     ]
+    },
+    {
+     "id": "f4",
+     "label": "Thermodynamique et mécanique statistique",
+     "milestones": [
+      "C13",
+      "DEC045",
+      "DEC046"
+     ]
+    }
+   ],
+   "id": "information",
+   "links": [
+    {
+     "evidence": "influence",
+     "id": "DL005",
+     "justification": "Shannon identifie les travaux de Hartley comme une base de sa théorie et reprend puis généralise sa mesure logarithmique.",
+     "source": "DEC028",
+     "target": "DEC010",
+     "type": "INFLUENCES"
+    },
+    {
+     "evidence": "influence",
+     "id": "DL006",
+     "justification": "Shannon identifie les travaux de Nyquist comme une base de sa théorie et cite son article de 1924 en note 1.",
+     "source": "DEC033",
+     "target": "DEC010",
+     "type": "INFLUENCES"
+    }
+   ],
+   "selection_note": "Sélection éditoriale explicite de l’équipe scientifique : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
+   "status": "public",
+   "target": "DEC010",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1948
+   },
+   "title": "Théorie de l’information"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Charges et magnétisme",
+     "milestones": [
+      "DEC138",
+      "DEC122"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Courants et circuits",
+     "milestones": [
+      "DEC123",
+      "DEC124",
+      "DEC125",
+      "DEC126"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Champs et lignes de force",
+     "milestones": [
+      "DEC025",
+      "DEC127",
+      "DEC152"
+     ]
+    },
+    {
+     "id": "f4",
+     "label": "Lumière",
+     "milestones": [
+      "DEC153",
+      "DEC024"
+     ]
+    },
+    {
+     "id": "f5",
+     "label": "Conservation et énergie",
+     "milestones": [
+      "C06",
+      "C07"
+     ]
+    }
+   ],
+   "discipline": "Physique",
+   "id": "maxwell",
+   "links": [
+    {
+     "evidence": "influence",
+     "id": "DL015",
+     "justification": "Maxwell annonce une mise en forme mathématique des idées et phénomènes expérimentaux de Faraday, dont l’induction. Pas de preuve d’une lecture de cette édition particulière.",
+     "source": "DEC025",
+     "target": "DEC127",
+     "type": "INFLUENCES"
+    }
+   ],
+   "selection_note": "Sélection éditoriale explicite de l’équipe scientifique : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
+   "status": "public",
+   "target": "C04",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1865
+   },
+   "title": "Théorie électromagnétique"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Temps et transformations géologiques",
+     "milestones": [
+      "DEC071",
+      "DEC072"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Champ terrestre et paléomagnétisme",
+     "milestones": [
+      "DEC138",
+      "DEC141",
+      "DEC145"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Chaleur interne et dynamique",
+     "milestones": [
+      "DEC139",
+      "DEC140"
+     ]
+    },
+    {
+     "id": "f4",
+     "label": "Cartographie des fonds océaniques",
+     "milestones": [
+      "DEC143",
+      "DEC142",
+      "DEC144"
+     ]
+    },
+    {
+     "id": "f5",
+     "label": "Renouvellement océanique",
+     "milestones": [
+      "DEC035",
+      "DEC036"
+     ]
+    }
+   ],
+   "id": "ocean",
+   "links": [
+    {
+     "evidence": "dependance",
+     "id": "DL020",
+     "justification": "Les auteurs présentent leur modèle comme une conséquence du renouvellement des fonds océaniques et des inversions du champ ; la référence 7 désigne Dietz.",
+     "source": "DEC037",
+     "target": "DEC035",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL021",
+     "justification": "La référence 8 étaye l’hypothèse des inversions périodiques dans le modèle.",
+     "source": "DEC037",
+     "target": "DEC145",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "influence",
+     "id": "DL022",
+     "justification": "Les anomalies linéaires marines cartographiées par Mason et Raff figurent dans les travaux que Vine et Matthews cherchent à expliquer.",
+     "source": "DEC144",
+     "target": "DEC037",
+     "type": "INFLUENCES"
+    }
+   ],
+   "selection_note": "Sélection éditoriale explicite de l’équipe scientifique : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
+   "status": "public",
+   "target": "DEC037",
+   "target_date": {
+    "day": 7,
+    "kind": "publication",
+    "month": 9,
+    "precision": "day",
+    "year": 1963
+   },
+   "title": "Expansion des fonds océaniques et anomalies magnétiques"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Microscopie et identification des germes",
+     "milestones": [
+      "DEC056",
+      "DEC079",
+      "DEC083"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Expérimentation et contamination",
+     "milestones": [
+      "DEC080",
+      "DEC081",
+      "DEC082"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Prévention des infections",
+     "milestones": [
+      "DEC085",
+      "DEC084",
+      "DEC032"
+     ]
+    },
+    {
+     "id": "f4",
+     "label": "Antagonismes et substances antibactériennes",
+     "milestones": [
+      "DEC086",
+      "DEC087",
+      "DEC088",
+      "DEC089"
+     ]
+    }
+   ],
+   "id": "penicilline",
+   "links": [],
+   "selection_note": "Sélection éditoriale explicite de l’équipe scientifique : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
+   "status": "public",
+   "target": "DEC011",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1929
+   },
+   "title": "Action antibactérienne de la pénicilline"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Charges et sources électriques",
+     "milestones": [
+      "DEC122",
+      "DEC123"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Courants et circuits",
+     "milestones": [
+      "DEC124",
+      "DEC125",
+      "DEC126"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Induction et champ",
+     "milestones": [
+      "DEC025",
+      "DEC127",
+      "C04"
+     ]
+    },
+    {
+     "id": "f4",
+     "label": "Énergie et chaleur",
+     "milestones": [
+      "C12",
+      "C06",
+      "C07",
+      "C13"
+     ]
+    }
+   ],
+   "discipline": "Physique",
+   "id": "poynting",
+   "links": [
+    {
+     "evidence": "influence",
+     "id": "DL015",
+     "justification": "Maxwell annonce une mise en forme mathématique des idées et phénomènes expérimentaux de Faraday, dont l’induction. Pas de preuve d’une lecture de cette édition particulière.",
+     "source": "DEC025",
+     "target": "DEC127",
+     "type": "INFLUENCES"
+    },
+    {
+     "evidence": "influence",
+     "id": "R01",
+     "justification": "Poynting présente explicitement sa loi comme dérivée de la théorie de Maxwell.",
+     "reserve": "Poynting s’appuie explicitement sur la théorie électromagnétique de Maxwell et cite son traité ; la dépendance au seul mémoire de 1865 n’est pas établie.",
+     "source": "C04",
+     "target": "C05",
+     "type": "INFLUENCES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "R17",
+     "justification": "Les ouvrages datent de 1824 et 1865; l’antériorité ne suffit pas à documenter le chemin exact de transmission.",
+     "source": "C12",
+     "target": "C13",
+     "type": "PRECEDES"
+    }
+   ],
+   "selection_note": "Sélection éditoriale explicite de l’équipe scientifique : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
+   "status": "public",
+   "target": "C05",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1884
+   },
+   "title": "Flux d’énergie électromagnétique"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Géométrie",
+     "milestones": [
+      "DEC167",
+      "DEC128"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Calcul différentiel absolu",
+     "milestones": [
+      "DEC168",
+      "DEC169"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Relativité et espace-temps",
+     "milestones": [
+      "C09",
+      "C02",
+      "C03",
+      "DEC170"
+     ]
+    },
+    {
+     "id": "f4",
+     "label": "Gravitation et équivalence",
+     "milestones": [
+      "DEC149",
+      "DEC023",
+      "DEC171",
+      "DEC172"
+     ]
+    },
+    {
+     "id": "f5",
+     "label": "Équations du champ",
+     "milestones": [
+      "DEC173",
+      "DEC174"
+     ]
+    }
+   ],
+   "discipline": "Physique",
+   "id": "relativite",
+   "links": [
+    {
+     "evidence": "dependance",
+     "id": "DL026",
+     "justification": "Einstein indique que le calcul différentiel absolu développé par Ricci et Levi-Civita fournit l’appareil mathématique de la théorie ; dépendance à la méthode, pas preuve de lecture d’un exemplaire particulier.",
+     "source": "C15",
+     "target": "DEC169",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL027",
+     "justification": "Les équations finales sont communiquées en novembre 1915, avant le mémoire de synthèse de 1916.",
+     "source": "DEC174",
+     "target": "C15",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "R02",
+     "justification": "Les publications datent respectivement du 26 septembre et du 21 novembre 1905 selon la bibliographie rapportée dans M00.",
+     "source": "C02",
+     "target": "C03",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "dependance",
+     "id": "R03",
+     "justification": "L’article de septembre renvoie explicitement à celui sur l’électrodynamique, note 1 p. 639, pour une relation de transformation de l’énergie lumineuse.",
+     "source": "C03",
+     "target": "C02",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "R18",
+     "justification": "Les publications datent respectivement de 1905 et 1916.",
+     "source": "C02",
+     "target": "C15",
+     "type": "PRECEDES"
+    }
+   ],
+   "selection_note": "Sélection éditoriale explicite de l’équipe scientifique : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
+   "status": "public",
+   "target": "C15",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1916
+   },
+   "title": "Relativité générale"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Calcul symbolique",
+     "milestones": [
+      "DEC019",
+      "DEC091"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Représentation numérique",
+     "milestones": [
+      "DEC092",
+      "DEC160"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Calcul mécanisé",
+     "milestones": [
+      "DEC159",
+      "DEC161"
+     ]
+    },
+    {
+     "id": "f4",
+     "label": "Logique formelle",
+     "milestones": [
+      "DEC041",
+      "DEC162",
+      "DEC163"
+     ]
+    },
+    {
+     "id": "f5",
+     "label": "Limites et décision",
+     "milestones": [
+      "DEC164",
+      "DEC165",
+      "DEC166"
+     ]
+    }
+   ],
+   "discipline": "Informatique",
+   "id": "turing",
+   "links": [
+    {
+     "evidence": "dependance",
+     "id": "DL024",
+     "justification": "Turing traite explicitement le problème de décision posé par Hilbert et Ackermann et cite leur ouvrage dans une édition de 1931 ; le jalon identifie la première édition de 1928, non l’exemplaire consulté.",
+     "source": "DEC009",
+     "target": "DEC164",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL025",
+     "justification": "L’appendice établit le rapprochement avec la calculabilité de Church ; dépendance de la comparaison démontrée, pas de la conception initiale de la machine.",
+     "source": "DEC009",
+     "target": "DEC166",
+     "type": "DEPENDS_ON"
+    }
+   ],
+   "selection_note": "Sélection éditoriale explicite de l’équipe scientifique : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
+   "status": "public",
+   "target": "DEC009",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1937
+   },
+   "title": "Calculabilité et machine universelle"
   }
  ],
  "milestones": {
@@ -309,6 +1441,69 @@
    "summary": "Lorentz étudie les transformations et les hypothèses relatives aux électrons en mouvement dans son cadre théorique, distinct de la cinématique d’Einstein.",
    "wikipedia": "https://fr.wikipedia.org/wiki/Transformations_de_Lorentz"
   },
+  "C12": {
+   "authors": [
+    "Sadi Carnot"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1824
+   },
+   "discipline": "Thermodynamique",
+   "id": "C12",
+   "label": "Puissance motrice de la chaleur",
+   "reference": {
+    "locator": "Paris, Bachelier, 1824; raisonnement sur les opérations réversibles et le calorique",
+    "title": "Carnot, Réflexions sur la puissance motrice du feu (1824)",
+    "url": "https://fr.wikisource.org/wiki/R%C3%A9flexions_sur_la_puissance_motrice_du_feu"
+   },
+   "status": "public",
+   "summary": "Carnot étudie les machines thermiques idéales au moyen d’opérations inversables. Son cadre historique mobilise le calorique et ne correspond pas à la thermodynamique moderne terme à terme.",
+   "wikipedia": "https://en.wikipedia.org/wiki/Reflections_on_the_Motive_Power_of_Fire"
+  },
+  "C13": {
+   "authors": [
+    "Rudolf Clausius"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1865
+   },
+   "discipline": "Thermodynamique",
+   "id": "C13",
+   "label": "Entropie et équations de la théorie mécanique de la chaleur",
+   "reference": {
+    "locator": "Annalen der Physik, 1865; introduction de l’entropie; notice recoupée avec e-rara.ch/zut/content/titleinfo/20986586",
+    "title": "Clausius, Ueber verschiedene für die Anwendung bequeme Formen der Hauptgleichungen der mechanischen Wärmetheorie (1865)",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1002/andp.18652010702"
+   },
+   "status": "public",
+   "summary": "Le mémoire de 1865 introduit l’entropie dans la théorie mécanique de la chaleur. La formulation différentielle moderne est distinguée de la transcription historique.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Entropie_(thermodynamique)"
+  },
+  "C15": {
+   "authors": [
+    "Albert Einstein"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1916
+   },
+   "discipline": "Gravitation",
+   "id": "C15",
+   "label": "Fondements de la relativité générale",
+   "reference": {
+    "locator": "Annalen der Physik 49, 769–822, 1916; DOI 10.1002/andp.19163540702",
+    "title": "Einstein, Die Grundlage der allgemeinen Relativitätstheorie (1916)",
+    "url": "https://doi.org/10.1002/andp.19163540702"
+   },
+   "status": "public",
+   "summary": "Présentation systématique de la relativité générale : description géométrique de la gravitation et équations reliant géométrie et matière. Ne pas confondre équations de 1916 et leurs extensions ultérieures.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Relativit%C3%A9_g%C3%A9n%C3%A9rale"
+  },
   "DEC006": {
    "authors": [
     "Antoine-Laurent de Lavoisier"
@@ -329,6 +1524,250 @@
    "status": "public",
    "summary": "Le traité organise la chimie autour de mesures quantitatives et de bilans de matière, et expose une nomenclature et une théorie de la combustion renouvelées. Il constitue une synthèse historique, non un acte de priorité exclusif.",
    "wikipedia": "https://fr.wikipedia.org/wiki/Trait%C3%A9_%C3%A9l%C3%A9mentaire_de_chimie"
+  },
+  "DEC007": {
+   "authors": [
+    "Charles Darwin"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1859
+   },
+   "discipline": "Biologie",
+   "id": "DEC007",
+   "label": "Évolution par sélection naturelle",
+   "reference": {
+    "locator": "Londres, John Murray, première édition, chapitre IV.",
+    "title": "On the Origin of Species by Means of Natural Selection",
+    "url": "https://wellcomecollection.org/works/ytv5whr6"
+   },
+   "status": "public",
+   "summary": "Darwin expose comment la sélection de variations héréditaires contribue à la transformation et à la diversification des espèces. La contribution indépendante d’Alfred Russel Wallace en 1858 doit faire l’objet d’une fiche complémentaire.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/S%C3%A9lection_naturelle"
+  },
+  "DEC008": {
+   "authors": [
+    "Gregor Mendel"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1866
+   },
+   "discipline": "Biologie",
+   "id": "DEC008",
+   "label": "Régularités de la transmission héréditaire",
+   "reference": {
+    "locator": "Verhandlungen des naturforschenden Vereines in Brünn, 4, p. 3–47.",
+    "title": "Versuche über Pflanzen-Hybriden",
+    "url": "https://library.si.edu/digital-library/book/versucheberpflan00mend"
+   },
+   "status": "public",
+   "summary": "À partir de croisements de pois, Mendel décrit des régularités quantitatives dans la transmission de caractères. Les résultats sont présentés en 1865 et publiés en 1866.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Lois_de_Mendel"
+  },
+  "DEC009": {
+   "authors": [
+    "Alan M. Turing"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1937
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC009",
+   "label": "Calculabilité et machine universelle",
+   "reference": {
+    "locator": "Proceedings of the London Mathematical Society, s2-42, p. 230–265.",
+    "title": "On Computable Numbers, with an Application to the Entscheidungsproblem",
+    "url": "https://doi.org/10.1112/plms/s2-42.1.230"
+   },
+   "status": "public",
+   "summary": "Turing définit un modèle abstrait du calcul et montre des limites de la décision algorithmique. Le mémoire est soumis en 1936 et catalogué comme publié en 1937 par Oxford Academic.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Machine_de_Turing"
+  },
+  "DEC010": {
+   "authors": [
+    "Claude E. Shannon"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1948
+   },
+   "discipline": "Informatique",
+   "id": "DEC010",
+   "label": "Théorie mathématique de l’information",
+   "reference": {
+    "locator": "Bell System Technical Journal 27(3), p. 379–423, partie I.",
+    "title": "A Mathematical Theory of Communication",
+    "url": "https://doi.org/10.1002/j.1538-7305.1948.tb01338.x"
+   },
+   "status": "public",
+   "summary": "Shannon formalise une mesure de l’information et les contraintes de transmission des messages dans un cadre probabiliste. Le mémoire paraît en deux parties.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Th%C3%A9orie_de_l%27information"
+  },
+  "DEC011": {
+   "authors": [
+    "Alexander Fleming"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1929
+   },
+   "discipline": "Médecine",
+   "id": "DEC011",
+   "label": "Action antibactérienne de la pénicilline",
+   "reference": {
+    "locator": "British Journal of Experimental Pathology 10(3), p. 226–236.",
+    "title": "On the Antibacterial Action of Cultures of a Penicillium, with Special Reference to their Use in the Isolation of B. influenzæ",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2048009/"
+   },
+   "status": "public",
+   "summary": "Fleming publie ses observations de l’inhibition de certaines bactéries par une moisissure. Ce résultat ne constitue pas encore le développement du traitement clinique à grande échelle.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/P%C3%A9nicilline"
+  },
+  "DEC012": {
+   "authors": [
+    "James D. Watson",
+    "Francis H. C. Crick"
+   ],
+   "date": {
+    "day": 25,
+    "kind": "publication",
+    "month": 4,
+    "precision": "day",
+    "year": 1953
+   },
+   "discipline": "Biologie",
+   "id": "DEC012",
+   "label": "Modèle de la double hélice de l’ADN",
+   "reference": {
+    "locator": "Nature 171, p. 737–738, 25 avril 1953.",
+    "title": "Molecular Structure of Nucleic Acids: A Structure for Deoxyribose Nucleic Acid",
+    "url": "https://doi.org/10.1038/171737a0"
+   },
+   "status": "public",
+   "summary": "Watson et Crick proposent une structure à double hélice et un appariement des bases. Les résultats de diffraction de Franklin, Gosling et de l’équipe Wilkins sont représentés par des fiches complémentaires.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/ADN"
+  },
+  "DEC013": {
+   "authors": [
+    "Rosalind E. Franklin",
+    "Raymond G. Gosling"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1953
+   },
+   "discipline": "Biologie",
+   "id": "DEC013",
+   "label": "Structure de l’ADN : données de diffraction de Franklin et Gosling",
+   "reference": {
+    "locator": "Nature 171, p. 740–741, 25 avril 1953.",
+    "title": "Molecular Configuration in Sodium Thymonucleate",
+    "url": "https://doi.org/10.1038/171740a0"
+   },
+   "status": "public",
+   "summary": "Franklin et Gosling publient des observations de diffraction des rayons X sur le thymonucléate de sodium, qui renseignent sa configuration moléculaire. Leurs travaux constituent une contribution expérimentale distincte au dossier de la structure de l’ADN."
+  },
+  "DEC014": {
+   "authors": [
+    "Maurice H. F. Wilkins",
+    "Alexander R. Stokes",
+    "Herbert R. Wilson"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1953
+   },
+   "discipline": "Biologie",
+   "id": "DEC014",
+   "label": "Structure de l’ADN : données de diffraction de Wilkins, Stokes et Wilson",
+   "reference": {
+    "locator": "Nature 171, p. 738–740, 25 avril 1953.",
+    "title": "Molecular Structure of Nucleic Acids: Molecular Structure of Deoxypentose Nucleic Acids",
+    "url": "https://doi.org/10.1038/171738a0"
+   },
+   "status": "public",
+   "summary": "Wilkins, Stokes et Wilson publient une étude structurale de l’ADN dans le même numéro de Nature. Cette contribution expérimentale est distinguée de la formulation du modèle de Watson et Crick."
+  },
+  "DEC015": {
+   "authors": [
+    "Georges Lemaître"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1927
+   },
+   "discipline": "Astronomie",
+   "id": "DEC015",
+   "label": "Univers en expansion : modèle de Lemaître",
+   "reference": {
+    "locator": "Annales de la Société scientifique de Bruxelles 47, p. 49–59 ; Archives UCLouvain BE A4006 FG LEM-1820.",
+    "title": "Un univers homogène de masse constante et de rayon croissant, rendant compte de la vitesse radiale des nébuleuses extra-galactiques",
+    "url": "https://archives.uclouvain.be/ark:/33176/dli000000eVnQ"
+   },
+   "status": "public",
+   "summary": "Lemaître propose un modèle cosmologique de rayon croissant reliant l’expansion aux vitesses radiales des nébuleuses extragalactiques. Ce jalon théorique est distinct des mesures publiées ultérieurement par Hubble."
+  },
+  "DEC017": {
+   "authors": [
+    "Ashish Vaswani",
+    "Noam Shazeer",
+    "Niki Parmar",
+    "Jakob Uszkoreit",
+    "Llion Jones",
+    "Aidan N. Gomez",
+    "Łukasz Kaiser",
+    "Illia Polosukhin"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 2017
+   },
+   "discipline": "Intelligence artificielle",
+   "id": "DEC017",
+   "label": "Architecture Transformer",
+   "reference": {
+    "locator": "arXiv:1706.03762, résumé ; prépublication du 12 juin 2017.",
+    "title": "Attention Is All You Need",
+    "url": "https://arxiv.org/abs/1706.03762"
+   },
+   "status": "public",
+   "summary": "Les auteurs proposent une architecture de traitement de séquences fondée sur l’attention, sans récurrence ni convolution dans le modèle présenté. Ils en évaluent notamment les performances en traduction automatique.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Transformeur"
+  },
+  "DEC018": {
+   "authors": [
+    "Alec Radford",
+    "Karthik Narasimhan",
+    "Tim Salimans",
+    "Ilya Sutskever"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 2018
+   },
+   "discipline": "Intelligence artificielle",
+   "id": "DEC018",
+   "label": "Préentraînement génératif d’un modèle Transformer (GPT)",
+   "reference": {
+    "locator": "Prépublication 2018, p. 1–2 (introduction) et §3.1.",
+    "title": "Improving Language Understanding by Generative Pre-Training",
+    "url": "https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf"
+   },
+   "status": "public",
+   "summary": "Les auteurs combinent le préentraînement d’un modèle de langage Transformer sur du texte non annoté et son adaptation supervisée à plusieurs tâches. Ce jalon n’est pas la première invention du modèle de langage.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Transformeur_g%C3%A9n%C3%A9ratif_pr%C3%A9entra%C3%AEn%C3%A9"
   },
   "DEC019": {
    "authors": [
@@ -480,6 +1919,3207 @@
    "status": "public",
    "summary": "Faraday présente des expériences de production de courants électriques par induction et à partir du magnétisme. Le mémoire a été lu en novembre 1831 et publié en 1832.",
    "wikipedia": "https://fr.wikipedia.org/wiki/Induction_%C3%A9lectromagn%C3%A9tique"
+  },
+  "DEC026": {
+   "authors": [
+    "Charles Darwin",
+    "Alfred Russel Wallace"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1858
+   },
+   "discipline": "Biologie",
+   "id": "DEC026",
+   "label": "Présentation commune de la sélection naturelle",
+   "reference": {
+    "locator": "Journal of the Proceedings of the Linnean Society, Zoology 3, pp. 45–62 ; août 1858.",
+    "title": "On the Tendency of Species to form Varieties; and on the Perpetuation of Varieties and Species by Natural Means of Selection",
+    "url": "https://doi.org/10.1111/j.1096-3642.1858.tb02500.x"
+   },
+   "status": "public",
+   "summary": "Une communication commune présente des textes des deux auteurs sur la sélection naturelle, conçue indépendamment selon la lettre introductive de Lyell et Hooker.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/S%C3%A9lection_naturelle"
+  },
+  "DEC027": {
+   "authors": [
+    "Oswald T. Avery",
+    "Colin M. MacLeod",
+    "Maclyn McCarty"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1944
+   },
+   "discipline": "Biologie",
+   "id": "DEC027",
+   "label": "ADN et transformation héréditaire bactérienne",
+   "reference": {
+    "locator": "Journal of Experimental Medicine 79(2), pp. 137–158, résumé et introduction.",
+    "title": "Studies on the Chemical Nature of the Substance Inducing Transformation of Pneumococcal Types",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2135445/"
+   },
+   "status": "public",
+   "summary": "Les auteurs isolent une fraction riche en ADN capable de transmettre un caractère de type bactérien dans une expérience de transformation du pneumocoque.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Exp%C3%A9rience_de_Avery%2C_MacLeod_et_McCarty"
+  },
+  "DEC028": {
+   "authors": [
+    "Ralph V. L. Hartley"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1928
+   },
+   "discipline": "Informatique",
+   "id": "DEC028",
+   "label": "Mesure quantitative de l’information",
+   "reference": {
+    "locator": "Bell System Technical Journal 7(3), pp. 535–563, résumé.",
+    "title": "Transmission of Information",
+    "url": "https://doi.org/10.1002/j.1538-7305.1928.tb01236.x"
+   },
+   "status": "public",
+   "summary": "Hartley développe une mesure quantitative de l’information indépendante de sa signification et la relie aux contraintes de transmission.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC029": {
+   "authors": [
+    "Adam Smith"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1776
+   },
+   "discipline": "Économie",
+   "id": "DEC029",
+   "label": "Division du travail et organisation des échanges",
+   "reference": {
+    "locator": "Première publication 1776 ; texte consultable, édition Cannan de 1904 fondée sur la 5e édition ; livre I, chapitres I–III.",
+    "title": "An Inquiry into the Nature and Causes of the Wealth of Nations",
+    "url": "https://dev.oll.libertyfund.org/titles/smith-an-inquiry-into-the-nature-and-causes-of-the-wealth-of-nations-cannan-ed-vol-1/read"
+   },
+   "status": "public",
+   "summary": "Smith analyse la division du travail, les échanges et les conditions de l’accroissement de la production dans un ouvrage fondateur d’économie politique.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Recherches_sur_la_nature_et_les_causes_de_la_richesse_des_nations"
+  },
+  "DEC030": {
+   "authors": [
+    "David Ricardo"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1817
+   },
+   "discipline": "Économie",
+   "id": "DEC030",
+   "label": "Avantage comparatif : modèle ricardien du commerce",
+   "reference": {
+    "locator": "Première publication 1817 ; texte accessible de la 3e édition (1821), chapitre VII, On Foreign Trade.",
+    "title": "On the Principles of Political Economy and Taxation",
+    "url": "https://www.econlib.org/library/Ricardo/ricP.html?chapter_num=11"
+   },
+   "status": "public",
+   "summary": "Ricardo illustre comment deux pays peuvent avoir intérêt à échanger même si l’un produit les deux biens avec moins de travail, lorsque leurs coûts relatifs diffèrent.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Avantage_comparatif"
+  },
+  "DEC031": {
+   "authors": [
+    "Alexandre Friedmann"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1922
+   },
+   "discipline": "Astronomie",
+   "id": "DEC031",
+   "label": "Modèles cosmologiques non stationnaires",
+   "reference": {
+    "locator": "Zeitschrift für Physik 10, pp. 377–386.",
+    "title": "Über die Krümmung des Raumes",
+    "url": "https://doi.org/10.1007/BF01332580"
+   },
+   "status": "public",
+   "summary": "Friedmann obtient des solutions cosmologiques dans lesquelles le rayon de courbure de l’espace peut varier avec le temps.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/%C3%89quations_de_Friedmann"
+  },
+  "DEC032": {
+   "authors": [
+    "Joseph Lister"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1867
+   },
+   "discipline": "Médecine",
+   "id": "DEC032",
+   "label": "Principe antiseptique en chirurgie",
+   "reference": {
+    "locator": "British Medical Journal 2(351), p. 246–248, 21 septembre 1867.",
+    "title": "On the Antiseptic Principle in the Practice of Surgery",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2310614/"
+   },
+   "status": "public",
+   "summary": "Lister expose une méthode visant à prévenir la décomposition et l’infection des plaies opératoires en appliquant des moyens antiseptiques.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Antisepsie"
+  },
+  "DEC033": {
+   "authors": [
+    "Harry Nyquist"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1924
+   },
+   "discipline": "Informatique",
+   "id": "DEC033",
+   "label": "Contraintes de vitesse du télégraphe",
+   "reference": {
+    "locator": "Bell System Technical Journal 3(2), pp. 324–346, avril 1924, résumé.",
+    "title": "Certain Factors Affecting Telegraph Speed",
+    "url": "https://doi.org/10.1002/j.1538-7305.1924.tb01361.x"
+   },
+   "status": "public",
+   "summary": "Nyquist étudie les formes d’onde et les codes qui limitent la vitesse de transmission télégraphique.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC034": {
+   "authors": [
+    "Joseph Priestley"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1775
+   },
+   "discipline": "Chimie",
+   "id": "DEC034",
+   "label": "Isolement et étude de l’air déphlogistiqué",
+   "reference": {
+    "locator": "Vol. II, première édition 1775 ; réédition consultable de la 2e édition (1776), passages sur dephlogisticated air.",
+    "title": "Experiments and Observations on Different Kinds of Air",
+    "url": "https://www.cambridge.org/core/books/experiments-and-observations-on-different-kinds-of-air/CEE6413088A3B58D5D48E9AA1A69BBF6"
+   },
+   "status": "public",
+   "summary": "Priestley décrit un gaz qu’il interprète dans le cadre du phlogistique et que la chimie moderne identifie à l’oxygène. Le changement de cadre théorique intervient notamment avec Lavoisier.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC035": {
+   "authors": [
+    "Robert S. Dietz"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1961
+   },
+   "discipline": "Sciences de la Terre",
+   "id": "DEC035",
+   "label": "Hypothèse d’expansion des fonds océaniques",
+   "reference": {
+    "locator": "Nature 190, pp. 854–857, 3 juin 1961.",
+    "title": "Continent and Ocean Basin Evolution by Spreading of the Sea Floor",
+    "url": "https://doi.org/10.1038/190854a0"
+   },
+   "status": "public",
+   "summary": "Dietz propose un cadre d’évolution des continents et des bassins océaniques fondé sur l’expansion du plancher océanique.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Expansion_des_fonds_oc%C3%A9aniques"
+  },
+  "DEC036": {
+   "authors": [
+    "Harry H. Hess"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1962
+   },
+   "discipline": "Sciences de la Terre",
+   "id": "DEC036",
+   "label": "Modèle de formation et renouvellement des fonds océaniques",
+   "reference": {
+    "locator": "Petrologic Studies: A Volume to Honor A. F. Buddington, pp. 599–620.",
+    "title": "History of Ocean Basins",
+    "url": "https://doi.org/10.1130/Petrologic.1962.599"
+   },
+   "status": "public",
+   "summary": "Hess propose une interprétation des dorsales et de l’évolution des bassins océaniques liée à la convection mantellique.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Expansion_des_fonds_oc%C3%A9aniques"
+  },
+  "DEC037": {
+   "authors": [
+    "Frederick J. Vine",
+    "Drummond H. Matthews"
+   ],
+   "date": {
+    "day": 7,
+    "kind": "publication",
+    "month": 9,
+    "precision": "day",
+    "year": 1963
+   },
+   "discipline": "Sciences de la Terre",
+   "id": "DEC037",
+   "label": "Anomalies magnétiques et expansion des fonds océaniques",
+   "reference": {
+    "locator": "Nature 199, pp. 947–949, 7 septembre 1963.",
+    "title": "Magnetic Anomalies Over Oceanic Ridges",
+    "url": "https://doi.org/10.1038/199947a0"
+   },
+   "status": "public",
+   "summary": "Vine et Matthews interprètent les anomalies magnétiques marines en combinant expansion du plancher océanique et inversions du champ géomagnétique.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://en.wikipedia.org/wiki/Vine%E2%80%93Matthews%E2%80%93Morley_hypothesis"
+  },
+  "DEC038": {
+   "authors": [
+    "Thomas Bayes"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1763
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC038",
+   "label": "Inférence probabiliste inverse",
+   "reference": {
+    "locator": "Philosophical Transactions 53, p. 370–418 ; notice du texte original.",
+    "title": "An Essay towards Solving a Problem in the Doctrine of Chances",
+    "url": "https://doi.org/10.1098/rstl.1763.0053"
+   },
+   "status": "public",
+   "summary": "Bayes traite le problème de l’estimation d’une probabilité inconnue à partir d’observations. Le texte est communiqué après sa mort par Richard Price.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me_de_Bayes"
+  },
+  "DEC039": {
+   "authors": [
+    "Pierre-Simon Laplace"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1812
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC039",
+   "label": "Formalisation analytique des probabilités",
+   "reference": {
+    "locator": "Notice BnF de l’édition de 1812 ; lien de consultation Gallica depuis la notice.",
+    "title": "Théorie analytique des probabilités",
+    "url": "https://catalogue.bnf.fr/ark:/12148/cb35795753v"
+   },
+   "status": "public",
+   "summary": "Laplace rassemble les méthodes analytiques du calcul des probabilités et leurs applications à l’inférence.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC040": {
+   "authors": [
+    "Andreï Markov"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1913
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC040",
+   "label": "Dépendance statistique des lettres dans un texte",
+   "reference": {
+    "locator": "Traduction anglaise publiée dans Science in Context, 2006 ; original russe de 1913.",
+    "title": "An Example of Statistical Investigation of the Text Eugene Onegin Concerning the Connection of Samples in Chains",
+    "url": "https://doi.org/10.1017/S0269889706001074"
+   },
+   "status": "public",
+   "summary": "Markov étudie les dépendances entre voyelles et consonnes dans Eugène Onéguine, exemple de traitement probabiliste d’une suite de symboles.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Cha%C3%AEne_de_Markov"
+  },
+  "DEC041": {
+   "authors": [
+    "George Boole"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1854
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC041",
+   "label": "Algèbre de la logique",
+   "reference": {
+    "locator": "Édition numérique du livre de 1854 ; notice.",
+    "title": "An Investigation of the Laws of Thought",
+    "url": "https://www.gutenberg.org/ebooks/15114"
+   },
+   "status": "public",
+   "summary": "Boole développe un calcul symbolique des opérations logiques et examine son application aux probabilités.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Alg%C3%A8bre_de_Boole_(logique)"
+  },
+  "DEC042": {
+   "authors": [
+    "Claude Shannon"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1938
+   },
+   "discipline": "Informatique",
+   "id": "DEC042",
+   "label": "Analyse logique des circuits de commutation",
+   "reference": {
+    "locator": "Electrical Engineering 57, 1938 ; résumé de l’article.",
+    "title": "A Symbolic Analysis of Relay and Switching Circuits",
+    "url": "https://doi.org/10.1109/EE.1938.6431064"
+   },
+   "status": "public",
+   "summary": "Shannon représente les circuits à relais par des équations logiques afin de comparer et simplifier des circuits équivalents.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://en.wikipedia.org/wiki/A_Symbolic_Analysis_of_Relay_and_Switching_Circuits"
+  },
+  "DEC043": {
+   "authors": [
+    "Samuel Morse"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1840
+   },
+   "discipline": "Ingénierie",
+   "id": "DEC043",
+   "label": "Télégraphe électromagnétique et codage des signes",
+   "reference": {
+    "locator": "Brevet US1647A, 20 juin 1840 ; description des signes et figures.",
+    "title": "Improvement in the mode of communicating information by signals",
+    "url": "https://patents.google.com/patent/US1647A/en"
+   },
+   "status": "public",
+   "summary": "Le brevet décrit un dispositif électromagnétique de transmission et d’enregistrement de signes, dont des représentations discrètes des chiffres et lettres."
+  },
+  "DEC044": {
+   "authors": [
+    "Alexander Graham Bell"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1876
+   },
+   "discipline": "Ingénierie",
+   "id": "DEC044",
+   "label": "Transmission électrique de la parole",
+   "reference": {
+    "locator": "Brevet US174465A, 7 mars 1876 ; description.",
+    "title": "Improvement in telegraphy",
+    "url": "https://patents.google.com/patent/US174465A/en"
+   },
+   "status": "public",
+   "summary": "Le brevet décrit la transmission de sons par des variations électriques correspondant aux vibrations acoustiques.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC045": {
+   "authors": [
+    "Ludwig Boltzmann"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1877
+   },
+   "discipline": "Physique",
+   "id": "DEC045",
+   "label": "Interprétation probabiliste de l’entropie",
+   "reference": {
+    "locator": "Traduction de l’article de 1877, Sitzungsberichte 76, p. 373–435 ; publiée en 2015.",
+    "title": "On the Relationship between the Second Fundamental Theorem of the Mechanical Theory of Heat and Probability Calculations Regarding the Conditions for Thermal Equilibrium",
+    "url": "https://doi.org/10.3390/e17041971"
+   },
+   "status": "public",
+   "summary": "Boltzmann relie les configurations microscopiques possibles à la description probabiliste de l’équilibre thermique.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC046": {
+   "authors": [
+    "Josiah Willard Gibbs"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1902
+   },
+   "discipline": "Physique",
+   "id": "DEC046",
+   "label": "Ensembles de mécanique statistique",
+   "reference": {
+    "locator": "Édition de 1902 ; préface et chapitres de mécanique statistique.",
+    "title": "Elementary Principles in Statistical Mechanics",
+    "url": "https://en.wikisource.org/wiki/Elementary_Principles_in_Statistical_Mechanics"
+   },
+   "status": "public",
+   "summary": "Gibbs systématise une description probabiliste des systèmes mécaniques à partir d’ensembles d’états.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://en.wikipedia.org/wiki/Elementary_Principles_in_Statistical_Mechanics"
+  },
+  "DEC047": {
+   "authors": [
+    "Warren S. McCulloch",
+    "Walter Pitts"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1943
+   },
+   "discipline": "Intelligence artificielle",
+   "id": "DEC047",
+   "label": "Calcul logique des réseaux de neurones",
+   "reference": {
+    "locator": "Bulletin of Mathematical Biophysics 5, p. 115–133 ; résumé.",
+    "title": "A Logical Calculus of the Ideas Immanent in Nervous Activity",
+    "url": "https://doi.org/10.1007/BF02478259"
+   },
+   "status": "public",
+   "summary": "Les auteurs représentent des neurones idéalisés à activité binaire et leurs interactions au moyen de la logique propositionnelle.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC048": {
+   "authors": [
+    "Frank Rosenblatt"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1958
+   },
+   "discipline": "Intelligence artificielle",
+   "id": "DEC048",
+   "label": "Perceptron",
+   "reference": {
+    "locator": "Psychological Review 65(6), p. 386–408 ; notice.",
+    "title": "The Perceptron: A Probabilistic Model for Information Storage and Organization in the Brain",
+    "url": "https://doi.org/10.1037/h0042519"
+   },
+   "status": "public",
+   "summary": "Rosenblatt présente un modèle probabiliste d’organisation et d’apprentissage de représentations, à l’origine du perceptron.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Perceptron"
+  },
+  "DEC049": {
+   "authors": [
+    "David E. Rumelhart",
+    "Geoffrey E. Hinton",
+    "Ronald J. Williams"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1986
+   },
+   "discipline": "Intelligence artificielle",
+   "id": "DEC049",
+   "label": "Rétropropagation et apprentissage de représentations",
+   "reference": {
+    "locator": "Nature 323, p. 533–536 ; résumé.",
+    "title": "Learning Representations by Back-Propagating Errors",
+    "url": "https://doi.org/10.1038/323533a0"
+   },
+   "status": "public",
+   "summary": "Les auteurs décrivent un procédé d’apprentissage qui propage les erreurs pour ajuster les poids d’un réseau multicouche.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/R%C3%A9tropropagation_du_gradient"
+  },
+  "DEC050": {
+   "authors": [
+    "Sepp Hochreiter",
+    "Jürgen Schmidhuber"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1997
+   },
+   "discipline": "Intelligence artificielle",
+   "id": "DEC050",
+   "label": "Mémoire récurrente LSTM",
+   "reference": {
+    "locator": "Neural Computation 9(8), p. 1735–1780 ; résumé.",
+    "title": "Long Short-Term Memory",
+    "url": "https://doi.org/10.1162/neco.1997.9.8.1735"
+   },
+   "status": "public",
+   "summary": "Le LSTM introduit des mécanismes de mémoire conçus pour apprendre des dépendances temporelles longues malgré les difficultés de propagation du gradient.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Long_short-term_memory"
+  },
+  "DEC051": {
+   "authors": [
+    "Claude Shannon"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1951
+   },
+   "discipline": "Informatique",
+   "id": "DEC051",
+   "label": "Prédiction et entropie du texte anglais",
+   "reference": {
+    "locator": "Bell System Technical Journal 30, p. 50–64 ; p. 50 et note 1 inspectées visuellement.",
+    "title": "Prediction and Entropy of Printed English",
+    "url": "https://www.princeton.edu/~wbialek/rome/refs/shannon_51.pdf"
+   },
+   "status": "public",
+   "summary": "Shannon estime l’entropie du langage à partir de la capacité à prédire la lettre suivante en connaissant le contexte précédent."
+  },
+  "DEC052": {
+   "authors": [
+    "Yoshua Bengio",
+    "Réjean Ducharme",
+    "Pascal Vincent",
+    "Christian Jauvin"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 2003
+   },
+   "discipline": "Intelligence artificielle",
+   "id": "DEC052",
+   "label": "Modèle de langage neuronal probabiliste",
+   "reference": {
+    "locator": "JMLR 3, p. 1137–1155 ; résumé original consulté.",
+    "title": "A Neural Probabilistic Language Model",
+    "url": "https://www.jmlr.org/papers/v3/bengio03a.html"
+   },
+   "status": "public",
+   "summary": "Le modèle apprend conjointement des représentations distribuées des mots et une distribution de probabilité de séquences de mots.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC053": {
+   "authors": [
+    "Tomas Mikolov",
+    "Kai Chen",
+    "Greg Corrado",
+    "Jeffrey Dean"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 2013
+   },
+   "discipline": "Intelligence artificielle",
+   "id": "DEC053",
+   "label": "Représentations vectorielles efficaces des mots",
+   "reference": {
+    "locator": "arXiv:1301.3781, janvier 2013 ; résumé original.",
+    "title": "Efficient Estimation of Word Representations in Vector Space",
+    "url": "https://arxiv.org/abs/1301.3781"
+   },
+   "status": "public",
+   "summary": "Les auteurs proposent des architectures efficaces d’apprentissage de représentations continues de mots à partir de grands corpus.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Word2vec"
+  },
+  "DEC054": {
+   "authors": [
+    "Ilya Sutskever",
+    "Oriol Vinyals",
+    "Quoc V. Le"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 2014
+   },
+   "discipline": "Intelligence artificielle",
+   "id": "DEC054",
+   "label": "Apprentissage de séquence à séquence",
+   "reference": {
+    "locator": "arXiv:1409.3215, septembre 2014 ; résumé original.",
+    "title": "Sequence to Sequence Learning with Neural Networks",
+    "url": "https://arxiv.org/abs/1409.3215"
+   },
+   "status": "public",
+   "summary": "Un encodeur et un décodeur neuronaux apprennent une transformation de séquences, illustrée par la traduction automatique.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://en.wikipedia.org/wiki/Seq2seq"
+  },
+  "DEC055": {
+   "authors": [
+    "Dzmitry Bahdanau",
+    "Kyunghyun Cho",
+    "Yoshua Bengio"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 2014
+   },
+   "discipline": "Intelligence artificielle",
+   "id": "DEC055",
+   "label": "Alignement et attention pour la traduction neuronale",
+   "reference": {
+    "locator": "arXiv:1409.0473, septembre 2014 ; prépublication (conférence 2015).",
+    "title": "Neural Machine Translation by Jointly Learning to Align and Translate",
+    "url": "https://arxiv.org/abs/1409.0473"
+   },
+   "status": "public",
+   "summary": "Un modèle de traduction apprend à sélectionner les portions pertinentes de la séquence source lors de la production de chaque mot cible.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC056": {
+   "authors": [
+    "Robert Hooke"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1665
+   },
+   "discipline": "Biologie",
+   "id": "DEC056",
+   "label": "Observation microscopique des cellules du liège",
+   "reference": {
+    "locator": "Observation XVIII, Of the Schematisme or Texture of Cork ; transcription du livre.",
+    "title": "Micrographia",
+    "url": "https://www.gutenberg.org/cache/epub/15491/pg15491-images.html"
+   },
+   "status": "public",
+   "summary": "Hooke décrit les cavités du liège au microscope et emploie le terme de cellule. Il observe des structures végétales mortes, non des cellules vivantes complètes.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Th%C3%A9orie_cellulaire"
+  },
+  "DEC057": {
+   "authors": [
+    "Theodor Schwann"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1839
+   },
+   "discipline": "Biologie",
+   "id": "DEC057",
+   "label": "Théorie cellulaire des animaux et des plantes",
+   "reference": {
+    "locator": "Édition allemande, Berlin, 1839 ; notice et dépôt institutionnel.",
+    "title": "Mikroskopische Untersuchungen über die Übereinstimmung in der Struktur und dem Wachsthum der Thiere und Pflanzen",
+    "url": "https://orbi.uliege.be/handle/2268/203950"
+   },
+   "status": "public",
+   "summary": "Schwann rapproche l’organisation et le développement des tissus animaux et végétaux au moyen du concept de cellule.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Th%C3%A9orie_cellulaire"
+  },
+  "DEC058": {
+   "authors": [
+    "Friedrich Miescher"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1871
+   },
+   "discipline": "Biochimie",
+   "id": "DEC058",
+   "label": "Isolement de la nucléine",
+   "reference": {
+    "locator": "Medicinisch-Chemische Untersuchungen 4, p. 441–460 ; notice de l’article original.",
+    "title": "Ueber die chemische Zusammensetzung der Eiterzellen",
+    "url": "https://vlp-new.ur.de/records/lit19280"
+   },
+   "status": "public",
+   "summary": "Miescher décrit une substance riche en phosphore isolée de noyaux cellulaires, qu’il nomme nucléine. Le rôle héréditaire de cette substance n’est pas encore établi.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC059": {
+   "authors": [
+    "Phoebus A. Levene",
+    "Efim London"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1928
+   },
+   "discipline": "Biochimie",
+   "id": "DEC059",
+   "label": "Composition chimique de l’acide thymonucléique",
+   "reference": {
+    "locator": "Science, 7 décembre 1928 ; notice de la publication.",
+    "title": "On the Structure of Thymonucleic Acid",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17769384/"
+   },
+   "status": "public",
+   "summary": "Levene et London étudient la structure chimique de l’acide thymonucléique, contribuant à identifier la nature du sucre de l’ADN.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC060": {
+   "authors": [
+    "Erwin Chargaff"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1950
+   },
+   "discipline": "Biochimie",
+   "id": "DEC060",
+   "label": "Spécificité chimique et composition des acides nucléiques",
+   "reference": {
+    "locator": "Experientia, 15 juin 1950 ; DOI 10.1007/BF02173653.",
+    "title": "Chemical specificity of nucleic acids and mechanism of their enzymatic degradation",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15421335/"
+   },
+   "status": "public",
+   "summary": "Chargaff étudie les variations de composition des bases de l’ADN, et les régularités quantitatives entre bases complémentaires.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/R%C3%A8gles_de_Chargaff"
+  },
+  "DEC061": {
+   "authors": [
+    "Walter S. Sutton"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1903
+   },
+   "discipline": "Génétique",
+   "id": "DEC061",
+   "label": "Théorie chromosomique de l’hérédité",
+   "reference": {
+    "locator": "Biological Bulletin 4, p. 231–251 ; notice et référence bibliographique.",
+    "title": "The Chromosomes in Heredity",
+    "url": "https://www.journals.uchicago.edu/doi/10.2307/1535741"
+   },
+   "status": "public",
+   "summary": "Sutton rapproche le comportement des chromosomes lors de la formation des gamètes des régularités de l’hérédité mendélienne.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://en.wikipedia.org/wiki/Boveri%E2%80%93Sutton_chromosome_theory"
+  },
+  "DEC062": {
+   "authors": [
+    "Thomas Hunt Morgan"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1910
+   },
+   "discipline": "Génétique",
+   "id": "DEC062",
+   "label": "Hérédité liée au sexe chez la drosophile",
+   "reference": {
+    "locator": "Science 32, p. 120–122 ; notice de l’article.",
+    "title": "Sex Limited Inheritance in Drosophila",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17759620/"
+   },
+   "status": "public",
+   "summary": "Morgan analyse la transmission d’un caractère de la drosophile associé au sexe, résultat compatible avec un support chromosomique.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://en.wikipedia.org/wiki/Sex_linkage"
+  },
+  "DEC063": {
+   "authors": [
+    "Frederick Griffith"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1928
+   },
+   "discipline": "Microbiologie",
+   "id": "DEC063",
+   "label": "Transformation héréditaire bactérienne",
+   "reference": {
+    "locator": "Journal of Hygiene 27, p. 113–159 ; résumé et notice.",
+    "title": "The Significance of Pneumococcal Types",
+    "url": "https://www.cambridge.org/core/journals/epidemiology-and-infection/article/significance-of-pneumococcal-types/7C664FFE1C0BEAE362EE2C7D8C24BC0B"
+   },
+   "status": "public",
+   "summary": "Griffith observe une transformation stable de caractères chez le pneumocoque. La nature chimique du facteur de transformation n’est pas alors déterminée.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Exp%C3%A9rience_de_Griffith"
+  },
+  "DEC064": {
+   "authors": [
+    "Alfred D. Hershey",
+    "Martha Chase"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1952
+   },
+   "discipline": "Génétique",
+   "id": "DEC064",
+   "label": "Rôle de l’ADN dans la reproduction du bactériophage",
+   "reference": {
+    "locator": "Journal of General Physiology 36, p. 39–56 ; résumé et texte original indexé.",
+    "title": "Independent functions of viral protein and nucleic acid in growth of bacteriophage",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2147348/"
+   },
+   "status": "public",
+   "summary": "Les auteurs montrent que l’ADN du bactériophage est impliqué dans sa reproduction, alors que l’essentiel de son enveloppe protéique ne pénètre pas dans la cellule hôte.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://en.wikipedia.org/wiki/Hershey%E2%80%93Chase_experiment"
+  },
+  "DEC065": {
+   "authors": [
+    "William T. Astbury",
+    "Florence O. Bell"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1938
+   },
+   "discipline": "Cristallographie",
+   "id": "DEC065",
+   "label": "Diffraction des rayons X de l’ADN",
+   "reference": {
+    "locator": "Nature 141, p. 747–748 ; notice de l’article.",
+    "title": "X-Ray Study of Thymonucleic Acid",
+    "url": "https://www.nature.com/articles/141747b0"
+   },
+   "status": "public",
+   "summary": "Astbury et Bell publient une étude par diffraction X de fibres d’acide thymonucléique, révélant des régularités structurales.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC066": {
+   "authors": [
+    "Linus Pauling",
+    "Robert B. Corey"
+   ],
+   "date": {
+    "kind": "publication",
+    "month": 2,
+    "precision": "month",
+    "year": 1953
+   },
+   "discipline": "Chimie structurale",
+   "id": "DEC066",
+   "label": "Modèle concurrent à trois chaînes des acides nucléiques",
+   "reference": {
+    "locator": "PNAS 39, p. 84–97, février 1953 ; notice et DOI 10.1073/pnas.39.2.84.",
+    "title": "A Proposed Structure for the Nucleic Acids",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16578429/"
+   },
+   "status": "public",
+   "summary": "Pauling et Corey proposent un modèle à trois chaînes, dont certaines caractéristiques sont contestées par Watson et Crick. Ce modèle est historiquement important mais incorrect.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC067": {
+   "authors": [
+    "Stephen Zamenhof",
+    "George Brawerman",
+    "Erwin Chargaff"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1952
+   },
+   "discipline": "Biochimie",
+   "id": "DEC067",
+   "label": "Composition des ADN microbiens",
+   "reference": {
+    "locator": "Biochimica et Biophysica Acta 9, p. 402–405 ; notice originale.",
+    "title": "On the desoxypentose nucleic acids from several microorganisms",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12997511/"
+   },
+   "status": "public",
+   "summary": "Les auteurs comparent les acides désoxypentose nucléiques de plusieurs microorganismes, dans le programme de mesure de la composition de l’ADN.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC068": {
+   "authors": [
+    "Carl von Linné"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1758
+   },
+   "discipline": "Biologie",
+   "id": "DEC068",
+   "label": "Classification hiérarchique des espèces",
+   "reference": {
+    "locator": "10e édition, 1758, volume zoologique ; notice Royal Society.",
+    "title": "Systema naturae, editio decima",
+    "url": "https://catalogues.royalsociety.org/CalmView/Record.aspx?AddBasket=49614&id=49614&src=CalmView.CatalogL"
+   },
+   "status": "public",
+   "summary": "La dixième édition du Systema naturae systématise la classification des animaux et la nomenclature binominale. Cette classification ne présuppose pas la sélection naturelle.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Systema_naturae"
+  },
+  "DEC069": {
+   "authors": [
+    "Georges-Louis Leclerc de Buffon"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1766
+   },
+   "discipline": "Histoire naturelle",
+   "id": "DEC069",
+   "label": "Variations des animaux selon le milieu",
+   "reference": {
+    "locator": "Histoire naturelle, tome XIV (1766) ; transcription de l’édition Lanessan de 1884.",
+    "title": "De la dégénération des animaux",
+    "url": "https://fr.wikisource.org/wiki/%C5%92uvres_compl%C3%A8tes_de_Buffon%2C_%C3%A9d._Lanessan/Histoire_naturelle_des_animaux/De_la_d%C3%A9g%C3%A9n%C3%A9ration_des_animaux"
+   },
+   "status": "public",
+   "summary": "Buffon examine des variations associées au milieu et à la domestication dans sa conception historique de la dégénération des animaux, distincte du mécanisme darwinien.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC070": {
+   "authors": [
+    "Georges Cuvier"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1812
+   },
+   "discipline": "Paléontologie",
+   "id": "DEC070",
+   "label": "Fossiles et extinction d’espèces",
+   "reference": {
+    "locator": "Édition Paris, Deterville, 1812 ; catalogue de la numérisation.",
+    "title": "Recherches sur les ossemens fossiles de quadrupèdes",
+    "url": "https://www.biodiversitylibrary.org/bibliography/60807"
+   },
+   "status": "public",
+   "summary": "Cuvier reconstitue des espèces fossiles à partir de leur anatomie et documente des extinctions. Son interprétation historique n’est pas transformiste.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC071": {
+   "authors": [
+    "James Hutton"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1788
+   },
+   "discipline": "Géologie",
+   "id": "DEC071",
+   "label": "Cycles géologiques de longue durée",
+   "reference": {
+    "locator": "Transactions of the Royal Society of Edinburgh 1(2), 1788 ; notice originale.",
+    "title": "Theory of the Earth; or an Investigation of the Laws observable in the Composition, Dissolution, and Restoration of Land upon the Globe",
+    "url": "https://doi.org/10.1017/S0080456800029227"
+   },
+   "status": "public",
+   "summary": "Hutton propose une explication des transformations terrestres par des processus de formation, érosion et renouvellement agissant sur de longues durées.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://en.wikipedia.org/wiki/Theory_of_the_Earth"
+  },
+  "DEC072": {
+   "authors": [
+    "Charles Lyell"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1830
+   },
+   "discipline": "Géologie",
+   "id": "DEC072",
+   "label": "Explication des changements géologiques par les causes actuelles",
+   "reference": {
+    "locator": "Volume 1, 1830 ; transcription du livre.",
+    "title": "Principles of Geology",
+    "url": "https://darwin-online.org.uk/converted/Ancillary/BeagleLibrary/1830-3_Lyell_A505/1830_Lyell_A505.1.html"
+   },
+   "status": "public",
+   "summary": "Lyell cherche à expliquer les transformations anciennes de la surface terrestre à partir de processus observables dans le présent.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Principes_de_g%C3%A9ologie"
+  },
+  "DEC073": {
+   "authors": [
+    "Erasmus Darwin"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1794
+   },
+   "discipline": "Histoire naturelle",
+   "id": "DEC073",
+   "label": "Hypothèse historique de transformation des organismes",
+   "reference": {
+    "locator": "Volume I, 1794, section XXXIX, Of Generation ; transcription.",
+    "title": "Zoonomia; or, the Laws of Organic Life",
+    "url": "https://www.gutenberg.org/cache/epub/15707/pg15707-images.html"
+   },
+   "status": "public",
+   "summary": "Erasmus Darwin envisage des transformations historiques des êtres vivants. Ses hypothèses ne constituent pas encore la théorie de la sélection naturelle.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://en.wikipedia.org/wiki/Zoonomia"
+  },
+  "DEC074": {
+   "authors": [
+    "Jean-Baptiste de Lamarck"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1809
+   },
+   "discipline": "Biologie",
+   "id": "DEC074",
+   "label": "Transformisme de Lamarck",
+   "reference": {
+    "locator": "Édition 1809, première partie, chapitre VII ; transcription.",
+    "title": "Philosophie zoologique",
+    "url": "https://fr.wikisource.org/wiki/Philosophie_zoologique_(1809)"
+   },
+   "status": "public",
+   "summary": "Lamarck expose une théorie de modification des organismes au cours du temps, notamment par l’action des circonstances et des habitudes. Ses mécanismes ne sont pas ceux de Darwin.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://en.wikipedia.org/wiki/Philosophie_zoologique"
+  },
+  "DEC075": {
+   "authors": [
+    "Thomas Robert Malthus"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1798
+   },
+   "discipline": "Économie",
+   "id": "DEC075",
+   "label": "Population et contraintes de subsistance",
+   "reference": {
+    "locator": "Édition 1798, chapitres I–II ; transcription.",
+    "title": "An Essay on the Principle of Population",
+    "url": "https://www.gutenberg.org/files/4239/4239-h/4239-h.htm"
+   },
+   "status": "public",
+   "summary": "Malthus formule une tension entre croissance de la population et ressources disponibles. Il s’agit d’un modèle historique, non d’une loi empirique universelle.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Essai_sur_le_principe_de_population"
+  },
+  "DEC076": {
+   "authors": [
+    "Augustin Pyramus de Candolle"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1820
+   },
+   "discipline": "Botanique",
+   "id": "DEC076",
+   "label": "Répartition géographique des plantes",
+   "reference": {
+    "locator": "Édition 1820, Strasbourg, notice ETH-Bibliothek.",
+    "title": "Essai élémentaire de géographie botanique",
+    "url": "https://www.e-rara.ch/zut/content/titleinfo/28550898"
+   },
+   "status": "public",
+   "summary": "De Candolle étudie la distribution des végétaux et les facteurs qui limitent leur répartition, notamment les interactions entre espèces.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC077": {
+   "authors": [
+    "Charles Darwin"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1845
+   },
+   "discipline": "Histoire naturelle",
+   "id": "DEC077",
+   "label": "Observations biogéographiques du voyage du Beagle",
+   "reference": {
+    "locator": "2e édition, 1845, chapitre XVII, Galápagos ; première édition 1839.",
+    "title": "Journal of researches into the natural history and geology of the countries visited during the voyage of H.M.S. Beagle",
+    "url": "https://darwin-online.org.uk/converted/published/1845_Beagle_F14/1845_Beagle_F14.html"
+   },
+   "status": "public",
+   "summary": "Darwin expose ses observations géologiques et naturalistes, notamment les différences entre les faunes insulaires et continentales.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://en.wikipedia.org/wiki/The_Voyage_of_the_Beagle"
+  },
+  "DEC078": {
+   "authors": [
+    "Alfred Russel Wallace"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1855
+   },
+   "discipline": "Biogéographie",
+   "id": "DEC078",
+   "label": "Loi biogéographique d’apparition des espèces apparentées",
+   "reference": {
+    "locator": "Annals and Magazine of Natural History 16, p. 184–196, septembre 1855 ; transcription.",
+    "title": "On the Law Which Has Regulated the Introduction of New Species",
+    "url": "https://darwin-online.org.uk/converted/Ancillary/1855_Wallace_A11.html"
+   },
+   "status": "public",
+   "summary": "Wallace propose une régularité associant apparition des espèces et présence d’espèces proches dans le temps et l’espace, avant sa formulation de la sélection naturelle."
+  },
+  "DEC079": {
+   "authors": [
+    "Antoni van Leeuwenhoek"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1677
+   },
+   "discipline": "Microbiologie",
+   "id": "DEC079",
+   "label": "Observation microscopique de microorganismes aquatiques",
+   "reference": {
+    "locator": "Philosophical Transactions 12, p. 821–831 ; lettre du 9 octobre 1676, publication 1677.",
+    "title": "Observations … concerning little animals by him observed in rain-well-sea and snow water",
+    "url": "https://doi.org/10.1098/rstl.1677.0003"
+   },
+   "status": "public",
+   "summary": "Leeuwenhoek décrit des êtres microscopiques dans diverses eaux. La lettre originale est datée de 1676 et sa publication de 1677.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC080": {
+   "authors": [
+    "Lazzaro Spallanzani"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1765
+   },
+   "discipline": "Microbiologie",
+   "id": "DEC080",
+   "label": "Expériences contre la génération spontanée",
+   "reference": {
+    "locator": "Dissertazioni due, 1765 ; notice Wellcome.",
+    "title": "Saggio di osservazioni microscopiche concernenti il sistema della generazione de’ signori di Needham e Buffon",
+    "url": "https://wellcomecollection.org/works/wyh6p5f3"
+   },
+   "status": "public",
+   "summary": "Spallanzani étudie expérimentalement l’apparition des microorganismes dans les infusions et conteste leur génération spontanée.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC081": {
+   "authors": [
+    "Louis Pasteur"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1861
+   },
+   "discipline": "Microbiologie",
+   "id": "DEC081",
+   "label": "Contamination des milieux par les germes atmosphériques",
+   "reference": {
+    "locator": "Leçon de la Société clinique de Paris, 19 mai 1861 ; transcription de la publication.",
+    "title": "Sur les corpuscules organisés qui existent dans l’atmosphère",
+    "url": "https://fr.wikisource.org/wiki/Sur_les_corpuscules_organis%C3%A9s_qui_existent_dans_l%E2%80%99atmosph%C3%A8re"
+   },
+   "status": "public",
+   "summary": "Pasteur oppose des observations et des expériences sur les germes de l’air à la doctrine de la génération spontanée dans les milieux étudiés.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC082": {
+   "authors": [
+    "John Tyndall"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1876
+   },
+   "discipline": "Microbiologie",
+   "id": "DEC082",
+   "label": "Poussières atmosphériques et contamination microbienne",
+   "reference": {
+    "locator": "British Medical Journal 1, p. 121–124, 29 janvier 1876 ; texte original indexé.",
+    "title": "Observations on the Optical Deportment of the Atmosphere in Reference to the Phenomena of Putrefaction and Infection",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2295921/"
+   },
+   "status": "public",
+   "summary": "Tyndall étudie la relation entre les particules de l’air, la putréfaction et l’infection, dans le contexte expérimental de la théorie des germes.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC083": {
+   "authors": [
+    "Robert Koch"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1876
+   },
+   "discipline": "Microbiologie",
+   "id": "DEC083",
+   "label": "Rôle causal du bacille du charbon",
+   "reference": {
+    "locator": "Beiträge zur Biologie der Pflanzen 2, 1876, p. 277–310 ; notice de l’original.",
+    "title": "Die Aetiologie der Milzbrand-Krankheit, begründet auf die Entwicklungsgeschichte des Bacillus Anthracis",
+    "url": "https://wellcomecollection.org/works/k3qvz526"
+   },
+   "status": "public",
+   "summary": "Koch décrit le rôle d’un microorganisme spécifique et son cycle de développement dans l’étiologie du charbon.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC084": {
+   "authors": [
+    "Ignaz Semmelweis"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1861
+   },
+   "discipline": "Médecine",
+   "id": "DEC084",
+   "label": "Prévention de la fièvre puerpérale par l’hygiène des mains",
+   "reference": {
+    "locator": "Ouvrage daté 1861, publié fin 1860 selon l’université Semmelweis ; notice de la bibliothèque.",
+    "title": "Die Ätiologie, der Begriff und die Prophylaxis des Kindbettfiebers",
+    "url": "https://lib.semmelweis.hu/app/content%26id%3D507"
+   },
+   "status": "public",
+   "summary": "Semmelweis rassemble les résultats montrant la diminution de la mortalité maternelle associée à des mesures d’hygiène.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC085": {
+   "authors": [
+    "John Snow"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1855
+   },
+   "discipline": "Épidémiologie",
+   "id": "DEC085",
+   "label": "Transmission hydrique du choléra",
+   "reference": {
+    "locator": "2e édition, Londres, 1855 ; notice de l’ouvrage numérisé.",
+    "title": "On the Mode of Communication of Cholera",
+    "url": "https://wellcomecollection.org/works/uqa27qrt"
+   },
+   "status": "public",
+   "summary": "Snow analyse la transmission du choléra par l’eau contaminée à partir d’observations et de comparaisons épidémiologiques.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC086": {
+   "authors": [
+    "Louis Pasteur",
+    "Jules Joubert"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1877
+   },
+   "discipline": "Microbiologie",
+   "id": "DEC086",
+   "label": "Antagonismes microbiens et étiologie des infections",
+   "reference": {
+    "locator": "Recueil de Médecine Vétérinaire, 1877, communication du 17 juillet ; transcription.",
+    "title": "Charbon et septicémie",
+    "url": "https://www.persee.fr/doc/rmv_0034-1843_1877_num_54_1_1473"
+   },
+   "status": "public",
+   "summary": "Pasteur et Joubert examinent les relations entre microorganismes et infections dans leurs travaux sur le charbon et la septicémie.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC087": {
+   "authors": [
+    "Ernest Duchesne"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1897
+   },
+   "discipline": "Microbiologie",
+   "id": "DEC087",
+   "label": "Antagonisme entre moisissures et bactéries",
+   "reference": {
+    "locator": "Thèse, Lyon, 17 décembre 1897 ; conclusions, transcription pages numériques 57–58.",
+    "title": "Contribution à l’étude de la concurrence vitale chez les micro-organismes : antagonisme entre les moisissures et les microbes",
+    "url": "https://fr.wikisource.org/wiki/Contribution_%C3%A0_l%E2%80%99%C3%A9tude_de_la_concurrence_vitale_chez_les_micro-organismes_%3A_antagonisme_entre_les_moisissures_et_les_microbes"
+   },
+   "status": "public",
+   "summary": "Duchesne étudie la concurrence entre moisissures et microbes et envisage des applications thérapeutiques. Il n’isole pas la pénicilline de Fleming."
+  },
+  "DEC088": {
+   "authors": [
+    "Paul Ehrlich",
+    "Sahachirō Hata"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1910
+   },
+   "discipline": "Médecine",
+   "id": "DEC088",
+   "label": "Chimiothérapie sélective des infections",
+   "reference": {
+    "locator": "Ouvrage, Berlin, Julius Springer, 1910 ; notice éditeur.",
+    "title": "Die experimentelle Chemotherapie der Spirillosen",
+    "url": "https://link.springer.com/book/10.1007/978-3-642-64926-4"
+   },
+   "status": "public",
+   "summary": "Ehrlich et Hata présentent une approche expérimentale du traitement chimique de certaines infections, antérieure à la découverte de la pénicilline.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC089": {
+   "authors": [
+    "Alexander Fleming"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1922
+   },
+   "discipline": "Biochimie",
+   "id": "DEC089",
+   "label": "Découverte du lysozyme",
+   "reference": {
+    "locator": "Proceedings of the Royal Society B, 1922 ; résumé de l’article original.",
+    "title": "On a remarkable bacteriolytic element found in tissues and secretions",
+    "url": "https://doi.org/10.1098/rspb.1922.0023"
+   },
+   "status": "public",
+   "summary": "Fleming décrit une substance présente dans les tissus et sécrétions capable de lyser certaines bactéries, distincte de la pénicilline.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Lysozyme"
+  },
+  "DEC090": {
+   "authors": [
+    "Archimède"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "approx",
+    "year": -250
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC090",
+   "label": "Quadrature de la parabole",
+   "reference": {
+    "locator": "Traduction Heath, 1897, p. 233–252, notice ; date antique approximative.",
+    "title": "Quadrature of the Parabola",
+    "url": "https://www.cambridge.org/core/books/abs/works-of-archimedes/quadrature-of-the-parabola/5A7B236D7719D853D995A55931E1A1BC"
+   },
+   "status": "public",
+   "summary": "Établit l’aire du segment parabolique par sommation et épuisement.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/La_Quadrature_de_la_parabole_%28Archim%C3%A8de%29"
+  },
+  "DEC091": {
+   "authors": [
+    "François Viète"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1591
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC091",
+   "label": "Algèbre symbolique",
+   "reference": {
+    "locator": "Notice BnF de l’édition de 1591.",
+    "title": "In artem analyticem isagoge",
+    "url": "https://catalogue.bnf.fr/ark%3A/12148/cb31575377f"
+   },
+   "status": "public",
+   "summary": "Systématise l’usage de lettres pour les grandeurs connues et inconnues.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Alg%C3%A8bre_nouvelle"
+  },
+  "DEC092": {
+   "authors": [
+    "John Napier"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1614
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC092",
+   "label": "Logarithmes",
+   "reference": {
+    "locator": "Notice Library of Congress, édition 1614.",
+    "title": "Mirifici logarithmorum canonis descriptio",
+    "url": "https://www.loc.gov/item/04005707/"
+   },
+   "status": "public",
+   "summary": "Publie des tables permettant de remplacer certains calculs multiplicatifs par des additions.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Logarithme"
+  },
+  "DEC093": {
+   "authors": [
+    "Johannes Kepler"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1615
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC093",
+   "label": "Volumes par décomposition géométrique",
+   "reference": {
+    "locator": "Numérisation, université de Tübingen, édition 1615.",
+    "title": "Nova stereometria doliorum vinariorum",
+    "url": "https://opendigi.ub.uni-tuebingen.de/opendigi/Bb18_fol_1"
+   },
+   "status": "public",
+   "summary": "Étudie les volumes de solides, notamment ceux des tonneaux, par décomposition géométrique.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC094": {
+   "authors": [
+    "Bonaventura Cavalieri"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1635
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC094",
+   "label": "Méthode des indivisibles",
+   "reference": {
+    "locator": "Numérisation de l’édition de 1635, Biblioteca Nazionale Centrale di Firenze.",
+    "title": "Geometria indivisibilibus continuorum nova quadam ratione promota",
+    "url": "https://sourcelibrary.org/book/geometria-indivisibilibus-continuorum-cavalieri"
+   },
+   "status": "public",
+   "summary": "Compare les aires et volumes à partir des sections de figures.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/M%C3%A9thode_des_indivisibles"
+  },
+  "DEC095": {
+   "authors": [
+    "Blaise Pascal"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1659
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC095",
+   "label": "Quadratures de la cycloïde",
+   "reference": {
+    "locator": "Notice de l’ouvrage de 1659 publié sous pseudonyme.",
+    "title": "Lettres de A. Dettonville",
+    "url": "https://bibale.irht.cnrs.fr/CNAM.php/55317"
+   },
+   "status": "public",
+   "summary": "Étudie les aires et centres de gravité liés à la cycloïde.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC096": {
+   "authors": [
+    "James Gregory"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1667
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC096",
+   "label": "Quadrature du cercle et de l’hyperbole",
+   "reference": {
+    "locator": "Notice et numérisation de l’édition de 1667.",
+    "title": "Vera circuli et hyperbolae quadratura",
+    "url": "https://www.e-rara.ch/zut/content/titleinfo/1254563"
+   },
+   "status": "public",
+   "summary": "Présente des constructions et approximations pour les quadratures circulaire et hyperbolique.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC097": {
+   "authors": [
+    "Pierre de Fermat"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1679
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC097",
+   "label": "Méthode des maxima et minima",
+   "reference": {
+    "locator": "Publication posthume 1679, transcription Œuvres tome I, 1891.",
+    "title": "Methodus ad disquirendam maximam et minimam",
+    "url": "https://fr.wikisource.org/wiki/%C5%92uvres_de_Fermat/I/Maxima_et_Minima"
+   },
+   "status": "public",
+   "summary": "Développe une méthode de détermination des extrema et des tangentes.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC098": {
+   "authors": [
+    "Isaac Barrow"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1670
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC098",
+   "label": "Relation entre tangentes et quadratures",
+   "reference": {
+    "locator": "Notice BnF, 1670.",
+    "title": "Lectiones geometricae",
+    "url": "https://catalogue.bnf.fr/ark%3A/12148/cb30060508r"
+   },
+   "status": "public",
+   "summary": "Relie géométriquement les problèmes de tangentes et de quadratures.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC099": {
+   "authors": [
+    "Isaac Newton"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1676
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC099",
+   "label": "Séries et correspondance mathématique",
+   "reference": {
+    "locator": "Newton Project, transcription normalisée, lettre du 13 juin 1676.",
+    "title": "Letter to Henry Oldenburg, 13 June 1676",
+    "url": "https://newtonproject.ox.ac.uk/view/texts/normalized/NATP00198"
+   },
+   "status": "public",
+   "summary": "Communique des résultats sur les séries destinés à Leibniz par Oldenburg ; cela ne prouve pas une dérivation du calcul de Leibniz.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC100": {
+   "authors": [
+    "Thomas Mun"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1664
+   },
+   "discipline": "Économie",
+   "id": "DEC100",
+   "label": "Balance du commerce extérieur",
+   "reference": {
+    "locator": "Extrait de l’édition posthume de 1664, chapitre II.",
+    "title": "England’s Treasure by Forraign Trade",
+    "url": "https://sourcebooks.web.fordham.edu/mod/1664mun-engtrade.asp"
+   },
+   "status": "public",
+   "summary": "Expose la doctrine mercantiliste de l’excédent du commerce extérieur.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC101": {
+   "authors": [
+    "Henry Martyn (attribution)"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1701
+   },
+   "discipline": "Économie",
+   "id": "DEC101",
+   "label": "Arguments économiques en faveur des importations",
+   "reference": {
+    "locator": "Notice Folger, 1701 ; ouvrage anonyme, attribution traditionnelle incertaine.",
+    "title": "Considerations upon the East-India Trade",
+    "url": "https://catalog.folger.edu/record/181430"
+   },
+   "status": "public",
+   "summary": "Défend les gains procurés par les biens étrangers produits à moindre coût ; passage à collationner.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC102": {
+   "authors": [
+    "David Hume"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1752
+   },
+   "discipline": "Économie",
+   "id": "DEC102",
+   "label": "Ajustement monétaire de la balance commerciale",
+   "reference": {
+    "locator": "Première publication 1752, transcription de l’édition de 1777.",
+    "title": "Of the Balance of Trade",
+    "url": "https://englishphilosophy.org/hume/empl2/bt"
+   },
+   "status": "public",
+   "summary": "Décrit comment monnaie et prix peuvent corriger un déséquilibre commercial.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://en.wikipedia.org/wiki/Price%E2%80%93specie_flow_mechanism"
+  },
+  "DEC103": {
+   "authors": [
+    "William Petty"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1690
+   },
+   "discipline": "Économie",
+   "id": "DEC103",
+   "label": "Arithmétique politique",
+   "reference": {
+    "locator": "Publication posthume 1690 ; édition Hull 1899.",
+    "title": "Political Arithmetick",
+    "url": "https://en.wikisource.org/wiki/Political_Arithmetick_%281899%29"
+   },
+   "status": "public",
+   "summary": "Développe une approche quantitative de la population, des revenus et de la puissance économique.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC104": {
+   "authors": [
+    "Richard Cantillon"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1755
+   },
+   "discipline": "Économie",
+   "id": "DEC104",
+   "label": "Interdépendance des activités et formation des prix",
+   "reference": {
+    "locator": "Publication posthume 1755, transcription numérique.",
+    "title": "Essai sur la nature du commerce en général",
+    "url": "https://fr.wikisource.org/wiki/Essai_sur_la_nature_du_commerce_en_g%C3%A9n%C3%A9ral/Texte_entier"
+   },
+   "status": "public",
+   "summary": "Analyse échanges, prix, revenus et circulation économique.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC105": {
+   "authors": [
+    "François Quesnay"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1759
+   },
+   "discipline": "Économie",
+   "id": "DEC105",
+   "label": "Circulation économique",
+   "reference": {
+    "locator": "Fac-similé Gallica, édition 1759 ; travaux initiaux dès 1758.",
+    "title": "Tableau économique suivi de Extrait des oeconomies royales de M. de Sully",
+    "url": "https://fr.wikisource.org/wiki/Livre%3AQuesnay_-_Tableau_%C3%A9conomiques%2C_1759.djvu"
+   },
+   "status": "public",
+   "summary": "Représente les flux annuels entre catégories économiques dans le cadre physiocratique.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Tableau_%C3%A9conomique"
+  },
+  "DEC106": {
+   "authors": [
+    "James Mill"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1808
+   },
+   "discipline": "Économie",
+   "id": "DEC106",
+   "label": "Défense du commerce",
+   "reference": {
+    "locator": "Édition 1808, Online Library of Liberty.",
+    "title": "Commerce Defended",
+    "url": "https://oll.libertyfund.org/titles/mill-commerce-defended-1808"
+   },
+   "status": "public",
+   "summary": "Défend les bénéfices de la liberté commerciale et discute production et débouchés.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC107": {
+   "authors": [
+    "Robert Torrens"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1815
+   },
+   "discipline": "Économie",
+   "id": "DEC107",
+   "label": "Importations de céréales et coûts relatifs",
+   "reference": {
+    "locator": "Édition 1815, passage relatif aux coûts à collationner.",
+    "title": "An Essay on the External Corn Trade",
+    "url": "https://books.google.com/books?id=8EEIAAAAQAAJ"
+   },
+   "status": "public",
+   "summary": "Discute les circonstances où l’importation de céréales peut être avantageuse ; priorité de la formulation des avantages comparatifs à qualifier.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC108": {
+   "authors": [
+    "David Ricardo"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1815
+   },
+   "discipline": "Économie",
+   "id": "DEC108",
+   "label": "Prix du blé, profits et importations",
+   "reference": {
+    "locator": "Édition 1815, titre et introduction, transcription.",
+    "title": "An Essay on the Influence of a Low Price of Corn on the Profits of Stock",
+    "url": "https://en.wikisource.org/wiki/An_Essay_on_the_Influence_of_a_Low_Price_of_Corn_on_the_Profits_of_Stock"
+   },
+   "status": "public",
+   "summary": "Articule prix du blé, rente et profits et critique les restrictions sur les importations.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC109": {
+   "authors": [
+    "Thomas Robert Malthus"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1815
+   },
+   "discipline": "Économie",
+   "id": "DEC109",
+   "label": "Théorie de la rente foncière",
+   "reference": {
+    "locator": "Édition originale 1815, transcription numérique.",
+    "title": "An Inquiry into the Nature and Progress of Rent",
+    "url": "https://www.gutenberg.org/cache/epub/4336/pg4336-images.html"
+   },
+   "status": "public",
+   "summary": "Analyse la rente foncière dans le contexte de la production agricole.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC110": {
+   "authors": [
+    "Evangelista Torricelli"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1644
+   },
+   "discipline": "Physique",
+   "id": "DEC110",
+   "label": "Pression atmosphérique et baromètre",
+   "reference": {
+    "locator": "Extraits italiens et traduction dans l’édition de 1963 ; date des lettres, non de l’édition.",
+    "title": "Lettres à Michelangelo Ricci des 11 et 28 juin 1644",
+    "url": "https://www.persee.fr/doc/rhs_0048-7996_1963_num_16_1_4442"
+   },
+   "status": "public",
+   "summary": "Relie la hauteur de la colonne de mercure au poids de l’air, dans ses lettres sur le vide.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Exp%C3%A9rience_de_Torricelli"
+  },
+  "DEC111": {
+   "authors": [
+    "Robert Boyle"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1661
+   },
+   "discipline": "Chimie",
+   "id": "DEC111",
+   "label": "Critique des principes chimiques traditionnels",
+   "reference": {
+    "locator": "Édition électronique d’après le fac-similé de 1661.",
+    "title": "The Sceptical Chymist",
+    "url": "https://www.gutenberg.org/cache/epub/22914/pg22914-images.html"
+   },
+   "status": "public",
+   "summary": "Soumet à la critique expérimentale les doctrines des éléments aristotéliciens et des principes alchimiques.",
+   "wikipedia": "https://en.wikipedia.org/wiki/The_Sceptical_Chymist"
+  },
+  "DEC112": {
+   "authors": [
+    "Robert Boyle"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1662
+   },
+   "discipline": "Physique",
+   "id": "DEC112",
+   "label": "Relation pression-volume des gaz",
+   "reference": {
+    "locator": "Édition de 1662, notice Wellcome.",
+    "title": "A defence of the doctrine touching the spring and weight of the air",
+    "url": "https://wellcomecollection.org/works/jr4274v8"
+   },
+   "status": "public",
+   "summary": "Étudie quantitativement la compression de l’air ; relation inverse entre pression et volume dans les conditions expérimentales.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Loi_de_Boyle-Mariotte"
+  },
+  "DEC113": {
+   "authors": [
+    "Stephen Hales"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1727
+   },
+   "discipline": "Chimie",
+   "id": "DEC113",
+   "label": "Mesure et collecte des gaz",
+   "reference": {
+    "locator": "1727, partie consacrée à l’analyse expérimentale de l’air ; notice Smithsonian.",
+    "title": "Vegetable Staticks",
+    "url": "https://library.si.edu/digital-library/book/vegetablestatick00hale"
+   },
+   "status": "public",
+   "summary": "Développe des expériences quantitatives sur l’air dégagé ou absorbé par des substances et les végétaux.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC114": {
+   "authors": [
+    "Joseph Black"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1756
+   },
+   "discipline": "Chimie",
+   "id": "DEC114",
+   "label": "Air fixe et réactions des carbonates",
+   "reference": {
+    "locator": "Mémoire lu en 1755, publié en 1756 ; édition électronique.",
+    "title": "Experiments upon Magnesia Alba, Quicklime, and some other Alcaline Substances",
+    "url": "https://www.gutenberg.org/files/24591/24591-h/24591-h.htm"
+   },
+   "status": "public",
+   "summary": "Distingue l’air fixe dégagé des carbonates et met en relation les transformations chimiques avec les mesures de masse."
+  },
+  "DEC115": {
+   "authors": [
+    "Henry Cavendish"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1766
+   },
+   "discipline": "Chimie",
+   "id": "DEC115",
+   "label": "Caractérisation des airs artificiels",
+   "reference": {
+    "locator": "Phil. Trans. 56, 141–184 ; Royal Society, manuscrit et DOI 10.1098/rstl.1766.0019.",
+    "title": "Three Papers, Containing Experiments on Factitious Air",
+    "url": "https://makingscience.royalsociety.org/items/l-and-p_4_334/paper-experiments-on-factitious-air-by-henry-cavendish"
+   },
+   "status": "public",
+   "summary": "Étudie séparément plusieurs gaz, notamment l’air inflammable, par des mesures de densité et de propriétés chimiques.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC116": {
+   "authors": [
+    "Carl Wilhelm Scheele"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1777
+   },
+   "discipline": "Chimie",
+   "id": "DEC116",
+   "label": "Étude de l’air du feu",
+   "reference": {
+    "locator": "Édition originale allemande, 1777, notice Smithsonian.",
+    "title": "Chemische Abhandlung von der Luft und dem Feuer",
+    "url": "https://library.si.edu/digital-library/book/carlwilhelmsche00sche"
+   },
+   "status": "public",
+   "summary": "Décrit l’air qui entretient la combustion, obtenu indépendamment de Priestley ; son interprétation conserve le phlogistique.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC117": {
+   "authors": [
+    "Antoine-Laurent de Lavoisier"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1774
+   },
+   "discipline": "Chimie",
+   "id": "DEC117",
+   "label": "Études quantitatives des airs et calcinations",
+   "reference": {
+    "locator": "Tome premier, Paris, 1774, notice Wellcome.",
+    "title": "Opuscules physiques et chymiques",
+    "url": "https://wellcomecollection.org/works/s4qnk24u"
+   },
+   "status": "public",
+   "summary": "Rassemble ses recherches sur les airs et les transformations des substances, étape de son programme de chimie quantitative.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC118": {
+   "authors": [
+    "Antoine-Laurent de Lavoisier"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1777
+   },
+   "discipline": "Chimie",
+   "id": "DEC118",
+   "label": "Nouvelle interprétation de la combustion",
+   "reference": {
+    "locator": "Mémoires de l’Académie, année 1777, p. 592–600 ; traduction moderne. Année du volume, date d’impression à collationner.",
+    "title": "Mémoire sur la combustion en général",
+    "url": "https://web.lemoyne.edu/Giunta/lavoisier1.html"
+   },
+   "status": "public",
+   "summary": "Propose une explication de la combustion et de la calcination par la combinaison avec une partie de l’air, en concurrence avec le phlogistique."
+  },
+  "DEC119": {
+   "authors": [
+    "Henry Cavendish"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1784
+   },
+   "discipline": "Chimie",
+   "id": "DEC119",
+   "label": "Formation de l’eau par combinaison de gaz",
+   "reference": {
+    "locator": "Philosophical Transactions 74, 119–153 ; lecture du 15 janvier 1784 ; catalogue Royal Society et passage sur la formation d’eau.",
+    "title": "Experiments on Air",
+    "url": "https://doi.org/10.1098/rstl.1784.0014"
+   },
+   "status": "public",
+   "summary": "Observe la formation d’eau lors de la combustion d’air inflammable avec une fraction de l’air commun, contribuant à établir sa nature composée.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC120": {
+   "authors": [
+    "Antoine-Laurent de Lavoisier",
+    "Pierre-Simon de Laplace"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1784
+   },
+   "discipline": "Physique",
+   "id": "DEC120",
+   "label": "Calorimétrie de la combustion et de la respiration",
+   "reference": {
+    "locator": "Mémoires de l’Académie, année 1780, imprimés en 1784 ; édition des Œuvres complètes.",
+    "title": "Mémoire sur la chaleur",
+    "url": "https://fr.wikisource.org/wiki/%C5%92uvres_compl%C3%A8tes_de_Laplace/M%C3%A9moire_sur_la_chaleur"
+   },
+   "status": "public",
+   "summary": "Comparent les quantités de chaleur libérées par des phénomènes chimiques et physiologiques à l’aide du calorimètre à glace."
+  },
+  "DEC121": {
+   "authors": [
+    "Louis-Bernard Guyton de Morveau",
+    "Antoine-Laurent de Lavoisier",
+    "Claude-Louis Berthollet",
+    "Antoine-François de Fourcroy"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1787
+   },
+   "discipline": "Chimie",
+   "id": "DEC121",
+   "label": "Nomenclature chimique systématique",
+   "reference": {
+    "locator": "Paris, 1787, exemplaire et notice Library of Congress.",
+    "title": "Méthode de nomenclature chimique",
+    "url": "https://www.loc.gov/item/15011439/"
+   },
+   "status": "public",
+   "summary": "Propose un vocabulaire commun fondé sur la composition et les combinaisons des substances.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/M%C3%A9thode_de_nomenclature_chimique"
+  },
+  "DEC122": {
+   "authors": [
+    "Charles-Augustin de Coulomb"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1788
+   },
+   "discipline": "Physique",
+   "id": "DEC122",
+   "label": "Mesure des forces électriques",
+   "reference": {
+    "locator": "Mémoire de 1785, imprimé en 1788 ; réédition Cnum, p. 107 et suivantes. Année retenue = impression.",
+    "title": "Premier mémoire sur l’électricité et le magnétisme",
+    "url": "https://cnum.cnam.fr/pgi/redir.php?ident=8CA121-1&onglet=d"
+   },
+   "status": "public",
+   "summary": "Utilise une balance de torsion pour établir quantitativement la force entre charges électriques.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Loi_de_Coulomb_(%C3%A9lectrostatique)"
+  },
+  "DEC123": {
+   "authors": [
+    "Alessandro Volta"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1800
+   },
+   "discipline": "Physique",
+   "id": "DEC123",
+   "label": "Pile électrique et courant entretenu",
+   "reference": {
+    "locator": "Phil. Trans. 90, 403–431, 1800, numérisation Smithsonian.",
+    "title": "On the electricity excited by the mere contact of conducting substances of different kinds",
+    "url": "https://library.si.edu/digital-library/book/onelectricitye9021800volt"
+   },
+   "status": "public",
+   "summary": "Décrit un assemblage de conducteurs et d’électrolyte produisant une action électrique soutenue.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Pile_volta%C3%AFque"
+  },
+  "DEC124": {
+   "authors": [
+    "Hans Christian Ørsted"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1820
+   },
+   "discipline": "Physique",
+   "id": "DEC124",
+   "label": "Action magnétique du courant",
+   "reference": {
+    "locator": "Copenhague, 1820, exemplaire Smithsonian.",
+    "title": "Experimenta circa effectum conflictus electrici in acum magneticam",
+    "url": "https://library.si.edu/digital-library/book/experimentacirc00orst"
+   },
+   "status": "public",
+   "summary": "Met en évidence la déviation d’une aiguille aimantée au voisinage d’un conducteur parcouru par un courant.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC125": {
+   "authors": [
+    "André-Marie Ampère"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1820
+   },
+   "discipline": "Physique",
+   "id": "DEC125",
+   "label": "Interaction entre courants électriques",
+   "reference": {
+    "locator": "Communications de septembre–octobre 1820 ; transcription dans un recueil postérieur. Date des communications, édition originale à collationner.",
+    "title": "Premier mémoire sur l’électromagnétisme et l’électrodynamique",
+    "url": "https://fr.wikisource.org/wiki/M%C3%A9moires_sur_l%E2%80%99%C3%A9lectromagn%C3%A9tisme_et_l%E2%80%99%C3%A9lectrodynamique/Premier_m%C3%A9moire"
+   },
+   "status": "public",
+   "summary": "Étudie les actions mutuelles entre courants et leur rapport avec les phénomènes magnétiques."
+  },
+  "DEC126": {
+   "authors": [
+    "Georg Simon Ohm"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1827
+   },
+   "discipline": "Physique",
+   "id": "DEC126",
+   "label": "Relation quantitative dans les circuits",
+   "reference": {
+    "locator": "Berlin, 1827, exemplaire Smithsonian.",
+    "title": "Die galvanische Kette, mathematisch bearbeitet",
+    "url": "https://library.si.edu/digital-library/book/diegalvanischeke00ohmg"
+   },
+   "status": "public",
+   "summary": "Développe la théorie mathématique des circuits galvaniques et la relation entre tension, courant et résistance.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Loi_d%27Ohm"
+  },
+  "DEC127": {
+   "authors": [
+    "James Clerk Maxwell"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1856
+   },
+   "discipline": "Physique",
+   "id": "DEC127",
+   "label": "Formalisation des lignes de force",
+   "reference": {
+    "locator": "Transactions of the Cambridge Philosophical Society, vol. 10, partie I ; texte lu en 1855–1856, année 1856 selon la transcription.",
+    "title": "On Faraday’s Lines of Force",
+    "url": "https://en.wikisource.org/wiki/On_Faraday%27s_Lines_of_Force"
+   },
+   "status": "public",
+   "summary": "Développe une représentation mathématique des phénomènes étudiés par Faraday, sans assimiler son analogie à une théorie mécanique définitive."
+  },
+  "DEC128": {
+   "authors": [
+    "Bernhard Riemann"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1867
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC128",
+   "label": "Géométrie des espaces à courbure",
+   "reference": {
+    "locator": "Leçon de 1854, publication posthume 1867 selon l’édition consultée ; traduction Laugel 1898.",
+    "title": "Über die Hypothesen, welche der Geometrie zu Grunde liegen",
+    "url": "https://fr.wikisource.org/wiki/Sur_les_hypoth%C3%A8ses_qui_servent_de_fondement_%C3%A0_la_g%C3%A9om%C3%A9trie"
+   },
+   "status": "public",
+   "summary": "Introduit une conception locale de la métrique et de la courbure qui permet de dépasser la géométrie euclidienne.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/G%C3%A9om%C3%A9trie_riemannienne"
+  },
+  "DEC129": {
+   "authors": [
+    "Christian Doppler"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1842
+   },
+   "discipline": "Physique",
+   "id": "DEC129",
+   "label": "Décalage des fréquences par le mouvement",
+   "reference": {
+    "locator": "Prague, 1842 ; transcription originale.",
+    "title": "Über das farbige Licht der Doppelsterne und einiger anderer Gestirne des Himmels",
+    "url": "https://de.wikisource.org/wiki/%C3%9Cber_das_farbige_Licht_der_Doppelsterne_und_einiger_anderer_Gestirne_des_Himmels"
+   },
+   "status": "public",
+   "summary": "Propose le changement apparent de fréquence dû au mouvement relatif ; l’application historique aux couleurs des étoiles est à distinguer du décalage spectral moderne.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Effet_Doppler"
+  },
+  "DEC130": {
+   "authors": [
+    "William Huggins"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1868
+   },
+   "discipline": "Astronomie",
+   "id": "DEC130",
+   "label": "Spectroscopie et vitesse radiale des étoiles",
+   "reference": {
+    "locator": "Philosophical Transactions 158, 529 et suivantes ; DOI de l’original, collation intégrale à faire.",
+    "title": "Further Observations on the Spectra of Some of the Stars and Nebulæ, with an Attempt to Determine Therefrom Whether These Bodies Are Moving towards or from the Earth",
+    "url": "https://doi.org/10.1098/rstl.1868.0022"
+   },
+   "status": "public",
+   "summary": "Recherche le déplacement des raies spectrales comme indicateur de mouvement radial des astres.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC131": {
+   "authors": [
+    "John Goodricke"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1786
+   },
+   "discipline": "Astronomie",
+   "id": "DEC131",
+   "label": "Périodicité de Delta Cephei",
+   "reference": {
+    "locator": "Phil. Trans. 76, 48–61, 1786 ; notice de fac-similé et DOI identifiés.",
+    "title": "A Series of Observations on, and a Discovery of, the Period of the Variation of the Light of the Star Marked δ by Bayer, near the Head of Cepheus",
+    "url": "https://doi.org/10.1098/rstl.1786.0002"
+   },
+   "status": "public",
+   "summary": "Détermine la période des variations de luminosité de cette étoile, prototype des céphéides.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC132": {
+   "authors": [
+    "Henrietta Swan Leavitt",
+    "Edward C. Pickering"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1912
+   },
+   "discipline": "Astronomie",
+   "id": "DEC132",
+   "label": "Relation période-luminosité des céphéides",
+   "reference": {
+    "locator": "Harvard College Observatory Circular 173, 1912 ; fac-similé original identifié via NASA, non inspecté visuellement. ADS 1912HarCi.173....1L.",
+    "title": "Periods of 25 Variable Stars in the Small Magellanic Cloud",
+    "url": "https://imagine.gsfc.nasa.gov/educators/programs/cosmictimes/downloads/lessons/1929/leavitt_paper.pdf"
+   },
+   "status": "public",
+   "summary": "Met en évidence une relation entre période de variation et luminosité des céphéides du Petit Nuage de Magellan ; Pickering communique le travail préparé par Leavitt.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Relation_p%C3%A9riode-luminosit%C3%A9"
+  },
+  "DEC133": {
+   "authors": [
+    "Vesto Melvin Slipher"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1917
+   },
+   "discipline": "Astronomie",
+   "id": "DEC133",
+   "label": "Vitesses radiales des nébuleuses spirales",
+   "reference": {
+    "locator": "Proceedings of the American Philosophical Society 56 (1917), 403–409 ; archives Lowell.",
+    "title": "Spectrographic Investigation of Spiral Nebulae",
+    "url": "https://collectionslowellobservatory.omeka.net/items/show/1546"
+   },
+   "status": "public",
+   "summary": "Élargit les mesures spectrales à un ensemble de nébuleuses spirales ; les vitesses de récession dominent l’échantillon.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC134": {
+   "authors": [
+    "Edwin Hubble"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1926
+   },
+   "discipline": "Astronomie",
+   "id": "DEC134",
+   "label": "Statistique et distances des nébuleuses extragalactiques",
+   "reference": {
+    "locator": "Astrophysical Journal 64, 321, 1926 ; transcription.",
+    "title": "Extra-galactic nebulae",
+    "url": "https://www.gutenberg.org/cache/epub/68428/pg68428-images.html"
+   },
+   "status": "public",
+   "summary": "Classe les nébuleuses et étudie leurs luminosités et distances, matériaux utilisés par Lemaître pour son estimation de l’expansion."
+  },
+  "DEC135": {
+   "authors": [
+    "Willem de Sitter"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1917
+   },
+   "discipline": "Physique",
+   "id": "DEC135",
+   "label": "Modèle cosmologique vide",
+   "reference": {
+    "locator": "MNRAS 78, 3–28, novembre 1917 ; notice éditeur.",
+    "title": "On Einstein’s Theory of Gravitation and its Astronomical Consequences. Third Paper",
+    "url": "https://academic.oup.com/mnras/article/78/1/3/1239878"
+   },
+   "status": "public",
+   "summary": "Explore une solution des équations de la gravitation relativiste sans matière, avec constante cosmologique.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Univers_de_de_Sitter"
+  },
+  "DEC136": {
+   "authors": [
+    "Albert Einstein"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1917
+   },
+   "discipline": "Physique",
+   "id": "DEC136",
+   "label": "Modèle cosmologique statique",
+   "reference": {
+    "locator": "Sitzungsberichte, 1917, p. 142–152 ; index fac-similé MPIWG.",
+    "title": "Kosmologische Betrachtungen zur allgemeinen Relativitätstheorie",
+    "url": "https://echo-old.mpiwg-berlin.mpg.de/ECHOdocuView?url=%2Fpermanent%2Fecho%2Feinstein%2Fsitzungsberichte%2FS250UZ0K%2Findex.meta&viewMode=index"
+   },
+   "status": "public",
+   "summary": "Applique la relativité générale à un univers homogène statique, en introduisant un terme cosmologique.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Univers_d%27Einstein"
+  },
+  "DEC137": {
+   "authors": [
+    "Gustaf Strömberg"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1925
+   },
+   "discipline": "Astronomie",
+   "id": "DEC137",
+   "label": "Compilation des vitesses des nébuleuses",
+   "reference": {
+    "locator": "Astrophysical Journal 61, 353, 1925 ; fac-similé ADS identifié.",
+    "title": "Analysis of radial velocities of globular clusters and non-galactic nebulae",
+    "url": "https://adsabs.harvard.edu/pdf/1925ApJ....61..353S"
+   },
+   "status": "public",
+   "summary": "Analyse les vitesses radiales d’amas globulaires et de nébuleuses non galactiques ; Lemaître réutilise ses valeurs.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC138": {
+   "authors": [
+    "William Gilbert"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1600
+   },
+   "discipline": "Physique",
+   "id": "DEC138",
+   "label": "Magnétisme terrestre",
+   "reference": {
+    "locator": "Londres, 1600 ; exemplaire Library of Congress.",
+    "title": "De magnete, magneticisque corporibus, et de magno magnete tellure",
+    "url": "https://www.loc.gov/item/04001021/"
+   },
+   "status": "public",
+   "summary": "Étudie expérimentalement les aimants et assimile la Terre à un grand aimant.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://en.wikipedia.org/wiki/De_Magnete"
+  },
+  "DEC139": {
+   "authors": [
+    "Henri Becquerel"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1896
+   },
+   "discipline": "Physique",
+   "id": "DEC139",
+   "label": "Rayonnements des sels d’uranium",
+   "reference": {
+    "locator": "Comptes rendus 122, 501–503 ; premier mémoire, à distinguer des expériences ultérieures dans l’obscurité.",
+    "title": "Sur les radiations invisibles émises par les corps phosphorescents",
+    "url": "https://fr.wikisource.org/wiki/Sur_les_radiations_invisibles_%C3%A9mises_par_les_corps_phosphorescents"
+   },
+   "status": "public",
+   "summary": "Observe l’action de sels d’uranium sur une plaque photographique protégée de la lumière ; étape des recherches sur la radioactivité."
+  },
+  "DEC140": {
+   "authors": [
+    "Arthur Holmes"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1931
+   },
+   "discipline": "Sciences de la Terre",
+   "id": "DEC140",
+   "label": "Radioactivité et mouvements terrestres",
+   "reference": {
+    "locator": "Nature 128, 496 (1931), lettre de Holmes sur ses travaux ; mémoire développé à collationner.",
+    "title": "Radioactivity and Earth Movements",
+    "url": "https://www.nature.com/articles/128496e0"
+   },
+   "status": "public",
+   "summary": "Envisage le rôle de la chaleur interne et de la convection du manteau dans les mouvements de la croûte ; préfiguration conceptuelle, non preuve de l’expansion.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC141": {
+   "authors": [
+    "Motonori Matuyama"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1929
+   },
+   "discipline": "Sciences de la Terre",
+   "id": "DEC141",
+   "label": "Polarité magnétique des basaltes",
+   "reference": {
+    "locator": "Proceedings of the Imperial Academy 5, 203–205, 1929 ; référence J-STAGE.",
+    "title": "On the Direction of Magnetisation of Basalt in Japan, Tyôsen and Manchuria",
+    "url": "https://www.jstage.jst.go.jp/article/pjab1912/5/5/5_5_203/_article"
+   },
+   "status": "public",
+   "summary": "Observe des directions de magnétisation opposées dans des basaltes d’âges différents et propose une inversion passée du champ terrestre.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Inversion_du_champ_magn%C3%A9tique_terrestre"
+  },
+  "DEC142": {
+   "authors": [
+    "Bruce C. Heezen",
+    "Marie Tharp",
+    "Maurice Ewing"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1959
+   },
+   "discipline": "Sciences de la Terre",
+   "id": "DEC142",
+   "label": "Cartographie physiographique de l’Atlantique Nord",
+   "reference": {
+    "locator": "GSA Special Paper 65, 1959 ; notice et texte numérisé identifiés.",
+    "title": "The Floors of the Oceans: I. The North Atlantic",
+    "url": "https://doi.org/10.1130/SPE65-p1"
+   },
+   "status": "public",
+   "summary": "Décrit les grandes provinces du fond océanique, dont la dorsale et sa vallée axiale, à partir de mesures océanographiques.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC143": {
+   "authors": [
+    "Ronald G. Mason"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1958
+   },
+   "discipline": "Sciences de la Terre",
+   "id": "DEC143",
+   "label": "Cartographie magnétique marine du Pacifique",
+   "reference": {
+    "locator": "Geophysical Journal 1, 320–329, décembre 1958, notice éditeur.",
+    "title": "A Magnetic Survey off the West Coast of the United States between Latitudes 32° and 36° N, Longitudes 121° and 128° W",
+    "url": "https://academic.oup.com/gji/article/1/4/320/569816"
+   },
+   "status": "public",
+   "summary": "Dresse une carte d’anomalies magnétiques au large de la côte ouest des États-Unis, révélant des structures linéaires.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC144": {
+   "authors": [
+    "Ronald G. Mason",
+    "Arthur D. Raff"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1961
+   },
+   "discipline": "Sciences de la Terre",
+   "id": "DEC144",
+   "label": "Extension des relevés magnétiques du Pacifique",
+   "reference": {
+    "locator": "GSA Bulletin 72, 1259–1266 ; DOI identifié et cité par Vine–Matthews, note 10. Notice et bibliographie contrôlées, texte intégral non collationné.",
+    "title": "Magnetic Survey off the West Coast of North America, 32° N. Latitude to 42° N. Latitude",
+    "url": "https://doi.org/10.1130/0016-7606(1961)72[1259:MSOTWC]2.0.CO;2"
+   },
+   "status": "public",
+   "summary": "Cartographie des anomalies linéaires à grande échelle entre 32° et 42° N au large de l’Amérique du Nord.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC145": {
+   "authors": [
+    "Allan Cox",
+    "Richard R. Doell",
+    "G. Brent Dalrymple"
+   ],
+   "date": {
+    "day": 15,
+    "kind": "publication",
+    "month": 6,
+    "precision": "day",
+    "year": 1963
+   },
+   "discipline": "Sciences de la Terre",
+   "id": "DEC145",
+   "label": "Époques de polarité géomagnétique datées",
+   "reference": {
+    "locator": "Nature 198, 1049–1051, 15 juin 1963 ; notice éditeur ; cité par Vine–Matthews, note 8.",
+    "title": "Geomagnetic Polarity Epochs and Pleistocene Geochronometry",
+    "url": "https://doi.org/10.1038/1981049a0"
+   },
+   "status": "public",
+   "summary": "Met en relation les polarités enregistrées dans les roches avec la géochronologie du Pléistocène.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Inversion_du_champ_magn%C3%A9tique_terrestre"
+  },
+  "DEC146": {
+   "authors": [
+    "Nicolas Copernic"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1543
+   },
+   "discipline": "Astronomie",
+   "id": "DEC146",
+   "label": "Système héliocentrique",
+   "reference": {
+    "locator": "Livre I, chap. 10 ; édition originale numérisée.",
+    "title": "De revolutionibus orbium coelestium",
+    "url": "https://www.loc.gov/item/46031925/"
+   },
+   "status": "public",
+   "summary": "Organise les mouvements planétaires autour du Soleil.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC147": {
+   "authors": [
+    "Johannes Kepler"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1609
+   },
+   "discipline": "Astronomie",
+   "id": "DEC147",
+   "label": "Orbites elliptiques et loi des aires",
+   "reference": {
+    "locator": "Chapitres 40 et 59 ; fac-similé identifié.",
+    "title": "Astronomia nova",
+    "url": "https://library.si.edu/es/digital-library/book/astronomianovaa00kepl"
+   },
+   "status": "public",
+   "summary": "Décrit le mouvement de Mars sur une ellipse et une règle des aires parcourues.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC148": {
+   "authors": [
+    "Johannes Kepler"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1619
+   },
+   "discipline": "Astronomie",
+   "id": "DEC148",
+   "label": "Relation entre périodes et dimensions des orbites",
+   "reference": {
+    "locator": "Livre V, chap. 3 ; fac-similé identifié.",
+    "title": "Harmonices mundi libri V",
+    "url": "https://library.si.edu/digital-library/book/ioanniskepplerih00kepl"
+   },
+   "status": "public",
+   "summary": "Relie les carrés des périodes orbitales aux cubes des dimensions des orbites.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC149": {
+   "authors": [
+    "Galileo Galilei"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1638
+   },
+   "discipline": "Physique",
+   "id": "DEC149",
+   "label": "Mouvement uniformément accéléré",
+   "reference": {
+    "locator": "Troisième journée ; transcription.",
+    "title": "Discorsi e dimostrazioni matematiche intorno a due nuove scienze",
+    "url": "https://it.wikisource.org/wiki/Discorsi_e_dimostrazioni_matematiche_intorno_a_due_nuove_scienze"
+   },
+   "status": "public",
+   "summary": "Étudie mathématiquement les mouvements accélérés."
+  },
+  "DEC150": {
+   "authors": [
+    "Christiaan Huygens"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1673
+   },
+   "discipline": "Physique",
+   "id": "DEC150",
+   "label": "Mouvement circulaire et force centrifuge",
+   "reference": {
+    "locator": "Partie V, propositions sur la force centrifuge.",
+    "title": "Horologium oscillatorium",
+    "url": "https://library.si.edu/digital-library/book/christianihvgen00huyg"
+   },
+   "status": "public",
+   "summary": "Énonce des relations sur la force centrifuge du mouvement circulaire.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC151": {
+   "authors": [
+    "Robert Hooke"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1674
+   },
+   "discipline": "Physique",
+   "id": "DEC151",
+   "label": "Attraction et mouvement orbital",
+   "reference": {
+    "locator": "Mémoire de 1674 ; notice et édition identifiées.",
+    "title": "An attempt to prove the motion of the earth from observations",
+    "url": "https://wellcomecollection.org/works/cefdm78m"
+   },
+   "status": "public",
+   "summary": "Propose de combiner attraction et mouvement rectiligne pour expliquer les orbites ; ne démontre pas ici la loi de Newton.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC152": {
+   "authors": [
+    "James Clerk Maxwell"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1861
+   },
+   "discipline": "Physique",
+   "id": "DEC152",
+   "label": "Modèle mécanique des lignes de force",
+   "reference": {
+    "locator": "Partie I ; ne pas lui attribuer à elle seule toute la théorie de 1865.",
+    "title": "On Physical Lines of Force, Part I",
+    "url": "https://www.tandfonline.com/doi/abs/10.1080/14786446108643067"
+   },
+   "status": "public",
+   "summary": "Développe une représentation mécanique et mathématique des lignes de force.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC153": {
+   "authors": [
+    "Thomas Young"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1802
+   },
+   "discipline": "Physique",
+   "id": "DEC153",
+   "label": "Superposition et théorie ondulatoire de la lumière",
+   "reference": {
+    "locator": "Philosophical Transactions, 92, p. 12–48.",
+    "title": "The Bakerian Lecture. On the Theory of Light and Colours",
+    "url": "https://doi.org/10.1098/rstl.1802.0004"
+   },
+   "status": "public",
+   "summary": "Développe une interprétation ondulatoire des phénomènes lumineux.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC154": {
+   "authors": [
+    "Joseph Gottlieb Kölreuter"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1761
+   },
+   "discipline": "Biologie",
+   "id": "DEC154",
+   "label": "Expériences d’hybridation végétale",
+   "reference": {
+    "locator": "Première livraison de la série 1761–1766.",
+    "title": "Vorläufige Nachricht von einigen das Geschlecht der Pflanzen betreffenden Versuchen und Beobachtungen",
+    "url": "https://www.biodiversitylibrary.org/bibliography/60928"
+   },
+   "status": "public",
+   "summary": "Étudie expérimentalement la reproduction et l’hybridation des plantes.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC155": {
+   "authors": [
+    "Thomas Andrew Knight"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1799
+   },
+   "discipline": "Biologie",
+   "id": "DEC155",
+   "label": "Fécondation contrôlée des végétaux",
+   "reference": {
+    "locator": "Mémoire, Philosophical Transactions 89, p. 195–204 ; archive.",
+    "title": "An Account of Some Experiments on the Fecundation of Vegetables",
+    "url": "https://makingscience.royalsociety.org/items/l-and-p_11_99/paper-account-of-some-experiments-on-the-fecundation-of-vegetables-by-thomas-andrew-knight"
+   },
+   "status": "public",
+   "summary": "Présente des expériences de fécondation et de croisement végétal.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC156": {
+   "authors": [
+    "Carl Friedrich von Gärtner"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1849
+   },
+   "discipline": "Biologie",
+   "id": "DEC156",
+   "label": "Hybridation et stabilité des caractères végétaux",
+   "reference": {
+    "locator": "Monographie de 1849 ; édition identifiée.",
+    "title": "Versuche und Beobachtungen über die Bastarderzeugung im Pflanzenreich",
+    "url": "https://field.biodiversitylibrary.org/item/106400"
+   },
+   "status": "public",
+   "summary": "Rassemble une vaste série d’expériences sur les hybrides végétaux.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC157": {
+   "authors": [
+    "Charles Naudin"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1862
+   },
+   "discipline": "Biologie",
+   "id": "DEC157",
+   "label": "Variabilité des hybrides végétaux",
+   "reference": {
+    "locator": "Édition de 1862 ; notice, ne pas confondre avec l’édition de revue.",
+    "title": "Nouvelles recherches sur l’hybridité dans les végétaux",
+    "url": "https://www.biodiversitylibrary.org/bibliography/50127"
+   },
+   "status": "public",
+   "summary": "Examine les caractères et la descendance des hybrides ; distinguer son interprétation de celle de Mendel.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC158": {
+   "authors": [
+    "Blaise Pascal"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1665
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC158",
+   "label": "Combinatoire du triangle arithmétique",
+   "reference": {
+    "locator": "Traité composé en 1654, publié en 1665 ; édition d’œuvres ultérieure.",
+    "title": "Traité du triangle arithmétique",
+    "url": "https://fr.wikisource.org/wiki/%C5%92uvres_de_Blaise_Pascal/Tome_3/Texte_entier"
+   },
+   "status": "public",
+   "summary": "Organise les coefficients combinatoires ; contexte mathématique, sans preuve de lecture par Mendel."
+  },
+  "DEC159": {
+   "authors": [
+    "Blaise Pascal"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1645
+   },
+   "discipline": "Informatique",
+   "id": "DEC159",
+   "label": "Machine arithmétique de Pascal",
+   "reference": {
+    "locator": "Avis nécessaire, édition de 1645.",
+    "title": "Lettre dédicatoire et Avis nécessaire",
+    "url": "https://fr.wikisource.org/wiki/Page%3APascal_-_Lettre_d%C3%A9dicatoire_%C3%A0_Monseigneur_le_Chancelier%2C_1645.djvu/11"
+   },
+   "status": "public",
+   "summary": "Décrit une machine de calcul arithmétique ; préhistoire du calcul mécanisé."
+  },
+  "DEC160": {
+   "authors": [
+    "Gottfried Wilhelm Leibniz"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1703
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC160",
+   "label": "Arithmétique binaire",
+   "reference": {
+    "locator": "Mémoire de 1703, réédition Gerhardt p. 223–227 ; date du mémoire.",
+    "title": "Explication de l’arithmétique binaire",
+    "url": "https://fr.wikisource.org/wiki/Leibniz-en.francais-Gerhardt.Math.1a7.djvu/Num%C3%A9ration.binaire"
+   },
+   "status": "public",
+   "summary": "Expose une numération utilisant deux chiffres ; ne pas assimiler à l’informatique moderne."
+  },
+  "DEC161": {
+   "authors": [
+    "Luigi Federico Menabrea",
+    "Ada Lovelace"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1843
+   },
+   "discipline": "Informatique",
+   "id": "DEC161",
+   "label": "Description et programmation de la machine analytique",
+   "reference": {
+    "locator": "Scientific Memoirs 3, p. 666–731, note G.",
+    "title": "Sketch of the Analytical Engine invented by Charles Babbage",
+    "url": "https://www.yorku.ca/pclassic/Lovelace/lovelace.htm"
+   },
+   "status": "public",
+   "summary": "La traduction annotée décrit la machine analytique de Babbage et une procédure de calcul des nombres de Bernoulli."
+  },
+  "DEC162": {
+   "authors": [
+    "Gottlob Frege"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1879
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC162",
+   "label": "Logique formelle quantifiée",
+   "reference": {
+    "locator": "Édition de 1879.",
+    "title": "Begriffsschrift",
+    "url": "https://www.digitale-sammlungen.de/de/details/bsb11388662"
+   },
+   "status": "public",
+   "summary": "Propose un langage formel pour exprimer et déduire des jugements.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC163": {
+   "authors": [
+    "Alfred North Whitehead",
+    "Bertrand Russell"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1910
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC163",
+   "label": "Formalisation logique des mathématiques",
+   "reference": {
+    "locator": "Volume I, 1910 ; fac-similé.",
+    "title": "Principia Mathematica, volume I",
+    "url": "https://en.wikisource.org/wiki/File%3ARussell%2C_Whitehead_-_Principia_Mathematica%2C_vol._I%2C_1910.djvu"
+   },
+   "status": "public",
+   "summary": "Développe un système logique destiné aux fondements des mathématiques.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC164": {
+   "authors": [
+    "David Hilbert",
+    "Wilhelm Ackermann"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1928
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC164",
+   "label": "Problème de décision en logique",
+   "reference": {
+    "locator": "Première édition 1928 ; Turing cite une édition 1931, distinction à conserver.",
+    "title": "Grundzüge der theoretischen Logik",
+    "url": "https://catalogue.bnf.fr/ark%3A/12148/cb427490390"
+   },
+   "status": "public",
+   "summary": "Expose le problème de décision dans le cadre de la logique théorique.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC165": {
+   "authors": [
+    "Kurt Gödel"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1931
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC165",
+   "label": "Théorèmes d’incomplétude",
+   "reference": {
+    "locator": "Monatshefte für Mathematik und Physik, 38, p. 173–198.",
+    "title": "Über formal unentscheidbare Sätze der Principia Mathematica und verwandter Systeme I",
+    "url": "https://doi.org/10.1007/BF01700692"
+   },
+   "status": "public",
+   "summary": "Établit les limites de complétude de systèmes formels suffisamment expressifs.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC166": {
+   "authors": [
+    "Alonzo Church"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1936
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC166",
+   "label": "Indécidabilité et calculabilité effective",
+   "reference": {
+    "locator": "American Journal of Mathematics, 58, p. 345–363.",
+    "title": "An Unsolvable Problem of Elementary Number Theory",
+    "url": "https://doi.org/10.2307/2371045"
+   },
+   "status": "public",
+   "summary": "Formalise la calculabilité et démontre un problème indécidable ; résultat parallèle à Turing.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC167": {
+   "authors": [
+    "Carl Friedrich Gauss"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1828
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC167",
+   "label": "Courbure intrinsèque des surfaces",
+   "reference": {
+    "locator": "Mémoire communiqué en 1827, imprimé en 1828.",
+    "title": "Disquisitiones generales circa superficies curvas",
+    "url": "https://www.e-rara.ch/zut/content/titleinfo/16144729"
+   },
+   "status": "public",
+   "summary": "Étudie la courbure intrinsèque des surfaces.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC168": {
+   "authors": [
+    "Elwin Bruno Christoffel"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1869
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC168",
+   "label": "Transformation des formes différentielles quadratiques",
+   "reference": {
+    "locator": "Mémoire original 1869, édition rétrospective signalée.",
+    "title": "Ueber die Transformation der homogenen Differentialausdrücke zweiten Grades",
+    "url": "https://doi.org/10.1515/9783112389409-003"
+   },
+   "status": "public",
+   "summary": "Développe des outils de transformation des expressions différentielles quadratiques.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC169": {
+   "authors": [
+    "Gregorio Ricci-Curbastro",
+    "Tullio Levi-Civita"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1900
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC169",
+   "label": "Calcul différentiel absolu",
+   "reference": {
+    "locator": "Mathematische Annalen 54, p. 125–201 ; notice.",
+    "title": "Méthodes de calcul différentiel absolu et leurs applications",
+    "url": "https://catalogue.bnf.fr/ark%3A/12148/cb411432853"
+   },
+   "status": "public",
+   "summary": "Expose le calcul différentiel absolu, fondement des outils tensoriels de la relativité générale.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC170": {
+   "authors": [
+    "Hermann Minkowski"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1909
+   },
+   "discipline": "Physique",
+   "id": "DEC170",
+   "label": "Espace-temps de Minkowski",
+   "reference": {
+    "locator": "Conférence de 1908, publication 1909.",
+    "title": "Raum und Zeit",
+    "url": "https://de.wikisource.org/wiki/Raum_und_Zeit_%28Minkowski%29"
+   },
+   "status": "public",
+   "summary": "Présente une formulation géométrique unifiée de l’espace et du temps."
+  },
+  "DEC171": {
+   "authors": [
+    "Albert Einstein"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1907
+   },
+   "discipline": "Physique",
+   "id": "DEC171",
+   "label": "Principe d’équivalence : première formulation",
+   "reference": {
+    "locator": "§17 ; document d’archive daté de 1907, date précise de publication à collationner.",
+    "title": "Über das Relativitätsprinzip und die aus demselben gezogenen Folgerungen",
+    "url": "https://www.helveticarchives.admin.ch/detail.aspx?ID=1077763"
+   },
+   "status": "public",
+   "summary": "Rapproche accélération et gravitation ; étape vers une théorie relativiste de la gravitation.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC172": {
+   "authors": [
+    "Albert Einstein"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1911
+   },
+   "discipline": "Physique",
+   "id": "DEC172",
+   "label": "Influence de la gravitation sur la lumière",
+   "reference": {
+    "locator": "Annalen der Physik, 1911.",
+    "title": "Über den Einfluß der Schwerkraft auf die Ausbreitung des Lichtes",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1002/andp.19113401005"
+   },
+   "status": "public",
+   "summary": "Étudie propagation et déviation lumineuses dans un champ gravitationnel ; résultat préliminaire, distinct de 1915.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC173": {
+   "authors": [
+    "Albert Einstein",
+    "Marcel Grossmann"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1913
+   },
+   "discipline": "Physique",
+   "id": "DEC173",
+   "label": "Projet Entwurf de théorie gravitationnelle",
+   "reference": {
+    "locator": "Édition de 1913 ; scan identifié.",
+    "title": "Entwurf einer verallgemeinerten Relativitätstheorie und einer Theorie der Gravitation",
+    "url": "https://zenodo.org/records/7092832"
+   },
+   "status": "public",
+   "summary": "Propose une théorie gravitationnelle et ses outils mathématiques ; équations non définitives.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC174": {
+   "authors": [
+    "Albert Einstein"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1915
+   },
+   "discipline": "Physique",
+   "id": "DEC174",
+   "label": "Équations finales du champ gravitationnel",
+   "reference": {
+    "locator": "Séance du 25 novembre 1915, p. 844–847 ; date de séance, non date précise de publication.",
+    "title": "Die Feldgleichungen der Gravitation",
+    "url": "https://de.wikisource.org/wiki/Die_Feldgleichungen_der_Gravitation"
+   },
+   "status": "public",
+   "summary": "Présente les équations du champ gravitationnel de novembre 1915, avant le mémoire de synthèse de 1916."
   }
  }
 }

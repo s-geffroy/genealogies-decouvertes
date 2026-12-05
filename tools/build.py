@@ -267,6 +267,11 @@ def load_decision(path, trial=False):
         raise BuildError("décision : réserves mal formées")
     if set(res) - set(d.get("objects", [])):
         raise BuildError(f"décision : réserve sur un objet non publié {sorted(set(res) - set(d['objects']))}")
+    ver = d.get("verification") or {}      # niveau de vérification de la référence, tiré de la qualification des lots
+    if not isinstance(ver, dict) or any(not isinstance(t, str) or not t.strip() for t in ver.values()):
+        raise BuildError("décision : vérifications mal formées")
+    if set(ver) - set(d.get("objects", [])):
+        raise BuildError(f"décision : vérification sur un objet non publié {sorted(set(ver) - set(d['objects']))}")
     return d
 
 
@@ -358,8 +363,11 @@ def build(a):
                 raise BuildError(f"{g['id']} : jalon {m} absent")
     if decision:                                  # export public : statut public, rien sur l'origine interne
         res = decision.get("reserves") or {}      # réserve de l'équipe scientifique, affichée telle quelle
+        ver = decision.get("verification") or {}
         with_res = lambda o: dict(o, reserve=res[o["id"]]) if o["id"] in res else o
-        milestones = {i: with_res({k: v for k, v in dict(m, status="public").items() if k != "origin"}) for i, m in milestones.items()}
+        with_ver = lambda o: dict(o, verification=ver[o["id"]]) if o["id"] in ver else o
+        milestones = {i: with_ver(with_res({k: v for k, v in dict(m, status="public").items() if k != "origin"}))
+                      for i, m in milestones.items()}
         genealogies = [dict(g, status="public", links=[with_res({k: v for k, v in l.items() if k != "origin"}) for l in g["links"]])
                        for g in genealogies]
     data = {"genealogies": sorted(genealogies, key=lambda g: g["id"]), "milestones": milestones}

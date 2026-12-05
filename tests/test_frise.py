@@ -164,8 +164,8 @@ class Frise(unittest.TestCase):
     def test_apercu_prive_de_la_version_publique(self):
         p = self.page()
         p.goto(f"{BASE}apercu/#/g/emc2"); p.wait_for_selector("#svg .target")
-        notice = p.locator("#notice").inner_text()                                 # décision approuvée : plus d'essai
-        self.assertNotIn("non approuvé", notice); self.assertIn("Première frise publiée", notice)
+        notice = p.locator("#notice").inner_text()                                 # décision « toutes les frises » approuvée
+        self.assertNotIn("non approuvé", notice); self.assertIn("Les références sont identifiées", notice)
         self.assertEqual(p.locator("#svg .ms").count(), 16)                        # 16 jalons + la cible
         p.goto(f"{BASE}apercu/#/g/emc2/DEC023"); p.wait_for_selector("#card:not([hidden])")
         self.assertIn("Réserve", p.locator("#c-body .reserve").inner_text())
@@ -174,6 +174,9 @@ class Frise(unittest.TestCase):
         self.assertIn("cite son traité", txt)                                     # réserve sur R01 (v3)
         self.assertNotIn("Faraday", txt)                                           # DL014 retiré
         p.wait_for_timeout(300); p.screenshot(path=str(OUT / "apercu_C05.png"))
+        self.assertEqual(p.locator("#g-select option").count(), 17)               # les 17 frises réelles, sans les fictives
+        p.goto(f"{BASE}apercu/#/g/adn/DEC057"); p.wait_for_selector("#card:not([hidden])")
+        self.assertIn("texte original non relu", p.locator("#c-body .verif").inner_text())
         self.assertEqual(p.errors, [])
 
     def test_jalon_partage_figure_aussi_dans(self):

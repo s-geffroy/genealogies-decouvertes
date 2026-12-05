@@ -1,15 +1,15 @@
 {
  "counts": {
-  "genealogies": 1,
-  "milestones": 17
+  "genealogies": 17,
+  "milestones": 180
  },
  "credit": "Direction éditoriale : Sylvain Geffroy.",
  "fixtures": false,
  "license": "CC BY 4.0",
  "mode": "publish",
  "schema": "genealogies/1",
- "scope_notice": "Première frise publiée : E = mc². Une frise rassemble des travaux antérieurs et des dépendances documentées ; les proximités et les antériorités ne démontrent pas une influence.",
+ "scope_notice": "Les références sont identifiées ; pour beaucoup, le texte original n’a pas encore été relu intégralement. Une proximité ou une antériorité ne démontre pas une influence.",
  "sha256": {
-  "genealogies.json": "62a12d64e87d979c8c06d4c71ba0ee78e22d7955a282a9c4773d28bd7e5270ee"
+  "genealogies.json": "9474b163a7175010cdf333d8c728ffea16f65db489db3e296c6fdf7ee1486e09"
  }
 }

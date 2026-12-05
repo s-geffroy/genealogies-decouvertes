@@ -352,6 +352,7 @@
       ref ? h("p", { class: "ref" }, url ? h("a", { href: url, rel: "noopener noreferrer external" }, ref.title) : ref.title,
         ref.note ? ` (${ref.note})` : "", ref.locator ? h("span", { class: "loc" }, ` ${ref.locator}`) : null)
         : h("p", { class: "muted" }, "Référence originale à qualifier par l’équipe scientifique."),
+      ...(m.verification ? [h("p", { class: "verif" }, m.verification)] : []),
       ...(wiki ? [h("p", { class: "wiki" }, h("a", { href: wiki, rel: "noopener noreferrer external" }, "Lire l’article Wikipédia"))] : []),
       ...(assoc.length ? [h("h3", {}, "Contributions associées (même date)"), h("ul", { class: "rels" }, assoc.map((i) =>
         h("li", {}, h("a", { href: `#/g/${g.id}/${i}` }, `${surname(M(i).authors)} : ${M(i).label}`))))] : []),

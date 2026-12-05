@@ -19,6 +19,8 @@ DEC3D = "/specs/archives/genealogies_lot03d_20261204.zip"
 DEC4 = "/specs/archives/genealogies_lot04_20261204.zip"
 EMC2_V3 = "/curation/decision_publication_emc2_PROPOSITION_v3.json"
 EMC2_OK = "/curation/decision_publication_emc2_APPROVED.json"
+TOUTES = "/curation/decision_publication_toutes_PROPOSITION.json"
+TOUTES_OK = "/curation/decision_publication_toutes_APPROVED.json"
 DATES = "/specs/archives/dates_20261204_proposition.json"
 
 
@@ -285,6 +287,34 @@ class Lot04EtApercu(unittest.TestCase):
         self.assertNotIn("approved_by", Path(t, "manifest.json").read_text() + Path(t, "genealogies.json").read_text())
         _, d3, _ = run("--decision", EMC2_V3, "--trial", mode="publish", fixtures=False)
         self.assertEqual(d, d3)                                                     # même contenu que l'aperçu v3
+
+    def test_toutes_les_frises_en_essai(self):
+        code, d, t = run("--decision", TOUTES, "--trial", mode="publish", fixtures=False)
+        self.assertEqual(code, 0)
+        self.assertEqual(len(d["genealogies"]), 17)
+        self.assertTrue(all(g["status"] == "public" and not g["id"].startswith("FIX") for g in d["genealogies"]))
+        self.assertNotIn("DL014", {l["id"] for g in d["genealogies"] for l in g["links"]})
+        M = d["milestones"]
+        self.assertFalse(any("origin" in m for m in M.values()))
+        self.assertTrue(all("verification" not in m for m in M.values() if "reserve" in m))   # pas de doublon
+        self.assertGreater(sum("verification" in m for m in M.values()), 100)
+        e = next(g for g in d["genealogies"] if g["id"] == "emc2")                 # E = mc² inchangée
+        _, d1, _ = run("--decision", EMC2_OK, mode="publish", fixtures=False)
+        self.assertEqual(e, d1["genealogies"][0])
+        self.assertEqual(run("--decision", TOUTES, mode="publish", fixtures=False)[0], 2)   # non approuvée
+
+    def test_toutes_approuvee_identique_a_la_proposition(self):
+        _, d, t = run("--decision", TOUTES_OK, mode="publish", fixtures=False)
+        _, d0, _ = run("--decision", TOUTES, "--trial", mode="publish", fixtures=False)
+        self.assertEqual(d, d0)
+        self.assertNotIn("trial", json.loads(Path(t, "manifest.json").read_text()))
+
+    def test_verification_sur_objet_non_publie_refusee(self):
+        dec = json.loads(Path(TOUTES).read_text())
+        dec["verification"]["ZZZ999"] = "objet hors décision"
+        with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as f:
+            json.dump(dec, f)
+        self.assertEqual(run("--decision", f.name, "--trial", mode="publish", fixtures=False)[0], 2)
 
     def test_reserve_sur_objet_non_publie_refusee(self):
         dec = json.loads(Path(EMC2_V3).read_text())

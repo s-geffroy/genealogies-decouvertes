@@ -152,3 +152,4 @@ main { padding: 0 clamp(1rem, 3vw, 2.4rem) 2rem; }
   .card:not([hidden]) { animation: rise .18s ease-out; }
   @keyframes rise { from { transform: translateX(14px); opacity: .6; } to { transform: none; opacity: 1; } }
 }
+.verif { margin: -.2rem 0 .6rem; font-size: .88rem; color: #5b6573; font-style: italic }
