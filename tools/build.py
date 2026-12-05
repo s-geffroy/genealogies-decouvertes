@@ -35,6 +35,7 @@ EVIDENCE = {"DEPENDS_ON": "dependance", "INFLUENCES": "influence", "PRECEDES": "
 STRENGTH = {"influence": 3, "dependance": 3, "rapprochement": 2, "contradiction": 2, "anteriorite": 1}
 
 
+KINDS = {"decouverte", "invention", "service"}        # nature de la cible d'une frise
 PRECISION = {"approximate": "approx", "approx": "approx", "year": "year", "day": "day", "month": "month"}
 WIKI = re.compile(r"^https://(fr|en)\.wikipedia\.org/wiki/[^\s?#]+$")
 
@@ -140,6 +141,8 @@ class Corpus:
                  "date": {"year": d["year"], "precision": PRECISION[d.get("date_precision", "year")], "kind": "publication"},
                  "discipline": d["discipline"], "origin": origin, "status": d["visibility"],
                  "reference": ref}
+            if d.get("short"):                   # nom court affiché, quand le dernier mot du nom ne convient pas
+                m["short"] = d["short"]
             self.milestones[d["id"]], self.decimal[d["id"]] = m, d["year"] + 0.5
         for x in coll("links.json"):
             s, t = self.alias.get(x["source"], x["source"]), self.alias.get(x["target"], x["target"])
@@ -234,9 +237,11 @@ def build_genealogy(recipe, corpus):
          "target_date": tm["date"], "selection_note": rule["note"], "branches": branches, "links": links}
     if assoc:
         g["associated"] = assoc
-    for k in ("question", "discipline", "scale"):
+    for k in ("question", "discipline", "scale", "kind"):
         if recipe.get(k):
             g[k] = recipe[k]
+    if g.get("kind", "decouverte") not in KINDS:
+        raise BuildError(f"{recipe['id']} : type inconnu {g['kind']!r}")
     empty = [b["label"] for b in branches if not b["milestones"]]
     gaps = [f"{recipe['id']} : branche sans jalon qualifié : {e}" for e in empty]
     gaps += [f"{recipe['id']} : {i} de la même année que la cible (ordre non établi)" for i in same_year]

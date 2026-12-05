@@ -1,7 +1,7 @@
 {
  "counts": {
-  "genealogies": 17,
-  "milestones": 180
+  "genealogies": 21,
+  "milestones": 203
  },
  "credit": "Direction éditoriale : Sylvain Geffroy.",
  "fixtures": false,
@@ -10,6 +10,6 @@
  "schema": "genealogies/1",
  "scope_notice": "Les références sont identifiées ; pour beaucoup, le texte original n’a pas encore été relu intégralement. Une proximité ou une antériorité ne démontre pas une influence.",
  "sha256": {
-  "genealogies.json": "9474b163a7175010cdf333d8c728ffea16f65db489db3e296c6fdf7ee1486e09"
+  "genealogies.json": "e09fd9c79d61bc8fed22a111f928634a60ca25f24d66f8302e2f8d777a53e124"
  }
 }

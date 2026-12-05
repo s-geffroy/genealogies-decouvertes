@@ -38,13 +38,13 @@ class Frise(unittest.TestCase):
     def test_accueil_catalogue_et_recherche(self):
         p = self.page()
         p.goto(BASE); p.wait_for_selector("#catalog .entries a")
-        self.assertEqual(p.locator("#catalog .entries a").count(), 19)
+        self.assertEqual(p.locator("#catalog .entries a").count(), 23)
         cat = p.locator("#catalog").inner_text()
         for disc in ("Physique", "Biologie", "Médecine", "Économie", "Sciences de la Terre", "Mathématiques"):
             self.assertIn(disc, cat)
-        years = [int(y.inner_text()) for y in p.locator("#catalog > .entries .year").all()]
+        years = [int(re.search(r"-?\d+", y.inner_text()).group()) for y in p.locator("#catalog > .entries .year").all()]
         self.assertEqual(years, sorted(years))                                   # le catalogue est une chronologie
-        self.assertEqual(p.locator("#catalog .sig").count(), 19)                 # une signature par généalogie
+        self.assertEqual(p.locator("#catalog .sig").count(), 23)                 # une signature par généalogie
         p.locator("#catalog li:has-text('Calcul différentiel')").click(position={"x": 30, "y": 20})   # toute la ligne ouvre la frise
         p.wait_for_function("location.hash === '#/g/calcul'")
         p.goto(BASE); p.wait_for_selector("#catalog .entries a")
@@ -92,7 +92,7 @@ class Frise(unittest.TestCase):
     def test_gpt_et_information_au_niveau_emc2(self):
         for gid, n, fams in (("gpt", 16, 5), ("information", 13, 4), ("adn", 14, 5), ("evolution", 12, 5),
                              ("penicilline", 13, 4), ("calcul", 12, 4), ("economie", 12, 4),
-                             ("chimie", 13, 4), ("poynting", 12, 4), ("expansion", 13, 4), ("ocean", 12, 5)):
+                             ("chimie", 13, 4), ("poynting", 13, 4), ("expansion", 13, 4), ("ocean", 12, 5)):
             p = self.frise(gid)
             self.assertEqual(p.locator("#svg .ms").count(), n)
             self.assertEqual(p.locator("#svg .fam-line").count(), fams)
@@ -164,7 +164,7 @@ class Frise(unittest.TestCase):
     def test_apercu_prive_de_la_version_publique(self):
         p = self.page()
         p.goto(f"{BASE}apercu/#/g/emc2"); p.wait_for_selector("#svg .target")
-        notice = p.locator("#notice").inner_text()                                 # décision « toutes les frises » approuvée
+        notice = p.locator("#notice").inner_text()                                 # paquet 1 approuvé
         self.assertNotIn("non approuvé", notice); self.assertIn("Les références sont identifiées", notice)
         self.assertEqual(p.locator("#svg .ms").count(), 16)                        # 16 jalons + la cible
         p.goto(f"{BASE}apercu/#/g/emc2/DEC023"); p.wait_for_selector("#card:not([hidden])")
@@ -174,9 +174,28 @@ class Frise(unittest.TestCase):
         self.assertIn("cite son traité", txt)                                     # réserve sur R01 (v3)
         self.assertNotIn("Faraday", txt)                                           # DL014 retiré
         p.wait_for_timeout(300); p.screenshot(path=str(OUT / "apercu_C05.png"))
-        self.assertEqual(p.locator("#g-select option").count(), 17)               # les 17 frises réelles, sans les fictives
+        self.assertEqual(p.locator("#g-select option").count(), 21)               # 17 frises + 4 inventions
         p.goto(f"{BASE}apercu/#/g/adn/DEC057"); p.wait_for_selector("#card:not([hidden])")
         self.assertIn("texte original non relu", p.locator("#c-body .verif").inner_text())
+        self.assertEqual(p.errors, [])
+
+    def test_invention_imprimerie(self):
+        p = self.page()
+        p.goto(f"{BASE}#/"); p.wait_for_selector("#catalog .entries a")
+        self.assertIn("Invention. Imprimerie", p.locator("#catalog li", has_text="Imprimerie à caractères mobiles").inner_text())
+        p.goto(f"{BASE}#/g/imprimerie/DEC179"); p.wait_for_selector("#card:not([hidden])")
+        self.assertEqual(p.locator("#g-kind").inner_text(), "Invention")
+        self.assertIn("Bi Sheng", p.locator("#c-body").inner_text())
+        self.assertEqual(p.locator("#svg .ms").count(), 7)                         # 7 jalons + la cible
+        self.assertEqual(p.errors, [])
+
+    def test_relation_invention_decouverte(self):
+        p = self.page()                                                            # Watt dans la frise de Poynting (Carnot)
+        p.goto(f"{BASE}#/g/poynting/DEC183"); p.wait_for_selector("#card:not([hidden])")
+        body = p.locator("#c-body").inner_text()
+        self.assertIn("Ouvrir sa généalogie : Machine à vapeur", body)
+        p.goto(f"{BASE}#/g/poynting/C12"); p.wait_for_selector("#card:not([hidden])")
+        self.assertIn("Watt", p.locator("#c-body .rels").inner_text())
         self.assertEqual(p.errors, [])
 
     def test_jalon_partage_figure_aussi_dans(self):

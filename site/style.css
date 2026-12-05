@@ -153,3 +153,4 @@ main { padding: 0 clamp(1rem, 3vw, 2.4rem) 2rem; }
   @keyframes rise { from { transform: translateX(14px); opacity: .6; } to { transform: none; opacity: 1; } }
 }
 .verif { margin: -.2rem 0 .6rem; font-size: .88rem; color: #5b6573; font-style: italic }
+.g-kind { margin: 0 0 .1rem; font-size: .9rem; color: #5b6573 }

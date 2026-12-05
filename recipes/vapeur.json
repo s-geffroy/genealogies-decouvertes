@@ -1,0 +1,41 @@
+{
+ "id": "vapeur",
+ "title": "Machine à vapeur",
+ "kind": "invention",
+ "discipline": "Machines thermiques",
+ "question": "Comment la vapeur est-elle devenue une force motrice ?",
+ "target": "DEC183",
+ "status": "candidat",
+ "source_recipe": "GEN-VAPEUR-06",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Force de la vapeur",
+   "milestones": [
+    "DEC184",
+    "DEC186"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Pression atmosphérique et vide",
+   "milestones": [
+    "DEC110",
+    "DEC112",
+    "DEC185"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Machines à feu",
+   "milestones": [
+    "DEC187",
+    "DEC188"
+   ]
+  }
+ ],
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

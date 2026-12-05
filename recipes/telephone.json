@@ -1,0 +1,41 @@
+{
+ "id": "telephone",
+ "title": "Téléphone",
+ "kind": "invention",
+ "discipline": "Télécommunications",
+ "question": "Comment en est-on venu à transmettre la parole par l’électricité ?",
+ "target": "DEC044",
+ "status": "candidat",
+ "source_recipe": "GEN-TELEPHONE-08",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Électricité et induction",
+   "milestones": [
+    "DEC123",
+    "DEC124",
+    "DEC025"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Télégraphe",
+   "milestones": [
+    "DEC043"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Transmettre le son",
+   "milestones": [
+    "DEC196",
+    "DEC197",
+    "DEC198"
+   ]
+  }
+ ],
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

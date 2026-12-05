@@ -17,16 +17,21 @@ DEC3B = "/specs/archives/genealogies_lot03b_20261204.zip"
 DEC3C = "/specs/archives/genealogies_lot03c_20261204.zip"
 DEC3D = "/specs/archives/genealogies_lot03d_20261204.zip"
 DEC4 = "/specs/archives/genealogies_lot04_20261204.zip"
+DEC5 = "/curation/lots/lot05_imprimerie"
+DEC6 = "/curation/lots/lot06_vapeur"
+DEC7 = "/curation/lots/lot07_vaccination"
+DEC8 = "/curation/lots/lot08_telephone"
 EMC2_V3 = "/curation/decision_publication_emc2_PROPOSITION_v3.json"
 EMC2_OK = "/curation/decision_publication_emc2_APPROVED.json"
-TOUTES = "/curation/decision_publication_toutes_PROPOSITION.json"
+TOUTES = "/curation/decision_publication_paquet1_PROPOSITION.json"
 TOUTES_OK = "/curation/decision_publication_toutes_APPROVED.json"
+PAQUET1_OK = "/curation/decision_publication_paquet1_APPROVED.json"
 DATES = "/specs/archives/dates_20261204_proposition.json"
 
 
 def run(*extra, fixtures=True, mode="preview", recipes=None):
     t = tempfile.mkdtemp()
-    args = ["--recipes", str(recipes or G / "recipes"), "--v2", V2, "--discoveries", DEC, "--discoveries", DEC2, "--discoveries", DEC3, "--discoveries", DEC3B, "--discoveries", DEC3C, "--discoveries", DEC3D, "--discoveries", DEC4, "--mode", mode, "--out", t,
+    args = ["--recipes", str(recipes or G / "recipes"), "--v2", V2, "--discoveries", DEC, "--discoveries", DEC2, "--discoveries", DEC3, "--discoveries", DEC3B, "--discoveries", DEC3C, "--discoveries", DEC3D, "--discoveries", DEC4, "--discoveries", DEC5, "--discoveries", DEC6, "--discoveries", DEC7, "--discoveries", DEC8, "--mode", mode, "--out", t,
             "--gaps", f"{t}/gaps.txt", *extra]
     if fixtures:
         args += ["--fixtures", str(G / "fixtures/demo_fictive.json")]
@@ -44,9 +49,15 @@ class Build(unittest.TestCase):
     def test_genealogies_et_jalons(self):
         self.assertEqual(self.code, 0)
         self.assertEqual(sorted(self.g), ["FIX-A", "FIX-B", "adn", "calcul", "chimie", "economie", "emc2", "evolution",
-                                          "expansion", "gpt", "gravitation", "heredite", "information", "maxwell", "ocean",
-                                          "penicilline", "poynting", "relativite", "turing"])
-        self.assertEqual(len([g for g in self.g.values() if g["status"] != "fictif"]), 17)
+                                          "expansion", "gpt", "gravitation", "heredite", "imprimerie", "information", "maxwell", "ocean",
+                                          "penicilline", "poynting", "relativite", "telephone", "turing", "vaccination", "vapeur"])
+        self.assertEqual(len([g for g in self.g.values() if g["status"] != "fictif"]), 21)
+        self.assertEqual(self.g["vapeur"]["kind"], "invention")
+        dl = next(l for l in self.g["poynting"]["links"] if l["id"] == "DL029")       # découverte <- invention
+        self.assertEqual((dl["source"], dl["target"], dl["type"]), ("C12", "DEC183", "DEPENDS_ON"))
+        imp = self.g["imprimerie"]
+        self.assertEqual((imp["kind"], imp["target"]), ("invention", "DEC175"))
+        self.assertTrue(all(g.get("kind", "decouverte") in ("decouverte", "invention", "service") for g in self.g.values()))
         e = self.g["emc2"]
         self.assertEqual(e["target"], "C03")
         self.assertEqual([b["label"] for b in e["branches"]], ["Mathématiques", "Mouvement et relativité", "Lumière",
@@ -92,7 +103,7 @@ class Build(unittest.TestCase):
         self.assertEqual((n["information"], fam["information"]), (13, 4))
         self.assertEqual((n["gpt"], fam["gpt"]), (16, 5))
         for gid, nn, ff in (("adn", 14, 5), ("evolution", 12, 5), ("penicilline", 13, 4), ("calcul", 12, 4), ("economie", 12, 4),
-                            ("chimie", 13, 4), ("poynting", 12, 4), ("expansion", 13, 4), ("ocean", 12, 5)):
+                            ("chimie", 13, 4), ("poynting", 13, 4), ("expansion", 13, 4), ("ocean", 12, 5)):
             self.assertEqual((n[gid], fam[gid]), (nn, ff), gid)
         adn = next(g for g in d["genealogies"] if g["id"] == "adn")
         self.assertIn("DEC066", [i for b in adn["branches"] for i in b["milestones"]])   # même année : admis
@@ -291,7 +302,8 @@ class Lot04EtApercu(unittest.TestCase):
     def test_toutes_les_frises_en_essai(self):
         code, d, t = run("--decision", TOUTES, "--trial", mode="publish", fixtures=False)
         self.assertEqual(code, 0)
-        self.assertEqual(len(d["genealogies"]), 17)
+        self.assertEqual(len(d["genealogies"]), 21)
+        self.assertEqual({g["id"] for g in d["genealogies"] if g.get("kind") == "invention"}, {"imprimerie", "telephone", "vaccination", "vapeur"})
         self.assertTrue(all(g["status"] == "public" and not g["id"].startswith("FIX") for g in d["genealogies"]))
         self.assertNotIn("DL014", {l["id"] for g in d["genealogies"] for l in g["links"]})
         M = d["milestones"]
@@ -303,11 +315,20 @@ class Lot04EtApercu(unittest.TestCase):
         self.assertEqual(e, d1["genealogies"][0])
         self.assertEqual(run("--decision", TOUTES, mode="publish", fixtures=False)[0], 2)   # non approuvée
 
-    def test_toutes_approuvee_identique_a_la_proposition(self):
-        _, d, t = run("--decision", TOUTES_OK, mode="publish", fixtures=False)
-        _, d0, _ = run("--decision", TOUTES, "--trial", mode="publish", fixtures=False)
-        self.assertEqual(d, d0)
-        self.assertNotIn("trial", json.loads(Path(t, "manifest.json").read_text()))
+    def test_decision_publiee_refusee_si_une_frise_a_change(self):
+        # la frise Poynting contient désormais Watt (DEC183), absent de la décision publiée :
+        # pas de frise trouée, rien de non approuvé ne part
+        self.assertEqual(run("--decision", TOUTES_OK, mode="publish", fixtures=False)[0], 2)
+
+    def test_paquet1_approuve_identique_a_la_proposition(self):
+        p, ok = json.loads(Path(TOUTES).read_text()), json.loads(Path(PAQUET1_OK).read_text())
+        self.assertEqual(ok["status"], "APPROVED")
+        for k in ("genealogies", "objects", "wikipedia", "reserves", "verification", "scope_notice", "credit", "license"):
+            self.assertEqual(ok[k], p[k], k)
+        code, d, _ = run("--decision", PAQUET1_OK, mode="publish", fixtures=False)
+        self.assertEqual((code, len(d["genealogies"])), (0, 21))
+        _, d2, _ = run("--decision", TOUTES, "--trial", mode="publish", fixtures=False)
+        self.assertEqual(d["genealogies"], d2["genealogies"])
 
     def test_verification_sur_objet_non_publie_refusee(self):
         dec = json.loads(Path(TOUTES).read_text())

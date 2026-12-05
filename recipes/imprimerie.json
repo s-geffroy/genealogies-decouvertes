@@ -1,0 +1,53 @@
+{
+ "id": "imprimerie",
+ "title": "Imprimerie à caractères mobiles",
+ "kind": "invention",
+ "discipline": "Imprimerie",
+ "question": "Comment en est-on venu à imprimer des livres avec des caractères mobiles ?",
+ "target": "DEC175",
+ "status": "candidat",
+ "source_recipe": "GEN-IMPRIMERIE-05",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Papier",
+   "milestones": [
+    "DEC176"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Presse",
+   "milestones": [
+    "DEC177"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Impression par planches",
+   "milestones": [
+    "DEC178",
+    "DEC181"
+   ]
+  },
+  {
+   "id": "f4",
+   "label": "Caractères mobiles en Asie",
+   "milestones": [
+    "DEC179",
+    "DEC180"
+   ]
+  },
+  {
+   "id": "f5",
+   "label": "Premiers imprimés de Mayence",
+   "milestones": [
+    "DEC182"
+   ]
+  }
+ ],
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "id": "vaccination",
+ "title": "Vaccination",
+ "kind": "invention",
+ "discipline": "Médecine",
+ "question": "Comment en est-on venu à protéger de la variole en inoculant la vaccine ?",
+ "target": "DEC189",
+ "status": "candidat",
+ "source_recipe": "GEN-VACCINATION-07",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Variolisation",
+   "milestones": [
+    "DEC191",
+    "DEC195",
+    "DEC192"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Vaccine",
+   "milestones": [
+    "DEC193",
+    "DEC190"
+   ]
+  }
+ ],
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

@@ -715,6 +715,70 @@
    "branches": [
     {
      "id": "f1",
+     "label": "Papier",
+     "milestones": [
+      "DEC176"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Presse",
+     "milestones": [
+      "DEC177"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Impression par planches",
+     "milestones": [
+      "DEC178",
+      "DEC181"
+     ]
+    },
+    {
+     "id": "f4",
+     "label": "Caractères mobiles en Asie",
+     "milestones": [
+      "DEC179",
+      "DEC180"
+     ]
+    },
+    {
+     "id": "f5",
+     "label": "Premiers imprimés de Mayence",
+     "milestones": [
+      "DEC182"
+     ]
+    }
+   ],
+   "discipline": "Imprimerie",
+   "id": "imprimerie",
+   "kind": "invention",
+   "links": [
+    {
+     "evidence": "anteriorite",
+     "id": "DL028",
+     "justification": "L’indulgence porte la plus ancienne date ferme de l’imprimerie européenne (octobre 1454), avant l’achèvement de la Bible ; les deux sont attribuées à l’atelier de Mayence.",
+     "source": "DEC182",
+     "target": "DEC175",
+     "type": "PRECEDES"
+    }
+   ],
+   "question": "Comment en est-on venu à imprimer des livres avec des caractères mobiles ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention.",
+   "status": "public",
+   "target": "DEC175",
+   "target_date": {
+    "kind": "publication",
+    "precision": "approx",
+    "year": 1455
+   },
+   "title": "Imprimerie à caractères mobiles"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
      "label": "Probabilités et suites statistiques",
      "milestones": [
       "DEC038",
@@ -1016,6 +1080,7 @@
      "id": "f4",
      "label": "Énergie et chaleur",
      "milestones": [
+      "DEC183",
       "C12",
       "C06",
       "C07",
@@ -1033,6 +1098,14 @@
      "source": "DEC025",
      "target": "DEC127",
      "type": "INFLUENCES"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL029",
+     "justification": "Carnot prend les machines à feu pour objet de sa théorie (« Développer cette puissance, l’approprier à notre usage, tel est l’objet des machines à feu ») et compte « le célèbre Watt » parmi leurs véritables créateurs.",
+     "source": "C12",
+     "target": "DEC183",
+     "type": "DEPENDS_ON"
     },
     {
      "evidence": "influence",
@@ -1167,6 +1240,66 @@
    "branches": [
     {
      "id": "f1",
+     "label": "Électricité et induction",
+     "milestones": [
+      "DEC123",
+      "DEC124",
+      "DEC025"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Télégraphe",
+     "milestones": [
+      "DEC043"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Transmettre le son",
+     "milestones": [
+      "DEC196",
+      "DEC197",
+      "DEC198"
+     ]
+    }
+   ],
+   "discipline": "Télécommunications",
+   "id": "telephone",
+   "kind": "invention",
+   "links": [
+    {
+     "evidence": "dependance",
+     "id": "DL032",
+     "justification": "Le brevet de Bell produit les ondulations électriques par induction : « Undulations are caused in a continuous voltaic current by the vibration or motion of bodies capable of inductive action ». Faraday n’y est pas nommé ; la dépendance porte sur le phénomène d’induction.",
+     "source": "DEC044",
+     "target": "DEC025",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL033",
+     "justification": "Selon Figuier, le téléphone de Reis est fondé, pour la reproduction des sons, sur les effets découverts par Page en 1837.",
+     "source": "DEC198",
+     "target": "DEC196",
+     "type": "DEPENDS_ON"
+    }
+   ],
+   "question": "Comment en est-on venu à transmettre la parole par l’électricité ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention.",
+   "status": "public",
+   "target": "DEC044",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1876
+   },
+   "title": "Téléphone"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
      "label": "Calcul symbolique",
      "milestones": [
       "DEC019",
@@ -1237,6 +1370,93 @@
     "year": 1937
    },
    "title": "Calculabilité et machine universelle"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Variolisation",
+     "milestones": [
+      "DEC191",
+      "DEC195",
+      "DEC192"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Vaccine",
+     "milestones": [
+      "DEC193",
+      "DEC190"
+     ]
+    }
+   ],
+   "discipline": "Médecine",
+   "id": "vaccination",
+   "kind": "invention",
+   "links": [
+    {
+     "evidence": "anteriorite",
+     "id": "DL031",
+     "justification": "L’expérience de 1796 est le cas XVII de l’Inquiry de 1798.",
+     "source": "DEC190",
+     "target": "DEC189",
+     "type": "PRECEDES"
+    }
+   ],
+   "question": "Comment en est-on venu à protéger de la variole en inoculant la vaccine ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention.",
+   "status": "public",
+   "target": "DEC189",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1798
+   },
+   "title": "Vaccination"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Force de la vapeur",
+     "milestones": [
+      "DEC184",
+      "DEC186"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Pression atmosphérique et vide",
+     "milestones": [
+      "DEC110",
+      "DEC112",
+      "DEC185"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Machines à feu",
+     "milestones": [
+      "DEC187",
+      "DEC188"
+     ]
+    }
+   ],
+   "discipline": "Machines thermiques",
+   "id": "vapeur",
+   "kind": "invention",
+   "links": [],
+   "question": "Comment la vapeur est-elle devenue une force motrice ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention.",
+   "status": "public",
+   "target": "DEC183",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1769
+   },
+   "title": "Machine à vapeur"
   }
  ],
  "milestones": {
@@ -5120,6 +5340,526 @@
    },
    "status": "public",
    "summary": "Présente les équations du champ gravitationnel de novembre 1915, avant le mémoire de synthèse de 1916."
+  },
+  "DEC175": {
+   "authors": [
+    "Johann Gutenberg",
+    "Johann Fust"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "approx",
+    "year": 1455
+   },
+   "discipline": "Imprimerie",
+   "id": "DEC175",
+   "label": "Bible à 42 lignes : impression à caractères mobiles à Mayence",
+   "reference": {
+    "locator": "Notice « Bible, Latin, 2 Volumes [Mainz: Johann Gutenberg & Johann Fust, ca. 1455] » ; lettre de Piccolomini du 12 mars 1455.",
+    "title": "The Gutenberg Bible (exposition « Gutenberg & After », Princeton University Library)",
+    "url": "https://dpul.princeton.edu/gutenberg/feature/the-gutenberg-bible"
+   },
+   "status": "public",
+   "summary": "À Mayence, vers 1454–1455, l’atelier de Gutenberg imprime une Bible latine en caractères mobiles, composée en colonnes de 42 lignes ; dans une lettre du 12 mars 1455, Enea Silvio Piccolomini rapporte en avoir vu des feuilles.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Bible_de_Gutenberg"
+  },
+  "DEC176": {
+   "authors": [
+    "Cai Lun"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 105
+   },
+   "discipline": "Matériaux",
+   "id": "DEC176",
+   "label": "Papier de Cai Lun",
+   "reference": {
+    "locator": "Section « 蔡伦 » : « 用树肤、麻头及敝布、鱼网以为紙。元兴元年奏上之 » ; compilation de Fan Ye (Ve siècle).",
+    "title": "Hou Hanshu (Livre des Han postérieurs), chapitre 78, biographie de Cai Lun",
+    "url": "https://zh.wikisource.org/wiki/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B778"
+   },
+   "short": "Cai Lun",
+   "status": "public",
+   "summary": "Cai Lun fabrique du papier à partir d’écorce, de déchets de chanvre, de vieux tissus et de filets de pêche, et le présente à l’empereur la première année Yuanxing (105).",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Cai_Lun"
+  },
+  "DEC177": {
+   "authors": [
+    "Pline l’Ancien"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "approx",
+    "year": 77
+   },
+   "discipline": "Mécanique",
+   "id": "DEC177",
+   "label": "Pressoir à vis",
+   "reference": {
+    "locator": "§ 317 : « intra C annos inventa Graecanica, mali rugis per cocleam ambulantibus » (texte latin, LacusCurtius).",
+    "title": "Naturalis Historia, livre XVIII",
+    "url": "https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Pliny_the_Elder/18*.html"
+   },
+   "short": "Pline",
+   "status": "public",
+   "summary": "Pline décrit le pressoir « grec », dont la poutre est mue par une vis, comme une invention des cent dernières années.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Pressoir"
+  },
+  "DEC178": {
+   "authors": [
+    "Wang Jie (commanditaire)"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 868
+   },
+   "discipline": "Imprimerie",
+   "id": "DEC178",
+   "label": "Sûtra du Diamant imprimé par planches",
+   "reference": {
+    "locator": "Article citant et traduisant le colophon ; exemplaire de la British Library.",
+    "title": "The Diamond Sutra (Linda Hall Library, « Scientist of the Day »)",
+    "url": "https://www.lindahall.org/about/news/scientist-of-the-day/the-diamond-sutra/"
+   },
+   "short": "Wang Jie",
+   "status": "public",
+   "summary": "Rouleau imprimé à partir de planches de bois gravées, daté par son colophon du 15e jour du 4e mois de la 9e année Xiantong (11 mai 868) ; retrouvé dans la grotte 17 de Mogao, près de Dunhuang.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/S%C3%BBtra_du_Diamant"
+  },
+  "DEC179": {
+   "authors": [
+    "Bi Sheng"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "approx",
+    "year": 1041
+   },
+   "discipline": "Imprimerie",
+   "id": "DEC179",
+   "label": "Caractères mobiles en argile de Bi Sheng",
+   "reference": {
+    "locator": "Entrée sur les livres imprimés : « 慶暦中有布衣畢昇又為活板 … 泥刻字薄如錢唇 » ; Shen Kuo, fin du XIe siècle.",
+    "title": "Mengxi bitan (Notes du ruisseau des rêves), chapitre 18 « Techniques »",
+    "url": "https://zh.wikisource.org/wiki/%E5%A4%A2%E6%BA%AA%E7%AD%86%E8%AB%87_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E5%8D%81%E5%85%AB"
+   },
+   "short": "Bi Sheng",
+   "status": "public",
+   "summary": "Selon Shen Kuo, pendant l’ère Qingli (1041–1048), Bi Sheng, un homme du commun, réalise des « planches mobiles » : des caractères gravés dans l’argile, minces comme le bord d’une pièce de monnaie.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Bi_Sheng"
+  },
+  "DEC180": {
+   "authors": [
+    "Temple Heungdeok-sa de Cheongju"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1377
+   },
+   "discipline": "Imprimerie",
+   "id": "DEC180",
+   "label": "Jikji, imprimé en caractères métalliques mobiles",
+   "reference": {
+    "locator": "BnF, département des Manuscrits, Coréen 109 ; numérisé sur Gallica (ark:/12148/btv1b52513236c).",
+    "title": "Le « Jikji », un trésor de l’imprimerie (Bibliothèque nationale de France)",
+    "url": "https://www.bnf.fr/fr/le-jikji-un-tresor-de-limprimerie"
+   },
+   "short": "Heungdeok-sa",
+   "status": "public",
+   "summary": "Recueil bouddhique imprimé en 1377 au temple Heungdeok-sa de Cheongju (Corée), au moyen de caractères métalliques mobiles fondus : le plus ancien livre connu imprimé de cette façon.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Jikji"
+  },
+  "DEC181": {
+   "authors": [
+    "Anonyme"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1423
+   },
+   "discipline": "Imprimerie",
+   "id": "DEC181",
+   "label": "Gravure sur bois datée de 1423",
+   "reference": {
+    "locator": "John Rylands Library, UML 17249.2 ; numérisation : Manchester Digital Collections, PR-XYLO-17249-00002.",
+    "title": "The Saint Christopher woodcut dated 1423 (Rylands Collections, Université de Manchester)",
+    "url": "https://rylandscollections.com/2025/08/14/the-saint-christopher-woodcut-dated-1423/"
+   },
+   "short": "Anonyme",
+   "status": "public",
+   "summary": "Image imprimée à partir d’une planche de bois gravée, portant la date 1423, retrouvée en 1769 dans un manuscrit du monastère de Buxheim (Souabe) ; l’étude de son papier la situe plutôt à la fin des années 1430.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Xylographie"
+  },
+  "DEC182": {
+   "authors": [
+    "Atelier de Mayence (attribué à Gutenberg)"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1454
+   },
+   "discipline": "Imprimerie",
+   "id": "DEC182",
+   "label": "Lettre d’indulgence imprimée de 1454",
+   "reference": {
+    "locator": "Notice « Printed Cyprus Indulgence, 31 lines. [Mainz: Johann Gutenberg] 1454 ».",
+    "title": "The Beginning of Printing in Mainz (exposition « Gutenberg & After », Princeton University Library)",
+    "url": "https://dpul.princeton.edu/gutenberg/feature/the-beginning-of-printing-in-mainz"
+   },
+   "short": "Mayence",
+   "status": "public",
+   "summary": "Formulaire d’indulgence imprimé en 31 lignes ; un exemplaire rempli à Erfurt le 22 octobre 1454 donne la plus ancienne date ferme de l’imprimerie européenne.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC183": {
+   "authors": [
+    "James Watt"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1769
+   },
+   "discipline": "Machines thermiques",
+   "id": "DEC183",
+   "label": "Machine à vapeur à condenseur séparé",
+   "reference": {
+    "locator": "Billet du conservateur Ben Russell (2019) : brevet du 5 janvier 1769, titre du brevet, premier modèle du condenseur.",
+    "title": "James Watt and the separate condenser (Science Museum, Londres)",
+    "url": "https://blog.sciencemuseum.org.uk/james-watt-and-the-separate-condenser/"
+   },
+   "short": "Watt",
+   "status": "public",
+   "summary": "Watt condense la vapeur dans un condenseur séparé, maintenu froid, pour que le cylindre reste chaud ; le brevet du 5 janvier 1769 porte sur « une nouvelle méthode pour diminuer la consommation de vapeur et de combustible dans les machines à feu ».",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Machine_%C3%A0_vapeur_de_Watt"
+  },
+  "DEC184": {
+   "authors": [
+    "Héron d’Alexandrie"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "approx",
+    "year": 62
+   },
+   "discipline": "Mécanique",
+   "id": "DEC184",
+   "label": "Sphère mise en rotation par la vapeur (éolipyle)",
+   "reference": {
+    "locator": "Section 50, « The Steam-Engine » : « Place a cauldron over a fire: a ball shall revolve on a pivot. »",
+    "title": "The Pneumatics of Hero of Alexandria, trad. J. G. Greenwood, éd. Bennet Woodcroft (1851)",
+    "url": "https://gutenberg.org/cache/epub/77400/pg77400-images.html"
+   },
+   "short": "Héron",
+   "status": "public",
+   "summary": "Héron décrit une sphère creuse alimentée par la vapeur d’un chaudron, qui tourne sur un pivot sous l’effet de la vapeur s’échappant par deux tubes coudés.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/%C3%89olipyle"
+  },
+  "DEC185": {
+   "authors": [
+    "Otto von Guericke"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1672
+   },
+   "discipline": "Physique",
+   "id": "DEC185",
+   "label": "Hémisphères de Magdebourg et pression atmosphérique",
+   "reference": {
+    "locator": "« Scientist of the Day », 20 novembre 2014 : expérience des hémisphères et livre de 1672.",
+    "title": "Experimenta nova (ut vocantur) Magdeburgica (1672), notice de la Linda Hall Library",
+    "url": "https://www.lindahall.org/about/news/scientist-of-the-day/otto-von-guericke/"
+   },
+   "short": "Guericke",
+   "status": "public",
+   "summary": "Guericke fait le vide dans deux hémisphères accolés que deux attelages de chevaux ne parviennent pas à séparer, démonstration spectaculaire de la pression atmosphérique, publiée dans ses Experimenta nova en 1672.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/H%C3%A9misph%C3%A8res_de_Magdebourg"
+  },
+  "DEC186": {
+   "authors": [
+    "Denis Papin"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1679
+   },
+   "discipline": "Physique",
+   "id": "DEC186",
+   "label": "Digesteur : la vapeur sous pression",
+   "reference": {
+    "locator": "« Scientist of the Day », 22 août 2016 : démonstration de 1679.",
+    "title": "Denis Papin, notice de la Linda Hall Library",
+    "url": "https://www.lindahall.org/about/news/scientist-of-the-day/denis-papin/"
+   },
+   "short": "Papin",
+   "status": "public",
+   "summary": "Papin présente en 1679 un « digesteur » où la vapeur sous pression cuit les aliments et ramollit les os : l’ancêtre de l’autocuiseur.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Denis_Papin"
+  },
+  "DEC187": {
+   "authors": [
+    "Thomas Savery"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1702
+   },
+   "discipline": "Machines thermiques",
+   "id": "DEC187",
+   "label": "Machine à élever l’eau par le feu",
+   "reference": {
+    "locator": "Dédicace au roi (brevet, modèle à Hampton Court) ; lettre à la Royal Society (Gresham College, 14 juin 1699).",
+    "title": "The Miner’s Friend; or, An Engine to Raise Water by Fire (Londres, 1702)",
+    "url": "https://gutenberg.org/cache/epub/46879/pg46879-images.html"
+   },
+   "short": "Savery",
+   "status": "public",
+   "summary": "Savery décrit sa machine « pour élever l’eau par la force du feu », brevetée et montrée en modèle à la Royal Society le 14 juin 1699, destinée à l’exhaure des mines.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Thomas_Savery"
+  },
+  "DEC188": {
+   "authors": [
+    "Thomas Newcomen",
+    "John Calley"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1712
+   },
+   "discipline": "Machines thermiques",
+   "id": "DEC188",
+   "label": "Machine atmosphérique à piston",
+   "reference": {
+    "locator": "« Scientist of the Day », 5 août 2021 : machine de 1712 près de Dudley Castle et son fonctionnement.",
+    "title": "Thomas Newcomen, notice de la Linda Hall Library",
+    "url": "https://www.lindahall.org/about/news/scientist-of-the-day/thomas-newcomen/"
+   },
+   "short": "Newcomen",
+   "status": "public",
+   "summary": "Près du château de Dudley, première machine à piston qui fonctionne : la vapeur condensée dans le cylindre y fait le vide et la pression atmosphérique abaisse le piston, pour pomper l’eau des mines.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Machine_de_Newcomen"
+  },
+  "DEC189": {
+   "authors": [
+    "Edward Jenner"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1798
+   },
+   "discipline": "Médecine",
+   "id": "DEC189",
+   "label": "Vaccination par la vaccine",
+   "reference": {
+    "locator": "Texte intégral ; page de titre « London: Printed, for the author, 1798 ».",
+    "title": "An Inquiry into the Causes and Effects of the Variolae Vaccinae (Londres, 1798)",
+    "url": "https://www.gutenberg.org/cache/epub/29414/pg29414-images.html"
+   },
+   "short": "Jenner",
+   "status": "public",
+   "summary": "Jenner publie ses observations et expériences : l’inoculation de la vaccine, maladie des vaches, protège de la variole. C’est l’acte de naissance de la vaccination.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Edward_Jenner"
+  },
+  "DEC190": {
+   "authors": [
+    "Edward Jenner"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1796
+   },
+   "discipline": "Médecine",
+   "id": "DEC190",
+   "label": "Inoculation de la vaccine à un enfant, puis épreuve variolique",
+   "reference": {
+    "locator": "Cas XVII : « on the 14th of May, 1796 » ; « inoculated the 1st of July following with variolous matter » ; « no disease followed ».",
+    "title": "An Inquiry into the Causes and Effects of the Variolae Vaccinae (1798), cas XVII",
+    "url": "https://www.gutenberg.org/cache/epub/29414/pg29414-images.html"
+   },
+   "short": "Jenner",
+   "status": "public",
+   "summary": "Le 14 mai 1796, Jenner insère de la matière de vaccine dans le bras d’un garçon de huit ans ; inoculé de variole le 1er juillet suivant, l’enfant ne tombe pas malade."
+  },
+  "DEC191": {
+   "authors": [
+    "Lady Mary Wortley Montagu"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1717
+   },
+   "discipline": "Médecine",
+   "id": "DEC191",
+   "label": "La variolisation décrite depuis l’Empire ottoman",
+   "reference": {
+    "locator": "Lettre XXXI à « Mrs S. C. » : « by the invention of ingrafting, which is the term they give it ».",
+    "title": "Letters of the Right Honourable Lady M—y W—y M—e, lettre XXXI, « Adrianople, April 1. O. S. » (éd. 1790)",
+    "url": "https://www.gutenberg.org/ebooks/17520"
+   },
+   "short": "Montagu",
+   "status": "public",
+   "summary": "D’Andrinople, Lady Montagu décrit l’« ingrafting » : on insère de la matière variolique pour provoquer une variole bénigne qui protège ensuite.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Mary_Wortley_Montagu"
+  },
+  "DEC192": {
+   "authors": [
+    "Zabdiel Boylston"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1726
+   },
+   "discipline": "Médecine",
+   "id": "DEC192",
+   "label": "Variolisation évaluée à Boston",
+   "reference": {
+    "locator": "Notice de l’ouvrage ; voir aussi l’article « Zabdiel Boylston’s evaluation of inoculation against smallpox ».",
+    "title": "An Historical Account of the Small-Pox Inoculated in New England (Londres, 1726), notice de la James Lind Library",
+    "url": "https://www.jameslindlibrary.org/boylston-z-1726/"
+   },
+   "short": "Boylston",
+   "status": "public",
+   "summary": "Boylston publie le compte rendu des inoculations qu’il a pratiquées à Boston sur des personnes de toutes conditions, avec leurs issues, l’une des premières évaluations chiffrées d’un geste médical.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Variolisation"
+  },
+  "DEC193": {
+   "authors": [
+    "Benjamin Jesty"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1774
+   },
+   "discipline": "Médecine",
+   "id": "DEC193",
+   "label": "Inoculation volontaire de la vaccine par un fermier",
+   "reference": {
+    "locator": "Introduction : « in 1774, during an outbreak of smallpox at Yetminster, Benjamin Jesty… » (d’après Pearson et al. 1805).",
+    "title": "A. Morabia, « Edward Jenner’s 1798 report of challenge experiments… », James Lind Library (2018)",
+    "url": "https://www.jameslindlibrary.org/articles/edward-jenners-1798-report-of-challenge-experiments-demonstrating-the-protective-effects-of-cowpox-against-smallpox/"
+   },
+   "short": "Jesty",
+   "status": "public",
+   "summary": "Pendant une épidémie de variole à Yetminster, le fermier Benjamin Jesty infecte délibérément sa femme et ses deux fils avec la vaccine pour les protéger ; son geste ne sera documenté que trente et un ans plus tard.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Benjamin_Jesty"
+  },
+  "DEC195": {
+   "authors": [
+    "James Jurin"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1724
+   },
+   "discipline": "Médecine",
+   "id": "DEC195",
+   "label": "Le risque de l’inoculation comparé à celui de la variole naturelle",
+   "reference": {
+    "locator": "Philosophical Transactions 32:213-227 ; notice de la James Lind Library.",
+    "title": "A letter to Dr. Caleb Cotesworth… containing a comparison between the danger of the natural small pox, and that given by inoculation",
+    "url": "https://www.jameslindlibrary.org/jurin-j-1724/"
+   },
+   "short": "Jurin",
+   "status": "public",
+   "summary": "Jurin rassemble les cas connus pour comparer la mortalité de la variole naturelle à celle de la variole inoculée : un des premiers usages des nombres pour juger un geste médical.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/James_Jurin"
+  },
+  "DEC196": {
+   "authors": [
+    "Charles Grafton Page"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1837
+   },
+   "discipline": "Physique",
+   "id": "DEC196",
+   "label": "Sons produits par un courant interrompu (« musique galvanique »)",
+   "reference": {
+    "locator": "Le téléphone de Reis est « fondé, quant à la reproduction des sons, sur les effets découverts par le physicien Page en 1837 ».",
+    "title": "Louis Figuier, Les Merveilles de la science, « Télégraphe électrique – Supplément »",
+    "url": "https://fr.wikisource.org/wiki/Les_Merveilles_de_la_science/T%C3%A9l%C3%A9graphe_%C3%A9lectrique_-_Suppl%C3%A9ment"
+   },
+   "short": "Page",
+   "status": "public",
+   "summary": "Page observe qu’un électroaimant parcouru par un courant rapidement interrompu émet un son : l’électricité peut produire un son.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Charles_Grafton_Page"
+  },
+  "DEC197": {
+   "authors": [
+    "Charles Bourseul"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1854
+   },
+   "discipline": "Télégraphie",
+   "id": "DEC197",
+   "label": "Idée de la transmission électrique de la parole",
+   "reference": {
+    "locator": "Figuier : Bourseul « publia une Note dans laquelle il laissait entrevoir le moyen de transmettre au loin la voix humaine ».",
+    "title": "« Transmission électrique de la parole », L’Illustration, 26 août 1854 (d’après Figuier)",
+    "url": "https://fr.wikisource.org/wiki/Les_Merveilles_de_la_science/T%C3%A9l%C3%A9graphe_%C3%A9lectrique_-_Suppl%C3%A9ment"
+   },
+   "short": "Bourseul",
+   "status": "public",
+   "summary": "Employé des télégraphes, Bourseul publie une note où il envisage de transmettre au loin la voix humaine : un aperçu théorique, sans appareil construit.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Charles_Bourseul"
+  },
+  "DEC198": {
+   "authors": [
+    "Philipp Reis"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1861
+   },
+   "discipline": "Physique",
+   "id": "DEC198",
+   "label": "Premier téléphone à courant galvanique",
+   "reference": {
+    "locator": "Bibliographie de Reis sur Wikisource (numérisation MDZ) ; démonstration du 26 octobre 1861.",
+    "title": "Ueber Telephonie durch den galvanischen Strom, Jahres-Bericht des physikalischen Vereins zu Frankfurt am Main 1860–1861, p. 57",
+    "url": "https://de.wikisource.org/wiki/Philipp_Reis"
+   },
+   "short": "Reis",
+   "status": "public",
+   "summary": "Reis présente au Physikalischer Verein de Francfort un appareil qui transmet des sons par le courant galvanique, et le décrit dans « Ueber Telephonie durch den galvanischen Strom ».",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Philipp_Reis"
   }
  }
 }

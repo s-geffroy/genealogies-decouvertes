@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
-<title>Généalogies des découvertes</title>
+<title>Généalogies des découvertes et des inventions</title>
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <a class="skip" href="#main">Aller au contenu</a>
 <header class="top">
-  <a class="brand" href="#/">Généalogies des découvertes</a>
+  <a class="brand" href="#/">Généalogies des découvertes et des inventions</a>
   <p id="trail" class="trail" hidden></p>
 </header>
 <p id="notice" class="notice" hidden></p>
@@ -22,7 +22,7 @@
   <section id="home" hidden>
     <div class="home-top">
       <h1 class="home-title">D’où viennent les grandes découvertes&nbsp;?</h1>
-      <p class="lead">Chaque frise remonte le temps à partir d’une découverte et montre, famille par famille, les travaux qui l’ont précédée. Les lignes convergent vers la découverte ; plus un point est à gauche, plus le travail est ancien.</p>
+      <p class="lead">Chaque frise remonte le temps à partir d’une découverte ou d’une invention et montre, famille par famille, les travaux qui l’ont précédée. Les lignes convergent vers elle ; plus un point est à gauche, plus le travail est ancien.</p>
       <label class="search">Chercher une découverte
         <input id="q" type="search" placeholder="E = mc², ADN, Transformer…" autocomplete="off">
       </label>
@@ -33,6 +33,7 @@
   <!-- une frise -->
   <section id="frise" hidden>
     <header class="frise-head">
+      <p id="g-kind" class="g-kind"></p>
       <h1 id="g-title"></h1>
       <p id="g-sub" class="g-sub"></p>
       <p id="g-partial" class="partial" hidden></p>
@@ -49,13 +50,13 @@
       <svg id="svg" role="group"></svg>
     </div>
     <ul class="legend" aria-label="Légende">
-      <li><span class="pt doc"></span>lien documenté avec la découverte (dépendance ou influence)</li>
+      <li><span class="pt doc"></span>lien documenté avec le point d’arrivée (dépendance ou influence)</li>
       <li><span class="pt near"></span>rapprochement ou contradiction documentés, sans filiation</li>
       <li><span class="pt prior"></span>antériorité seule : aucune influence affirmée</li>
-      <li><span class="pt none"></span>aucun lien qualifié avec la découverte</li>
+      <li><span class="pt none"></span>aucun lien qualifié avec le point d’arrivée</li>
       <li><span class="pt has"></span>a sa propre généalogie (voir « Remonter plus loin » ou sa fiche)</li>
     </ul>
-    <p class="caveat">Les familles et leur convergence sont un regroupement éditorial : elles ne prouvent pas que chaque travail a conduit à la découverte.</p>
+    <p class="caveat">Les familles et leur convergence sont un regroupement éditorial : elles ne prouvent pas que chaque travail a conduit au point d’arrivée.</p>
     <p id="g-note" class="caveat"></p>
     <details class="as-list"><summary>La frise en liste</summary><ol id="g-list"></ol></details>
   </section>
