@@ -1,0 +1,485 @@
+{
+ "genealogies": [
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Mathématiques",
+     "milestones": [
+      "DEC019",
+      "DEC020",
+      "DEC021"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Mouvement et relativité",
+     "milestones": [
+      "DEC022",
+      "DEC023",
+      "C09",
+      "C02"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Lumière",
+     "milestones": [
+      "DEC024",
+      "C08"
+     ]
+    },
+    {
+     "id": "f4",
+     "label": "Électromagnétisme",
+     "milestones": [
+      "DEC025",
+      "C04",
+      "C05"
+     ]
+    },
+    {
+     "id": "f5",
+     "label": "Énergie",
+     "milestones": [
+      "C06",
+      "C07"
+     ]
+    },
+    {
+     "id": "f6",
+     "label": "Masse et matière",
+     "milestones": [
+      "DEC006",
+      "C01"
+     ]
+    }
+   ],
+   "discipline": "Physique",
+   "id": "emc2",
+   "links": [
+    {
+     "evidence": "influence",
+     "id": "R01",
+     "justification": "Poynting présente explicitement sa loi comme dérivée de la théorie de Maxwell.",
+     "reserve": "Poynting s’appuie explicitement sur la théorie électromagnétique de Maxwell et cite son traité ; la dépendance au seul mémoire de 1865 n’est pas établie.",
+     "source": "C04",
+     "target": "C05",
+     "type": "INFLUENCES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "R02",
+     "justification": "Les publications datent respectivement du 26 septembre et du 21 novembre 1905 selon la bibliographie rapportée dans M00.",
+     "source": "C02",
+     "target": "C03",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "dependance",
+     "id": "R03",
+     "justification": "L’article de septembre renvoie explicitement à celui sur l’électrodynamique, note 1 p. 639, pour une relation de transformation de l’énergie lumineuse.",
+     "source": "C03",
+     "target": "C02",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "R04",
+     "justification": "Les publications datent de 1900 et 1905; aucune influence de Poincaré sur l’article de 1905 n’est affirmée.",
+     "source": "C01",
+     "target": "C03",
+     "type": "PRECEDES"
+    }
+   ],
+   "question": "Comment l’énergie intervient-elle dans l’inertie et la masse ?",
+   "selection_note": "Sélection éditoriale explicite de l’équipe scientifique : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
+   "status": "public",
+   "target": "C03",
+   "target_date": {
+    "day": 21,
+    "kind": "publication",
+    "month": 11,
+    "precision": "day",
+    "received": "1905-09-27",
+    "year": 1905
+   },
+   "title": "E = mc²"
+  }
+ ],
+ "milestones": {
+  "C01": {
+   "authors": [
+    "Henri Poincaré"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1900
+   },
+   "discipline": "Masse et matière",
+   "id": "C01",
+   "label": "Énergie et inertie du rayonnement",
+   "reference": {
+    "locator": "Archives néerlandaises, 2e série, 5, p. 252–278; p. 252 et 256",
+    "title": "Poincaré, La théorie de Lorentz et le principe de réaction (1900)",
+    "url": "https://fr.wikisource.org/wiki/La_th%C3%A9orie_de_Lorentz_et_le_principe_de_r%C3%A9action"
+   },
+   "status": "public",
+   "summary": "Poincaré étudie le bilan de quantité de mouvement du système électromagnétique et introduit un fluide fictif associé à l’énergie. Ce n’est pas encore une affirmation d’équivalence universelle masse-énergie."
+  },
+  "C02": {
+   "authors": [
+    "Albert Einstein"
+   ],
+   "date": {
+    "day": 26,
+    "kind": "publication",
+    "month": 9,
+    "precision": "day",
+    "received": "1905-06-30",
+    "year": 1905
+   },
+   "discipline": "Mouvement et relativité",
+   "id": "C02",
+   "label": "Électrodynamique des corps en mouvement",
+   "reference": {
+    "locator": "Annalen der Physik 322, p. 891–921; §§1–3, 7–8",
+    "title": "Einstein, Zur Elektrodynamik bewegter Körper (1905)",
+    "url": "https://doi.org/10.1002/andp.19053221004"
+   },
+   "status": "public",
+   "summary": "L’article développe une cinématique fondée sur le principe de relativité et la constance de la vitesse de la lumière; il traite notamment la transformation des grandeurs lumineuses.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Relativit%C3%A9_restreinte"
+  },
+  "C03": {
+   "authors": [
+    "Albert Einstein"
+   ],
+   "date": {
+    "day": 21,
+    "kind": "publication",
+    "month": 11,
+    "precision": "day",
+    "received": "1905-09-27",
+    "year": 1905
+   },
+   "discipline": "Masse et matière",
+   "id": "C03",
+   "label": "Inertie et contenu énergétique",
+   "reference": {
+    "locator": "Annalen der Physik 323, p. 639–641; note 1 p. 639 et conclusion p. 641",
+    "title": "Einstein, Ist die Trägheit eines Körpers von seinem Energieinhalt abhängig? (1905)",
+    "url": "https://doi.org/10.1002/andp.19053231314"
+   },
+   "status": "public",
+   "summary": "Un corps qui émet une énergie lumineuse L perd une masse L/c² dans l’argument de l’article. Ne pas confondre cette formulation historique avec la présentation moderne de l’énergie au repos.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/%C3%89quivalence_masse-%C3%A9nergie"
+  },
+  "C04": {
+   "authors": [
+    "James Clerk Maxwell"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1865
+   },
+   "discipline": "Électromagnétisme",
+   "id": "C04",
+   "label": "Théorie électromagnétique de la lumière",
+   "reference": {
+    "locator": "Phil. Trans. 155, p. 459–512; Part VI, théorie électromagnétique de la lumière",
+    "title": "Maxwell, A Dynamical Theory of the Electromagnetic Field (1865)",
+    "url": "https://library.si.edu/digital-library/book/dynamicaltheoryo00maxw"
+   },
+   "status": "public",
+   "summary": "Les phénomènes lumineux sont décrits comme des perturbations électromagnétiques propagées.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/%C3%89quations_de_Maxwell"
+  },
+  "C05": {
+   "authors": [
+    "John Henry Poynting"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1884
+   },
+   "discipline": "Électromagnétisme",
+   "id": "C05",
+   "label": "Transfert d’énergie dans le champ",
+   "reference": {
+    "locator": "Introduction et discussion finale; DOI 10.1098/rstl.1884.0016",
+    "title": "Poynting, On the Transfer of Energy in the Electromagnetic Field (1884)",
+    "url": "https://en.wikisource.org/wiki/On_the_Transfer_of_Energy_in_the_Electromagnetic_Field"
+   },
+   "status": "public",
+   "summary": "Le mémoire déduit de la théorie de Maxwell une loi de flux énergétique dans le champ.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Vecteur_de_Poynting"
+  },
+  "C06": {
+   "authors": [
+    "Hermann von Helmholtz"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1847
+   },
+   "discipline": "Énergie",
+   "id": "C06",
+   "label": "Conservation de la force (sens historique)",
+   "reference": {
+    "locator": "Mémoire de 1847, notice et édition numérisée; DOI 10.18452/378",
+    "note": "notice du texte d'origine",
+    "title": "Helmholtz, Über die Erhaltung der Kraft (1847)",
+    "url": "https://edoc.hu-berlin.de/items/b7191669-1e14-4934-96d4-dae3182ab985"
+   },
+   "reserve": "Le terme « force » appartient au vocabulaire scientifique de 1847 ; il ne désigne pas simplement la force mécanique au sens moderne. Le texte original n’a pas été entièrement collationné.",
+   "status": "public",
+   "summary": "Mémoire historique sur la conservation de la force au sens du XIXe siècle, jalon de l’histoire de la conservation de l’énergie.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Conservation_de_l%27%C3%A9nergie"
+  },
+  "C07": {
+   "authors": [
+    "James Prescott Joule"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1850
+   },
+   "discipline": "Énergie",
+   "id": "C07",
+   "label": "Équivalent mécanique de la chaleur",
+   "reference": {
+    "locator": "Phil. Trans. 140, p. 61–82; DOI 10.1098/rstl.1850.0004",
+    "note": "notice du texte d'origine",
+    "title": "Joule, On the Mechanical Equivalent of Heat (1850)",
+    "url": "https://catalogues.royalsociety.org/CalmView/Record.aspx?id=PT%2F37%2F3&src=CalmView.Catalog"
+   },
+   "reserve": "Publié en 1850 ; un manuscrit de 1849 existe, à ne pas confondre ; texte partiellement collationné.",
+   "status": "public",
+   "summary": "Étude expérimentale du rapport entre travail mécanique et chaleur; l’article de 1850 est distinct des expériences antérieures.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Exp%C3%A9rience_de_Joule"
+  },
+  "C08": {
+   "authors": [
+    "Albert A. Michelson",
+    "Edward W. Morley"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1887
+   },
+   "discipline": "Lumière",
+   "id": "C08",
+   "label": "Expérience interférométrique de Michelson et Morley",
+   "reference": {
+    "locator": "American Journal of Science s3-34(203), p. 333–345; p. 340–341 pour résultat (lecture de transcription à confirmer)",
+    "note": "notice du texte d'origine",
+    "title": "Michelson et Morley, On the Relative Motion of the Earth and the Luminiferous Ether (1887)",
+    "url": "https://doi.org/10.2475/ajs.s3-34.203.333"
+   },
+   "reserve": "Aucune influence directe de cette expérience sur Einstein n’est établie ici.",
+   "status": "public",
+   "summary": "Recherche d’un mouvement relatif de la Terre et de l’éther luminifère. Le déplacement mesuré était très inférieur à celui attendu dans le modèle testé.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Exp%C3%A9rience_de_Michelson_et_Morley"
+  },
+  "C09": {
+   "authors": [
+    "Hendrik A. Lorentz"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1904
+   },
+   "discipline": "Mouvement et relativité",
+   "id": "C09",
+   "label": "Électromagnétisme dans un système en mouvement",
+   "reference": {
+    "locator": "Proc. Royal Netherlands Academy 6, p. 809–831; introduction et transformations",
+    "title": "Lorentz, Electromagnetic phenomena in a system moving with any velocity smaller than that of light (1904)",
+    "url": "https://en.wikisource.org/wiki/Electromagnetic_phenomena"
+   },
+   "status": "public",
+   "summary": "Lorentz étudie les transformations et les hypothèses relatives aux électrons en mouvement dans son cadre théorique, distinct de la cinématique d’Einstein.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Transformations_de_Lorentz"
+  },
+  "DEC006": {
+   "authors": [
+    "Antoine-Laurent de Lavoisier"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1789
+   },
+   "discipline": "Chimie",
+   "id": "DEC006",
+   "label": "Chimie quantitative et bilan de matière",
+   "reference": {
+    "locator": "Paris, Cuchet, 1789, tome I ; partie I, chapitre XIII.",
+    "title": "Traité élémentaire de chimie",
+    "url": "https://fr.wikisource.org/wiki/Trait%C3%A9_%C3%A9l%C3%A9mentaire_de_chimie"
+   },
+   "status": "public",
+   "summary": "Le traité organise la chimie autour de mesures quantitatives et de bilans de matière, et expose une nomenclature et une théorie de la combustion renouvelées. Il constitue une synthèse historique, non un acte de priorité exclusif.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Trait%C3%A9_%C3%A9l%C3%A9mentaire_de_chimie"
+  },
+  "DEC019": {
+   "authors": [
+    "Euclide"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "approx",
+    "year": -300
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC019",
+   "label": "Organisation déductive de la géométrie",
+   "reference": {
+    "locator": "Livre I, notamment proposition 47 ; manuscrit D’Orville 301, copié en 888.",
+    "title": "Éléments",
+    "url": "https://www.claymath.org/online-resources/euclids-elements/"
+   },
+   "reserve": "Composition des Éléments vers 300 av. J.-C. (date approximative) ; les témoins manuscrits conservés sont postérieurs. Jalon de contexte géométrique, sans influence directe attestée ici.",
+   "status": "public",
+   "summary": "Les Éléments organisent de nombreux résultats géométriques en définitions, postulats et propositions démontrées. Le livre I contient notamment le théorème sur les carrés des côtés d’un triangle rectangle.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/%C3%89l%C3%A9ments_(Euclide)"
+  },
+  "DEC020": {
+   "authors": [
+    "René Descartes"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1637
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC020",
+   "label": "Géométrie algébrique de Descartes",
+   "reference": {
+    "locator": "Édition de 1637, pp. 296–413, livre I.",
+    "title": "La Géométrie",
+    "url": "https://fr.wikisource.org/wiki/La_G%C3%A9om%C3%A9trie_%28%C3%A9d._1637%29"
+   },
+   "status": "public",
+   "summary": "Descartes associe la résolution de problèmes géométriques à des opérations sur des grandeurs et à des équations algébriques.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/La_G%C3%A9om%C3%A9trie_%28Descartes%29"
+  },
+  "DEC021": {
+   "authors": [
+    "Gottfried Wilhelm Leibniz"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1684
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC021",
+   "label": "Publication du calcul différentiel de Leibniz",
+   "reference": {
+    "locator": "Acta eruditorum, octobre 1684, pp. 467–473.",
+    "title": "Nova methodus pro maximis & minimis, itemque tangentibus",
+    "url": "https://digitalcollections.hkust.edu.hk/Detail/objects/b540295"
+   },
+   "reserve": "Mémoire d’octobre 1684 identifié en fac-similé, mais pas entièrement collationné.",
+   "status": "public",
+   "summary": "Leibniz publie une méthode de calcul des tangentes et des extrema en introduisant des règles différentielles. Ce jalon est distinct des travaux de Newton et de la publication du calcul intégral.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Calcul_diff%C3%A9rentiel"
+  },
+  "DEC022": {
+   "authors": [
+    "Galileo Galilei"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1632
+   },
+   "discipline": "Physique",
+   "id": "DEC022",
+   "label": "Relativité du mouvement uniforme : expérience du navire",
+   "reference": {
+    "locator": "Deuxième journée, passage du navire, texte édité par Antonio Favaro.",
+    "title": "Dialogo sopra i due massimi sistemi del mondo",
+    "url": "https://it.wikisource.org/wiki/Dialogo_sopra_i_due_massimi_sistemi_del_mondo_tolemaico_e_copernicano/Giornata_seconda"
+   },
+   "status": "public",
+   "summary": "Galilée décrit des expériences effectuées dans un navire clos qui ne permettent pas de distinguer le repos d’un mouvement uniforme commun.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Relativit%C3%A9_galil%C3%A9enne"
+  },
+  "DEC023": {
+   "authors": [
+    "Isaac Newton"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1687
+   },
+   "discipline": "Physique",
+   "id": "DEC023",
+   "label": "Lois du mouvement et gravitation universelle",
+   "reference": {
+    "locator": "Édition 1687, lois du mouvement après les définitions ; livre III.",
+    "title": "Philosophiae naturalis principia mathematica",
+    "url": "https://library.si.edu/digital-library/book/philosophiaenat00newt"
+   },
+   "reserve": "Édition de 1687 identifiée, mais l’édition latine n’a pas été entièrement collationnée.",
+   "status": "public",
+   "summary": "Newton formule des lois du mouvement et développe une théorie mathématique de la gravitation qui relie mouvements terrestres et célestes.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Lois_du_mouvement_de_Newton"
+  },
+  "DEC024": {
+   "authors": [
+    "Hippolyte Fizeau"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1849
+   },
+   "discipline": "Physique",
+   "id": "DEC024",
+   "label": "Mesure terrestre de la vitesse de la lumière",
+   "reference": {
+    "locator": "Comptes rendus 29, pp. 90–92 (rectification p. 132).",
+    "title": "Sur une expérience relative à la vitesse de propagation de la lumière",
+    "url": "https://www.academie-sciences.fr/pdf/dossiers/Fizeau/Fizeau_pdf/CR1849_p90.pdf"
+   },
+   "status": "public",
+   "summary": "Fizeau utilise une roue dentée et un trajet lumineux aller-retour pour mesurer la durée de propagation de la lumière à l’échelle terrestre.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Exp%C3%A9rience_de_Fizeau"
+  },
+  "DEC025": {
+   "authors": [
+    "Michael Faraday"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1832
+   },
+   "discipline": "Physique",
+   "id": "DEC025",
+   "label": "Induction électromagnétique",
+   "reference": {
+    "locator": "Philosophical Transactions, première série, §§1–2.",
+    "title": "Experimental Researches in Electricity",
+    "url": "https://doi.org/10.1098/rstl.1832.0006"
+   },
+   "reserve": "Expériences réalisées et mémoire présenté en 1831, publication en 1832 ; texte consulté dans un recueil ultérieur, édition originale non entièrement collationnée.",
+   "status": "public",
+   "summary": "Faraday présente des expériences de production de courants électriques par induction et à partir du magnétisme. Le mémoire a été lu en novembre 1831 et publié en 1832.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Induction_%C3%A9lectromagn%C3%A9tique"
+  }
+ }
+}

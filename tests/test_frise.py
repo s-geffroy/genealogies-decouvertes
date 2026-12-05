@@ -164,13 +164,14 @@ class Frise(unittest.TestCase):
     def test_apercu_prive_de_la_version_publique(self):
         p = self.page()
         p.goto(f"{BASE}apercu/#/g/emc2"); p.wait_for_selector("#svg .target")
-        self.assertIn("non approuvé", p.locator("#notice").inner_text())
+        notice = p.locator("#notice").inner_text()                                 # décision approuvée : plus d'essai
+        self.assertNotIn("non approuvé", notice); self.assertIn("Première frise publiée", notice)
         self.assertEqual(p.locator("#svg .ms").count(), 16)                        # 16 jalons + la cible
         p.goto(f"{BASE}apercu/#/g/emc2/DEC023"); p.wait_for_selector("#card:not([hidden])")
         self.assertIn("Réserve", p.locator("#c-body .reserve").inner_text())
         p.goto(f"{BASE}apercu/#/g/emc2/C05"); p.wait_for_selector("#card:not([hidden])")
         txt = p.locator("#c-body").inner_text()
-        self.assertIn("Traité de 1873", txt)                                      # réserve sur R01
+        self.assertIn("cite son traité", txt)                                     # réserve sur R01 (v3)
         self.assertNotIn("Faraday", txt)                                           # DL014 retiré
         p.wait_for_timeout(300); p.screenshot(path=str(OUT / "apercu_C05.png"))
         self.assertEqual(p.errors, [])

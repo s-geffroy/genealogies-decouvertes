@@ -17,7 +17,8 @@ DEC3B = "/specs/archives/genealogies_lot03b_20261204.zip"
 DEC3C = "/specs/archives/genealogies_lot03c_20261204.zip"
 DEC3D = "/specs/archives/genealogies_lot03d_20261204.zip"
 DEC4 = "/specs/archives/genealogies_lot04_20261204.zip"
-EMC2_V2 = "/curation/decision_publication_emc2_PROPOSITION_v2.json"
+EMC2_V3 = "/curation/decision_publication_emc2_PROPOSITION_v3.json"
+EMC2_OK = "/curation/decision_publication_emc2_APPROVED.json"
 DATES = "/specs/archives/dates_20261204_proposition.json"
 
 
@@ -258,7 +259,7 @@ class Lot04EtApercu(unittest.TestCase):
         self.assertIn("DL023", [l["id"] for l in self.g["chimie"]["links"]])       # nomenclature 1787 -> Traité 1789
 
     def test_apercu_trial(self):
-        code, d, t = run("--decision", EMC2_V2, "--trial", mode="publish", fixtures=False)
+        code, d, t = run("--decision", EMC2_V3, "--trial", mode="publish", fixtures=False)
         self.assertEqual(code, 0)
         mf = json.loads(Path(t, "manifest.json").read_text())
         self.assertIs(mf["trial"], True)
@@ -268,11 +269,25 @@ class Lot04EtApercu(unittest.TestCase):
         self.assertEqual(sorted(i for i, m in d["milestones"].items() if m.get("reserve")),
                          ["C06", "C07", "C08", "DEC019", "DEC021", "DEC023", "DEC025"])
         # sans --trial, la même proposition est refusée ; --trial hors publish aussi
-        self.assertEqual(run("--decision", EMC2_V2, mode="publish", fixtures=False)[0], 2)
+        self.assertEqual(run("--decision", EMC2_V3, mode="publish", fixtures=False)[0], 2)
         self.assertEqual(run("--trial")[0], 2)
 
+    def test_decision_approuvee_identique_a_la_v3(self):
+        v3, ok = json.loads(Path(EMC2_V3).read_text()), json.loads(Path(EMC2_OK).read_text())
+        self.assertEqual((ok["status"], ok["apply_allowed"]), ("APPROVED", True))
+        self.assertTrue(ok["approved_by"] and ok["approved_at"])
+        self.assertEqual({k: v for k, v in ok.items() if k not in ("status", "apply_allowed", "approved_by", "approved_at", "basis")},
+                         {k: v for k, v in v3.items() if k not in ("status", "apply_allowed", "approved_by", "approved_at", "basis")})
+        code, d, t = run("--decision", EMC2_OK, mode="publish", fixtures=False)
+        self.assertEqual(code, 0)
+        mf = json.loads(Path(t, "manifest.json").read_text())
+        self.assertNotIn("trial", mf)
+        self.assertNotIn("approved_by", Path(t, "manifest.json").read_text() + Path(t, "genealogies.json").read_text())
+        _, d3, _ = run("--decision", EMC2_V3, "--trial", mode="publish", fixtures=False)
+        self.assertEqual(d, d3)                                                     # même contenu que l'aperçu v3
+
     def test_reserve_sur_objet_non_publie_refusee(self):
-        dec = json.loads(Path(EMC2_V2).read_text())
+        dec = json.loads(Path(EMC2_V3).read_text())
         dec["reserves"]["DL014"] = "lien exclu"
         with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as f:
             json.dump(dec, f)
