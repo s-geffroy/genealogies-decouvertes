@@ -1,0 +1,34 @@
+{
+ "id": "sport",
+ "title": "Sport aux règles écrites",
+ "kind": "invention",
+ "discipline": "Sport",
+ "question": "Comment en est-on venu à jouer au football selon des règles écrites communes ?",
+ "target": "DEC1065",
+ "source_recipe": "GEN-SPORT-164",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Jeux de balle populaires et pédagogues",
+   "milestones": [
+    "DEC1066",
+    "DEC1067",
+    "DEC1068"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Codes écrits des écoles et des clubs",
+   "milestones": [
+    "DEC1069",
+    "DEC1070",
+    "DEC1071"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

@@ -649,6 +649,75 @@
    "branches": [
     {
      "id": "f1",
+     "label": "Lettre de change et droit commercial",
+     "milestones": [
+      "DEC1055",
+      "DEC1056",
+      "DEC1058"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Banques, dépôts et compensation",
+     "milestones": [
+      "DEC1054",
+      "DEC758",
+      "DEC1057"
+     ]
+    }
+   ],
+   "discipline": "Droit",
+   "id": "banque_cheque",
+   "kind": "service",
+   "links": [
+    {
+     "evidence": "dependance",
+     "id": "DL317",
+     "justification": "Chalmers, rédacteur de la loi, écrit que ses dispositions viennent mot pour mot de son digeste : « For the most part the propositions of the Act were taken word for word from the propositions of the Digest ».",
+     "source": "DEC1053",
+     "target": "DEC1058",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL318",
+     "justification": "Chalmers compare droit anglais et français et cite l'ordonnance : « The French law, however, was embodied in a Code by the 'Ordonnance de 1673' ».",
+     "source": "DEC1058",
+     "target": "DEC1055",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL319",
+     "justification": "Chalmers renvoie à Pothier pour les points douteux : « reference is occasionally made to Pothier » ; il cite « Pothier, Traité du Contrat de Change » dans sa liste d'autorités.",
+     "source": "DEC1058",
+     "target": "DEC1056",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL320",
+     "justification": "Pothier pose comme condition : « Il faut que la lettre de change soit revêtue des formes prescrites par l'ordonnance de 1673 », puis commente l'article premier du titre 5.",
+     "source": "DEC1056",
+     "target": "DEC1055",
+     "type": "DEPENDS_ON"
+    }
+   ],
+   "question": "Comment en est-on venu à payer par chèque tiré sur une banque ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur le service.",
+   "status": "public",
+   "target": "DEC1053",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1882
+   },
+   "title": "Banque et chèque"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
      "label": "Piles et accumulateurs",
      "milestones": [
       "DEC123",
@@ -819,6 +888,81 @@
     "year": 1879
    },
    "title": "Bicyclette"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Brasser sans comprendre",
+     "milestones": [
+      "DEC1031",
+      "DEC1032"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "La levure, être vivant",
+     "milestones": [
+      "DEC1033",
+      "DEC1034",
+      "DEC1035"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Conserver par la chaleur",
+     "milestones": [
+      "DEC702"
+     ]
+    }
+   ],
+   "discipline": "Biologie",
+   "id": "biere",
+   "kind": "decouverte",
+   "links": [
+    {
+     "evidence": "dependance",
+     "id": "DL309",
+     "justification": "Pasteur rappelle que son mémoire de 1857 a fondé la théorie : « mon travail sur la fermentation lactique […] où j'ai établi pour la première fois que le ferment lactique est un être organisé vivant ».",
+     "source": "DEC1030",
+     "target": "DEC1035",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL310",
+     "justification": "Pasteur cite les observations microscopiques de la levure : « Cagnard-Latour et Schwann reprirent les observations de Leuwenhoeck […] et ils découvrirent que ces mêmes cellules végètent et se multiplient par bourgeonnement ».",
+     "source": "DEC1030",
+     "target": "DEC1034",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL311",
+     "justification": "Pasteur rappelle la découverte de Cagniard-Latour : « M. Cagniard-Latour, reconnaît que le ferment de la fermentation alcoolique est une petite plante cellulaire ».",
+     "source": "DEC1030",
+     "target": "DEC1033",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL312",
+     "justification": "Pour ses cultures, Pasteur emploie des moûts stérilisés par la méthode d'Appert : « je me servais des moûts de raisin ou de bière conservés par la méthode d'Appert ».",
+     "source": "DEC1030",
+     "target": "DEC702",
+     "type": "DEPENDS_ON"
+    }
+   ],
+   "question": "Comment en est-on venu à comprendre et maîtriser la fermentation de la bière ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
+   "status": "public",
+   "target": "DEC1030",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1876
+   },
+   "title": "Bière"
   },
   {
    "branches": [
@@ -1274,6 +1418,59 @@
     "year": 1854
    },
    "title": "Chasse d'eau"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Chauffer toute la maison depuis un foyer",
+     "milestones": [
+      "DEC953",
+      "DEC946",
+      "DEC1027",
+      "DEC1028"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Mesurer et régler la température",
+     "milestones": [
+      "DEC954",
+      "DEC1029"
+     ]
+    }
+   ],
+   "discipline": "Technique",
+   "id": "chauffage_central",
+   "kind": "invention",
+   "links": [
+    {
+     "evidence": "anteriorite",
+     "id": "DL307",
+     "justification": "Hood cite le traité de Tredgold comme seul ouvrage antérieur expliquant la circulation de l'eau, tout en jugeant son explication erronée : « Mr. Tredgold's work on heating by steam ; and the effect is there referred entirely to an erroneous cause ».",
+     "source": "DEC1028",
+     "target": "DEC1027",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL308",
+     "justification": "Tredgold rapproche sa méthode de réglage par trappe de celle des Romains pour le laconicum et renvoie à Vitruve, livre V, chap. 10 : « This method appears to be nearly the same as the Romans employed […] See Vitruvius, lib. V. cap. x. »",
+     "source": "DEC1027",
+     "target": "DEC953",
+     "type": "PRECEDES"
+    }
+   ],
+   "question": "Comment en est-on venu à régler le chauffage d'une maison par un thermostat d'ambiance ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention.",
+   "status": "public",
+   "target": "DEC1026",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1886
+   },
+   "title": "Chauffage central et thermostat"
   },
   {
    "branches": [
@@ -1746,6 +1943,81 @@
    "branches": [
     {
      "id": "f1",
+     "label": "Règles de circulation des attelages",
+     "milestones": [
+      "DEC1060"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Encadrer le véhicule à moteur",
+     "milestones": [
+      "DEC1061",
+      "DEC383",
+      "DEC1062",
+      "DEC1063"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Règles internationales et signalisation",
+     "milestones": [
+      "DEC1064"
+     ]
+    }
+   ],
+   "discipline": "Droit",
+   "id": "code_route",
+   "kind": "service",
+   "links": [
+    {
+     "evidence": "anteriorite",
+     "id": "DL321",
+     "justification": "La loi de 1930 abroge entièrement celle de 1903 : « 3 Edw. 7. c. 36 The Motor Car Act, 1903. The whole Act ».",
+     "source": "DEC1059",
+     "target": "DEC1063",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL322",
+     "justification": "La loi de 1930 abroge une disposition de la loi de 1835 : « The Highways Act, 1835. Section seventy-six so far as it relates to motor vehicles and trailers ».",
+     "source": "DEC1059",
+     "target": "DEC1060",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL323",
+     "justification": "La loi de 1903 se présente comme une modification de celle de 1896 : « An Act to amend the Locomotives on Highways Act, 1896 ».",
+     "source": "DEC1063",
+     "target": "DEC1062",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL324",
+     "justification": "L'annexe de la loi de 1896 écarte pour les automobiles légères la loi de 1865 : « Enactments which are not to apply to light locomotives… The Locomotives Act, 1865 (28 & 29 Vict. c. 83.) ».",
+     "source": "DEC1062",
+     "target": "DEC1061",
+     "type": "PRECEDES"
+    }
+   ],
+   "question": "Comment en est-on venu à un code de conduite pour tous les usagers de la route ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur le service.",
+   "status": "public",
+   "target": "DEC1059",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1930
+   },
+   "title": "Code de la route"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
      "label": "Cuire et chauffer en récipient fermé",
      "milestones": [
       "DEC186",
@@ -1822,6 +2094,42 @@
     "year": 1958
    },
    "title": "Pilule contraceptive"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Rendre le tissu étanche",
+     "milestones": [
+      "DEC856",
+      "DEC486",
+      "DEC1043",
+      "DEC1044"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Absorber puis jeter",
+     "milestones": [
+      "DEC982",
+      "DEC1045"
+     ]
+    }
+   ],
+   "discipline": "Technique",
+   "id": "couches",
+   "kind": "invention",
+   "links": [],
+   "question": "Comment en est-on venu à la couche étanche en film plastique ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention.",
+   "status": "public",
+   "target": "DEC1042",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1949
+   },
+   "title": "Couches et protections hygiéniques"
   },
   {
    "branches": [
@@ -5409,6 +5717,57 @@
    "branches": [
     {
      "id": "f1",
+     "label": "Naissance et nature de la monnaie",
+     "milestones": [
+      "DEC1047",
+      "DEC1048"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Contre l'altération des monnaies",
+     "milestones": [
+      "DEC1049",
+      "DEC1050",
+      "DEC1051"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Rapport légal de l'or à l'argent en Angleterre",
+     "milestones": [
+      "DEC1052"
+     ]
+    }
+   ],
+   "discipline": "Économie",
+   "id": "monnaie",
+   "kind": "invention",
+   "links": [
+    {
+     "evidence": "anteriorite",
+     "id": "DL316",
+     "justification": "Oresme reprend l'exemple d'Aristote sur le roi Midas pour montrer que la monnaie est une richesse artificielle : « sicut exemplificat Aristoteles de rege cupido, qui oravit, ut quidquid ipse tangeret, aurum esset ».",
+     "source": "DEC1049",
+     "target": "DEC1048",
+     "type": "PRECEDES"
+    }
+   ],
+   "question": "Comment en est-on venu à fixer par la loi la valeur des pièces d'or et d'argent ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention.",
+   "status": "public",
+   "target": "DEC1046",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1717
+   },
+   "title": "Monnaie"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
      "label": "Le courant agit sur l'aimant",
      "milestones": [
       "DEC124",
@@ -7834,6 +8193,109 @@
     "year": 2007
    },
    "title": "Smartphone"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Le gaz des eaux minérales",
+     "milestones": [
+      "DEC114",
+      "DEC1037"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Gazéifier l'eau à volonté",
+     "milestones": [
+      "DEC1038",
+      "DEC1039",
+      "DEC1040"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Garder le gaz en bouteille",
+     "milestones": [
+      "DEC1041"
+     ]
+    }
+   ],
+   "discipline": "Chimie",
+   "id": "sodas",
+   "kind": "invention",
+   "links": [
+    {
+     "evidence": "dependance",
+     "id": "DL313",
+     "justification": "Priestley fonde sa méthode sur la découverte de Black : « Dr. Black found that limestone, and all calcareous substances, contain fixed air ».",
+     "source": "DEC1038",
+     "target": "DEC114",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL314",
+     "justification": "Priestley s'appuie sur Brownrigg pour identifier l'air à dissoudre : « Dr. Brownrigg farther discovered that Pyrmont, and other mineral waters […] contain a considerable proportion of this very kind of air ».",
+     "source": "DEC1038",
+     "target": "DEC1037",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL315",
+     "justification": "Nooth conçoit son appareil pour corriger celui de Priestley : « The ingenious Dr. Priestley, however, is the only one that has published any description of an apparatus, calculated intirely for this purpose ».",
+     "source": "DEC1039",
+     "target": "DEC1038",
+     "type": "DEPENDS_ON"
+    }
+   ],
+   "question": "Comment en est-on venu à mettre en bouteille des boissons gazeuses sous pression ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention.",
+   "status": "public",
+   "target": "DEC1036",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1891
+   },
+   "title": "Eau gazeuse et sodas"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Jeux de balle populaires et pédagogues",
+     "milestones": [
+      "DEC1066",
+      "DEC1067",
+      "DEC1068"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Codes écrits des écoles et des clubs",
+     "milestones": [
+      "DEC1069",
+      "DEC1070",
+      "DEC1071"
+     ]
+    }
+   ],
+   "discipline": "Sport",
+   "id": "sport",
+   "kind": "invention",
+   "links": [],
+   "question": "Comment en est-on venu à jouer au football selon des règles écrites communes ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention.",
+   "status": "public",
+   "target": "DEC1065",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1863
+   },
+   "title": "Sport aux règles écrites"
   },
   {
    "branches": [
@@ -12466,6 +12928,91 @@
    "summary": "Article de P. Selényi (laboratoire Tungsram, Újpest) sur l'enregistrement électrographique de phénomènes électriques rapides.",
    "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
   },
+  "DEC1026": {
+   "authors": [
+    "Albert M. Butz"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1886
+   },
+   "discipline": "Technique",
+   "id": "DEC1026",
+   "label": "Le régulateur de tirage à thermostat de Butz",
+   "reference": {
+    "locator": "Spécification, 1er paragraphe (« designed to operate the dampers or valves of a furnace or stove as the temperature rises or falls in the rooms whose temperature is to be regulated ») ; année = délivrance (4 mai 1886) car la date de dépôt est illisible dans l'OCR (« December 14, 1855 », coquille d'OCR) ; texte lu dans la couche texte du fac-similé et sur la page Google Patents",
+    "title": "A. M. Butz, « Thermo-electric damper-regulator and alarm », brevet américain US 341,092, 4 mai 1886",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US341092.pdf"
+   },
+   "short": "Butz",
+   "status": "public",
+   "summary": "Un thermostat bimétallique placé dans la pièce à chauffer ferme un circuit électrique qui actionne, par un moteur à ressort, le clapet de tirage de la chaudière ; un second circuit fait sonner une alarme quand la pièce se refroidit et que le foyer doit être rechargé.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Thermostat"
+  },
+  "DEC1027": {
+   "authors": [
+    "Thomas Tredgold"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1824
+   },
+   "discipline": "Technique",
+   "id": "DEC1027",
+   "label": "Chauffer les bâtiments par la vapeur",
+   "reference": {
+    "locator": "Préface, p. viii-ix (« The third chapter treats of the effect of steam, in distributing heat, and the quantity of fuel that will produce a given effect in warming rooms ») ; OCR archive.org",
+    "title": "T. Tredgold, Principles of warming and ventilating public buildings, dwelling-houses, manufactories, hospitals, hot-houses, conservatories, &c., Londres, J. Taylor, 1824",
+    "url": "https://archive.org/details/b21365283"
+   },
+   "short": "Tredgold",
+   "status": "public",
+   "summary": "Traité qui compare les manières de distribuer la chaleur dans les bâtiments (feux ouverts, vapeur, poêles) et donne des règles pratiques pour dimensionner la surface des tuyaux de vapeur et la quantité de combustible nécessaires pour chauffer une pièce."
+  },
+  "DEC1028": {
+   "authors": [
+    "Charles Hood"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1837
+   },
+   "discipline": "Technique",
+   "id": "DEC1028",
+   "label": "Chauffer les bâtiments à l'eau chaude",
+   "reference": {
+    "locator": "Introduction, p. 4-5 (« The origin of the invention of employing hot water for diffusing artificial heat, appears to be hid in considerable obscurity ») et chap. I (« Cause of Circulation of the Water — Force of Gravity ») ; OCR archive.org",
+    "title": "C. Hood, A practical treatise on warming buildings by hot water, and an inquiry into the laws of radiant and conducted heat, Londres, Whittaker, 1837",
+    "url": "https://archive.org/details/practicaltreatis00hood"
+   },
+   "short": "Hood",
+   "status": "public",
+   "summary": "Premier traité consacré au chauffage des bâtiments par circulation d'eau chaude dans des tuyaux : Hood explique la circulation de l'eau par la différence de poids entre colonnes chaude et froide et retrace l'origine française du procédé."
+  },
+  "DEC1029": {
+   "authors": [
+    "Warren S. Johnson"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1883
+   },
+   "discipline": "Technique",
+   "id": "DEC1029",
+   "label": "Le télé-thermoscope électrique de Johnson",
+   "reference": {
+    "locator": "Spécification (« devices adapted to indicate, at any convenient point, the relative temperature in rooms, conservatories, cellars, &c. ») ; année = dépôt (8 avril 1883) ; couche texte du fac-similé",
+    "title": "W. S. Johnson, « Electric tele-thermoscope », brevet américain US 281,884, 24 juillet 1883 (demande du 8 avril 1883)",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US281884.pdf"
+   },
+   "short": "Johnson",
+   "status": "public",
+   "summary": "Une spirale bimétallique placée dans une pièce ferme un circuit électrique quand la température s'écarte de la valeur choisie, et un indicateur à électro-aimants signale à distance « froid » ou « chaud »."
+  },
   "DEC103": {
    "authors": [
     "William Petty"
@@ -12487,6 +13034,222 @@
    "summary": "Développe une approche quantitative de la population, des revenus et de la puissance économique.",
    "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
   },
+  "DEC1030": {
+   "authors": [
+    "Louis Pasteur"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1876
+   },
+   "discipline": "Biologie",
+   "id": "DEC1030",
+   "label": "Études sur la bière : les ferments de maladie",
+   "reference": {
+    "locator": "chap. II, p. 19 (« Toute altération maladive dans la qualité de la bière coïncide avec le développement d'organismes microscopiques étrangers à la nature de la levure de bière proprement dite ») ; OCR archive.org",
+    "title": "L. Pasteur, Études sur la bière : ses maladies, causes qui les provoquent, procédé pour la rendre inaltérable ; avec une théorie nouvelle de la fermentation, Paris, Gauthier-Villars, 1876",
+    "url": "https://archive.org/details/etudessurlabires00past"
+   },
+   "short": "Pasteur",
+   "status": "public",
+   "summary": "Pasteur établit que toute altération de la bière coïncide avec le développement d'organismes microscopiques étrangers à la levure, et en tire des procédés pour brasser avec une levure pure et rendre la bière inaltérable, notamment en la chauffant.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Louis_Pasteur"
+  },
+  "DEC1031": {
+   "authors": [
+    "Pline l'Ancien"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "approx",
+    "year": 77
+   },
+   "discipline": "Biologie",
+   "id": "DEC1031",
+   "label": "L'écume de la bière sert de levain",
+   "reference": {
+    "locator": "XVIII, 68 (« Galliae et Hispaniae frumento in potum resoluto quibus diximus generibus spuma ita concreta pro fermento utuntur, qua de causa levior illis quam ceteris panis »)",
+    "title": "Pline l'Ancien, Naturalis Historia, livre XVIII (texte latin, Wikisource)",
+    "url": "https://la.wikisource.org/wiki/Naturalis_Historia/Liber_XVIII"
+   },
+   "short": "Pline l'Ancien",
+   "status": "public",
+   "summary": "Pline note que les peuples de Gaule et d'Hispanie, qui font de la boisson avec du grain, recueillent l'écume qui se forme et s'en servent comme levain, ce qui rend leur pain plus léger.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Histoire_naturelle_%28Pline_l%27Ancien%29"
+  },
+  "DEC1032": {
+   "authors": [
+    "Tacite"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "approx",
+    "year": 98
+   },
+   "discipline": "Biologie",
+   "id": "DEC1032",
+   "label": "La boisson d'orge des Germains",
+   "reference": {
+    "locator": "chap. 23 (« Potui umor ex hordeo aut frumento, in quandam similitudinem vini corruptus »)",
+    "title": "Tacite, De origine et situ Germanorum (Germania) (texte latin, Wikisource)",
+    "url": "https://la.wikisource.org/wiki/De_origine_et_situ_Germanorum_(Germania)"
+   },
+   "short": "Tacite",
+   "status": "public",
+   "summary": "Tacite décrit la boisson des Germains : un liquide tiré de l'orge ou du blé, « corrompu » par fermentation jusqu'à ressembler au vin."
+  },
+  "DEC1033": {
+   "authors": [
+    "Charles Cagniard-Latour"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1837
+   },
+   "discipline": "Biologie",
+   "id": "DEC1033",
+   "label": "La levure de bière est un être vivant",
+   "reference": {
+    "locator": "p. 906 (« La levure de bierre, est un amas de petits corps globuleux susceptibles de se reproduire, conséquemment organisés, et non une substance inerte ou purement chimique ») ; OCR archive.org",
+    "title": "C. Cagniard-Latour, « Mémoire sur la fermentation vineuse » (résumé de l'auteur), Comptes rendus hebdomadaires des séances de l'Académie des sciences, t. 4, 1837, p. 905-906",
+    "url": "https://archive.org/details/comptesrendusheb04scie"
+   },
+   "short": "Cagniard-Latour",
+   "status": "public",
+   "summary": "En étudiant la fermentation au microscope, Cagniard-Latour conclut que la levure de bière est un amas de petits corps organisés qui se reproduisent, appartiennent au règne végétal et ne transforment le sucre en alcool qu'à l'état vivant."
+  },
+  "DEC1034": {
+   "authors": [
+    "Th. Schwann"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1837
+   },
+   "discipline": "Biologie",
+   "id": "DEC1034",
+   "label": "La fermentation alcoolique due à une plante",
+   "reference": {
+    "locator": "p. 187-189 (« Es drängte sich sofort der Gedanke auf, dass vielleicht auch die Weingährung eine Zersetzung des Zuckers sey, welche durch die Entwicklung von Infusorien oder irgend einer Pflanze veranlasst werde ») ; texte lu dans l'OCR archive.org sim_annalen-der-physik_1837_41_5",
+    "title": "Th. Schwann, « Vorläufige Mittheilung, betreffend Versuche über die Weingährung und Fäulniss », Annalen der Physik und Chemie, 117 (= Poggendorff 41), 1837, p. 184-193, doi:10.1002/andp.18371170517",
+    "url": "https://doi.org/10.1002/andp.18371170517"
+   },
+   "short": "Schwann",
+   "status": "public",
+   "summary": "Schwann montre qu'une solution sucrée additionnée de levure et chauffée ne fermente pas si l'air qu'on y introduit a été chauffé au rouge, et voit au microscope que la levure de bière est faite de grains en chapelets qui bourgeonnent comme une plante.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Theodor_Schwann"
+  },
+  "DEC1035": {
+   "authors": [
+    "Louis Pasteur"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1857
+   },
+   "discipline": "Biologie",
+   "id": "DEC1035",
+   "label": "Le ferment lactique est un être organisé",
+   "reference": {
+    "locator": "p. 914 (« de même qu'il existe un ferment alcoolique, la levure de bière […] de même il y a un ferment particulier, une levure lactique ») ; OCR archive.org",
+    "title": "L. Pasteur, « Mémoire sur la fermentation appelée lactique » (extrait par l'auteur), Comptes rendus hebdomadaires des séances de l'Académie des sciences, t. 45, 1857, p. 913-916",
+    "url": "https://archive.org/details/comptesrendusheb45acad"
+   },
+   "short": "Pasteur",
+   "status": "public",
+   "summary": "Contre Liebig, Pasteur soutient que, comme la levure de bière pour l'alcool, une « levure lactique » vivante est toujours présente quand le sucre devient acide lactique, la matière azotée ne servant que d'aliment à ce ferment.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Louis_Pasteur"
+  },
+  "DEC1036": {
+   "authors": [
+    "William Painter"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1891
+   },
+   "discipline": "Chimie",
+   "id": "DEC1036",
+   "label": "La capsule couronne de Painter",
+   "reference": {
+    "locator": "Spécification (« the first to devise methods and means by which in the use of such caps and disks liquids can be bottled under even the highest gaseous pressures employed in this art ») ; année = dépôt (19 mai 1891) ; texte OCR lu sur la page Google Patents (le PDF n'a pas de couche texte)",
+    "title": "W. Painter, « Bottle-sealing device », brevet américain US 468,226, 2 février 1892 (demande du 19 mai 1891)",
+    "url": "https://patents.google.com/patent/US468226A/en"
+   },
+   "short": "Painter",
+   "status": "public",
+   "summary": "Painter scelle les bouteilles par un disque compressible pressé sur le goulot et maintenu par une capsule métallique dont le bord est serti sous un bourrelet du col, ce qui permet d'embouteiller des liquides sous les plus fortes pressions de gaz."
+  },
+  "DEC1037": {
+   "authors": [
+    "William Brownrigg"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1765
+   },
+   "discipline": "Chimie",
+   "id": "DEC1037",
+   "label": "L'« esprit » gazeux des eaux de Spa",
+   "reference": {
+    "locator": "p. 219 (« it enters the composition of the waters of Pyrmont and Spa […] and that it constitutes the volatile principle of those waters, called their spirit ») ; texte lu dans l'OCR archive.org philtrans00212830",
+    "title": "W. Brownrigg, « An experimental enquiry into the mineral elastic spirit, or air, contained in Spa water; as well as into the mephitic qualities of this spirit », Philosophical Transactions of the Royal Society of London, 55, 1765, p. 218-243, doi:10.1098/rstl.1765.0027",
+    "url": "https://doi.org/10.1098/rstl.1765.0027"
+   },
+   "short": "Brownrigg",
+   "status": "public",
+   "summary": "Brownrigg montre que l'« esprit » piquant des eaux de Spa et de Pyrmont, dont dépendent leurs vertus, est un air particulier, le même que le « choke-damp » des mines, qu'il recueille et étudie sur place à Spa.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/William_Brownrigg"
+  },
+  "DEC1038": {
+   "authors": [
+    "Joseph Priestley"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1772
+   },
+   "discipline": "Chimie",
+   "id": "DEC1038",
+   "label": "Imprégner l'eau d'air fixe",
+   "reference": {
+    "locator": "Préface, p. 1-3 (« I think myself fortunate in having hit upon a very easy method of communicating this air […] to any kind of water ») ; OCR archive.org",
+    "title": "J. Priestley, Directions for impregnating water with fixed air; in order to communicate to it the peculiar spirit and virtues of Pyrmont water, and other mineral waters of a similar nature, Londres, J. Johnson, 1772",
+    "url": "https://archive.org/details/b30364978"
+   },
+   "short": "Priestley",
+   "status": "public",
+   "summary": "Priestley publie une méthode simple pour dissoudre dans n'importe quelle eau l'« air fixe » (gaz carbonique) tiré de la craie et d'un acide, afin d'imiter l'eau de Pyrmont et d'en fournir aux marins contre le scorbut.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Joseph_Priestley"
+  },
+  "DEC1039": {
+   "authors": [
+    "John Mervin Nooth"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1775
+   },
+   "discipline": "Chimie",
+   "id": "DEC1039",
+   "label": "L'appareil de Nooth pour l'eau gazeuse",
+   "reference": {
+    "locator": "p. 59-60 ; texte lu dans l'OCR archive.org philtrans05624968",
+    "title": "J. M. Nooth, « The description of an apparatus for impregnating water with fixed air; and of the manner of conducting that process », Philosophical Transactions of the Royal Society of London, 65, 1775, p. 59-66, doi:10.1098/rstl.1775.0005",
+    "url": "https://doi.org/10.1098/rstl.1775.0005"
+   },
+   "short": "Nooth",
+   "status": "public",
+   "summary": "Nooth décrit un appareil de verre pour imprégner l'eau de gaz carbonique sans la vessie de l'appareil de Priestley, qui donnait à l'eau un goût désagréable, et plus facile à conduire."
+  },
   "DEC104": {
    "authors": [
     "Richard Cantillon"
@@ -12507,6 +13270,224 @@
    "status": "public",
    "summary": "Analyse échanges, prix, revenus et circulation économique.",
    "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC1040": {
+   "authors": [
+    "Torbern Bergman"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1775
+   },
+   "discipline": "Chimie",
+   "id": "DEC1040",
+   "label": "Fabriquer des eaux minérales artificielles",
+   "reference": {
+    "locator": "p. 177-178 (« Sed primum cognoscendae sunt hae aquae, dein imitandae ») ; note de l'auteur p. 177 (« Haec Commentatio Actis Stockholmiensibus anni 1775 inserta est, suecico conscripta idiomate ») ; année = première parution 1775 selon cette note ; OCR archive.org",
+    "title": "T. Bergman, « De aquis medicatis frigidis, arte parandis », Opuscula physica et chemica, vol. 1, Leipzig, 1780, p. 177 et s. (version latine d'un mémoire paru en suédois dans les actes de l'Académie de Stockholm de 1775)",
+    "url": "https://archive.org/details/b33281105_0001"
+   },
+   "short": "Bergman",
+   "status": "public",
+   "summary": "Pour éviter d'importer à grands frais les eaux de Seltz, de Spa et de Pyrmont, Bergman les analyse puis propose de les imiter en ajoutant à l'eau chargée d'acide aérien (gaz carbonique) les sels qui caractérisent chacune.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Torbern_Olof_Bergman"
+  },
+  "DEC1041": {
+   "authors": [
+    "Hiram Codd"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1872
+   },
+   "discipline": "Chimie",
+   "id": "DEC1041",
+   "label": "La bouteille à bille de Codd",
+   "reference": {
+    "locator": "Spécification (« the bottle when filled is closed by a glass ball held by the pressure within the bottle against a ring of elastic material ») ; année = date du brevet (aucune date de dépôt imprimée ; brevets anglais de 1870 et 1871 cités dans la redélivrance US RE8372) ; couche texte du fac-similé",
+    "title": "H. Codd, « Improvement in bottles », brevet américain US 129,652, 23 juillet 1872",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US129652.pdf"
+   },
+   "short": "Codd",
+   "status": "public",
+   "summary": "Codd ferme les bouteilles de boissons gazeuses par une bille de verre que la pression intérieure plaque contre un anneau élastique logé dans le goulot ; un étranglement du col retient la bille quand on l'enfonce pour ouvrir."
+  },
+  "DEC1042": {
+   "authors": [
+    "Marion Donovan"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1949
+   },
+   "discipline": "Technique",
+   "id": "DEC1042",
+   "label": "La culotte de couche en film plastique de Donovan",
+   "reference": {
+    "locator": "Col. 1 (« Formerly, diapers and covers were not leak proof and therefore accessories such as mattress covers, rubber sheets, rubber pants and similar articles were needed » ; « a diaper wrap or cover of soft, pliable plastic film ») ; année = dépôt (19 janvier 1949) ; couche texte du fac-similé",
+    "title": "M. Donovan, « Diaper wrap », brevet américain US 2,556,800, 12 juin 1951 (demande du 19 janvier 1949)",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US2556800.pdf"
+   },
+   "short": "Donovan",
+   "status": "public",
+   "summary": "Marion Donovan dépose une enveloppe de couche étanche en film plastique souple, sans épingles ni liens, qui se ferme en même temps que la couche et remplace les culottes en caoutchouc, alèses et protections de matelas.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Couche-culotte"
+  },
+  "DEC1043": {
+   "authors": [
+    "Mary A. Moore"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1868
+   },
+   "discipline": "Technique",
+   "id": "DEC1043",
+   "label": "La couche imperméable à bretelles",
+   "reference": {
+    "locator": "Spécification (« A represents the diaper, which can be made of rubber, cloth, or any similar material which is impervious to water, or made of common linen cloth, and lined with oil-silk or rubber goods ») ; année = date du brevet (pas de date de dépôt imprimée) ; couche texte du fac-similé",
+    "title": "M. A. Moore, « Improved child's diaper », brevet américain US 84,703, 8 décembre 1868",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US84703.pdf"
+   },
+   "short": "Moore",
+   "status": "public",
+   "summary": "Une couche cousue en forme, faite de caoutchouc ou d'un tissu imperméable, ou de toile doublée de soie huilée ou de caoutchouc, tenue par des bretelles élastiques pour ne pas serrer les hanches de l'enfant."
+  },
+  "DEC1044": {
+   "authors": [
+    "O. Kohl"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1879
+   },
+   "discipline": "Technique",
+   "id": "DEC1044",
+   "label": "Le couvre-couche en toile caoutchoutée",
+   "reference": {
+    "locator": "Spécification (« a diaper-cover which is made of a piece of rubber cloth or other pliable and water-proof fabric ») ; année = dépôt (27 janvier 1879) ; couche texte du fac-similé (prénom mal lu par l'OCR, « Oaoilie » / « Giiorlie »)",
+    "title": "O. Kohl, « Improvement in diaper-covers », brevet américain US 219,820, 23 septembre 1879 (demande du 27 janvier 1879)",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US219820.pdf"
+   },
+   "short": "Kohl",
+   "status": "public",
+   "summary": "Un couvre-couche triangulaire en toile caoutchoutée, tenu par une ceinture et des sangles élastiques, maintient la couche sans épingles et empêche de souiller le lit et les vêtements."
+  },
+  "DEC1045": {
+   "authors": [
+    "Errold B. Thomas"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1925
+   },
+   "discipline": "Technique",
+   "id": "DEC1045",
+   "label": "La serviette hygiénique jetable en ouate de cellulose",
+   "reference": {
+    "locator": "Spécification (« its ability readily to disintegrate thus permitting the article easily to be disposed of after use, as through the usual toilet facilities ») ; année = dépôt (13 mars 1925) ; couche texte du fac-similé",
+    "title": "E. B. Thomas, « Sanitary napkin or the like », brevet américain US 1,564,498, 8 décembre 1925 (demande du 13 mars 1925)",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US1564498.pdf"
+   },
+   "short": "Thomas",
+   "status": "public",
+   "summary": "Serviette hygiénique faite de fines couches de cellulose de bois, très absorbante et bon marché, qui se désagrège après usage et peut être jetée dans les toilettes ; une feuille rendue imperméable évite qu'elle ne soit traversée trop vite.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Serviette_hygi%C3%A9nique"
+  },
+  "DEC1046": {
+   "authors": [
+    "Isaac Newton"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1717
+   },
+   "discipline": "Économie",
+   "id": "DEC1046",
+   "label": "Newton fixe la valeur de la guinée en argent",
+   "reference": {
+    "locator": "p. 189-195 (« Sir Isaac Newton's State of the Gold and Silver Coin »)",
+    "title": "Isaac Newton, « State of the Gold and Silver Coin », rapport aux Lords Commissioners of the Treasury, Mint Office, 21 septembre 1717, dans W. A. Shaw (éd.), Select tracts and documents illustrative of English monetary history 1626-1730, Londres, Clement Wilson, 1896",
+    "url": "https://archive.org/details/cu31924030196020"
+   },
+   "short": "Newton",
+   "status": "public",
+   "summary": "Maître de la Monnaie, Newton expose au Trésor le poids et le titre des guinées et des shillings, compare le rapport de l'or à l'argent dans toute l'Europe et propose de retirer 10 à 12 pence à la guinée pour que l'argent cesse d'être fondu et exporté.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/%C3%89talon-or"
+  },
+  "DEC1047": {
+   "authors": [
+    "Hérodote"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "approx",
+    "year": -430
+   },
+   "discipline": "Économie",
+   "id": "DEC1047",
+   "label": "Les Lydiens, premiers à frapper monnaie",
+   "reference": {
+    "locator": "I, 94, 1 (« πρῶτοι δὲ ἀνθρώπων τῶν ἡμεῖς ἴδμεν νόμισμα χρυσοῦ καὶ ἀργύρου κοψάμενοι ἐχρήσαντο »)",
+    "title": "Hérodote, Histoires, livre I (Clio), texte grec, Wikisource en grec",
+    "url": "https://el.wikisource.org/wiki/%CE%99%CF%83%CF%84%CE%BF%CF%81%CE%AF%CE%B1%CE%B9_%28%CE%97%CF%81%CE%BF%CE%B4%CF%8C%CF%84%CE%BF%CF%85%29/%CE%9A%CE%BB%CE%B5%CE%B9%CF%8E"
+   },
+   "short": "Hérodote",
+   "status": "public",
+   "summary": "Hérodote écrit que les Lydiens sont les premiers hommes connus à avoir frappé et utilisé une monnaie d'or et d'argent, et les premiers marchands de détail.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Enqu%C3%AAte_%28H%C3%A9rodote%29"
+  },
+  "DEC1048": {
+   "authors": [
+    "Aristote"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "approx",
+    "year": -330
+   },
+   "discipline": "Économie",
+   "id": "DEC1048",
+   "label": "Aristote : la monnaie naît de l'échange",
+   "reference": {
+    "locator": "I, 9, 1257a-1257b (« ὁ γὰρ χαρακτὴρ ἐτέθη τοῦ ποσοῦ σημεῖον »)",
+    "title": "Aristote, Politique, livre I, texte grec, Wikisource en grec",
+    "url": "https://el.wikisource.org/wiki/%CE%A0%CE%BF%CE%BB%CE%B9%CF%84%CE%B9%CE%BA%CE%AC/%CE%91"
+   },
+   "short": "Aristote",
+   "status": "public",
+   "summary": "Aristote explique que la monnaie a été adoptée pour faciliter les échanges lointains : d'abord un métal mesuré au poids et à la taille, puis frappé d'une empreinte qui dispense de le peser.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Politique_%28Aristote%29"
+  },
+  "DEC1049": {
+   "authors": [
+    "Nicole Oresme"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "approx",
+    "year": 1360
+   },
+   "discipline": "Économie",
+   "id": "DEC1049",
+   "label": "Oresme : la monnaie appartient à la communauté",
+   "reference": {
+    "locator": "chap. I « Propter quod moneta sit inventa », p. XCIII-XCIV ; explicit « tractatus de mutatione monetarum »",
+    "title": "L. Wolowski (éd.), Traictié de la première invention des monnoies de Nicole Oresme… et Traité de la monnoie de Copernic, texte latin et traduction française, Paris, Guillaumin, 1864, texte latin « Tractatus de origine, natura, jure et mutationibus monetarum »",
+    "url": "https://archive.org/details/traictiedelaprem00oresuoft"
+   },
+   "short": "Oresme",
+   "status": "public",
+   "summary": "Dans son traité latin sur l'origine, la nature et les mutations des monnaies, Oresme présente la monnaie comme un instrument inventé pour échanger les richesses naturelles et condamne les altérations faites par le prince pour son profit.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Nicole_Oresme"
   },
   "DEC105": {
    "authors": [
@@ -12530,6 +13511,226 @@
    "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
    "wikipedia": "https://fr.wikipedia.org/wiki/Tableau_%C3%A9conomique"
   },
+  "DEC1050": {
+   "authors": [
+    "Nicolas Copernic"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1526
+   },
+   "discipline": "Économie",
+   "id": "DEC1050",
+   "label": "Copernic : la monnaie, mesure commune des valeurs",
+   "reference": {
+    "locator": "seconde partie, « Monete cudende ratio », p. 49-50 ; date de 1526 donnée par l'éditeur",
+    "title": "L. Wolowski (éd.), Traictié de la première invention des monnoies de Nicole Oresme… et Traité de la monnoie de Copernic, texte latin et traduction française, Paris, Guillaumin, 1864, texte latin « Monete cudende ratio »",
+    "url": "https://archive.org/details/traictiedelaprem00oresuoft"
+   },
+   "short": "Copernic",
+   "status": "public",
+   "summary": "Copernic range l'avilissement de la monnaie parmi les quatre fléaux des États et la définit comme or ou argent marqué, mesure commune des estimations qui doit rester fixe comme l'aune ou le poids.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Nicolas_Copernic"
+  },
+  "DEC1051": {
+   "authors": [
+    "Jean Bodin"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1568
+   },
+   "discipline": "Économie",
+   "id": "DEC1051",
+   "label": "Bodin : l'abondance d'or et d'argent fait la cherté",
+   "reference": {
+    "locator": "Réponse de Bodin, passage sur les causes de la cherté (« La principale & presque seule (que personne jusques icy n'a touchee) est l'abondance d'or & d'argent »)",
+    "title": "Les Paradoxes du seigneur de Malestroit… sur le faict des monnoyes, presentez à Sa Majesté au mois de Mars 1566, avec la response de Jean Bodin auxdicts Paradoxes, revue et augmentée, Paris, Martin le Jeune, 1578",
+    "url": "https://archive.org/details/LESPARADOXESDVSEIGNEVRDEMALESTROITCONSEILLERDuRoyMaistreOrdinaireDeSesComptes"
+   },
+   "short": "Bodin",
+   "status": "public",
+   "summary": "Répondant aux paradoxes de Malestroit, Bodin soutient que la cause principale de la hausse des prix est l'abondance d'or et d'argent dans le royaume, cause que personne n'avait encore relevée.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Jean_Bodin"
+  },
+  "DEC1052": {
+   "authors": [
+    "John Locke"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1692
+   },
+   "discipline": "Économie",
+   "id": "DEC1052",
+   "label": "Locke contre le relèvement de la guinée",
+   "reference": {
+    "locator": "passage sur la guinée « passing for 21s. 6d. in Silver » et la fixation de l'or par la loi (vers la fin, chapitre sur le relèvement de la monnaie)",
+    "title": "John Locke, Some Considerations of the Consequences of the Lowering of Interest, and Raising the Value of Money, Londres, Awnsham et John Churchill, 1692",
+    "url": "https://archive.org/details/bub_gb_R35M9SGRwQgC"
+   },
+   "short": "Locke",
+   "status": "public",
+   "summary": "Locke soutient qu'élever par la loi la valeur de la guinée au-dessus du prix de marché de l'or ferait affluer l'or étranger et sortir l'argent, au détriment du royaume ; la guinée passe alors pour 21 s. 6 d. en argent.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/John_Locke"
+  },
+  "DEC1053": {
+   "authors": [
+    "Parlement du Royaume-Uni"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1882
+   },
+   "discipline": "Droit",
+   "id": "DEC1053",
+   "label": "La loi anglaise définit le chèque",
+   "reference": {
+    "locator": "Part III, s. 73 « Cheque defined »",
+    "title": "Bills of Exchange Act 1882 (45 & 46 Vict. c. 61), version d'origine, legislation.gov.uk",
+    "url": "https://www.legislation.gov.uk/ukpga/Vict/45-46/61/section/73/enacted"
+   },
+   "short": "Parlement britannique",
+   "status": "public",
+   "summary": "Le Bills of Exchange Act codifie le droit des effets de commerce et définit le chèque comme une lettre de change tirée sur un banquier et payable à vue (section 73).",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Ch%C3%A8que"
+  },
+  "DEC1054": {
+   "authors": [
+    "Luca Pacioli"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1494
+   },
+   "discipline": "Droit",
+   "id": "DEC1054",
+   "label": "Pacioli : tenir ses comptes avec la banque",
+   "reference": {
+    "locator": "chap. 24 (traduction anglaise : « How you should keep in the Journal and Ledger the accounts with the bank »)",
+    "title": "Luca Pacioli, Summa de arithmetica… (Venise, 1494), traité « De computis et scripturis », fac-similé et traduction anglaise dans J. B. Geijsbeek, Ancient double-entry bookkeeping, Denver, 1914",
+    "url": "https://archive.org/details/cu31924030162147"
+   },
+   "short": "Pacioli",
+   "status": "public",
+   "summary": "Dans son traité de comptabilité en partie double, Pacioli consacre un chapitre aux comptes tenus avec les banques de Venise, Bruges, Anvers ou Barcelone, où l'on dépose son argent pour faire ses paiements quotidiens.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Luca_Pacioli"
+  },
+  "DEC1055": {
+   "authors": [
+    "Louis XIV"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1673
+   },
+   "discipline": "Droit",
+   "id": "DEC1055",
+   "label": "L'ordonnance du commerce règle la lettre de change",
+   "reference": {
+    "locator": "titre V « Des lettres et billets de change », art. 1, p. 189",
+    "title": "Ordonnance de Louis XIV sur le commerce (mars 1673), enrichie d'annotations par Philippe Bornier, nouvelle édition, 1757",
+    "url": "https://archive.org/details/ordonnancedeloui00fran"
+   },
+   "short": "Ordonnance de 1673",
+   "status": "public",
+   "summary": "L'ordonnance de mars 1673 pour le commerce consacre son titre V aux lettres et billets de change et fixe les mentions obligatoires de la lettre de change.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Lettre_de_change"
+  },
+  "DEC1056": {
+   "authors": [
+    "Pothier"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "approx",
+    "year": 1763
+   },
+   "discipline": "Droit",
+   "id": "DEC1056",
+   "label": "Pothier : traité du contrat de change",
+   "reference": {
+    "locator": "article préliminaire et n° 30-31",
+    "title": "Robert-Joseph Pothier, Traité du contrat de change, de la négociation qui se fait par lettres de change, des billets de change et autres billets de commerce, éd. Hutteau, Paris, Letellier, an 1809",
+    "url": "https://archive.org/details/traitducontratd00huttgoog"
+   },
+   "short": "Pothier",
+   "status": "public",
+   "summary": "Pothier analyse le contrat de change et la lettre de change qui l'exécute, en commentant les formes exigées par l'ordonnance de 1673.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Robert-Joseph_Pothier"
+  },
+  "DEC1057": {
+   "authors": [
+    "Charles Babbage"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1832
+   },
+   "discipline": "Droit",
+   "id": "DEC1057",
+   "label": "La chambre de compensation des banquiers de Londres",
+   "reference": {
+    "locator": "§ 168-169, « Clearing House », p. 124-125",
+    "title": "Charles Babbage, On the economy of machinery and manufactures, Londres, Charles Knight, 1832",
+    "url": "https://archive.org/details/oneconomyofmachi00babb"
+   },
+   "short": "Babbage",
+   "status": "public",
+   "summary": "Babbage décrit comment les banques paient par « checks » tirés par leurs clients, et comment la Clearing House de Lombard Street compense ces chèques entre banquiers sans transport de billets.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Charles_Babbage"
+  },
+  "DEC1058": {
+   "authors": [
+    "M. D. Chalmers"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1878
+   },
+   "discipline": "Droit",
+   "id": "DEC1058",
+   "label": "Chalmers codifie le droit des chèques",
+   "reference": {
+    "locator": "art. 254, p. 206 ; introduction",
+    "title": "M. D. Chalmers, A Digest of the Law of Bills of Exchange, Promissory Notes and Cheques, Londres, Stevens and Sons, 1878",
+    "url": "https://archive.org/details/adigestlawbills00unkngoog"
+   },
+   "short": "Chalmers",
+   "status": "public",
+   "summary": "Le digeste de Chalmers réduit en articles le droit anglais des effets de commerce et définit le chèque comme une lettre de change tirée par un client sur son banquier, payable à vue."
+  },
+  "DEC1059": {
+   "authors": [
+    "Parlement du Royaume-Uni"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1930
+   },
+   "discipline": "Droit",
+   "id": "DEC1059",
+   "label": "La loi crée le Highway Code",
+   "reference": {
+    "locator": "s. 45 « Issue by Minister of directions for guidance of users of roads »",
+    "title": "Road Traffic Act 1930 (20 & 21 Geo. 5 c. 43), version d'origine, legislation.gov.uk",
+    "url": "https://www.legislation.gov.uk/ukpga/Geo5/20-21/43/section/45/enacted"
+   },
+   "short": "Parlement britannique",
+   "status": "public",
+   "summary": "Le Road Traffic Act charge le ministre de rédiger un « highway code » de consignes pour tous les usagers de la route, approuvé par le Parlement et vendu un penny ; son non-respect peut être invoqué devant les tribunaux.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Highway_Code"
+  },
   "DEC106": {
    "authors": [
     "James Mill"
@@ -12551,6 +13752,223 @@
    "summary": "Défend les bénéfices de la liberté commerciale et discute production et débouchés.",
    "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
   },
+  "DEC1060": {
+   "authors": [
+    "Parlement du Royaume-Uni"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1835
+   },
+   "discipline": "Droit",
+   "id": "DEC1060",
+   "label": "Tenir sa gauche sur la route",
+   "reference": {
+    "locator": "s. 78",
+    "title": "Highway Act 1835 (5 & 6 Will. 4 c. 50), legislation.gov.uk (texte révisé)",
+    "url": "https://www.legislation.gov.uk/ukpga/Will4/5-6/50/section/78"
+   },
+   "short": "Parlement britannique",
+   "status": "public",
+   "summary": "La loi sur les routes punit d'amende le conducteur de voiture ou d'attelage qui, en croisant un autre véhicule, ne tient pas le côté gauche de la route, ou qui conduit à une allure dangereuse.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC1061": {
+   "authors": [
+    "Parlement du Royaume-Uni"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1865
+   },
+   "discipline": "Droit",
+   "id": "DEC1061",
+   "label": "Le drapeau rouge devant les véhicules à moteur",
+   "reference": {
+    "locator": "cap. 83, s. 2-4, p. 737-739",
+    "title": "Locomotives Act 1865 (28 & 29 Vict. c. 83), dans A Collection of the Public General Statutes passed in the twenty-eighth and twenty-ninth years of the reign of Queen Victoria, Londres, Eyre and Spottiswoode, 1865",
+    "url": "https://archive.org/details/wbsl.18168"
+   },
+   "short": "Parlement britannique",
+   "status": "public",
+   "summary": "La loi impose à toute locomotive routière trois conducteurs, dont un qui la précède à pied d'au moins soixante yards avec un drapeau rouge, et limite sa vitesse à quatre milles à l'heure sur route.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Locomotive_Act"
+  },
+  "DEC1062": {
+   "authors": [
+    "Parlement du Royaume-Uni"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1896
+   },
+   "discipline": "Droit",
+   "id": "DEC1062",
+   "label": "Les automobiles légères libérées du drapeau rouge",
+   "reference": {
+    "locator": "chap. 36, s. 1 et 4, et annexe, p. 343-345",
+    "title": "Locomotives on Highways Act 1896 (59 & 60 Vict. c. 36), dans The Public General Acts passed in the fifty-ninth and sixtieth years of the reign of Queen Victoria, Londres, 1896",
+    "url": "https://archive.org/details/india.history.resource.106065"
+   },
+   "short": "Parlement britannique",
+   "status": "public",
+   "summary": "La loi soustrait les « light locomotives » de moins de trois tonnes aux anciennes restrictions, les assimile à des voitures et plafonne leur vitesse à quatorze milles à l'heure."
+  },
+  "DEC1063": {
+   "authors": [
+    "Parlement du Royaume-Uni"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1903
+   },
+   "discipline": "Droit",
+   "id": "DEC1063",
+   "label": "Immatriculation et permis de conduire",
+   "reference": {
+    "locator": "chap. 36, s. 1-3, p. 179-181",
+    "title": "Motor Car Act 1903 (3 Edw. 7 c. 36), dans The Public General Acts passed in the third year of the reign of King Edward the Seventh, Londres, 1903",
+    "url": "https://archive.org/details/india.history.resource.106042"
+   },
+   "short": "Parlement britannique",
+   "status": "public",
+   "summary": "La loi punit la conduite dangereuse, impose l'immatriculation de chaque automobile et interdit de conduire sans un permis délivré par le comté, refusé aux moins de dix-sept ans.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Permis_de_conduire"
+  },
+  "DEC1064": {
+   "authors": [
+    "Conférence internationale de Paris (1909)"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1909
+   },
+   "discipline": "Droit",
+   "id": "DEC1064",
+   "label": "Convention internationale sur la circulation automobile",
+   "reference": {
+    "locator": "art. 1-3 et 8, annexe D, p. 316-327",
+    "title": "Convention with respect to the International Circulation of Motor Vehicles, signed at Paris, October 11, 1909 (traduction anglaise), American Journal of International Law, vol. 4, supplément « Official documents », 1910",
+    "url": "https://archive.org/details/jstor-2212082"
+   },
+   "short": "Conférence de Paris",
+   "status": "public",
+   "summary": "Signée à Paris le 11 octobre 1909, la convention fixe les conditions d'admission des automobiles et des conducteurs à l'étranger, crée un certificat international de route et impose quatre panneaux uniformes de danger.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC1065": {
+   "authors": [
+    "Football Association"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1863
+   },
+   "discipline": "Sport",
+   "id": "DEC1065",
+   "label": "Les lois du jeu de la Football Association",
+   "reference": {
+    "locator": "compte rendu de la réunion du 1er décembre 1863, lois I-XIII et définitions",
+    "title": "« Football Association », The Sporting Life, 2 décembre 1863, p. 3, transcription Wikisource",
+    "url": "https://en.wikisource.org/wiki/The_Sporting_Life/1863/Football_Association_Meeting"
+   },
+   "short": "Football Association",
+   "status": "public",
+   "summary": "Réunie à Londres le 1er décembre 1863, la Football Association arrête treize lois communes : terrain de 200 yards au plus, coup d'envoi, hors-jeu, interdiction de courir avec le ballon, de le prendre à la main et de donner des coups de pied à l'adversaire.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Lois_du_jeu"
+  },
+  "DEC1066": {
+   "authors": [
+    "William Fitzstephen"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "approx",
+    "year": 1174
+   },
+   "discipline": "Sport",
+   "id": "DEC1066",
+   "label": "Le jeu de balle du carnaval à Londres",
+   "reference": {
+    "locator": "§ 13, p. 9 (« omnis juventus urbis ad lusum pilae celebrem »)",
+    "title": "William Fitzstephen, Vita S. Thomae, prologue « Descriptio nobilissimae civitatis Londoniae », dans J. C. Robertson (éd.), Materials for the history of Thomas Becket, vol. 3, Londres, Rolls Series, 1877",
+    "url": "https://archive.org/details/materialsforhist03robe"
+   },
+   "short": "Fitzstephen",
+   "status": "public",
+   "summary": "Dans sa description de Londres, Fitzstephen raconte qu'au carnaval, après le repas, toute la jeunesse de la ville sort dans la plaine pour le célèbre jeu de balle, chaque école et chaque métier ayant sa balle, sous le regard des anciens à cheval."
+  },
+  "DEC1067": {
+   "authors": [
+    "Thomas Elyot"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1531
+   },
+   "discipline": "Sport",
+   "id": "DEC1067",
+   "label": "Elyot condamne la « beastly furie » du football",
+   "reference": {
+    "locator": "livre I, passage sur le tir à l'arc et les jeux qu'il faut écarter (« in like wise foote balle, wherin is nothinge but beastly furie and exstreme violence »)",
+    "title": "Thomas Elyot, The Boke named the Governour (1531), éd. Foster Watson, Londres, Everyman's Library, 1907",
+    "url": "https://archive.org/details/elyotgovernour1907"
+   },
+   "short": "Elyot",
+   "status": "public",
+   "summary": "Dans son traité d'éducation du gouvernant, Elyot écarte le football des exercices dignes des nobles, jeu où il n'y a « que furie bestiale et extrême violence ».",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Thomas_Elyot"
+  },
+  "DEC1068": {
+   "authors": [
+    "Richard Mulcaster"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1581
+   },
+   "discipline": "Sport",
+   "id": "DEC1068",
+   "label": "Mulcaster veut un arbitre pour le football",
+   "reference": {
+    "locator": "chap. 27, « Football and Armball », p. 105-106",
+    "title": "Richard Mulcaster, Positions (1581), éd. R. H. Quick, Londres, Longmans, 1888",
+    "url": "https://archive.org/details/positionswithapp00mulcuoft"
+   },
+   "short": "Mulcaster",
+   "status": "public",
+   "summary": "Le maître d'école Mulcaster défend le football comme exercice salutaire, à condition de jouer en petit nombre, par camps et à des postes, sous un maître qui juge le jeu et a autorité sur les joueurs."
+  },
+  "DEC1069": {
+   "authors": [
+    "Rugby School"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1845
+   },
+   "discipline": "Sport",
+   "id": "DEC1069",
+   "label": "Les premières règles écrites de Rugby School",
+   "reference": {
+    "locator": "page de titre et résolutions",
+    "title": "The Laws of Football as played at Rugby School, Rugby, J. S. Crossley, 1845, transcription Wikisource",
+    "url": "https://en.wikisource.org/wiki/Laws_of_Football_as_played_at_Rugby_School_(1845)"
+   },
+   "short": "Rugby School",
+   "status": "public",
+   "summary": "Le 28 août 1845, une assemblée des élèves de sixième de Rugby School adopte les « Laws of football as played at Rugby School », premier règlement de football imprimé connu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Rugby_%C3%A0_XV"
+  },
   "DEC107": {
    "authors": [
     "Robert Torrens"
@@ -12571,6 +13989,50 @@
    "status": "public",
    "summary": "Discute les circonstances où l’importation de céréales peut être avantageuse ; priorité de la formulation des avantages comparatifs à qualifier.",
    "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC1070": {
+   "authors": [
+    "Cambridge University Football Club"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1856
+   },
+   "discipline": "Sport",
+   "id": "DEC1070",
+   "label": "Les règles du club de football de Cambridge",
+   "reference": {
+    "locator": "lois 1-11 et signataires",
+    "title": "Laws of the University Foot Ball Club (Cambridge, 1856), transcription Wikisource",
+    "url": "https://en.wikisource.org/wiki/Cambridge_Rules_(1856)"
+   },
+   "short": "Université de Cambridge",
+   "status": "public",
+   "summary": "Les onze lois du club de football de l'université de Cambridge, signées par des représentants d'Eton, Rugby, Harrow, Shrewsbury et de l'université, n'autorisent à toucher le ballon de la main que pour l'arrêter ou après l'avoir attrapé directement du pied.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/R%C3%A8gles_de_Cambridge"
+  },
+  "DEC1071": {
+   "authors": [
+    "Sheffield Football Club"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1858
+   },
+   "discipline": "Sport",
+   "id": "DEC1071",
+   "label": "Les règles du Sheffield Football Club",
+   "reference": {
+    "locator": "lois 1-11",
+    "title": "Sheffield Rules (1858), lois du Sheffield Football Club, transcription Wikisource",
+    "url": "https://en.wikisource.org/wiki/Sheffield_Rules_(1858)"
+   },
+   "short": "Sheffield FC",
+   "status": "public",
+   "summary": "Approuvées le 28 octobre 1858, les règles du Sheffield FC interdisent coups de pied à l'adversaire et croche-pieds, de tenir le ballon ou de le ramasser, et fixent le coup d'envoi et la remise en jeu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/R%C3%A8gles_de_Sheffield"
   },
   "DEC108": {
    "authors": [

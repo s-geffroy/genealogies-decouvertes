@@ -1,0 +1,34 @@
+{
+ "id": "banque_cheque",
+ "title": "Banque et chèque",
+ "kind": "service",
+ "discipline": "Droit",
+ "question": "Comment en est-on venu à payer par chèque tiré sur une banque ?",
+ "target": "DEC1053",
+ "source_recipe": "GEN-BANQUE_CHEQUE-162",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Lettre de change et droit commercial",
+   "milestones": [
+    "DEC1055",
+    "DEC1056",
+    "DEC1058"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Banques, dépôts et compensation",
+   "milestones": [
+    "DEC1054",
+    "DEC758",
+    "DEC1057"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur le service."
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "id": "code_route",
+ "title": "Code de la route",
+ "kind": "service",
+ "discipline": "Droit",
+ "question": "Comment en est-on venu à un code de conduite pour tous les usagers de la route ?",
+ "target": "DEC1059",
+ "source_recipe": "GEN-CODE_ROUTE-163",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Règles de circulation des attelages",
+   "milestones": [
+    "DEC1060"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Encadrer le véhicule à moteur",
+   "milestones": [
+    "DEC383",
+    "DEC1061",
+    "DEC1062",
+    "DEC1063"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Règles internationales et signalisation",
+   "milestones": [
+    "DEC1064"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur le service."
+ }
+}

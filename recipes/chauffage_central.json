@@ -1,0 +1,34 @@
+{
+ "id": "chauffage_central",
+ "title": "Chauffage central et thermostat",
+ "kind": "invention",
+ "discipline": "Technique",
+ "question": "Comment en est-on venu à régler le chauffage d'une maison par un thermostat d'ambiance ?",
+ "target": "DEC1026",
+ "source_recipe": "GEN-CHAUFFAGE_CENTRAL-157",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Chauffer toute la maison depuis un foyer",
+   "milestones": [
+    "DEC953",
+    "DEC946",
+    "DEC1027",
+    "DEC1028"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Mesurer et régler la température",
+   "milestones": [
+    "DEC954",
+    "DEC1029"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

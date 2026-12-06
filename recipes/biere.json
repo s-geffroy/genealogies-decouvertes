@@ -1,0 +1,40 @@
+{
+ "id": "biere",
+ "title": "Bière",
+ "kind": "decouverte",
+ "discipline": "Biologie",
+ "question": "Comment en est-on venu à comprendre et maîtriser la fermentation de la bière ?",
+ "target": "DEC1030",
+ "source_recipe": "GEN-BIERE-158",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Brasser sans comprendre",
+   "milestones": [
+    "DEC1031",
+    "DEC1032"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "La levure, être vivant",
+   "milestones": [
+    "DEC1033",
+    "DEC1034",
+    "DEC1035"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Conserver par la chaleur",
+   "milestones": [
+    "DEC702"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

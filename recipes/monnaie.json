@@ -1,0 +1,40 @@
+{
+ "id": "monnaie",
+ "title": "Monnaie",
+ "kind": "invention",
+ "discipline": "Économie",
+ "question": "Comment en est-on venu à fixer par la loi la valeur des pièces d'or et d'argent ?",
+ "target": "DEC1046",
+ "source_recipe": "GEN-MONNAIE-161",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Naissance et nature de la monnaie",
+   "milestones": [
+    "DEC1047",
+    "DEC1048"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Contre l'altération des monnaies",
+   "milestones": [
+    "DEC1049",
+    "DEC1050",
+    "DEC1051"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Rapport légal de l'or à l'argent en Angleterre",
+   "milestones": [
+    "DEC1052"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

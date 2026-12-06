@@ -1,0 +1,34 @@
+{
+ "id": "couches",
+ "title": "Couches et protections hygiéniques",
+ "kind": "invention",
+ "discipline": "Technique",
+ "question": "Comment en est-on venu à la couche étanche en film plastique ?",
+ "target": "DEC1042",
+ "source_recipe": "GEN-COUCHES-160",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Rendre le tissu étanche",
+   "milestones": [
+    "DEC856",
+    "DEC486",
+    "DEC1043",
+    "DEC1044"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Absorber puis jeter",
+   "milestones": [
+    "DEC982",
+    "DEC1045"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

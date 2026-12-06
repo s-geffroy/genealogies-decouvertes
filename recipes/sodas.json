@@ -1,0 +1,40 @@
+{
+ "id": "sodas",
+ "title": "Eau gazeuse et sodas",
+ "kind": "invention",
+ "discipline": "Chimie",
+ "question": "Comment en est-on venu à mettre en bouteille des boissons gazeuses sous pression ?",
+ "target": "DEC1036",
+ "source_recipe": "GEN-SODAS-159",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Le gaz des eaux minérales",
+   "milestones": [
+    "DEC114",
+    "DEC1037"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Gazéifier l'eau à volonté",
+   "milestones": [
+    "DEC1038",
+    "DEC1039",
+    "DEC1040"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Garder le gaz en bouteille",
+   "milestones": [
+    "DEC1041"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}
