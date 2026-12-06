@@ -1,0 +1,33 @@
+{
+ "id": "pansement",
+ "title": "Pansement adhésif",
+ "kind": "invention",
+ "discipline": "Médecine",
+ "question": "Comment en est-on venu au pansement adhésif individuel ?",
+ "target": "DEC979",
+ "source_recipe": "GEN-PANSEMENT-148",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Soigner la plaie",
+   "milestones": [
+    "DEC980",
+    "DEC081",
+    "DEC032"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Matériaux du pansement",
+   "milestones": [
+    "DEC981",
+    "DEC982"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

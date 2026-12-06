@@ -1,0 +1,34 @@
+{
+ "id": "chauffe_eau",
+ "title": "Chauffe-eau",
+ "kind": "invention",
+ "discipline": "Technique",
+ "question": "Comment en est-on venu au chauffe-eau automatique à accumulation ?",
+ "target": "DEC952",
+ "source_recipe": "GEN-CHAUFFE_EAU-144",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Chauffer l'eau du bain",
+   "milestones": [
+    "DEC953",
+    "DEC955",
+    "DEC956",
+    "DEC957"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Régler la chaleur automatiquement",
+   "milestones": [
+    "DEC954",
+    "DEC958"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

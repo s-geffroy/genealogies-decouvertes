@@ -1,0 +1,34 @@
+{
+ "id": "lave_vaisselle",
+ "title": "Lave-vaisselle",
+ "kind": "invention",
+ "discipline": "Technique",
+ "question": "Comment en est-on venu au lave-vaisselle mécanique ?",
+ "target": "DEC931",
+ "source_recipe": "GEN-LAVE_VAISSELLE-141",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Projeter l'eau sur la vaisselle immobile",
+   "milestones": [
+    "DEC932",
+    "DEC933",
+    "DEC936",
+    "DEC937"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Frotter les assiettes une à une",
+   "milestones": [
+    "DEC934",
+    "DEC935"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

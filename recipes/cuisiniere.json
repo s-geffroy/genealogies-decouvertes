@@ -1,0 +1,34 @@
+{
+ "id": "cuisiniere",
+ "title": "Cuisinière à gaz",
+ "kind": "invention",
+ "discipline": "Technique",
+ "question": "Comment en est-on venu à la cuisinière à gaz ?",
+ "target": "DEC945",
+ "source_recipe": "GEN-CUISINIERE-143",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Foyers économes en combustible",
+   "milestones": [
+    "DEC946",
+    "DEC947"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Le gaz comme combustible de cuisine",
+   "milestones": [
+    "DEC948",
+    "DEC949",
+    "DEC950",
+    "DEC951"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

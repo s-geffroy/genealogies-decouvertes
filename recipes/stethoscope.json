@@ -1,0 +1,34 @@
+{
+ "id": "stethoscope",
+ "title": "Stéthoscope",
+ "kind": "invention",
+ "discipline": "Médecine",
+ "question": "Comment en est-on venu au stéthoscope et à l'auscultation médiate ?",
+ "target": "DEC959",
+ "source_recipe": "GEN-STETHOSCOPE-145",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Écouter le corps",
+   "milestones": [
+    "DEC960",
+    "DEC961",
+    "DEC348"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Percussion et anatomie pathologique",
+   "milestones": [
+    "DEC962",
+    "DEC963",
+    "DEC964"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

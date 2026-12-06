@@ -895,6 +895,51 @@
    "branches": [
     {
      "id": "f1",
+     "label": "Le café découvert et décrit",
+     "milestones": [
+      "DEC939",
+      "DEC940"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Percolation et pression",
+     "milestones": [
+      "DEC941",
+      "DEC942",
+      "DEC943",
+      "DEC944"
+     ]
+    }
+   ],
+   "discipline": "Alimentation",
+   "id": "cafe",
+   "kind": "invention",
+   "links": [
+    {
+     "evidence": "anteriorite",
+     "id": "DL291",
+     "justification": "Dufour s'appuie sur Alpin pour décrire l'arbre du café : « comme Prosper Alpin qui l'a veu dans ses voyages en Levant, l'assure dans son Traité des plantes d'Egypte ».",
+     "source": "DEC940",
+     "target": "DEC939",
+     "type": "PRECEDES"
+    }
+   ],
+   "question": "Comment en est-on venu à la machine à café expresso ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention.",
+   "status": "public",
+   "target": "DEC938",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1902
+   },
+   "title": "Machine à café"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
      "label": "Géométrie et épuisement",
      "milestones": [
       "DEC019",
@@ -1229,6 +1274,42 @@
     "year": 1854
    },
    "title": "Chasse d'eau"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Chauffer l'eau du bain",
+     "milestones": [
+      "DEC953",
+      "DEC955",
+      "DEC956",
+      "DEC957"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Régler la chaleur automatiquement",
+     "milestones": [
+      "DEC954",
+      "DEC958"
+     ]
+    }
+   ],
+   "discipline": "Technique",
+   "id": "chauffe_eau",
+   "kind": "invention",
+   "links": [],
+   "question": "Comment en est-on venu au chauffe-eau automatique à accumulation ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention.",
+   "status": "public",
+   "target": "DEC952",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1905
+   },
+   "title": "Chauffe-eau"
   },
   {
    "branches": [
@@ -1709,6 +1790,43 @@
    "branches": [
     {
      "id": "f1",
+     "label": "Hormones et ovulation",
+     "milestones": [
+      "DEC972",
+      "DEC973",
+      "DEC974"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Stéroïdes de synthèse actifs par la bouche",
+     "milestones": [
+      "DEC975",
+      "DEC976",
+      "DEC977",
+      "DEC978"
+     ]
+    }
+   ],
+   "discipline": "Médecine",
+   "id": "contraception",
+   "kind": "invention",
+   "links": [],
+   "question": "Comment en est-on venu à la pilule contraceptive ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention.",
+   "status": "public",
+   "target": "DEC971",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1958
+   },
+   "title": "Pilule contraceptive"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
      "label": "Induction et machines magnéto-électriques",
      "milestones": [
       "DEC025",
@@ -1869,6 +1987,51 @@
     "year": 2012
    },
    "title": "CRISPR-Cas9"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Foyers économes en combustible",
+     "milestones": [
+      "DEC946",
+      "DEC947"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Le gaz comme combustible de cuisine",
+     "milestones": [
+      "DEC948",
+      "DEC949",
+      "DEC950",
+      "DEC951"
+     ]
+    }
+   ],
+   "discipline": "Technique",
+   "id": "cuisiniere",
+   "kind": "invention",
+   "links": [
+    {
+     "evidence": "dependance",
+     "id": "DL292",
+     "justification": "Turner construit son poêle sur le brûleur à air aspiré : « a stove for burning gases on the well-known Bunsen principle ».",
+     "source": "DEC945",
+     "target": "DEC951",
+     "type": "DEPENDS_ON"
+    }
+   ],
+   "question": "Comment en est-on venu à la cuisinière à gaz ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention.",
+   "status": "public",
+   "target": "DEC945",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1879
+   },
+   "title": "Cuisinière à gaz"
   },
   {
    "branches": [
@@ -4473,6 +4636,42 @@
    "branches": [
     {
      "id": "f1",
+     "label": "Projeter l'eau sur la vaisselle immobile",
+     "milestones": [
+      "DEC932",
+      "DEC933",
+      "DEC936",
+      "DEC937"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Frotter les assiettes une à une",
+     "milestones": [
+      "DEC934",
+      "DEC935"
+     ]
+    }
+   ],
+   "discipline": "Technique",
+   "id": "lave_vaisselle",
+   "kind": "invention",
+   "links": [],
+   "question": "Comment en est-on venu au lave-vaisselle mécanique ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention.",
+   "status": "public",
+   "target": "DEC931",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1886
+   },
+   "title": "Lave-vaisselle"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
      "label": "Diodes lumineuses",
      "milestones": [
       "DEC560",
@@ -5694,6 +5893,41 @@
     "year": 1954
    },
    "title": "Panneau solaire"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Soigner la plaie",
+     "milestones": [
+      "DEC980",
+      "DEC081",
+      "DEC032"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Matériaux du pansement",
+     "milestones": [
+      "DEC981",
+      "DEC982"
+     ]
+    }
+   ],
+   "discipline": "Médecine",
+   "id": "pansement",
+   "kind": "invention",
+   "links": [],
+   "question": "Comment en est-on venu au pansement adhésif individuel ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention.",
+   "status": "public",
+   "target": "DEC979",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1925
+   },
+   "title": "Pansement adhésif"
   },
   {
    "branches": [
@@ -7351,6 +7585,83 @@
    "branches": [
     {
      "id": "f1",
+     "label": "Écouter le corps",
+     "milestones": [
+      "DEC960",
+      "DEC348",
+      "DEC961"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Percussion et anatomie pathologique",
+     "milestones": [
+      "DEC962",
+      "DEC963",
+      "DEC964"
+     ]
+    }
+   ],
+   "discipline": "Médecine",
+   "id": "stethoscope",
+   "kind": "invention",
+   "links": [
+    {
+     "evidence": "anteriorite",
+     "id": "DL293",
+     "justification": "Laennec cite et discute le passage du traité Des maladies où Hippocrate applique l'oreille sur la poitrine : « Hippocrate est tombé dans la même erreur. Le passage suivant du traité de Morbis prouve qu'il avait cru entendre ».",
+     "source": "DEC959",
+     "target": "DEC960",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL294",
+     "justification": "Laennec situe son ouvrage par rapport à celui d'Auenbrugger : « cet ouvrage ne doit point être, comme celui d'Avenbrugger, une simple exposition d'une nouvelle méthode d'exploration ».",
+     "source": "DEC959",
+     "target": "DEC962",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL295",
+     "justification": "Laennec dit s'être presque borné, pour les faits connus, aux ouvrages de son maître Corvisart, dont la traduction d'Auenbrugger (1808) : « je me suis presque borné aux ouvrages de M. Corvisart et de M. Bayle ».",
+     "source": "DEC959",
+     "target": "DEC963",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL296",
+     "justification": "Laennec s'appuie sur les Recherches de Bayle comme état de la science : « je n'en reconnais pas moins tout ce que je leur dois ».",
+     "source": "DEC959",
+     "target": "DEC964",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL297",
+     "justification": "Traduction commentée de l'Inventum novum : « C'est à Avenbrugger qu'est due l'invention de ce procédé ».",
+     "source": "DEC963",
+     "target": "DEC962",
+     "type": "DEPENDS_ON"
+    }
+   ],
+   "question": "Comment en est-on venu au stéthoscope et à l'auscultation médiate ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention.",
+   "status": "public",
+   "target": "DEC959",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1819
+   },
+   "title": "Stéthoscope"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
      "label": "Le bacille de la tuberculose",
      "milestones": [
       "DEC226"
@@ -8010,6 +8321,90 @@
     "year": 1927
    },
    "title": "Télévision"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "L'instrument",
+     "milestones": [
+      "DEC966",
+      "DEC967"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "La clinique de la fièvre",
+     "milestones": [
+      "DEC968",
+      "DEC969",
+      "DEC970"
+     ]
+    }
+   ],
+   "discipline": "Médecine",
+   "id": "thermometre",
+   "kind": "invention",
+   "links": [
+    {
+     "evidence": "anteriorite",
+     "id": "DL298",
+     "justification": "Wunderlich fait de Santorio le premier à mesurer la chaleur humaine : « Der Erste, welcher ein thermometrisches Instrument [...] zur Bestimmung der menschlichen Eigenwärme verwendete, war [...] Sanctorius ».",
+     "source": "DEC965",
+     "target": "DEC966",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL299",
+     "justification": "Wunderlich cite le chapitre de la Ratio medendi : « tom. II. cap. 10 de supputando calore corporis humani ».",
+     "source": "DEC965",
+     "target": "DEC968",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL300",
+     "justification": "Wunderlich cite Currie, qui le premier depuis de Haen a utilisé la mesure : « die Thermometrie durchdringt Currie's ganze Praxis ».",
+     "source": "DEC965",
+     "target": "DEC969",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL301",
+     "justification": "Wunderlich cite le mémoire de 1851 dans Müller's Archiv : « Bärensprung's Abhandlung ist eine wahrhaft klassische ».",
+     "source": "DEC965",
+     "target": "DEC970",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL302",
+     "justification": "De Haen fonde ses mesures sur les thermomètres de Fahrenheit et d'autres : « Ingeniosissimi Viri Fahrenheit, & Prins [...] exacta nobis condidere thermometra ».",
+     "source": "DEC968",
+     "target": "DEC967",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL303",
+     "justification": "Currie cite l'observation des rémissions et exacerbations quotidiennes : « the observation made by Cullen, Vogel, De Haen, and others ».",
+     "source": "DEC969",
+     "target": "DEC968",
+     "type": "PRECEDES"
+    }
+   ],
+   "question": "Comment en est-on venu à mesurer la fièvre au thermomètre ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention.",
+   "status": "public",
+   "target": "DEC965",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1868
+   },
+   "title": "Thermomètre médical"
   },
   {
    "branches": [
@@ -29795,6 +30190,1150 @@
    "status": "public",
    "summary": "Airy découvre que son œil gauche forme d'un point lumineux une image allongée et fait tailler un verre à surface cylindrique concave, dont l'axe est orienté selon le défaut, qui lui rend une vision distincte.",
    "wikipedia": "https://fr.wikipedia.org/wiki/George_Biddell_Airy"
+  },
+  "DEC931": {
+   "authors": [
+    "Josephine G. Cochrane"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1886
+   },
+   "discipline": "Technique",
+   "id": "DEC931",
+   "label": "Lave-vaisselle à jets et paniers tournants",
+   "reference": {
+    "locator": "Spécification p. 1 (« a continuous stream of either soap-suds or clear hot water is supplied to a crate holding the racks or cages containing the dishes while the crate is rotated ») ; année = délivrance (1886) : l'année de dépôt (« December 31 ») est illisible dans l'OCR (texte lu dans l'OCR du fac-similé, via la couche texte du PDF et la page Google Patents)",
+    "title": "J. G. Cochran(e), « Dish-washing machine », brevet américain US 355,139, 28 décembre 1886",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US355139.pdf"
+   },
+   "short": "Cochrane",
+   "status": "public",
+   "summary": "Josephine Cochrane, de Shelbyville (Illinois), brevète une machine où deux pompes envoient un jet continu d'eau savonneuse puis d'eau chaude claire sur une caisse tournante garnie de paniers en fil métallique qui tiennent assiettes, verres et couverts.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Josephine_Cochrane"
+  },
+  "DEC932": {
+   "authors": [
+    "Joel Houghton"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1850
+   },
+   "discipline": "Technique",
+   "id": "DEC932",
+   "label": "Machine à laver la vaisselle à godets",
+   "reference": {
+    "locator": "Spécification (« to wash them by turning a shaft with arms and buckets so arranged as to throw the water upon the crockery with force ») et revendication (« without the use of hands »)",
+    "title": "J. Houghton, « Improvement in machines for washing table-furniture », brevet américain US 7,365, 14 mai 1850",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US7365.pdf"
+   },
+   "short": "Houghton",
+   "status": "public",
+   "summary": "Houghton brevète une machine où la vaisselle posée dans un panier cylindrique est arrosée d'eau bouillante projetée par une roue à godets actionnée à la manivelle, puis sèche sans essuyage."
+  },
+  "DEC933": {
+   "authors": [
+    "Gilbert Richards",
+    "Levi Alexander"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1863
+   },
+   "discipline": "Technique",
+   "id": "DEC933",
+   "label": "Roue à eau dans la même chambre que la vaisselle",
+   "reference": {
+    "locator": "Spécification (« The nature of our invention consists in arranging the wheel that throws the water against the plates […] in the same chamber with the plates ») et revendication (texte lu dans l'OCR du fac-similé, via la couche texte du PDF et la page Google Patents)",
+    "title": "G. Richards et L. Alexander, « Improved apparatus for washing dishes and the like table furniture », brevet américain US 40,280, 13 octobre 1863",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US40280.pdf"
+   },
+   "short": "Richards et Alexander",
+   "status": "public",
+   "summary": "Les deux inventeurs du Massachusetts placent la roue qui projette l'eau dans la même chambre que les assiettes, qui restent immobiles pendant le lavage, pour obtenir une machine domestique compacte et bon marché."
+  },
+  "DEC934": {
+   "authors": [
+    "Alexander M. Bristol",
+    "John I. D. Bristol"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1863
+   },
+   "discipline": "Technique",
+   "id": "DEC934",
+   "label": "Laveuse à brosses alternatives et rotatives",
+   "reference": {
+    "locator": "Spécification (« This invention consists in the employment or use of reciprocating brush-plates and rotary brush-disks placed within suitable boxes ») (texte lu dans l'OCR du fac-similé, via la couche texte du PDF et la page Google Patents)",
+    "title": "A. M. Bristol et J. I. D. Bristol, « Improved dish-washing machine », brevet américain US 40,457, 3 novembre 1863",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US40457.pdf"
+   },
+   "short": "Bristol",
+   "status": "public",
+   "summary": "Les Bristol, de Detroit, lavent les assiettes une à une entre des plaques-brosses animées d'un mouvement alternatif, puis les rincent entre des disques-brosses rotatifs, dans des bacs d'eau."
+  },
+  "DEC935": {
+   "authors": [
+    "John A. Hotchkiss",
+    "Richard Eaves"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1865
+   },
+   "discipline": "Technique",
+   "id": "DEC935",
+   "label": "Laveuse à roues frotteuses immergées",
+   "reference": {
+    "locator": "Spécification, premier paragraphe (« introduced […] upon a horizontal wheel or rubber which revolves in one direction, while another horizontal wheel is pressed down upon it »)",
+    "title": "J. A. Hotchkiss et R. Eaves, « Dish-washer », brevet américain US 48,814, 18 juillet 1865",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US48814.pdf"
+   },
+   "short": "Hotchkiss et Eaves",
+   "status": "public",
+   "summary": "Chaque assiette est serrée entre deux roues frotteuses tournant en sens inverse, plongée sous l'eau du bac puis ressortie propre."
+  },
+  "DEC936": {
+   "authors": [
+    "Levi A. Alexander"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1865
+   },
+   "discipline": "Technique",
+   "id": "DEC936",
+   "label": "Cuve à ailettes et panier à vaisselle",
+   "reference": {
+    "locator": "Spécification (« a new style of rack for holding the dishes », « the heat of the dishes imparted by the hot water serving to dry them ») et revendications 1-4 (texte lu dans l'OCR du fac-similé, via la couche texte du PDF et la page Google Patents)",
+    "title": "L. A. Alexander, « Machine for washing dishes », brevet américain US 51,000, 21 novembre 1865",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US51000.pdf"
+   },
+   "short": "Alexander",
+   "status": "public",
+   "summary": "Alexander décrit une cuve en forme de seau dont l'arbre central à ailettes projette l'eau entre les assiettes rangées dans un panier ; le rinçage à l'eau chaude permet ensuite un séchage par la chaleur des pièces."
+  },
+  "DEC937": {
+   "authors": [
+    "Jonathan Wheeler"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1866
+   },
+   "discipline": "Technique",
+   "id": "DEC937",
+   "label": "Laveuse à pompe foulante et tuyaux flexibles",
+   "reference": {
+    "locator": "Spécification (« the combination, in a dish-washing machine, of an ordinary force-pump and flexible discharging-pipes […] discharging it with force upon the dishes ») ; texte lu sur la page Google Patents, la couche texte du PDF étant presque vide",
+    "title": "J. Wheeler, « Improved dish-washing machine », brevet américain US 53,511, 27 mars 1866",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US53511.pdf"
+   },
+   "short": "Wheeler",
+   "status": "public",
+   "summary": "Wheeler combine une pompe foulante ordinaire et des tuyaux souples pour projeter avec force l'eau du réservoir sur la vaisselle posée sur des étagères dans la caisse."
+  },
+  "DEC938": {
+   "authors": [
+    "Luigi Bezzera"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1902
+   },
+   "discipline": "Alimentation",
+   "id": "DEC938",
+   "label": "Machine à café « tasse par tasse » à vapeur",
+   "reference": {
+    "locator": "Spécification (« the quantity of coffee necessary for a single cup is prepared separately, so that fresh coffee is always served ») ; année = dépôt de la demande (10 juin 1902) (texte lu dans l'OCR du fac-similé, via la couche texte du PDF et la page Google Patents)",
+    "title": "L. Bezzera, « Coffee-making machine », brevet américain US 726,793, 28 avril 1903 (demande du 10 juin 1902)",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US726793.pdf"
+   },
+   "short": "Bezzera",
+   "status": "public",
+   "summary": "Le Milanais Luigi Bezzera, dont le brevet est cédé à Desiderio Pavoni, fait passer l'eau bouillante puis la vapeur d'une chaudière à gaz à travers un petit filtre amovible garni de café moulu, pour préparer chaque tasse séparément et la servir toujours fraîche.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Machine_%C3%A0_expresso"
+  },
+  "DEC939": {
+   "authors": [
+    "Prospero Alpini"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1592
+   },
+   "discipline": "Alimentation",
+   "id": "DEC939",
+   "label": "Le « caoua » d'Égypte décrit par Prosper Alpin",
+   "reference": {
+    "locator": "Chap. XVI « De Bon » (« ipsique ipsum vocant Caoua »)",
+    "title": "P. Alpini, De plantis Aegypti liber, Venise, 1592 (exemplaire du Getty Research Institute)",
+    "url": "https://archive.org/details/gri_33125015923333"
+   },
+   "short": "Alpin",
+   "status": "public",
+   "summary": "Le médecin vénitien décrit l'arbre au « bon » ou « ban » qu'il a vu au Caire : Égyptiens et Arabes en tirent une décoction, appelée « caoua », qu'ils boivent dans des établissements publics à la place du vin.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Prospero_Alpini"
+  },
+  "DEC940": {
+   "authors": [
+    "Philippe Sylvestre Dufour"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1685
+   },
+   "discipline": "Alimentation",
+   "id": "DEC940",
+   "label": "Traité du café de Dufour",
+   "reference": {
+    "locator": "Chap. I « Ce que c'est que Café » (p. 6-7) et passage sur la préparation (« On se sert en Levant pour faire boüillir le Café, d'une espece de coquemard de cuivre […] Ils l'apellent Ibriq »)",
+    "title": "P. S. Dufour, Traitez nouveaux & curieux du café, du thé et du chocolate, Lyon, J. Girin et B. Rivière, 1685",
+    "url": "https://archive.org/details/traiteznouveauxc00dufo"
+   },
+   "short": "Dufour",
+   "status": "public",
+   "summary": "Le marchand lyonnais réunit tout ce que l'on sait du café, de son origine et de ses vertus, et décrit l'« ibriq », la cafetière de cuivre étamé dans laquelle on fait bouillir le café au Levant.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Philippe_Sylvestre_Dufour"
+  },
+  "DEC941": {
+   "authors": [
+    "Benjamin Thompson, comte Rumford"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1812
+   },
+   "discipline": "Alimentation",
+   "id": "DEC941",
+   "label": "Le café par percolation et tassage",
+   "reference": {
+    "locator": "p. 175-176 (« the ground Coffee is pressed down in a cylindrical vessel, which has its bottom pierced with many small holes […] This gradual percolation »)",
+    "title": "B. Rumford, « Of the excellent qualities of coffee, and the art of making it in the highest perfection », Essay XVIII, in Essays, political, economical and philosophical, vol. IV, Londres, Cadell & Davies, 1812, p. 153-207",
+    "url": "https://archive.org/details/b29307156"
+   },
+   "short": "Rumford",
+   "status": "public",
+   "summary": "Rumford explique pourquoi le meilleur café se fait par percolation : l'eau bouillante versée sur une couche de café moulu pressée dans un cylindre à fond percé la traverse peu à peu ; épaisseur et tassage de la couche règlent l'extraction.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Benjamin_Thompson"
+  },
+  "DEC942": {
+   "authors": [
+    "John R. Remington"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1846
+   },
+   "discipline": "Alimentation",
+   "id": "DEC942",
+   "label": "Cafetière sous légère pression",
+   "reference": {
+    "locator": "Spécification (« It has been found desirable to extract the aroma from coffee at a temperature above what can be produced under atmospheric pressure ») (texte lu dans l'OCR du fac-similé, via la couche texte du PDF et la page Google Patents)",
+    "title": "J. R. Remington, « Coffee-pot », brevet américain US 4,904, 22 décembre 1846",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US4904.pdf"
+   },
+   "short": "Remington",
+   "status": "public",
+   "summary": "Pour extraire l'arôme au-dessus de 100 °C sans appareil coûteux ni danger, Remington ferme sa cafetière par un réservoir étanche à la vapeur : la pression monte un peu et la vapeur se condense au lieu de s'échapper."
+  },
+  "DEC943": {
+   "authors": [
+    "Nathaniel Waterman"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1850
+   },
+   "discipline": "Alimentation",
+   "id": "DEC943",
+   "label": "Cafetière à percolation à « ressort expanseur »",
+   "reference": {
+    "locator": "Spécification (« Improvement in the Cafetiere […] what I term a spring expander », « the flowage, or percolation of the water through ») (texte lu dans l'OCR du fac-similé, via la couche texte du PDF et la page Google Patents)",
+    "title": "N. Waterman, « Apparatus for making coffee », brevet américain US 7,129, 26 février 1850",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US7129.pdf"
+   },
+   "short": "Waterman",
+   "status": "public",
+   "summary": "Waterman munit le porte-café de sa cafetière d'un ressort qui maintient la mouture mouillée en un bloc tout en lui laissant la place de gonfler, pour que l'eau la traverse sans colmater le filtre."
+  },
+  "DEC944": {
+   "authors": [
+    "John Denley",
+    "Thomas H. Heberling"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1858
+   },
+   "discipline": "Alimentation",
+   "id": "DEC944",
+   "label": "Appareil à faire passer l'eau bouillante sur le café",
+   "reference": {
+    "locator": "Spécification (« coffee prepared by passing boiling water through a mass of the ground material, is far superior to that made by the ordinary process of boiling ») (texte lu dans l'OCR du fac-similé, via la couche texte du PDF et la page Google Patents)",
+    "title": "J. Denley et T. H. Heberling, « Apparatus for making coffee », brevet américain US 21,066, 3 août 1858",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US21066.pdf"
+   },
+   "short": "Denley et Heberling",
+   "status": "public",
+   "summary": "Constatant que le café obtenu en faisant passer l'eau bouillante à travers la mouture vaut mieux que le café bouilli, mais exige un matériel compliqué, les inventeurs proposent un appareil simple en fer-blanc."
+  },
+  "DEC945": {
+   "authors": [
+    "William A. Turner"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1879
+   },
+   "discipline": "Technique",
+   "id": "DEC945",
+   "label": "Cuisinière à gaz à brûleurs Bunsen réglables",
+   "reference": {
+    "locator": "Spécification, premier paragraphe ; année = dépôt (8 octobre 1879) (texte lu dans l'OCR du fac-similé, via la couche texte du PDF et la page Google Patents)",
+    "title": "W. A. Turner, « Improvement in gas-stoves », brevet américain US 222,610, 16 décembre 1879 (demande du 8 octobre 1879)",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US222610.pdf"
+   },
+   "short": "Turner",
+   "status": "public",
+   "summary": "Turner brevète un poêle à gaz domestique fonctionnant « sur le principe bien connu de Bunsen », conçu pour garder une combustion complète quelle que soit la quantité de gaz brûlée, malgré les variations de pression du réseau.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Cuisini%C3%A8re"
+  },
+  "DEC946": {
+   "authors": [
+    "Benjamin Franklin"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1744
+   },
+   "discipline": "Technique",
+   "id": "DEC946",
+   "label": "Le foyer de Pennsylvanie de Franklin",
+   "reference": {
+    "locator": "Description de l'« Air-Box » et de ses effets (« you will find a constant Current of warm Air coming out of the Chimney-Corner into the Room »)",
+    "title": "B. Franklin, An account of the new invented Pennsylvanian fire-places, Philadelphie, B. Franklin, 1744 (fac-similé, Providence, John Carter Brown Library, 1974)",
+    "url": "https://archive.org/details/accountofnewinve00fran"
+   },
+   "short": "Franklin",
+   "status": "public",
+   "summary": "Franklin décrit un foyer en plaques de fonte avec une « boîte à air » qui réchauffe l'air de la pièce au lieu de laisser la chaleur partir par la cheminée."
+  },
+  "DEC947": {
+   "authors": [
+    "Benjamin Thompson, comte Rumford"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1802
+   },
+   "discipline": "Technique",
+   "id": "DEC947",
+   "label": "Les foyers de cuisine fermés de Rumford",
+   "reference": {
+    "locator": "Essay X, part. I, p. 26 (« Each boiler, kettle, and stewpan, should have its separate closed Fire-place ») ; année = volume consulté (1802), la première édition de la partie I n'ayant pas été vérifiée",
+    "title": "B. Rumford, « On the construction of kitchen fire-places and kitchen utensils », Essay X, in Essays, political, economical and philosophical, vol. III, Londres, Cadell & Davies, 1802",
+    "url": "https://archive.org/details/b21728082"
+   },
+   "short": "Rumford",
+   "status": "public",
+   "summary": "Rumford pose les règles d'une cuisine économe en combustible : chaque marmite, chaudron et casserole doit avoir son foyer fermé, avec grille, cendrier à porte et registre pour régler le tirage.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Benjamin_Thompson"
+  },
+  "DEC948": {
+   "authors": [
+    "William Murdoch"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1808
+   },
+   "discipline": "Technique",
+   "id": "DEC948",
+   "label": "Le gaz de houille au service de l'industrie",
+   "reference": {
+    "locator": "p. 124 (texte lu dans le fac-similé archive.org philtrans06061203)",
+    "title": "W. Murdoch, « An account of the application of the gas from coal to economical purposes », Philosophical Transactions of the Royal Society of London, 98, 1808, p. 124-132, doi:10.1098/rstl.1808.0011",
+    "url": "https://doi.org/10.1098/rstl.1808.0011"
+   },
+   "short": "Murdoch",
+   "status": "public",
+   "summary": "Murdoch rend compte de l'éclairage au gaz de houille installé par Boulton & Watt dans la filature Philips & Lee de Manchester, qui remplace la lumière d'environ 2 500 chandelles.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/William_Murdoch"
+  },
+  "DEC949": {
+   "authors": [
+    "James B. Blake"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1855
+   },
+   "discipline": "Technique",
+   "id": "DEC949",
+   "label": "Cuisinière à gaz à chambre de combustion séparée",
+   "reference": {
+    "locator": "Spécification (« In most of the stoves heretofore contrived for the purpose of cooking with gas […] my invention consists in burning the gas in a separate chamber ») (texte lu dans l'OCR du fac-similé, via la couche texte du PDF et la page Google Patents)",
+    "title": "J. B. Blake, « Gas cooking-stove », brevet américain US 12,434, 27 février 1855",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US12434.pdf"
+   },
+   "short": "Blake",
+   "status": "public",
+   "summary": "Blake brûle le gaz dans une chambre placée sous le four et en contact avec son fond, pour chauffer vite et économiquement sans exposer les viandes à la fumée."
+  },
+  "DEC950": {
+   "authors": [
+    "Hiram B. Musgrave"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1856
+   },
+   "discipline": "Technique",
+   "id": "DEC950",
+   "label": "Poêle à gaz pour cuire et chauffer",
+   "reference": {
+    "locator": "Spécification (« a new and Improved Apparatus for Cooking and Heating by Gas and called by me a Gas-Stove ») (texte lu dans l'OCR du fac-similé, via la couche texte du PDF et la page Google Patents)",
+    "title": "H. B. Musgrave, « Gas cooking-stove », brevet américain US 14,064, 8 janvier 1856",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US14064.pdf"
+   },
+   "short": "Musgrave",
+   "status": "public",
+   "summary": "Musgrave décrit un « gas-stove » à brûleur sous toile métallique, avec déflecteurs et cônes amovibles, pour cuire au four, griller ou chauffer une pièce au gaz."
+  },
+  "DEC951": {
+   "authors": [
+    "Robert Bunsen",
+    "Henry Roscoe"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1857
+   },
+   "discipline": "Technique",
+   "id": "DEC951",
+   "label": "Le brûleur de Bunsen",
+   "reference": {
+    "locator": "Description de la « Brennervorrichtung » (fig. 6) vers la fin de l'article (« so saugt es durch die Oeffnungen d so viel Luft auf, dafs es […] mit nicht leuchtender völlig rufsfreier Flamme verbrennt ») ; texte lu dans archive.org sim_annalen-der-physik_1857_100_1",
+    "title": "R. Bunsen et H. Roscoe, « Photochemische Untersuchungen », Annalen der Physik, 176 (= Poggendorff 100), n° 1, 1857, p. 43-88, doi:10.1002/andp.18571760104",
+    "url": "https://doi.org/10.1002/andp.18571760104"
+   },
+   "short": "Bunsen et Roscoe",
+   "status": "public",
+   "summary": "Dans leurs recherches photochimiques, Bunsen et Roscoe décrivent le brûleur de laboratoire de Bunsen : le gaz d'éclairage aspire assez d'air par des trous latéraux pour brûler d'une flamme non éclairante et sans suie.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Bec_Bunsen"
+  },
+  "DEC952": {
+   "authors": [
+    "Edwin Ruud"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1905
+   },
+   "discipline": "Technique",
+   "id": "DEC952",
+   "label": "Chauffe-eau à accumulation à thermostat",
+   "reference": {
+    "locator": "Spécification (« a thermostatic regulator connected with the storage reservoir, and a valve […] to instantly fully open, or completely close […] the supply of gas ») ; année = dépôt (26 juin 1905) (texte lu dans l'OCR du fac-similé, via la couche texte du PDF et la page Google Patents)",
+    "title": "E. Ruud, « Storage water-heater », brevet américain US 853,738, 14 mai 1907 (demande du 26 juin 1905)",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US853738.pdf"
+   },
+   "short": "Ruud",
+   "status": "public",
+   "summary": "Edwin Ruud, de Pittsburgh, relie un régulateur thermostatique plongé dans le ballon de stockage à une vanne qui ouvre en grand le gaz des brûleurs jusqu'à ce que le ballon soit plein d'eau chaude, puis le coupe en ne laissant qu'une veilleuse.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Chauffe-eau"
+  },
+  "DEC953": {
+   "authors": [
+    "Vitruve"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "approx",
+    "year": -25
+   },
+   "discipline": "Technique",
+   "id": "DEC953",
+   "label": "Les chaudrons des bains chauffés par l'hypocauste",
+   "reference": {
+    "locator": "V, 10, 1 (« Aenea supra hypocausim tria sunt componenda, unum caldarium, alterum tepidarium, tertium frigidarium »)",
+    "title": "Vitruve, De architectura, livre V, chap. 10 (texte latin, Wikisource)",
+    "url": "https://la.wikisource.org/wiki/De_architectura/Liber_V"
+   },
+   "short": "Vitruve",
+   "status": "public",
+   "summary": "Pour les bains, Vitruve fait poser au-dessus du foyer (hypocauste) trois chaudrons de bronze, chaud, tiède et froid, disposés pour que l'eau passe de l'un à l'autre à mesure qu'on puise l'eau chaude.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/De_architectura"
+  },
+  "DEC954": {
+   "authors": [
+    "Andrew Ure"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "approx",
+    "year": 1830
+   },
+   "discipline": "Technique",
+   "id": "DEC954",
+   "label": "Le thermostat d'Ure",
+   "reference": {
+    "locator": "p. 67 (« The principle of the instrument here described is the unequal expansion of different metals by heat ») ; texte lu dans archive.org philtrans02930129 ; année 1830 d'après la notice (lecture de la communication), le volume des Abstracts étant daté 1837 par Crossref",
+    "title": "« On the thermostat or heat governor, a self-acting physical apparatus for regulating temperature » (résumé de la communication d'A. Ure), Abstracts of the Papers Printed in the Philosophical Transactions of the Royal Society of London, 3, p. 67, doi:10.1098/rspl.1830.0040",
+    "url": "https://doi.org/10.1098/rspl.1830.0040"
+   },
+   "short": "Ure",
+   "status": "public",
+   "summary": "Selon le résumé de la Royal Society, Ure présente un « thermostat » à barres bimétalliques zinc-acier qui se courbent à la chaleur et peuvent ouvrir registres ou arrivées d'eau froide pour régler une température.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Thermostat"
+  },
+  "DEC955": {
+   "authors": [
+    "Randolph Densmore"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1840
+   },
+   "discipline": "Technique",
+   "id": "DEC955",
+   "label": "Fourneau flottant pour chauffer l'eau du bain",
+   "reference": {
+    "locator": "Spécification (« The kind of furnace which I have improved is that which is so constructed as to float in the water contained in the bathing-tub ») (texte lu dans l'OCR du fac-similé, via la couche texte du PDF et la page Google Patents)",
+    "title": "R. Densmore, « Construction of portable furnaces for heating water in bathing-tubs », brevet américain US 1,866, 26 novembre 1840",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US1866.pdf"
+   },
+   "short": "Densmore",
+   "status": "public",
+   "summary": "Densmore améliore le petit fourneau à charbon de bois qui flotte dans la baignoire pour en chauffer l'eau, en logeant les conduits d'air dans le corps cylindrique du fourneau."
+  },
+  "DEC956": {
+   "authors": [
+    "Richard H. Hobbs"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1847
+   },
+   "discipline": "Technique",
+   "id": "DEC956",
+   "label": "Appareil de bain qui puise et chauffe l'eau",
+   "reference": {
+    "locator": "Spécification (« A Self-Replenishing Water-Heating Bathing Apparatus ») (texte lu dans l'OCR du fac-similé, via la couche texte du PDF et la page Google Patents)",
+    "title": "R. H. Hobbs, « Heating water for bathing », brevet américain US 5,377, 27 novembre 1847",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US5377.pdf"
+   },
+   "short": "Hobbs",
+   "status": "public",
+   "summary": "Hobbs associe à la baignoire une chaudière entourant un foyer, un réservoir alimenté par un puits et un jeu de tuyaux et de robinets pour mélanger eau chaude et eau froide selon la saison."
+  },
+  "DEC957": {
+   "authors": [
+    "Davis L. McCahan"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1886
+   },
+   "discipline": "Technique",
+   "id": "DEC957",
+   "label": "Chauffe-bain au gaz branché sur le ballon",
+   "reference": {
+    "locator": "Spécification (« devices for heating water in a bath or range boiler by a gas-stove, aerated gas or gasoline burner ») ; année = dépôt (9 avril 1886) (texte lu dans l'OCR du fac-similé, via la couche texte du PDF et la page Google Patents)",
+    "title": "D. L. McCahan, « Gas bath-heater », brevet américain US 375,424, 27 décembre 1887 (demande du 9 avril 1886)",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US375424.pdf"
+   },
+   "short": "McCahan",
+   "status": "public",
+   "summary": "McCahan brevète un petit réchauffeur relié au ballon de la cuisinière et chauffé par un brûleur à gaz : l'eau chauffée monte d'elle-même dans le ballon, ce qui donne de l'eau chaude l'été sans allumer le fourneau."
+  },
+  "DEC958": {
+   "authors": [
+    "Irving M. Seamans"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1895
+   },
+   "discipline": "Technique",
+   "id": "DEC958",
+   "label": "Chauffe-eau automatique à thermostat",
+   "reference": {
+    "locator": "Spécification (« the control of the flow of gas, so that a full flame will be produced whenever hot water is drawn from the reservoir ») ; année = délivrance (1895), l'année de dépôt étant mal lue par l'OCR (texte lu dans l'OCR du fac-similé, via la couche texte du PDF et la page Google Patents)",
+    "title": "I. M. Seamans, « Automatic water-heater », brevet américain US 545,735, 3 septembre 1895",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US545735.pdf"
+   },
+   "short": "Seamans",
+   "status": "public",
+   "summary": "Seamans place un thermostat dans le réservoir d'eau chaude de la cuisine chauffé au gaz : la flamme monte quand on tire de l'eau chaude et baisse dès que l'eau froide entrante est chauffée."
+  },
+  "DEC959": {
+   "authors": [
+    "René-Théophile-Hyacinthe Laennec"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1819
+   },
+   "discipline": "Médecine",
+   "id": "DEC959",
+   "label": "Le stéthoscope et l'auscultation médiate (Laennec)",
+   "reference": {
+    "locator": "t. 1, p. 7-8 (« Je pris un cahier de papier, j'en formai un rouleau fortement serré ») et § sur les instruments (« stéthoscope ») ; vol. 2 sur archive.org delauscultationm02laenuoft",
+    "title": "R.-T.-H. Laennec, De l'auscultation médiate, ou Traité du diagnostic des maladies des poumons et du cœur, fondé principalement sur ce nouveau moyen d'exploration, Paris, J.-A. Brosson et J.-S. Chaudé, 1819, t. 1",
+    "url": "https://archive.org/details/delauscultationm01laen"
+   },
+   "short": "Laennec",
+   "status": "public",
+   "summary": "Consulté en 1816 pour une jeune malade chez qui la percussion renseignait mal, Laennec roule un cahier de papier, l'applique sur la région du cœur et entend les battements plus nettement qu'avec l'oreille nue ; il en tire un cylindre de bois, le « stéthoscope », et une méthode de diagnostic des maladies des poumons et du cœur.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/St%C3%A9thoscope"
+  },
+  "DEC960": {
+   "authors": [
+    "Corpus hippocratique"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "approx",
+    "year": -400
+   },
+   "discipline": "Médecine",
+   "id": "DEC960",
+   "label": "L'oreille contre la poitrine : succussion hippocratique",
+   "reference": {
+    "locator": "p. 70 (grec : « σὺ δὲ τῶν ὥμων σείων, ἀκροάζεσθαι ἐς ὁκότερον ἂν ψοφέῃ ») et p. 71 (trad. Littré) ; date du traité approximative (Ve-IVe s. av. J.-C.)",
+    "title": "Hippocrate, Des maladies, livre II, texte grec et traduction dans É. Littré (éd.), Œuvres complètes d'Hippocrate, t. 7, Paris, J.-B. Baillière, 1851",
+    "url": "https://archive.org/details/BIUSante_34859x07"
+   },
+   "short": "Hippocrate (Corpus)",
+   "status": "public",
+   "summary": "Le traité Des maladies II conseille, pour un épanchement de pus dans la poitrine, d'asseoir le malade, de le secouer par les épaules et d'écouter de quel côté le bruit se fait entendre, afin de savoir où inciser.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Corpus_hippocratique"
+  },
+  "DEC961": {
+   "authors": [
+    "Robert Hooke"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1705
+   },
+   "discipline": "Médecine",
+   "id": "DEC961",
+   "label": "Entendre les mouvements internes du corps (Hooke)",
+   "reference": {
+    "locator": "p. 39-40 (« I have been able to hear very plainly the beating of a Man's Heart ») ; année retenue : publication posthume, 1705",
+    "title": "R. Hooke, « The Method of Improving Natural Philosophy », dans A General Scheme, or Idea of the Present State of Natural Philosophy, in R. Waller (éd.), The Posthumous Works of Robert Hooke, Londres, 1705",
+    "url": "https://archive.org/details/b30454621_0001"
+   },
+   "short": "Hooke",
+   "status": "public",
+   "summary": "Hooke envisage de découvrir les mouvements internes des corps par le bruit qu'ils font, comme on entend les rouages d'une montre, et dit avoir entendu très distinctement les battements du cœur d'un homme."
+  },
+  "DEC962": {
+   "authors": [
+    "Leopold Auenbrugger"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1761
+   },
+   "discipline": "Médecine",
+   "id": "DEC962",
+   "label": "La percussion du thorax (Auenbrugger)",
+   "reference": {
+    "locator": "Praefatio (« Consistit illud in percussione humani thoracis, ex cujus sonituum resonantia varia, de interna constitutione cavi hujus judicium fertur »)",
+    "title": "L. Auenbrugger, Inventum novum ex percussione thoracis humani ut signo abstrusos interni pectoris morbos detegendi, Vienne, J. T. Trattner, 1761",
+    "url": "https://archive.org/details/b30518775"
+   },
+   "short": "Auenbrugger",
+   "status": "public",
+   "summary": "Auenbrugger présente un signe nouveau pour découvrir les maladies cachées de la poitrine : la percussion du thorax, dont la résonance variée renseigne sur l'état intérieur de la cavité, fruit de sept ans d'observation.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Leopold_Auenbrugger"
+  },
+  "DEC963": {
+   "authors": [
+    "Jean-Nicolas Corvisart"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1808
+   },
+   "discipline": "Médecine",
+   "id": "DEC963",
+   "label": "Corvisart traduit et relance la percussion",
+   "reference": {
+    "locator": "Préface du traducteur, p. x-xj (« C'est à Avenbrugger qu'est due l'invention de ce procédé »)",
+    "title": "L. Auenbrugger, Nouvelle méthode pour reconnaître les maladies internes de la poitrine par la percussion de cette cavité, traduit du latin et commenté par J.-N. Corvisart, Paris, Migneret, 1808",
+    "url": "https://archive.org/details/nouvellemthodepo00auen"
+   },
+   "short": "Corvisart",
+   "status": "public",
+   "summary": "Corvisart traduit en français et commente l'ouvrage d'Auenbrugger, qu'il présente comme l'inventeur de la percussion, procédé presque oublié qu'il remet en usage dans l'enseignement clinique parisien.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Jean-Nicolas_Corvisart"
+  },
+  "DEC964": {
+   "authors": [
+    "Gaspard-Laurent Bayle"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1810
+   },
+   "discipline": "Médecine",
+   "id": "DEC964",
+   "label": "Recherches sur la phtisie pulmonaire (Bayle)",
+   "reference": {
+    "locator": "p. 32-33 (« la percussion exercée convenablement sur la poitrine, serviront presque toujours à faire reconnoître la maladie »)",
+    "title": "G.-L. Bayle, Recherches sur la phthisie pulmonaire, ouvrage lu à la Société de la Faculté de médecine de Paris, Paris, Gabon, 1810",
+    "url": "https://archive.org/details/recherchessurlap00bayl"
+   },
+   "short": "Bayle",
+   "status": "public",
+   "summary": "Bayle décrit les formes de la phtisie pulmonaire à partir d'ouvertures de cadavres et recommande, chez le vivant, l'examen des symptômes joint à la percussion de la poitrine pour reconnaître la maladie.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Gaspard_Laurent_Bayle"
+  },
+  "DEC965": {
+   "authors": [
+    "Carl Reinhold August Wunderlich"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1868
+   },
+   "discipline": "Médecine",
+   "id": "DEC965",
+   "label": "La courbe de température des malades (Wunderlich)",
+   "reference": {
+    "locator": "Introduction (« in der wohlgeschlossenen Achselhöhle durchschnittlich 37° ») ; chap. I, § 11, p. 49-50 (mesures dans sa clinique depuis octobre 1851)",
+    "title": "C. A. Wunderlich, Das Verhalten der Eigenwärme in Krankheiten, Leipzig, Otto Wigand, 1868",
+    "url": "https://archive.org/details/b33954124"
+   },
+   "short": "Wunderlich",
+   "status": "public",
+   "summary": "Après avoir fait mesurer la température de tous ses malades depuis 1851 (près de 25 000 cas), Wunderlich fixe la température normale de l'aisselle à environ 37 °C et fait du thermomètre un instrument régulier du diagnostic et du suivi des fièvres.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Carl_Reinhold_August_Wunderlich"
+  },
+  "DEC966": {
+   "authors": [
+    "Santorio Santorio"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "approx",
+    "year": 1625
+   },
+   "discipline": "Médecine",
+   "id": "DEC966",
+   "label": "Le thermoscope au chevet des fiévreux (Santorio)",
+   "reference": {
+    "locator": "Index des instruments (« Instrumenta quibus dimetimur caliditatis febrilis gradus », p. 307-308) et passage p. 309-310 (« estque maximi usus praecipue in febricitantibus ») ; texte lu dans l'édition de 1660, date de 1re édition non vérifiée sur l'original",
+    "title": "S. Santorio, Commentaria in primam fen primi libri Canonis Avicennae (1re éd. Venise, 1625), réimpr. dans Opera omnia, Venise, F. Brogiollo, 1660",
+    "url": "https://archive.org/details/bub_gb_S-iGX1n2eysC"
+   },
+   "short": "Santorio",
+   "status": "public",
+   "summary": "Santorio décrit des instruments de verre dont on place la boule dans la bouche ou contre le cœur ; l'eau y descend d'autant plus que la chaleur est grande, ce qui permet de comparer jour après jour la chaleur des fiévreux.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Santorio_Santorio"
+  },
+  "DEC967": {
+   "authors": [
+    "Daniel Gabriel Fahrenheit"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1724
+   },
+   "discipline": "Médecine",
+   "id": "DEC967",
+   "label": "Le thermomètre à mercure de Fahrenheit",
+   "reference": {
+    "locator": "p. 2-3 (« inter terminum caloris, qui in sanguine hominis sani reperitur ») ; métadonnées Crossref vérifiées (titre imprimé « Fathrenheit ») ; texte lu dans archive.org paper-doi-10_1098_rstl_1724_0002",
+    "title": "D. G. Fahrenheit, « Experimenta circa gradum caloris liquorum nonnullorum ebullientium instituta », Philosophical Transactions of the Royal Society of London, vol. 33, 1724, p. 1-3 (DOI 10.1098/rstl.1724.0002)",
+    "url": "https://doi.org/10.1098/rstl.1724.0002"
+   },
+   "short": "Fahrenheit",
+   "status": "public",
+   "summary": "Fahrenheit raconte comment il a construit des thermomètres à mercure et donne les degrés d'ébullition de plusieurs liquides ; son échelle va du froid d'un mélange de glace et de sel jusqu'à la chaleur du sang d'un homme sain.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Daniel_Gabriel_Fahrenheit"
+  },
+  "DEC968": {
+   "authors": [
+    "Anton de Haen"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1757
+   },
+   "discipline": "Médecine",
+   "id": "DEC968",
+   "label": "Mesurer la chaleur des malades (de Haen)",
+   "reference": {
+    "locator": "Pars altera (page de titre datée MDCCLVII), cap. X, p. 150-151 (« exacta nobis condidere thermometra, ad determinandum caloris humani gradum aptissima ») et p. 164 (« Thermometrum semper sub axillis adplicatum »)",
+    "title": "A. de Haen, Ratio medendi in nosocomio practico, pars altera, Vienne, J. T. Trattner, 1757, cap. X « De supputando calore corporis humani »",
+    "url": "https://archive.org/details/ratiomedendiinno13haen"
+   },
+   "short": "de Haen",
+   "status": "public",
+   "summary": "Dans son enseignement clinique de Vienne, de Haen consacre un chapitre à la mesure de la chaleur du corps humain avec les thermomètres de Fahrenheit, Prins et Réaumur, appliqués notamment sous l'aisselle des fiévreux.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Anton_de_Haen"
+  },
+  "DEC969": {
+   "authors": [
+    "James Currie"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1797
+   },
+   "discipline": "Médecine",
+   "id": "DEC969",
+   "label": "Le thermomètre guide le traitement des fièvres (Currie)",
+   "reference": {
+    "locator": "p. 33-34 (« In taking the heat of the patient, I have generally used a small mercurial thermometer of great sensibility »)",
+    "title": "J. Currie, Medical reports, on the effects of water, cold and warm, as a remedy in fever, and febrile diseases, Liverpool, J. M'Creery, 1797",
+    "url": "https://archive.org/details/b21935580"
+   },
+   "short": "Currie",
+   "status": "public",
+   "summary": "Currie prend la chaleur de ses fiévreux avec un petit thermomètre à mercure placé sous la langue ou sous l'aisselle et s'en sert pour régler et contrôler les affusions d'eau froide."
+  },
+  "DEC970": {
+   "authors": [
+    "Felix von Bärensprung"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1851
+   },
+   "discipline": "Médecine",
+   "id": "DEC970",
+   "label": "Températures du fœtus et de l'adulte, sain et malade (Bärensprung)",
+   "reference": {
+    "locator": "p. 125-126 (« Der folgende Aufsatz enthält die Resultate zahlreicher thermometrischer Messungen »)",
+    "title": "F. von Bärensprung, « Untersuchungen über die Temperaturverhältnisse des Foetus und des erwachsenen Menschen im gesunden und kranken Zustande » (1er article), Archiv für Anatomie, Physiologie und wissenschaftliche Medicin (Müller's Archiv), 1851, p. 125 sq.",
+    "url": "https://archive.org/details/archivfranatomi17mlgoog"
+   },
+   "short": "Bärensprung",
+   "status": "public",
+   "summary": "Bärensprung publie les résultats de nombreuses mesures thermométriques faites pendant plusieurs années chez le fœtus et chez l'adulte, en santé et en maladie, en insistant sur la précision et la durée des mesures."
+  },
+  "DEC971": {
+   "authors": [
+    "Gregory Pincus",
+    "John Rock",
+    "Celso-Ramon Garcia",
+    "Edris Rice-Wray",
+    "Manuel Paniagua",
+    "Iris Rodriguez"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1958
+   },
+   "discipline": "Médecine",
+   "id": "DEC971",
+   "label": "Premiers essais cliniques de la pilule (Pincus, Rock, Garcia)",
+   "reference": {
+    "locator": "Métadonnées Crossref vérifiées (titre, auteurs, revue, volume, pages) ; texte non consulté (accès payant)",
+    "title": "G. Pincus, J. Rock, C.-R. Garcia, E. Rice-Wray, M. Paniagua, I. Rodriguez, « Fertility control with oral medication », American Journal of Obstetrics and Gynecology, vol. 75, n° 6, 1958, p. 1333-1346 (DOI 10.1016/0002-9378(58)90722-1)",
+    "url": "https://doi.org/10.1016/0002-9378(58)90722-1"
+   },
+   "short": "Pincus et al.",
+   "status": "public",
+   "summary": "Pincus, Rock et leurs collaborateurs rendent compte du contrôle de la fécondité par un médicament pris par la bouche.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Pilule_contraceptive"
+  },
+  "DEC972": {
+   "authors": [
+    "Ludwig Haberlandt"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1922
+   },
+   "discipline": "Médecine",
+   "id": "DEC972",
+   "label": "Stérilisation hormonale des femelles (Haberlandt)",
+   "reference": {
+    "locator": "Métadonnées Crossref vérifiées ; texte non consulté",
+    "title": "L. Haberlandt, « Über hormonale Sterilisierung weiblicher Tiere durch subcutane Transplantation von Ovarien trächtiger Weibchen », Pflügers Archiv für die gesamte Physiologie, vol. 194, 1922, p. 235-270 (DOI 10.1007/BF01884149)",
+    "url": "https://doi.org/10.1007/BF01884149"
+   },
+   "short": "Haberlandt",
+   "status": "public",
+   "summary": "Haberlandt étudie la stérilisation hormonale de femelles animales obtenue par la greffe sous-cutanée d'ovaires de femelles gestantes.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC973": {
+   "authors": [
+    "Adolf Butenandt",
+    "Ulrich Westphal"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1934
+   },
+   "discipline": "Médecine",
+   "id": "DEC973",
+   "label": "Préparation et constitution de l'hormone du corps jaune (Butenandt)",
+   "reference": {
+    "locator": "Métadonnées Crossref vérifiées ; texte non consulté",
+    "title": "A. Butenandt, U. Westphal, « Über die Darstellung des Corpus-luteum-Hormons aus Stigmasterin; die Konstitution des Corpus-luteum-Hormons », Berichte der deutschen chemischen Gesellschaft, vol. 67, n° 12, 1934, p. 2085-2087 (DOI 10.1002/cber.19340671232)",
+    "url": "https://doi.org/10.1002/cber.19340671232"
+   },
+   "short": "Butenandt, Westphal",
+   "status": "public",
+   "summary": "Butenandt et Westphal décrivent la préparation de l'hormone du corps jaune (progestérone) à partir du stigmastérol et en établissent la constitution.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Progest%C3%A9rone"
+  },
+  "DEC974": {
+   "authors": [
+    "A. W. Makepeace",
+    "George Louis Weinstein",
+    "Maurice H. Friedman"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1937
+   },
+   "discipline": "Médecine",
+   "id": "DEC974",
+   "label": "La progestérone empêche l'ovulation (Makepeace)",
+   "reference": {
+    "locator": "Métadonnées Crossref vérifiées ; texte non consulté (site de l'éditeur inaccessible) ; une note préliminaire existe dans Proc. Soc. Exp. Biol. Med. 35, 1936, p. 269-270 (DOI 10.3181/00379727-35-8934P)",
+    "title": "A. W. Makepeace, G. L. Weinstein, M. H. Friedman, « The effect of progestin and progesterone on ovulation in the rabbit », American Journal of Physiology, vol. 119, n° 3, 1937, p. 512-516 (DOI 10.1152/ajplegacy.1937.119.3.512)",
+    "url": "https://doi.org/10.1152/ajplegacy.1937.119.3.512"
+   },
+   "short": "Makepeace et al.",
+   "status": "public",
+   "summary": "Makepeace, Weinstein et Friedman étudient l'effet de la progestine et de la progestérone sur l'ovulation chez la lapine.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC975": {
+   "authors": [
+    "Hans Herloff Inhoffen",
+    "Walter Hohlweg"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1938
+   },
+   "discipline": "Médecine",
+   "id": "DEC975",
+   "label": "Hormones féminines actives par la bouche : éthinylestradiol (Inhoffen, Hohlweg)",
+   "reference": {
+    "locator": "Métadonnées Crossref vérifiées ; texte non consulté",
+    "title": "H. H. Inhoffen, W. Hohlweg, « Neue per os-wirksame weibliche Keimdrüsenhormon-Derivate: 17-Aethinyl-oestradiol und Pregnen-in-on-3-ol-17 », Die Naturwissenschaften, vol. 26, n° 6, 1938, p. 96 (DOI 10.1007/BF01681040)",
+    "url": "https://doi.org/10.1007/BF01681040"
+   },
+   "short": "Inhoffen, Hohlweg",
+   "status": "public",
+   "summary": "Inhoffen et Hohlweg annoncent de nouveaux dérivés d'hormones sexuelles féminines actifs par voie orale : le 17-éthinylœstradiol et le prégnèn-in-on-3-ol-17.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/%C3%89thinylestradiol"
+  },
+  "DEC976": {
+   "authors": [
+    "Russell E. Marker",
+    "John Krueger"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1940
+   },
+   "discipline": "Médecine",
+   "id": "DEC976",
+   "label": "De la plante à la progestérone (Marker)",
+   "reference": {
+    "locator": "Métadonnées Crossref vérifiées ; texte non consulté",
+    "title": "R. E. Marker, J. Krueger, « Sterols. CXII. Sapogenins. XLI. The Preparation of Trillin and its Conversion to Progesterone », Journal of the American Chemical Society, vol. 62, n° 12, 1940, p. 3349-3350 (DOI 10.1021/ja01869a023)",
+    "url": "https://doi.org/10.1021/ja01869a023"
+   },
+   "short": "Marker, Krueger",
+   "status": "public",
+   "summary": "Marker et Krueger préparent la trilline, un saponoside végétal, et la convertissent en progestérone.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC977": {
+   "authors": [
+    "Carl Djerassi",
+    "Luis Miramontes",
+    "George Rosenkranz"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1951
+   },
+   "discipline": "Médecine",
+   "id": "DEC977",
+   "label": "La noréthindrone, progestatif de synthèse (Djerassi, Syntex)",
+   "reference": {
+    "locator": "Description (« the second of these compounds exhibits more pronounced progestational effects than its homologue ethinyltestosterone ») et revendication 4 ; texte lu sur la page Google Patents du même brevet (le PDF n'a pas de couche texte) ; année retenue : priorité mexicaine, 1951",
+    "title": "C. Djerassi, L. Miramontes, G. Rosenkranz (Syntex S.A.), « Δ4-19-nor-17α-ethinylandrosten-17β-ol-3-one and process », brevet US 2,744,122, délivré le 1er mai 1956 (demande US du 12 novembre 1952 ; priorité Mexique du 22 novembre 1951)",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US2744122.pdf"
+   },
+   "short": "Djerassi et al.",
+   "status": "public",
+   "summary": "Djerassi, Miramontes et Rosenkranz préparent des 19-nor-androstènes substitués en 17α ; le dérivé éthinylé montre des effets progestatifs plus marqués que l'éthinyltestostérone.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Nor%C3%A9thist%C3%A9rone"
+  },
+  "DEC978": {
+   "authors": [
+    "Frank B. Colton"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1953
+   },
+   "discipline": "Médecine",
+   "id": "DEC978",
+   "label": "Les estradiènes de Colton (Searle)",
+   "reference": {
+    "locator": "Description (« The claimed compositions are valuable estrogenic agents » ; « Cleavage of the ether linkage under mild acidic conditions yields the 17-ethynyl and 17-vinyl derivatives ») ; texte lu sur la page Google Patents du même brevet ; année retenue : date de dépôt, 1953",
+    "title": "F. B. Colton (G. D. Searle & Co.), « Estradiene compounds », brevet US 2,691,028, délivré le 5 octobre 1954 (demande du 25 mai 1953)",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US2691028.pdf"
+   },
+   "short": "Colton",
+   "status": "public",
+   "summary": "Colton protège des éthers d'estradiènes substitués en 17 par un éthynyle ou un vinyle, agents œstrogéniques dont le clivage doux donne les dérivés 17-éthynylés correspondants à fonction cétone en 3."
+  },
+  "DEC979": {
+   "authors": [
+    "Earle Ensign Dickson"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1925
+   },
+   "discipline": "Médecine",
+   "id": "DEC979",
+   "label": "Le pansement adhésif prêt à l'emploi (Dickson, Johnson & Johnson)",
+   "reference": {
+    "locator": "Description (« surgical dressings mainly intended for application to cuts and other injuries of a minor character ») ; texte lu sur la page Google Patents du même brevet ; année retenue : date de dépôt, 1925",
+    "title": "E. E. Dickson (Johnson & Johnson), « Surgical dressing », brevet US 1,612,267, délivré le 28 décembre 1926 (demande du 29 décembre 1925)",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US1612267.pdf"
+   },
+   "short": "Dickson",
+   "status": "public",
+   "summary": "Dickson protège un pansement pour petites coupures fait d'une compresse de gaze fixée au milieu d'une bande d'emplâtre adhésif, couverte de deux languettes de tissu qui s'enlèvent sans toucher la compresse, pour garder celle-ci stérile.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Pansement"
+  },
+  "DEC980": {
+   "authors": [
+    "Ambroise Paré"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1545
+   },
+   "discipline": "Médecine",
+   "id": "DEC980",
+   "label": "Panser les plaies par arme à feu sans huile bouillante (Paré)",
+   "reference": {
+    "locator": "Passage sur le premier et le second appareil (« cauteriser les playes auec huile boullante [...] ladicte cauterisation fort doloreuse, & peu profitable » ; « moyeux d'oeufz » ; « therebentine lauée en eaue de roses ») ; OCR imparfait de l'édition originale",
+    "title": "A. Paré, La Méthode de traicter les playes faictes par hacquebutes et aultres bastons à feu, Paris, V. Gaulterot, 1545",
+    "url": "https://archive.org/details/BIUSante_35186"
+   },
+   "short": "Paré",
+   "status": "public",
+   "summary": "Paré juge la cautérisation des plaies par l'huile bouillante fort douloureuse et peu profitable ; il panse avec des huiles tièdes puis un digestif de jaunes d'œufs et de térébenthine lavée en eau de rose.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Ambroise_Par%C3%A9"
+  },
+  "DEC981": {
+   "authors": [
+    "William H. Shecut",
+    "Horace H. Day"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1845
+   },
+   "discipline": "Médecine",
+   "id": "DEC981",
+   "label": "L'emplâtre adhésif au caoutchouc perforé (Shecut et Day)",
+   "reference": {
+    "locator": "Description (« a new and improved mode of preparing adhesive and strengthening plasters of india-rubber ») ; texte lu sur la page Google Patents ; date de dépôt non indiquée, année retenue : délivrance, 1845",
+    "title": "W. H. Shecut, H. H. Day, « Improvement in adhesive plasters », brevet US 3,965, daté du 26 mars 1845",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US3965.pdf"
+   },
+   "short": "Shecut, Day",
+   "status": "public",
+   "summary": "Shecut et Day préparent des emplâtres adhésifs à base de caoutchouc dissous, étendus sur du coton et percés de petits trous pour laisser s'échapper la transpiration."
+  },
+  "DEC982": {
+   "authors": [
+    "Sampson Gamgee"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1880
+   },
+   "discipline": "Médecine",
+   "id": "DEC982",
+   "label": "Compresses absorbantes de coton et de gaze (Gamgee)",
+   "reference": {
+    "locator": "p. 128 (« Pads made of the absorbent gauze and cotton take up water as rapidly as blotting-paper ») ; métadonnées Crossref vérifiées ; texte lu dans archive.org sim_the-lancet_1880-01-24_1_2943 (début p. 127 illisible dans l'OCR)",
+    "title": "J. S. Gamgee, « Absorbent and medicated surgical dressings », The Lancet, vol. 115, n° 2943, 24 janvier 1880, p. 127-128 (DOI 10.1016/S0140-6736(02)36703-5)",
+    "url": "https://doi.org/10.1016/S0140-6736(02)36703-5"
+   },
+   "short": "Gamgee",
+   "status": "public",
+   "summary": "Gamgee rend la gaze absorbante en la blanchissant et enveloppe du coton absorbant dans cette gaze ; ces compresses boivent comme du buvard et peuvent être imprégnées d'iode, de borax ou de tanin."
   }
  }
 }

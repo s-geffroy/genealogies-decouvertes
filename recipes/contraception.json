@@ -1,0 +1,35 @@
+{
+ "id": "contraception",
+ "title": "Pilule contraceptive",
+ "kind": "invention",
+ "discipline": "Médecine",
+ "question": "Comment en est-on venu à la pilule contraceptive ?",
+ "target": "DEC971",
+ "source_recipe": "GEN-CONTRACEPTION-147",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Hormones et ovulation",
+   "milestones": [
+    "DEC972",
+    "DEC973",
+    "DEC974"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Stéroïdes de synthèse actifs par la bouche",
+   "milestones": [
+    "DEC975",
+    "DEC976",
+    "DEC977",
+    "DEC978"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}
