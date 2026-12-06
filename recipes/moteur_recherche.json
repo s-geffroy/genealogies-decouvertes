@@ -1,0 +1,39 @@
+{
+ "id": "moteur_recherche",
+ "title": "Moteur de recherche",
+ "kind": "service",
+ "discipline": "Numérique",
+ "question": "Comment en est-on venu à trouver une page parmi des millions ?",
+ "target": "DEC276",
+ "source_recipe": "GEN-MOTEUR-24",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Indexer et classer",
+   "milestones": [
+    "DEC277",
+    "DEC278"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Le Web",
+   "milestones": [
+    "DEC269"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Premiers moteurs",
+   "milestones": [
+    "DEC279",
+    "DEC280"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur le service."
+ }
+}

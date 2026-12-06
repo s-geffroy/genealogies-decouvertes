@@ -1,0 +1,40 @@
+{
+ "id": "web",
+ "title": "World Wide Web",
+ "kind": "invention",
+ "discipline": "Numérique",
+ "question": "Comment en est-on venu à relier tous les documents du monde ?",
+ "target": "DEC269",
+ "source_recipe": "GEN-WEB-23",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "L’ordinateur pour penser",
+   "milestones": [
+    "DEC272",
+    "DEC275"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Réseaux",
+   "milestones": [
+    "DEC273",
+    "DEC274"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Hypertexte",
+   "milestones": [
+    "DEC271",
+    "DEC270"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

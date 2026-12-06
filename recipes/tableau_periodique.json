@@ -1,0 +1,33 @@
+{
+ "id": "tableau_periodique",
+ "title": "Tableau périodique",
+ "kind": "decouverte",
+ "discipline": "Chimie",
+ "question": "Comment a-t-on découvert l’ordre caché des éléments chimiques ?",
+ "target": "DEC245",
+ "source_recipe": "GEN-PERIODIQUE-18",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Éléments et atomes",
+   "milestones": [
+    "DEC006",
+    "DEC246",
+    "DEC249"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Familles d’éléments",
+   "milestones": [
+    "DEC247",
+    "DEC248"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

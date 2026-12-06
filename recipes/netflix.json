@@ -1,0 +1,39 @@
+{
+ "id": "netflix",
+ "title": "Netflix",
+ "kind": "service",
+ "discipline": "Numérique",
+ "question": "Comment en est-on venu à regarder un film à la demande sur un écran connecté ?",
+ "target": "DEC284",
+ "source_recipe": "GEN-NETFLIX-26",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Compresser l’image",
+   "milestones": [
+    "DEC010",
+    "DEC286",
+    "DEC287"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Le Web",
+   "milestones": [
+    "DEC269"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Louer des films en ligne",
+   "milestones": [
+    "DEC285"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur le service."
+ }
+}

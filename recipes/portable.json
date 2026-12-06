@@ -1,0 +1,39 @@
+{
+ "id": "portable",
+ "title": "Téléphone portable",
+ "kind": "invention",
+ "discipline": "Télécommunications",
+ "question": "Comment en est-on venu à téléphoner sans fil, partout ?",
+ "target": "DEC213",
+ "status": "candidat",
+ "source_recipe": "GEN-PORTABLE-11",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Ondes radio",
+   "milestones": [
+    "DEC214",
+    "DEC215"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Téléphone et électronique",
+   "milestones": [
+    "DEC044",
+    "DEC199"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Réseau cellulaire",
+   "milestones": [
+    "DEC216"
+   ]
+  }
+ ],
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention. Les brevets sont datés à leur dépôt."
+ }
+}

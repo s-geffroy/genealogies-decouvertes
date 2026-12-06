@@ -1,0 +1,39 @@
+{
+ "id": "photographie",
+ "title": "Photographie",
+ "kind": "invention",
+ "discipline": "Chimie",
+ "question": "Comment en est-on venu à fixer une image par la lumière ?",
+ "target": "DEC260",
+ "source_recipe": "GEN-PHOTO-21",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Sels d’argent et lumière",
+   "milestones": [
+    "DEC265",
+    "DEC263",
+    "DEC262"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Fixer l’image",
+   "milestones": [
+    "DEC264"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Héliographie",
+   "milestones": [
+    "DEC261"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

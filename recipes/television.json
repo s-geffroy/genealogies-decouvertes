@@ -1,0 +1,39 @@
+{
+ "id": "television",
+ "title": "Télévision",
+ "kind": "invention",
+ "discipline": "Électronique",
+ "question": "Comment en est-on venu à transmettre des images animées par l’électricité ?",
+ "target": "DEC207",
+ "status": "candidat",
+ "source_recipe": "GEN-TELEVISION-10",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Lumière et électricité",
+   "milestones": [
+    "DEC208",
+    "DEC209"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Analyser l’image",
+   "milestones": [
+    "DEC210"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Tubes à rayons cathodiques",
+   "milestones": [
+    "DEC211",
+    "DEC212"
+   ]
+  }
+ ],
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention. Les brevets sont datés à leur dépôt."
+ }
+}

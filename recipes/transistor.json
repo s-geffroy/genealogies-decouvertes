@@ -1,0 +1,41 @@
+{
+ "id": "transistor",
+ "title": "Transistor",
+ "kind": "invention",
+ "discipline": "Électronique",
+ "question": "Comment en est-on venu à amplifier un courant avec un cristal semi-conducteur ?",
+ "target": "DEC199",
+ "status": "candidat",
+ "source_recipe": "GEN-TRANSISTOR-09",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Théorie quantique des solides",
+   "milestones": [
+    "DEC200",
+    "DEC201"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Redresseurs à semi-conducteur",
+   "milestones": [
+    "DEC202",
+    "DEC203",
+    "DEC204",
+    "DEC205"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Commander un courant dans un solide",
+   "milestones": [
+    "DEC206"
+   ]
+  }
+ ],
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

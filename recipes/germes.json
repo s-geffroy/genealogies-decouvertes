@@ -1,0 +1,55 @@
+{
+ "id": "germes",
+ "title": "Théorie des germes",
+ "kind": "decouverte",
+ "discipline": "Microbiologie",
+ "question": "Comment a-t-on établi que des microbes causent les maladies ?",
+ "target": "DEC226",
+ "status": "candidat",
+ "source_recipe": "GEN-GERMES-14",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Voir les microbes",
+   "milestones": [
+    "DEC079"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Contagion vivante",
+   "milestones": [
+    "DEC227"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Hygiène et antisepsie",
+   "milestones": [
+    "DEC084",
+    "DEC032"
+   ]
+  },
+  {
+   "id": "f4",
+   "label": "Germes de l’air",
+   "milestones": [
+    "DEC081",
+    "DEC082"
+   ]
+  },
+  {
+   "id": "f5",
+   "label": "Microbes, maladies et vaccins",
+   "milestones": [
+    "DEC083",
+    "DEC086",
+    "DEC194"
+   ]
+  }
+ ],
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

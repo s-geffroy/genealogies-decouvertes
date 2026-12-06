@@ -1,0 +1,39 @@
+{
+ "id": "spotify",
+ "title": "Spotify",
+ "kind": "service",
+ "discipline": "Numérique",
+ "question": "Comment en est-on venu à écouter toute la musique en streaming ?",
+ "target": "DEC291",
+ "source_recipe": "GEN-SPOTIFY-27",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "L’oreille",
+   "milestones": [
+    "DEC288"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Compresser le son",
+   "milestones": [
+    "DEC010",
+    "DEC289",
+    "DEC290"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Le Web",
+   "milestones": [
+    "DEC269"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur le service."
+ }
+}

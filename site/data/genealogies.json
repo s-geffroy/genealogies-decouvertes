@@ -86,6 +86,158 @@
    "branches": [
     {
      "id": "f1",
+     "label": "Courant électrique",
+     "milestones": [
+      "DEC123",
+      "DEC126",
+      "DEC025"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Chaleur du courant",
+     "milestones": [
+      "DEC267"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Le vide",
+     "milestones": [
+      "DEC268"
+     ]
+    }
+   ],
+   "discipline": "Électricité",
+   "id": "ampoule",
+   "kind": "invention",
+   "links": [
+    {
+     "evidence": "dependance",
+     "id": "DL063",
+     "justification": "La lampe repose sur l’échauffement par le courant d’un conducteur de grande résistance ; le brevet ne nomme pas Joule.",
+     "source": "DEC266",
+     "target": "DEC267",
+     "type": "DEPENDS_ON"
+    }
+   ],
+   "question": "Comment en est-on venu à éclairer à l’électricité ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention.",
+   "status": "public",
+   "target": "DEC266",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1879
+   },
+   "title": "Ampoule électrique"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Spectres",
+     "milestones": [
+      "DEC239"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Électron et noyau",
+     "milestones": [
+      "DEC240",
+      "DEC243",
+      "DEC244"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Quanta",
+     "milestones": [
+      "DEC241",
+      "DEC242"
+     ]
+    }
+   ],
+   "discipline": "Physique",
+   "id": "atome",
+   "kind": "decouverte",
+   "links": [
+    {
+     "evidence": "dependance",
+     "id": "DL050",
+     "justification": "Bohr part de l’atome de Rutherford, dont il cite l’article de 1911.",
+     "source": "DEC238",
+     "target": "DEC244",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL051",
+     "justification": "Bohr cite l’article d’Einstein de 1905 sur les quanta de lumière.",
+     "source": "DEC238",
+     "target": "DEC242",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL052",
+     "justification": "Rutherford cite l’expérience de Geiger et Marsden (1909) qu’il entreprend d’expliquer.",
+     "source": "DEC244",
+     "target": "DEC243",
+     "type": "DEPENDS_ON"
+    }
+   ],
+   "question": "Comment a-t-on compris de quoi est fait l’atome ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
+   "status": "public",
+   "target": "DEC238",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1913
+   },
+   "title": "Structure de l’atome"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Combustion et gaz",
+     "milestones": [
+      "DEC115",
+      "DEC117",
+      "DEC120"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Allumer sans flamme",
+     "milestones": [
+      "DEC224",
+      "DEC225"
+     ]
+    }
+   ],
+   "discipline": "Objets techniques",
+   "id": "briquet",
+   "kind": "invention",
+   "links": [],
+   "question": "Comment en est-on venu à faire du feu d’un geste du pouce ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention. Les brevets sont datés à leur dépôt.",
+   "status": "public",
+   "target": "DEC223",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1934
+   },
+   "title": "Briquet"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
      "label": "Géométrie et épuisement",
      "milestones": [
       "DEC019",
@@ -193,6 +345,56 @@
     "year": 1789
    },
    "title": "Chimie quantitative et bilan de matière"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "L’oreille",
+     "milestones": [
+      "DEC288"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Compresser le son",
+     "milestones": [
+      "DEC289",
+      "DEC290"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Écouter en ligne",
+     "milestones": [
+      "DEC269",
+      "DEC293"
+     ]
+    }
+   ],
+   "discipline": "Numérique",
+   "id": "deezer",
+   "kind": "service",
+   "links": [
+    {
+     "evidence": "dependance",
+     "id": "DL073",
+     "justification": "Selon Deezer : « 2007 Blogmusik devient Deezer ».",
+     "source": "DEC292",
+     "target": "DEC293",
+     "type": "DEPENDS_ON"
+    }
+   ],
+   "question": "Comment en est-on venu à écouter la musique en ligne, depuis la France ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur le service.",
+   "status": "public",
+   "target": "DEC292",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 2007
+   },
+   "title": "Deezer"
   },
   {
    "branches": [
@@ -523,6 +725,164 @@
    "branches": [
     {
      "id": "f1",
+     "label": "Voir les microbes",
+     "milestones": [
+      "DEC079"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Contagion vivante",
+     "milestones": [
+      "DEC227"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Hygiène et antisepsie",
+     "milestones": [
+      "DEC084",
+      "DEC032"
+     ]
+    },
+    {
+     "id": "f4",
+     "label": "Germes de l’air",
+     "milestones": [
+      "DEC081",
+      "DEC082"
+     ]
+    },
+    {
+     "id": "f5",
+     "label": "Microbes, maladies et vaccins",
+     "milestones": [
+      "DEC083",
+      "DEC086",
+      "DEC194"
+     ]
+    }
+   ],
+   "discipline": "Microbiologie",
+   "id": "germes",
+   "kind": "decouverte",
+   "links": [
+    {
+     "evidence": "influence",
+     "id": "DL041",
+     "justification": "Koch a étudié à Göttingen auprès de Henle ; sa biographie Nobel dit qu’il fut « no doubt, influenced by Henle’s view, published in 1840, that infectious diseases were caused by living, parasitic organisms ».",
+     "source": "DEC227",
+     "target": "DEC226",
+     "type": "INFLUENCES"
+    }
+   ],
+   "question": "Comment a-t-on établi que des microbes causent les maladies ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
+   "status": "public",
+   "target": "DEC226",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1882
+   },
+   "title": "Théorie des germes"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Relativité",
+     "milestones": [
+      "C02",
+      "DEC171",
+      "C15",
+      "DEC232"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Mesurer le temps",
+     "milestones": [
+      "DEC231"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Suivre un satellite",
+     "milestones": [
+      "DEC229",
+      "DEC230"
+     ]
+    }
+   ],
+   "discipline": "Navigation",
+   "id": "gps",
+   "kind": "invention",
+   "links": [
+    {
+     "evidence": "dependance",
+     "id": "DL042",
+     "justification": "Ashby : la navigation GPS repose sur la relativité restreinte (constance de la vitesse de la lumière, dilatation du temps, relativité de la simultanéité) ; sans ces corrections le système ne fonctionnerait pas.",
+     "source": "DEC228",
+     "target": "C02",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL043",
+     "justification": "Ashby compte le principe d’équivalence parmi les principes relativistes dont le GPS doit tenir compte.",
+     "source": "DEC228",
+     "target": "DEC171",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL044",
+     "justification": "Ashby : les horloges des satellites subissent des décalages gravitationnels de fréquence que la relativité générale permet de corriger ; sans eux « the system would not work ».",
+     "source": "DEC228",
+     "target": "C15",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL045",
+     "justification": "La NASA présente l’effet Doppler, qui permit de suivre Spoutnik, comme « the foundational idea for modern GPS ».",
+     "source": "DEC228",
+     "target": "DEC229",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL046",
+     "justification": "L’article analyse les décalages Doppler des signaux d’un satellite : la méthode repose sur l’effet décrit par Doppler, qui n’y est pas cité nommément dans ce qui a été lu.",
+     "source": "DEC230",
+     "target": "DEC229",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "R18",
+     "justification": "Les publications datent respectivement de 1905 et 1916.",
+     "source": "C02",
+     "target": "C15",
+     "type": "PRECEDES"
+    }
+   ],
+   "question": "Comment en est-on venu à se situer partout sur Terre grâce à des satellites ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention.",
+   "status": "public",
+   "target": "DEC228",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1978
+   },
+   "title": "GPS"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
      "label": "Probabilités et séquences",
      "milestones": [
       "DEC038",
@@ -848,6 +1208,73 @@
    "branches": [
     {
      "id": "f1",
+     "label": "Émission stimulée",
+     "milestones": [
+      "DEC238",
+      "DEC252"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Pompage optique",
+     "milestones": [
+      "DEC253"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Du maser au laser",
+     "milestones": [
+      "DEC254",
+      "DEC255",
+      "DEC256"
+     ]
+    }
+   ],
+   "discipline": "Physique",
+   "id": "laser",
+   "kind": "invention",
+   "links": [
+    {
+     "evidence": "dependance",
+     "id": "DL054",
+     "justification": "Maiman cite la proposition de Schawlow et Townes (1958).",
+     "source": "DEC251",
+     "target": "DEC255",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL055",
+     "justification": "Schawlow et Townes étendent le maser, dont ils citent l’article de 1955.",
+     "source": "DEC255",
+     "target": "DEC254",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL056",
+     "justification": "Maiman cite la note de Javan (1959) ; la citation n’établit pas une influence.",
+     "source": "DEC256",
+     "target": "DEC251",
+     "type": "PRECEDES"
+    }
+   ],
+   "question": "Comment en est-on venu à amplifier la lumière ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention.",
+   "status": "public",
+   "target": "DEC251",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1960
+   },
+   "title": "Laser"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
      "label": "Charges et magnétisme",
      "milestones": [
       "DEC138",
@@ -911,6 +1338,130 @@
     "year": 1865
    },
    "title": "Théorie électromagnétique"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Indexer et classer",
+     "milestones": [
+      "DEC277",
+      "DEC278"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Le Web",
+     "milestones": [
+      "DEC269"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Premiers moteurs",
+     "milestones": [
+      "DEC279",
+      "DEC280"
+     ]
+    }
+   ],
+   "discipline": "Numérique",
+   "id": "moteur_recherche",
+   "kind": "service",
+   "links": [
+    {
+     "evidence": "dependance",
+     "id": "DL066",
+     "justification": "Google indexe le Web et exploite « the citation (link) graph of the web » formé par ses liens hypertextes.",
+     "source": "DEC276",
+     "target": "DEC269",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL067",
+     "justification": "Brin et Page citent le World Wide Web Worm comme « one of the first web search engines » ; la citation n’établit pas une influence.",
+     "source": "DEC279",
+     "target": "DEC276",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL068",
+     "justification": "Brin et Page citent WebCrawler ; la citation n’établit pas une influence.",
+     "source": "DEC280",
+     "target": "DEC276",
+     "type": "PRECEDES"
+    }
+   ],
+   "question": "Comment en est-on venu à trouver une page parmi des millions ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur le service.",
+   "status": "public",
+   "target": "DEC276",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1998
+   },
+   "title": "Moteur de recherche"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Compresser l’image",
+     "milestones": [
+      "DEC010",
+      "DEC286",
+      "DEC287"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Le Web",
+     "milestones": [
+      "DEC269"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Louer des films en ligne",
+     "milestones": [
+      "DEC285"
+     ]
+    }
+   ],
+   "discipline": "Numérique",
+   "id": "netflix",
+   "kind": "service",
+   "links": [
+    {
+     "evidence": "dependance",
+     "id": "DL071",
+     "justification": "Reed Hastings : « We named our company Netflix in 1998 because we believed Internet-based movie rental represented the future [...] then as a means of movie delivery ».",
+     "source": "DEC284",
+     "target": "DEC285",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL072",
+     "justification": "Le service vise « every Internet-connected screen » et passe par le Web ; le communiqué ne nomme pas Berners-Lee.",
+     "source": "DEC284",
+     "target": "DEC269",
+     "type": "DEPENDS_ON"
+    }
+   ],
+   "question": "Comment en est-on venu à regarder un film à la demande sur un écran connecté ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur le service.",
+   "status": "public",
+   "target": "DEC284",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 2007
+   },
+   "title": "Netflix"
   },
   {
    "branches": [
@@ -1052,6 +1603,122 @@
    "branches": [
     {
      "id": "f1",
+     "label": "Sels d’argent et lumière",
+     "milestones": [
+      "DEC265",
+      "DEC263",
+      "DEC262"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Fixer l’image",
+     "milestones": [
+      "DEC264"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Héliographie",
+     "milestones": [
+      "DEC261"
+     ]
+    }
+   ],
+   "discipline": "Chimie",
+   "id": "photographie",
+   "kind": "invention",
+   "links": [
+    {
+     "evidence": "dependance",
+     "id": "DL061",
+     "justification": "Le daguerréotype part du procédé de Niépce : l’ouvrage contient les « Modifications apportées au procédé de M. Niepce par M. Daguerre », et l’État achète « le procédé de M. Niepce père, avec les améliorations de M. Daguerre ».",
+     "source": "DEC260",
+     "target": "DEC261",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL062",
+     "justification": "Arago fait « remonter les premiers linéamens du nouvel art à un mémoire de Wedgwood » (1802), qui n’avait pas su fixer les images ; il n’affirme pas d’influence sur Daguerre.",
+     "source": "DEC262",
+     "target": "DEC260",
+     "type": "PRECEDES"
+    }
+   ],
+   "question": "Comment en est-on venu à fixer une image par la lumière ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention.",
+   "status": "public",
+   "target": "DEC260",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1839
+   },
+   "title": "Photographie"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Ondes radio",
+     "milestones": [
+      "DEC214",
+      "DEC215"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Téléphone et électronique",
+     "milestones": [
+      "DEC044",
+      "DEC199"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Réseau cellulaire",
+     "milestones": [
+      "DEC216"
+     ]
+    }
+   ],
+   "discipline": "Télécommunications",
+   "id": "portable",
+   "kind": "invention",
+   "links": [
+    {
+     "evidence": "dependance",
+     "id": "DL038",
+     "justification": "Le brevet de Marconi transmet les signaux par « oscillations of high frequency, such as have been called the Hertz rays or Hertz oscillations ».",
+     "source": "DEC215",
+     "target": "DEC214",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL039",
+     "justification": "Le brevet Motorola de 1973 cite le brevet cellulaire de Joel (US 3663762) parmi ses références.",
+     "source": "DEC213",
+     "target": "DEC216",
+     "type": "DEPENDS_ON"
+    }
+   ],
+   "question": "Comment en est-on venu à téléphoner sans fil, partout ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention. Les brevets sont datés à leur dépôt.",
+   "status": "public",
+   "target": "DEC213",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1973
+   },
+   "title": "Téléphone portable"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
      "label": "Charges et sources électriques",
      "milestones": [
       "DEC122",
@@ -1134,6 +1801,149 @@
     "year": 1884
    },
    "title": "Flux d’énergie électromagnétique"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Ondes électromagnétiques",
+     "milestones": [
+      "DEC025",
+      "C04",
+      "DEC214"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Détecter les ondes",
+     "milestones": [
+      "DEC257",
+      "DEC258"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Premiers récepteurs",
+     "milestones": [
+      "DEC259"
+     ]
+    }
+   ],
+   "discipline": "Physique",
+   "id": "radio",
+   "kind": "invention",
+   "links": [
+    {
+     "evidence": "dependance",
+     "id": "DL038",
+     "justification": "Le brevet de Marconi transmet les signaux par « oscillations of high frequency, such as have been called the Hertz rays or Hertz oscillations ».",
+     "source": "DEC215",
+     "target": "DEC214",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL057",
+     "justification": "Le récepteur de Marconi comprend « a tube of filings, coherer » ; le brevet ne nomme pas Branly, à qui Lodge attribue le tube à limaille.",
+     "source": "DEC215",
+     "target": "DEC257",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL058",
+     "justification": "Lodge présente une « early form of coherer and of Branly filings tube » et renvoie aux Comptes rendus de Branly.",
+     "source": "DEC258",
+     "target": "DEC257",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL059",
+     "justification": "La conférence porte sur « the work of Hertz » : le cohéreur sert à détecter les ondes de Hertz.",
+     "source": "DEC258",
+     "target": "DEC214",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "influence",
+     "id": "DL060",
+     "justification": "Lodge écrit que l’application de Popov en 1895 était « based upon information given in the preceding lecture ».",
+     "source": "DEC258",
+     "target": "DEC259",
+     "type": "INFLUENCES"
+    }
+   ],
+   "question": "Comment en est-on venu à transmettre des signaux sans fil ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention.",
+   "status": "public",
+   "target": "DEC215",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1896
+   },
+   "title": "Radio"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Décharges dans les gaz",
+     "milestones": [
+      "DEC234",
+      "DEC235"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Rayons cathodiques",
+     "milestones": [
+      "DEC236",
+      "DEC237",
+      "DEC250"
+     ]
+    }
+   ],
+   "discipline": "Physique",
+   "id": "rayons_x",
+   "kind": "decouverte",
+   "links": [
+    {
+     "evidence": "dependance",
+     "id": "DL047",
+     "justification": "Röntgen obtient ses rayons en faisant passer les décharges dans « eine Hittorf’sche Vacuumröhre ».",
+     "source": "DEC233",
+     "target": "DEC235",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL048",
+     "justification": "Röntgen indique qu’un appareil « Crookes’schen » convient aussi à l’expérience.",
+     "source": "DEC233",
+     "target": "DEC236",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL049",
+     "justification": "Röntgen utilise aussi un appareil de Lenard et compare ses rayons aux rayons cathodiques étudiés par Lenard (§ 10).",
+     "source": "DEC233",
+     "target": "DEC237",
+     "type": "DEPENDS_ON"
+    }
+   ],
+   "question": "Comment a-t-on découvert un rayonnement qui traverse la matière ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
+   "status": "public",
+   "target": "DEC233",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1895
+   },
+   "title": "Rayons X"
   },
   {
    "branches": [
@@ -1240,6 +2050,135 @@
    "branches": [
     {
      "id": "f1",
+     "label": "L’oreille",
+     "milestones": [
+      "DEC288"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Compresser le son",
+     "milestones": [
+      "DEC010",
+      "DEC289",
+      "DEC290"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Le Web",
+     "milestones": [
+      "DEC269"
+     ]
+    }
+   ],
+   "discipline": "Numérique",
+   "id": "spotify",
+   "kind": "service",
+   "links": [],
+   "question": "Comment en est-on venu à écouter toute la musique en streaming ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur le service.",
+   "status": "public",
+   "target": "DEC291",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 2008
+   },
+   "title": "Spotify"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Capillarité",
+     "milestones": [
+      "DEC218",
+      "DEC219",
+      "DEC220"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Stylos à réservoir",
+     "milestones": [
+      "DEC221",
+      "DEC222"
+     ]
+    }
+   ],
+   "discipline": "Instruments d’écriture",
+   "id": "stylo_bille",
+   "kind": "invention",
+   "links": [
+    {
+     "evidence": "dependance",
+     "id": "DL040",
+     "justification": "Le brevet de Bíró alimente la bille « by simple gravity and capillarity ». Jurin n’y est pas nommé ; la dépendance porte sur le phénomène d’ascension capillaire qu’il a étudié.",
+     "source": "DEC217",
+     "target": "DEC219",
+     "type": "DEPENDS_ON"
+    }
+   ],
+   "question": "Comment en est-on venu à écrire avec une bille qui roule ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention. Les brevets sont datés à leur dépôt.",
+   "status": "public",
+   "target": "DEC217",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1943
+   },
+   "title": "Stylo à bille"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Éléments et atomes",
+     "milestones": [
+      "DEC006",
+      "DEC246",
+      "DEC249"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Familles d’éléments",
+     "milestones": [
+      "DEC247",
+      "DEC248"
+     ]
+    }
+   ],
+   "discipline": "Chimie",
+   "id": "tableau_periodique",
+   "kind": "decouverte",
+   "links": [
+    {
+     "evidence": "anteriorite",
+     "id": "DL053",
+     "justification": "Mendeleïev cite les « natural groupings of the elements » d’Odling dans sa note de 1871 sur le système des éléments ; la citation n’établit pas une influence.",
+     "source": "DEC248",
+     "target": "DEC245",
+     "type": "PRECEDES"
+    }
+   ],
+   "question": "Comment a-t-on découvert l’ordre caché des éléments chimiques ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
+   "status": "public",
+   "target": "DEC245",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1869
+   },
+   "title": "Tableau périodique"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
      "label": "Électricité et induction",
      "milestones": [
       "DEC123",
@@ -1295,6 +2234,123 @@
     "year": 1876
    },
    "title": "Téléphone"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Lumière et électricité",
+     "milestones": [
+      "DEC208",
+      "DEC209"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Analyser l’image",
+     "milestones": [
+      "DEC210"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Tubes à rayons cathodiques",
+     "milestones": [
+      "DEC211",
+      "DEC212"
+     ]
+    }
+   ],
+   "discipline": "Électronique",
+   "id": "television",
+   "kind": "invention",
+   "links": [],
+   "question": "Comment en est-on venu à transmettre des images animées par l’électricité ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention. Les brevets sont datés à leur dépôt.",
+   "status": "public",
+   "target": "DEC207",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1927
+   },
+   "title": "Télévision"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Théorie quantique des solides",
+     "milestones": [
+      "DEC200",
+      "DEC201"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Redresseurs à semi-conducteur",
+     "milestones": [
+      "DEC202",
+      "DEC203",
+      "DEC204",
+      "DEC205"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Commander un courant dans un solide",
+     "milestones": [
+      "DEC206"
+     ]
+    }
+   ],
+   "discipline": "Électronique",
+   "id": "transistor",
+   "kind": "invention",
+   "links": [
+    {
+     "evidence": "dependance",
+     "id": "DL034",
+     "justification": "En exposant en 1949 les principes physiques du transistor, Bardeen et Brattain citent la théorie des redresseurs à cristal de Mott (1939).",
+     "source": "DEC199",
+     "target": "DEC204",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL035",
+     "justification": "En exposant en 1949 les principes physiques du transistor, Bardeen et Brattain citent la théorie de Schottky (Zeitschrift für Physik 113, 1939).",
+     "source": "DEC199",
+     "target": "DEC203",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL036",
+     "justification": "En exposant en 1949 les principes physiques du transistor, Bardeen et Brattain citent l’article de Bardeen sur les états de surface (1947).",
+     "source": "DEC199",
+     "target": "DEC205",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL037",
+     "justification": "La théorie des redresseurs à cristal de Mott cite l’article de Grondahl sur le redresseur à oxyde cuivreux.",
+     "source": "DEC204",
+     "target": "DEC202",
+     "type": "DEPENDS_ON"
+    }
+   ],
+   "question": "Comment en est-on venu à amplifier un courant avec un cristal semi-conducteur ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention.",
+   "status": "public",
+   "target": "DEC199",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1948
+   },
+   "title": "Transistor"
   },
   {
    "branches": [
@@ -1457,6 +2513,139 @@
     "year": 1769
    },
    "title": "Machine à vapeur"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "L’ordinateur pour penser",
+     "milestones": [
+      "DEC272",
+      "DEC275"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Réseaux",
+     "milestones": [
+      "DEC273",
+      "DEC274"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Hypertexte",
+     "milestones": [
+      "DEC271",
+      "DEC270"
+     ]
+    }
+   ],
+   "discipline": "Numérique",
+   "id": "web",
+   "kind": "invention",
+   "links": [
+    {
+     "evidence": "dependance",
+     "id": "DL064",
+     "justification": "Berners-Lee part de sa propre expérience : Enquire (1980) permettait déjà de relier des fiches « together in any way ».",
+     "source": "DEC269",
+     "target": "DEC270",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL065",
+     "justification": "La proposition reprend l’hypertexte, terme qu’elle attribue à Ted Nelson (en le datant des années 1950), et son idée d’un « docuverse ».",
+     "source": "DEC269",
+     "target": "DEC271",
+     "type": "DEPENDS_ON"
+    }
+   ],
+   "question": "Comment en est-on venu à relier tous les documents du monde ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention.",
+   "status": "public",
+   "target": "DEC269",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1989
+   },
+   "title": "World Wide Web"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Hypertexte et Web",
+     "milestones": [
+      "DEC271",
+      "DEC270",
+      "DEC269"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Le wiki",
+     "milestones": [
+      "DEC282"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Encyclopédie libre",
+     "milestones": [
+      "DEC283"
+     ]
+    }
+   ],
+   "discipline": "Numérique",
+   "id": "wikipedia",
+   "kind": "service",
+   "links": [
+    {
+     "evidence": "dependance",
+     "id": "DL064",
+     "justification": "Berners-Lee part de sa propre expérience : Enquire (1980) permettait déjà de relier des fiches « together in any way ».",
+     "source": "DEC269",
+     "target": "DEC270",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL065",
+     "justification": "La proposition reprend l’hypertexte, terme qu’elle attribue à Ted Nelson (en le datant des années 1950), et son idée d’un « docuverse ».",
+     "source": "DEC269",
+     "target": "DEC271",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL069",
+     "justification": "Wikipédia est un wiki : sa page d’accueil de 2001 explique « What is a wiki? » et invite chacun à modifier les pages ; Cunningham n’y est pas nommé.",
+     "source": "DEC281",
+     "target": "DEC282",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL070",
+     "justification": "En janvier 2001, Nupedia annonce « a fun project loosely associated with Nupedia, Wikipedia » ; la page n’en dit pas plus sur leur filiation.",
+     "source": "DEC283",
+     "target": "DEC281",
+     "type": "PRECEDES"
+    }
+   ],
+   "question": "Comment en est-on venu à une encyclopédie écrite par tous ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur le service.",
+   "status": "public",
+   "target": "DEC281",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 2001
+   },
+   "title": "Wikipédia"
   }
  ],
  "milestones": {
@@ -5769,6 +6958,28 @@
    "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
    "wikipedia": "https://fr.wikipedia.org/wiki/Benjamin_Jesty"
   },
+  "DEC194": {
+   "authors": [
+    "Louis Pasteur"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1881
+   },
+   "discipline": "Microbiologie",
+   "id": "DEC194",
+   "label": "La vaccination étendue aux microbes atténués",
+   "reference": {
+    "locator": "« I have given to vaccination an extension which science, I hope, will accept as a homage […] Jenner ».",
+    "title": "« The Germ Theory », Popular Science Monthly, vol. 20, avril 1882 (trad. du Lancet de l’adresse du 8 août 1881)",
+    "url": "https://en.wikisource.org/wiki/Popular_Science_Monthly/Volume_20/April_1882/The_Germ_Theory"
+   },
+   "short": "Pasteur",
+   "status": "public",
+   "summary": "Au Congrès médical international de Londres, Pasteur présente ses vaccins atténués (choléra des poules, charbon) et étend le mot « vaccination » en hommage à Jenner.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Vaccination"
+  },
   "DEC195": {
    "authors": [
     "James Jurin"
@@ -5860,6 +7071,2184 @@
    "summary": "Reis présente au Physikalischer Verein de Francfort un appareil qui transmet des sons par le courant galvanique, et le décrit dans « Ueber Telephonie durch den galvanischen Strom ».",
    "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
    "wikipedia": "https://fr.wikipedia.org/wiki/Philipp_Reis"
+  },
+  "DEC199": {
+   "authors": [
+    "John Bardeen",
+    "Walter H. Brattain"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1948
+   },
+   "discipline": "Électronique",
+   "id": "DEC199",
+   "label": "Transistor à pointes",
+   "reference": {
+    "locator": "Lettre du 15 juillet 1948 ; principe décrit dans le discours de remise du prix Nobel 1956.",
+    "title": "The Transistor, A Semi-Conductor Triode, Physical Review 74, 230-231 (1948)",
+    "url": "https://doi.org/10.1103/PhysRev.74.230"
+   },
+   "short": "Bardeen et Brattain",
+   "status": "public",
+   "summary": "Bardeen et Brattain annoncent une « triode à semi-conducteur » : l’effet transistor, où l’injection de porteurs commande le courant d’un redresseur à semi-conducteur, et remplace la grille d’une lampe.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Transistor"
+  },
+  "DEC200": {
+   "authors": [
+    "Felix Bloch"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1929
+   },
+   "discipline": "Physique",
+   "id": "DEC200",
+   "label": "Mécanique quantique des électrons dans les cristaux",
+   "reference": {
+    "locator": "Notice de l’article (volume daté 1929 par l’éditeur).",
+    "title": "Über die Quantenmechanik der Elektronen in Kristallgittern, Zeitschrift für Physik 52, 555-600",
+    "url": "https://doi.org/10.1007/BF01339455"
+   },
+   "short": "Bloch",
+   "status": "public",
+   "summary": "Bloch applique la mécanique quantique aux électrons d’un réseau cristallin, base de la théorie des bandes des solides.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Felix_Bloch"
+  },
+  "DEC201": {
+   "authors": [
+    "Alan H. Wilson"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1931
+   },
+   "discipline": "Physique",
+   "id": "DEC201",
+   "label": "Théorie des semi-conducteurs électroniques",
+   "reference": {
+    "locator": "Notice de l’article.",
+    "title": "The theory of electronic semi-conductors, Proceedings of the Royal Society A 133, 458-491 (1931)",
+    "url": "https://doi.org/10.1098/rspa.1931.0162"
+   },
+   "short": "Wilson",
+   "status": "public",
+   "summary": "Wilson propose une théorie des semi-conducteurs électroniques : la conduction y dépend du petit nombre de porteurs disponibles, électrons ou places vacantes.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Alan_Herries_Wilson"
+  },
+  "DEC202": {
+   "authors": [
+    "L. O. Grondahl"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1933
+   },
+   "discipline": "Physique appliquée",
+   "id": "DEC202",
+   "label": "Redresseur cuivre–oxyde cuivreux",
+   "reference": {
+    "locator": "Notice de l’article.",
+    "title": "The Copper-Cuprous-Oxide Rectifier and Photoelectric Cell, Reviews of Modern Physics 5, 141-168 (1933)",
+    "url": "https://doi.org/10.1103/RevModPhys.5.141"
+   },
+   "short": "Grondahl",
+   "status": "public",
+   "summary": "Grondahl fait le point sur le redresseur et la cellule photoélectrique à oxyde cuivreux, l’un des redresseurs à semi-conducteur en usage dans les années 1930.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC203": {
+   "authors": [
+    "Walter Schottky"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1939
+   },
+   "discipline": "Physique",
+   "id": "DEC203",
+   "label": "Théorie de la couche d’arrêt des redresseurs",
+   "reference": {
+    "locator": "Notice de l’article.",
+    "title": "Zur Halbleitertheorie der Sperrschicht- und Spitzengleichrichter, Zeitschrift für Physik 113, 367-414 (1939)",
+    "url": "https://doi.org/10.1007/BF01340116"
+   },
+   "short": "Schottky",
+   "status": "public",
+   "summary": "Schottky donne une théorie, fondée sur les semi-conducteurs, de la couche d’arrêt dans les redresseurs à couche et à pointe.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Walter_Schottky"
+  },
+  "DEC204": {
+   "authors": [
+    "Nevill F. Mott"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1939
+   },
+   "discipline": "Physique",
+   "id": "DEC204",
+   "label": "Théorie des redresseurs à cristal",
+   "reference": {
+    "locator": "Notice de l’article.",
+    "title": "The theory of crystal rectifiers, Proceedings of the Royal Society A 171, 27-38 (1939)",
+    "url": "https://doi.org/10.1098/rspa.1939.0051"
+   },
+   "short": "Mott",
+   "status": "public",
+   "summary": "Mott propose une théorie du redressement au contact d’un métal et d’un semi-conducteur.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Nevill_Francis_Mott"
+  },
+  "DEC205": {
+   "authors": [
+    "John Bardeen"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1947
+   },
+   "discipline": "Physique",
+   "id": "DEC205",
+   "label": "États de surface et redressement",
+   "reference": {
+    "locator": "Notice de l’article.",
+    "title": "Surface States and Rectification at a Metal Semi-Conductor Contact, Physical Review 71, 717-727 (1947)",
+    "url": "https://doi.org/10.1103/PhysRev.71.717"
+   },
+   "short": "Bardeen",
+   "status": "public",
+   "summary": "Bardeen explique le redressement au contact métal–semi-conducteur par des états électroniques à la surface du semi-conducteur.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/John_Bardeen"
+  },
+  "DEC206": {
+   "authors": [
+    "Julius E. Lilienfeld"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1930
+   },
+   "discipline": "Électronique",
+   "id": "DEC206",
+   "label": "Commander le courant d’un solide par une troisième électrode",
+   "reference": {
+    "locator": "Déposé le 8 octobre 1926, publié le 28 janvier 1930 ; description, premier paragraphe.",
+    "title": "Method and apparatus for controlling electric currents, brevet US 1745175",
+    "url": "https://patents.google.com/patent/US1745175A/en"
+   },
+   "short": "Lilienfeld",
+   "status": "public",
+   "summary": "Le brevet de Lilienfeld décrit la commande du courant entre deux bornes d’un solide conducteur par un troisième potentiel, pour amplifier des courants comme le font les lampes.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Julius_Edgar_Lilienfeld"
+  },
+  "DEC207": {
+   "authors": [
+    "Philo T. Farnsworth"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1927
+   },
+   "discipline": "Électronique",
+   "id": "DEC207",
+   "label": "Télévision électronique sans pièce mobile",
+   "reference": {
+    "locator": "Demande déposée le 7 janvier 1927, publiée le 26 août 1930 ; description, objets de l’invention.",
+    "title": "Television system, brevet US 1773980",
+    "url": "https://patents.google.com/patent/US1773980A/en"
+   },
+   "short": "Farnsworth",
+   "status": "public",
+   "summary": "Farnsworth dépose un système de télévision où l’image, projetée sur la plaque d’une cellule photoélectrique, est analysée électroniquement « sans aucune pièce mobile mécanique », puis reconstituée à la réception.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Philo_Farnsworth"
+  },
+  "DEC208": {
+   "authors": [
+    "Willoughby Smith"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1873
+   },
+   "discipline": "Physique",
+   "id": "DEC208",
+   "label": "Effet de la lumière sur la résistance du sélénium",
+   "reference": {
+    "locator": "Lettre du 20 février 1873 ; premier paragraphe.",
+    "title": "Effect of Light on Selenium During the Passage of An Electric Current, Nature 7, 303 (1873)",
+    "url": "https://doi.org/10.1038/007303e0"
+   },
+   "short": "Smith",
+   "status": "public",
+   "summary": "En cherchant une forte résistance pour tester les câbles sous-marins, Smith constate que la lumière modifie la conduction du sélénium : la lumière peut commander un courant.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://en.wikipedia.org/wiki/Willoughby_Smith"
+  },
+  "DEC209": {
+   "authors": [
+    "Heinrich Hertz"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1887
+   },
+   "discipline": "Physique",
+   "id": "DEC209",
+   "label": "Influence de la lumière ultraviolette sur la décharge électrique",
+   "reference": {
+    "locator": "Notice de l’article.",
+    "title": "Ueber einen Einfluss des ultravioletten Lichtes auf die electrische Entladung, Annalen der Physik 267, 983-1000 (1887)",
+    "url": "https://doi.org/10.1002/andp.18872670827"
+   },
+   "short": "Hertz",
+   "status": "public",
+   "summary": "Hertz observe que la lumière ultraviolette favorise la décharge électrique : l’un des premiers constats de l’effet photoélectrique.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Effet_photo%C3%A9lectrique"
+  },
+  "DEC210": {
+   "authors": [
+    "Paul Nipkow"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1884
+   },
+   "discipline": "Électrotechnique",
+   "id": "DEC210",
+   "label": "Disque à trous pour analyser une image (« télescope électrique »)",
+   "reference": {
+    "locator": "Déposé le 6 janvier 1884 ; description : « wirft man mittelst der Linse G ein reelles Bild […] auf die Scheibe T ».",
+    "title": "Elektrisches Teleskop, brevet impérial allemand DE 30105",
+    "url": "https://patents.google.com/patent/DE30105C/en"
+   },
+   "short": "Nipkow",
+   "status": "public",
+   "summary": "Nipkow projette l’image de l’objet sur un disque percé de trous qui tourne en synchronisme avec un second disque à la réception : l’image est décomposée point par point pour être transmise par l’électricité.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Disque_de_Nipkow"
+  },
+  "DEC211": {
+   "authors": [
+    "Ferdinand Braun"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1897
+   },
+   "discipline": "Physique",
+   "id": "DEC211",
+   "label": "Tube à rayons cathodiques",
+   "reference": {
+    "locator": "Notice de l’article.",
+    "title": "Ueber ein Verfahren zur Demonstration und zum Studium des zeitlichen Verlaufes variabler Ströme, Annalen der Physik 296, 552-559 (1897)",
+    "url": "https://doi.org/10.1002/andp.18972960313"
+   },
+   "short": "Braun",
+   "status": "public",
+   "summary": "Braun décrit un procédé pour visualiser et étudier le déroulement dans le temps de courants variables : c’est le tube à rayons cathodiques.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Tube_cathodique"
+  },
+  "DEC212": {
+   "authors": [
+    "Vladimir K. Zworykin"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1923
+   },
+   "discipline": "Électronique",
+   "id": "DEC212",
+   "label": "Télévision à tubes électroniques à l’émission et à la réception",
+   "reference": {
+    "locator": "Demande déposée le 29 décembre 1923, publiée le 20 décembre 1938 ; description et revendications.",
+    "title": "Television system, brevet US 2141059",
+    "url": "https://patents.google.com/patent/US2141059A/en"
+   },
+   "short": "Zworykin",
+   "status": "public",
+   "summary": "Zworykin dépose un système où un faisceau d’électrons balaie une couche photoélectrique sur laquelle l’image est mise au point, la réception se faisant par un tube cathodique, pour supprimer les dispositifs de synchronisation mécaniques.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Vladimir_Zworykin"
+  },
+  "DEC213": {
+   "authors": [
+    "Martin Cooper",
+    "Richard W. Dronsuth",
+    "Albert J. Leitich",
+    "Charles N. Lynk Jr."
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1973
+   },
+   "discipline": "Télécommunications",
+   "id": "DEC213",
+   "label": "Téléphone portable relié au réseau",
+   "reference": {
+    "locator": "Demande déposée le 17 octobre 1973, publiée le 16 septembre 1975 ; résumé et description.",
+    "title": "Radio telephone system, brevet US 3906166",
+    "url": "https://patents.google.com/patent/US3906166A/en"
+   },
+   "short": "Cooper",
+   "status": "public",
+   "summary": "Motorola dépose un système de radiotéléphone duplex où des postes portables communiquent avec des stations de base reliées au réseau téléphonique ; on y compose les numéros avec les fréquences du réseau Bell.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Martin_Cooper"
+  },
+  "DEC214": {
+   "authors": [
+    "Heinrich Hertz"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1888
+   },
+   "discipline": "Physique",
+   "id": "DEC214",
+   "label": "Propagation des actions électrodynamiques à vitesse finie",
+   "reference": {
+    "locator": "Notice de l’article.",
+    "title": "Ueber die Ausbreitungsgeschwindigkeit der electrodynamischen Wirkungen, Annalen der Physik 270, 551-569 (1888)",
+    "url": "https://doi.org/10.1002/andp.18882700708"
+   },
+   "short": "Hertz",
+   "status": "public",
+   "summary": "Hertz montre expérimentalement que les actions électrodynamiques se propagent à vitesse finie : les ondes électromagnétiques prévues par Maxwell existent.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Heinrich_Rudolf_Hertz"
+  },
+  "DEC215": {
+   "authors": [
+    "Guglielmo Marconi"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1896
+   },
+   "discipline": "Télécommunications",
+   "id": "DEC215",
+   "label": "Télégraphie sans fil par les ondes hertziennes",
+   "reference": {
+    "locator": "Demande déposée en décembre 1896, publiée le 13 juillet 1897 ; premier paragraphe. Brevet britannique 12039 déposé le 2 juin 1896.",
+    "title": "Transmitting electrical impulses and signals, brevet US 586193",
+    "url": "https://patents.google.com/patent/US586193A/en"
+   },
+   "short": "Marconi",
+   "status": "public",
+   "summary": "Marconi transmet des signaux par l’air, la terre ou l’eau au moyen d’« oscillations de haute fréquence, comme celles qu’on a appelées rayons ou oscillations de Hertz », sans fil de ligne.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Guglielmo_Marconi"
+  },
+  "DEC216": {
+   "authors": [
+    "Amos E. Joel Jr."
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1970
+   },
+   "discipline": "Télécommunications",
+   "id": "DEC216",
+   "label": "Système mobile cellulaire avec passage de cellule en cellule",
+   "reference": {
+    "locator": "Demande déposée le 21 décembre 1970, publiée le 16 mai 1972 ; résumé et champ de l’invention.",
+    "title": "Mobile communication system, brevet US 3663762",
+    "url": "https://patents.google.com/patent/US3663762A/en"
+   },
+   "short": "Joel",
+   "status": "public",
+   "summary": "Joel (Bell Labs) dépose un système de communication mobile cellulaire à grande capacité, où le mobile peut se trouver dans plusieurs zones de transmission appelées cellules.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/R%C3%A9seau_cellulaire"
+  },
+  "DEC217": {
+   "authors": [
+    "László József Bíró"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1943
+   },
+   "discipline": "Instruments d’écriture",
+   "id": "DEC217",
+   "label": "Stylo à bille alimenté par capillarité",
+   "reference": {
+    "locator": "Priorité argentine du 17 avril 1943 ; demande américaine du 17 juin 1943, publiée le 11 décembre 1945 ; description.",
+    "title": "Writing instrument, brevet US 2390636",
+    "url": "https://patents.google.com/patent/US2390636A/en"
+   },
+   "short": "Bíró",
+   "status": "public",
+   "summary": "Bíró dépose un stylo à réservoir fermé par une bille libre de tourner, alimentée en encre « par simple gravité et capillarité », pour éviter l’évaporation des stylos-plumes.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/L%C3%A1szl%C3%B3_B%C3%ADr%C3%B3"
+  },
+  "DEC218": {
+   "authors": [
+    "Francis Hauksbee"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1709
+   },
+   "discipline": "Physique",
+   "id": "DEC218",
+   "label": "Ascension « spontanée » de l’eau",
+   "reference": {
+    "locator": "Notice de l’article.",
+    "title": "Several experiments touching the seeming spontaneous ascent of water, Philosophical Transactions 26, 258-266 (1709)",
+    "url": "https://doi.org/10.1098/rstl.1708.0039"
+   },
+   "short": "Hauksbee",
+   "status": "public",
+   "summary": "Hauksbee présente à la Royal Society des expériences sur l’ascension apparemment spontanée de l’eau dans des tubes et entre des plaques de verre.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Francis_Hauksbee"
+  },
+  "DEC219": {
+   "authors": [
+    "James Jurin"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1718
+   },
+   "discipline": "Physique",
+   "id": "DEC219",
+   "label": "Loi de l’ascension capillaire",
+   "reference": {
+    "locator": "Notice de l’article.",
+    "title": "An account of some experiments shown before the Royal Society; with an enquiry into the cause of the ascent and suspension of water in capillary tubes, Philosophical Transactions 30, 739-747 (1718)",
+    "url": "https://doi.org/10.1098/rstl.1717.0026"
+   },
+   "short": "Jurin",
+   "status": "public",
+   "summary": "Jurin étudie la cause de l’ascension et de la suspension de l’eau dans les tubes capillaires.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Loi_de_Jurin"
+  },
+  "DEC220": {
+   "authors": [
+    "Thomas Young"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1805
+   },
+   "discipline": "Physique",
+   "id": "DEC220",
+   "label": "Cohésion des fluides",
+   "reference": {
+    "locator": "Notice de l’article.",
+    "title": "An essay on the cohesion of fluids, Philosophical Transactions 95, 65-87 (1805)",
+    "url": "https://doi.org/10.1098/rstl.1805.0005"
+   },
+   "short": "Young",
+   "status": "public",
+   "summary": "Young propose une théorie de la cohésion des fluides, qui rend compte des phénomènes capillaires.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC221": {
+   "authors": [
+    "Lewis E. Waterman"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1884
+   },
+   "discipline": "Instruments d’écriture",
+   "id": "DEC221",
+   "label": "Stylo-plume à alimentation réglée",
+   "reference": {
+    "locator": "Publié le 12 février 1884 ; description (« capillary attraction »).",
+    "title": "Fountain-pen, brevet US 293545",
+    "url": "https://patents.google.com/patent/US293545A/en"
+   },
+   "short": "Waterman",
+   "status": "public",
+   "summary": "Waterman règle l’écoulement de l’encre du réservoir vers la plume par un conduit à rainure : l’encre descend par gravité et par capillarité, l’air remonte la remplacer.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Lewis_Waterman"
+  },
+  "DEC222": {
+   "authors": [
+    "John J. Loud"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1888
+   },
+   "discipline": "Instruments d’écriture",
+   "id": "DEC222",
+   "label": "Stylo à bille pour surfaces rugueuses",
+   "reference": {
+    "locator": "Publié le 30 octobre 1888 ; description.",
+    "title": "Pen, brevet US 392046",
+    "url": "https://patents.google.com/patent/US392046A/en"
+   },
+   "short": "Loud",
+   "status": "public",
+   "summary": "Loud brevète un stylo à réservoir dont une sphère, maintenue par de petites billes, marque le bois ou le papier d’emballage où une plume ordinaire ne peut écrire.",
+   "wikipedia": "https://en.wikipedia.org/wiki/John_J._Loud"
+  },
+  "DEC223": {
+   "authors": [
+    "George G. Blaisdell",
+    "George Gimera"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1934
+   },
+   "discipline": "Objets techniques",
+   "id": "DEC223",
+   "label": "Briquet de poche à pierre et à mèche",
+   "reference": {
+    "locator": "Demande déposée le 17 mai 1934, publiée le 3 mars 1936 ; description.",
+    "title": "Pocket lighter, brevet US 2032695",
+    "url": "https://patents.google.com/patent/US2032695A/en"
+   },
+   "short": "Zippo",
+   "status": "public",
+   "summary": "Le brevet Zippo décrit un briquet de poche à couvercle à charnière : une molette dentée, actionnée du pouce, projette les étincelles d’une pierre sur une mèche plongeant dans le réservoir de combustible.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Zippo"
+  },
+  "DEC224": {
+   "authors": [
+    "Johann Wolfgang Döbereiner"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1823
+   },
+   "discipline": "Chimie",
+   "id": "DEC224",
+   "label": "Inflammation de l’hydrogène par le platine (briquet de Döbereiner)",
+   "reference": {
+    "locator": "Notice de l’article.",
+    "title": "Neu entdeckte merkwürdige Eigenschaften des Suboxyds des Platins, des oxydirten Schwefel-Platins und des metallischen Platinstaubes, Annalen der Physik 74, 269-273 (1823)",
+    "url": "https://doi.org/10.1002/andp.18230740705"
+   },
+   "short": "Döbereiner",
+   "status": "public",
+   "summary": "Döbereiner signale des propriétés nouvelles du platine finement divisé ; il en tire un briquet où un jet d’hydrogène s’enflamme au contact du platine.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC225": {
+   "authors": [
+    "Carl Auer von Welsbach"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1903
+   },
+   "discipline": "Chimie",
+   "id": "DEC225",
+   "label": "Alliages pyrophoriques pour l’allumage (ferrocérium)",
+   "reference": {
+    "locator": "Demande déposée le 31 juillet 1903 ; résumé : « Means for producing fire ».",
+    "title": "Manufacture of Metallic Alloys having Pyrophoric Action and their application to the purposes of Ignition, brevet GB 190316853",
+    "url": "https://patents.google.com/patent/GB190316853A/en"
+   },
+   "short": "Auer von Welsbach",
+   "status": "public",
+   "summary": "Auer von Welsbach brevète des alliages de terres rares et de fer qui donnent de vives étincelles quand on les frappe ou les frotte à la lime, et les destine à l’allumage.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Ferroc%C3%A9rium"
+  },
+  "DEC226": {
+   "authors": [
+    "Robert Koch"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1882
+   },
+   "discipline": "Microbiologie",
+   "id": "DEC226",
+   "label": "Découverte du bacille de la tuberculose",
+   "reference": {
+    "locator": "« In 1882 he published his classical work on this bacillus » ; postulats de Koch.",
+    "title": "Die Aetiologie der Tuberculose (1882), d’après la biographie de Koch, Fondation Nobel",
+    "url": "https://www.nobelprize.org/prizes/medicine/1905/koch/biographical/"
+   },
+   "short": "Koch",
+   "status": "public",
+   "summary": "Koch découvre le bacille de la tuberculose et une méthode pour le cultiver à l’état pur ; il formule les conditions à remplir pour admettre qu’une bactérie donnée cause une maladie donnée.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Robert_Koch"
+  },
+  "DEC227": {
+   "authors": [
+    "Jacob Henle"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1840
+   },
+   "discipline": "Médecine",
+   "id": "DEC227",
+   "label": "La contagion due à des organismes vivants",
+   "reference": {
+    "locator": "« dass die Materie der Contagien nicht nur eine organische, sondern auch eine belebte […] ist ».",
+    "title": "Pathologische Untersuchungen (Berlin, Hirschwald, 1840), « Von den Miasmen und Contagien »",
+    "url": "https://archive.org/details/pathologischeunt00henl"
+   },
+   "short": "Henle",
+   "status": "public",
+   "summary": "Henle soutient que la matière des contagions n’est pas seulement organique mais vivante, et se comporte envers le corps malade comme un organisme parasite.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Jakob_Henle"
+  },
+  "DEC228": {
+   "authors": [
+    "Département de la Défense des États-Unis"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1978
+   },
+   "discipline": "Navigation",
+   "id": "DEC228",
+   "label": "Système de positionnement par satellites (GPS)",
+   "reference": {
+    "locator": "« launched its first Navigation System with Timing and Ranging (NAVSTAR) satellite in 1978 ».",
+    "title": "Global Positioning System, NASA (Space Communications and Navigation)",
+    "url": "https://www.nasa.gov/directorates/somd/space-communications-navigation-program/gps/"
+   },
+   "short": "Navstar",
+   "status": "public",
+   "summary": "Premier satellite NAVSTAR lancé en 1978 ; chaque satellite, muni d’horloges atomiques, diffuse sa position et l’heure, dont les récepteurs déduisent leur position. Le système doit corriger les effets de la relativité restreinte et générale.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Global_Positioning_System"
+  },
+  "DEC229": {
+   "authors": [
+    "Christian Doppler"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1842
+   },
+   "discipline": "Physique",
+   "id": "DEC229",
+   "label": "Effet Doppler",
+   "reference": {
+    "locator": "Texte sur Wikisource.",
+    "title": "Über das farbige Licht der Doppelsterne und einiger anderer Gestirne des Himmels (Prague, 1842)",
+    "url": "https://de.wikisource.org/wiki/%C3%9Cber_das_farbige_Licht_der_Doppelsterne_und_einiger_anderer_Gestirne_des_Himmels"
+   },
+   "short": "Doppler",
+   "status": "public",
+   "summary": "Doppler propose que la fréquence perçue d’une onde dépend du mouvement relatif de la source et de l’observateur, pour expliquer la couleur de certaines étoiles doubles.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Effet_Doppler"
+  },
+  "DEC230": {
+   "authors": [
+    "William H. Guier",
+    "George C. Weiffenbach"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1958
+   },
+   "discipline": "Navigation",
+   "id": "DEC230",
+   "label": "Positionner un satellite par l’effet Doppler",
+   "reference": {
+    "locator": "Notice de l’article.",
+    "title": "Theoretical Analysis of Doppler Radio Signals from Earth Satellites, Nature 181 (1958)",
+    "url": "https://doi.org/10.1038/1811525a0"
+   },
+   "short": "Guier et Weiffenbach",
+   "status": "public",
+   "summary": "Guier et Weiffenbach analysent les décalages Doppler des signaux radio émis par un satellite pour en déterminer l’orbite.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Transit_%28satellite%29"
+  },
+  "DEC231": {
+   "authors": [
+    "Louis Essen",
+    "Jack V. L. Parry"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1955
+   },
+   "discipline": "Métrologie",
+   "id": "DEC231",
+   "label": "Horloge atomique à césium",
+   "reference": {
+    "locator": "Notice de l’article.",
+    "title": "An Atomic Standard of Frequency and Time Interval: A Cæsium Resonator, Nature 176, 280-282 (1955)",
+    "url": "https://doi.org/10.1038/176280a0"
+   },
+   "short": "Essen et Parry",
+   "status": "public",
+   "summary": "Essen et Parry réalisent un étalon atomique de fréquence et d’intervalle de temps fondé sur un résonateur à césium.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Horloge_atomique"
+  },
+  "DEC232": {
+   "authors": [
+    "Robert V. Pound",
+    "Glen A. Rebka Jr."
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1960
+   },
+   "discipline": "Physique",
+   "id": "DEC232",
+   "label": "Décalage gravitationnel de la fréquence mesuré en laboratoire",
+   "reference": {
+    "locator": "Notice de l’article.",
+    "title": "Apparent Weight of Photons, Physical Review Letters 4, 337-341 (1960)",
+    "url": "https://doi.org/10.1103/PhysRevLett.4.337"
+   },
+   "short": "Pound et Rebka",
+   "status": "public",
+   "summary": "Pound et Rebka mesurent le « poids apparent des photons » : la fréquence de la lumière change avec l’altitude dans le champ de pesanteur terrestre.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Exp%C3%A9rience_de_Pound-Rebka"
+  },
+  "DEC233": {
+   "authors": [
+    "Wilhelm Conrad Röntgen"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1895
+   },
+   "discipline": "Physique",
+   "id": "DEC233",
+   "label": "Rayons X",
+   "reference": {
+    "locator": "§ 1 et § 6 ; texte sur Wikisource.",
+    "title": "Ueber eine neue Art von Strahlen (Vorläufige Mittheilung), Sitzungsberichte der Würzburger Physik.-medic. Gesellschaft, 1895",
+    "url": "https://de.wikisource.org/wiki/Ueber_eine_neue_Art_von_Strahlen_(Vorl%C3%A4ufige_Mittheilung)"
+   },
+   "short": "Röntgen",
+   "status": "public",
+   "summary": "Un tube à décharge recouvert de carton noir fait luire un écran fluorescent à distance : Röntgen découvre des rayons d’un nouveau genre, qu’il nomme « X », capables de traverser la matière et d’impressionner la plaque photographique.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Rayon_X"
+  },
+  "DEC234": {
+   "authors": [
+    "Julius Plücker"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1858
+   },
+   "discipline": "Physique",
+   "id": "DEC234",
+   "label": "Décharges dans les gaz raréfiés déviées par l’aimant",
+   "reference": {
+    "locator": "Notice de l’article.",
+    "title": "Ueber die Einwirkung des Magneten auf die elektrischen Entladungen in verdünnten Gasen, Annalen der Physik 179, 88-106 (1858)",
+    "url": "https://doi.org/10.1002/andp.18581790106"
+   },
+   "short": "Plücker",
+   "status": "public",
+   "summary": "Plücker étudie l’action d’un aimant sur les décharges électriques dans les gaz raréfiés.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Julius_Pl%C3%BCcker"
+  },
+  "DEC235": {
+   "authors": [
+    "Johann Wilhelm Hittorf"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1869
+   },
+   "discipline": "Physique",
+   "id": "DEC235",
+   "label": "Conduction de l’électricité dans les gaz (tube de Hittorf)",
+   "reference": {
+    "locator": "Notice de l’article.",
+    "title": "Ueber die Elektricitätsleitung der Gase, Annalen der Physik 212, 1-31 (1869)",
+    "url": "https://doi.org/10.1002/andp.18692120102"
+   },
+   "short": "Hittorf",
+   "status": "public",
+   "summary": "Hittorf étudie la conduction de l’électricité dans les gaz ; son tube à vide servira à Röntgen.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Johann_Wilhelm_Hittorf"
+  },
+  "DEC236": {
+   "authors": [
+    "William Crookes"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1879
+   },
+   "discipline": "Physique",
+   "id": "DEC236",
+   "label": "Trajectoire des molécules dans les tubes à vide (tube de Crookes)",
+   "reference": {
+    "locator": "Notice de l’article.",
+    "title": "On the illumination of lines of molecular pressure, and the trajectory of molecules, Proceedings of the Royal Society 28, 102-111 (1879)",
+    "url": "https://doi.org/10.1098/rspl.1878.0098"
+   },
+   "short": "Crookes",
+   "status": "public",
+   "summary": "Crookes étudie l’illumination des lignes de pression moléculaire et la trajectoire des molécules dans des tubes très vidés.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Tube_de_Crookes"
+  },
+  "DEC237": {
+   "authors": [
+    "Philipp Lenard"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1894
+   },
+   "discipline": "Physique",
+   "id": "DEC237",
+   "label": "Rayons cathodiques hors du tube",
+   "reference": {
+    "locator": "Notice de l’article.",
+    "title": "Ueber Kathodenstrahlen in Gasen von atmosphärischem Druck und im äussersten Vacuum, Annalen der Physik 287, 225-267 (1894)",
+    "url": "https://doi.org/10.1002/andp.18942870202"
+   },
+   "short": "Lenard",
+   "status": "public",
+   "summary": "Lenard fait sortir les rayons cathodiques du tube par une fenêtre d’aluminium et les étudie dans l’air et dans le vide.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Philipp_Lenard"
+  },
+  "DEC238": {
+   "authors": [
+    "Niels Bohr"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1913
+   },
+   "discipline": "Physique",
+   "id": "DEC238",
+   "label": "Modèle quantique de l’atome",
+   "reference": {
+    "locator": "Partie I, juillet 1913.",
+    "title": "On the constitution of atoms and molecules, Philosophical Magazine 26, 1-25 (1913)",
+    "url": "https://doi.org/10.1080/14786441308634955"
+   },
+   "short": "Bohr",
+   "status": "public",
+   "summary": "Bohr applique la théorie des quanta à l’atome nucléaire de Rutherford : les électrons occupent des états stationnaires et l’atome émet ou absorbe la lumière en passant de l’un à l’autre.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Mod%C3%A8le_de_Bohr"
+  },
+  "DEC239": {
+   "authors": [
+    "Johann Jakob Balmer"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1885
+   },
+   "discipline": "Physique",
+   "id": "DEC239",
+   "label": "Formule des raies du spectre de l’hydrogène",
+   "reference": {
+    "locator": "Notice de l’article.",
+    "title": "Notiz über die Spectrallinien des Wasserstoffs, Annalen der Physik 261, 80-87 (1885)",
+    "url": "https://doi.org/10.1002/andp.18852610506"
+   },
+   "short": "Balmer",
+   "status": "public",
+   "summary": "Balmer trouve une formule simple qui donne les longueurs d’onde des raies visibles de l’hydrogène.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Johann_Balmer"
+  },
+  "DEC240": {
+   "authors": [
+    "Joseph John Thomson"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1897
+   },
+   "discipline": "Physique",
+   "id": "DEC240",
+   "label": "Les rayons cathodiques sont des corpuscules chargés",
+   "reference": {
+    "locator": "Notice de l’article.",
+    "title": "Cathode Rays, Philosophical Magazine 44, 293-316 (1897)",
+    "url": "https://doi.org/10.1080/14786449708621070"
+   },
+   "short": "Thomson",
+   "status": "public",
+   "summary": "Thomson montre que les rayons cathodiques sont faits de particules chargées négativement, bien plus légères que l’atome : l’électron.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Joseph_John_Thomson"
+  },
+  "DEC241": {
+   "authors": [
+    "Max Planck"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1901
+   },
+   "discipline": "Physique",
+   "id": "DEC241",
+   "label": "Quantum d’énergie et rayonnement du corps noir",
+   "reference": {
+    "locator": "Notice de l’article.",
+    "title": "Ueber das Gesetz der Energieverteilung im Normalspectrum, Annalen der Physik 309, 553-563 (1901)",
+    "url": "https://doi.org/10.1002/andp.19013090310"
+   },
+   "short": "Planck",
+   "status": "public",
+   "summary": "Planck établit la loi de répartition de l’énergie dans le spectre du rayonnement thermique en supposant que l’énergie s’échange par quantités finies.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Max_Planck"
+  },
+  "DEC242": {
+   "authors": [
+    "Albert Einstein"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1905
+   },
+   "discipline": "Physique",
+   "id": "DEC242",
+   "label": "Quanta de lumière",
+   "reference": {
+    "locator": "Notice de l’article.",
+    "title": "Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt, Annalen der Physik 322, 132-148 (1905)",
+    "url": "https://doi.org/10.1002/andp.19053220607"
+   },
+   "short": "Einstein",
+   "status": "public",
+   "summary": "Einstein propose que la lumière se comporte, dans l’émission et l’absorption, comme formée de quanta d’énergie, et en tire une explication de l’effet photoélectrique.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Effet_photo%C3%A9lectrique"
+  },
+  "DEC243": {
+   "authors": [
+    "Hans Geiger",
+    "Ernest Marsden"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1909
+   },
+   "discipline": "Physique",
+   "id": "DEC243",
+   "label": "Diffusion des particules alpha à grand angle",
+   "reference": {
+    "locator": "Notice de l’article.",
+    "title": "On a diffuse reflection of the α-particles, Proceedings of the Royal Society A 82, 495-500 (1909)",
+    "url": "https://doi.org/10.1098/rspa.1909.0054"
+   },
+   "short": "Geiger et Marsden",
+   "status": "public",
+   "summary": "Geiger et Marsden observent qu’une petite fraction des particules alpha est renvoyée en arrière par une mince feuille de métal.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Hans_Geiger"
+  },
+  "DEC244": {
+   "authors": [
+    "Ernest Rutherford"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1911
+   },
+   "discipline": "Physique",
+   "id": "DEC244",
+   "label": "Noyau atomique",
+   "reference": {
+    "locator": "Notice de l’article.",
+    "title": "The scattering of α and β particles by matter and the structure of the atom, Philosophical Magazine 21, 669-688 (1911)",
+    "url": "https://doi.org/10.1080/14786440508637080"
+   },
+   "short": "Rutherford",
+   "status": "public",
+   "summary": "Pour expliquer la diffusion des particules alpha, Rutherford propose un atome dont la charge et presque toute la masse sont concentrées en un noyau minuscule.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Exp%C3%A9rience_de_Rutherford"
+  },
+  "DEC245": {
+   "authors": [
+    "Dmitri Mendeleïev"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1869
+   },
+   "discipline": "Chimie",
+   "id": "DEC245",
+   "label": "Classification périodique des éléments",
+   "reference": {
+    "locator": "Références de la note de 1871 ; texte de 1869 non lu.",
+    "title": "Über die Beziehungen der Eigenschaften zu den Atomgewichten der Elemente, Zeitschrift für Chemie 1869, p. 405 (cité par Mendeleïev en 1871)",
+    "url": "https://doi.org/10.1002/cber.187100401120"
+   },
+   "short": "Mendeleïev",
+   "status": "public",
+   "summary": "Mendeleïev range les éléments par masse atomique croissante et fait apparaître le retour périodique de leurs propriétés, ce qui lui permet de laisser des cases pour des éléments encore inconnus.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Tableau_p%C3%A9riodique_des_%C3%A9l%C3%A9ments"
+  },
+  "DEC246": {
+   "authors": [
+    "John Dalton"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1808
+   },
+   "discipline": "Chimie",
+   "id": "DEC246",
+   "label": "Théorie atomique et poids atomiques",
+   "reference": {
+    "locator": "Exemplaire numérisé (archive.org).",
+    "title": "A New System of Chemical Philosophy (Manchester, 1808)",
+    "url": "https://archive.org/details/newsystemofchemi02daltuoft"
+   },
+   "short": "Dalton",
+   "status": "public",
+   "summary": "Dalton fonde la chimie sur des atomes de poids différents selon les éléments, et donne une première table de poids relatifs.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/John_Dalton"
+  },
+  "DEC247": {
+   "authors": [
+    "Johann Wolfgang Döbereiner"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1829
+   },
+   "discipline": "Chimie",
+   "id": "DEC247",
+   "label": "Triades d’éléments analogues",
+   "reference": {
+    "locator": "Notice de l’article.",
+    "title": "Versuch zu einer Gruppirung der elementaren Stoffe nach ihrer Analogie, Annalen der Physik 91, 301-307 (1829)",
+    "url": "https://doi.org/10.1002/andp.18290910217"
+   },
+   "short": "Döbereiner",
+   "status": "public",
+   "summary": "Döbereiner groupe les éléments par analogie, en triades dont l’élément central a un poids moyen entre les deux autres.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Johann_Wolfgang_D%C3%B6bereiner"
+  },
+  "DEC248": {
+   "authors": [
+    "William Odling"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1857
+   },
+   "discipline": "Chimie",
+   "id": "DEC248",
+   "label": "Groupements naturels des éléments",
+   "reference": {
+    "locator": "Notice de l’article.",
+    "title": "On the natural groupings of the elements, Philosophical Magazine 13, 423-439 (1857)",
+    "url": "https://doi.org/10.1080/14786445708642323"
+   },
+   "short": "Odling",
+   "status": "public",
+   "summary": "Odling propose des groupements naturels des éléments chimiques.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/William_Odling"
+  },
+  "DEC249": {
+   "authors": [
+    "Stanislao Cannizzaro"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1858
+   },
+   "discipline": "Chimie",
+   "id": "DEC249",
+   "label": "Poids atomiques fixés par la loi d’Avogadro",
+   "reference": {
+    "locator": "Notice de l’article.",
+    "title": "Sunto di un corso di filosofia chimica, Il Nuovo Cimento 7, 321-368 (1858)",
+    "url": "https://doi.org/10.1007/BF02827711"
+   },
+   "short": "Cannizzaro",
+   "status": "public",
+   "summary": "Cannizzaro expose un cours de philosophie chimique qui établit des poids atomiques cohérents.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Stanislao_Cannizzaro"
+  },
+  "DEC250": {
+   "authors": [
+    "Joseph John Thomson"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1894
+   },
+   "discipline": "Physique",
+   "id": "DEC250",
+   "label": "Vitesse des rayons cathodiques",
+   "reference": {
+    "locator": "Notice de l’article.",
+    "title": "On the velocity of the cathode-rays, Philosophical Magazine 38, 358-365 (1894)",
+    "url": "https://doi.org/10.1080/14786449408620644"
+   },
+   "short": "Thomson",
+   "status": "public",
+   "summary": "Thomson mesure la vitesse des rayons cathodiques.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Joseph_John_Thomson"
+  },
+  "DEC251": {
+   "authors": [
+    "Theodore H. Maiman"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1960
+   },
+   "discipline": "Physique",
+   "id": "DEC251",
+   "label": "Laser à rubis",
+   "reference": {
+    "locator": "Notice de l’article.",
+    "title": "Stimulated Optical Radiation in Ruby, Nature 187, 493-494 (1960)",
+    "url": "https://doi.org/10.1038/187493a0"
+   },
+   "short": "Maiman",
+   "status": "public",
+   "summary": "Maiman obtient pour la première fois une émission stimulée de lumière visible, dans un cristal de rubis pompé par une lampe flash : le premier laser.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Laser"
+  },
+  "DEC252": {
+   "authors": [
+    "Albert Einstein"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1917
+   },
+   "discipline": "Physique",
+   "id": "DEC252",
+   "label": "Émission stimulée",
+   "reference": {
+    "locator": "Numéro du 15 mars 1917 (archive.org), p. 121-123.",
+    "title": "Zur Quantentheorie der Strahlung, Physikalische Zeitschrift 18, 121-128 (1917)",
+    "url": "https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1917-03-15_6"
+   },
+   "short": "Einstein",
+   "status": "public",
+   "summary": "Pour retrouver la loi de Planck, Einstein décrit trois échanges entre matière et rayonnement : l’absorption, l’émission spontanée et l’émission provoquée par le rayonnement lui-même.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/%C3%89mission_stimul%C3%A9e"
+  },
+  "DEC253": {
+   "authors": [
+    "Alfred Kastler"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1950
+   },
+   "discipline": "Physique",
+   "id": "DEC253",
+   "label": "Pompage optique",
+   "reference": {
+    "locator": "Notice de l’article.",
+    "title": "Quelques suggestions concernant la production optique et la détection optique d’une inégalité de population des niveaux de quantification spatiale des atomes, Journal de Physique et le Radium 11, 255-265 (1950)",
+    "url": "https://doi.org/10.1051/jphysrad:01950001106025500"
+   },
+   "short": "Kastler",
+   "status": "public",
+   "summary": "Kastler propose de produire et de détecter optiquement une inégalité de population entre niveaux d’énergie des atomes.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Pompage_optique"
+  },
+  "DEC254": {
+   "authors": [
+    "James P. Gordon",
+    "Herbert J. Zeiger",
+    "Charles H. Townes"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1955
+   },
+   "discipline": "Physique",
+   "id": "DEC254",
+   "label": "Maser",
+   "reference": {
+    "locator": "Notice de l’article.",
+    "title": "The Maser—New Type of Microwave Amplifier, Frequency Standard, and Spectrometer, Physical Review 99, 1264-1274 (1955)",
+    "url": "https://doi.org/10.1103/PhysRev.99.1264"
+   },
+   "short": "Gordon, Zeiger et Townes",
+   "status": "public",
+   "summary": "Gordon, Zeiger et Townes décrivent le maser, amplificateur de micro-ondes par émission stimulée de molécules d’ammoniac.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Maser"
+  },
+  "DEC255": {
+   "authors": [
+    "Arthur L. Schawlow",
+    "Charles H. Townes"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1958
+   },
+   "discipline": "Physique",
+   "id": "DEC255",
+   "label": "Proposition du maser optique",
+   "reference": {
+    "locator": "Notice de l’article.",
+    "title": "Infrared and Optical Masers, Physical Review 112, 1940-1949 (1958)",
+    "url": "https://doi.org/10.1103/PhysRev.112.1940"
+   },
+   "short": "Schawlow et Townes",
+   "status": "public",
+   "summary": "Schawlow et Townes étudient comment étendre le maser à l’infrarouge et à la lumière visible.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Arthur_Leonard_Schawlow"
+  },
+  "DEC256": {
+   "authors": [
+    "Ali Javan"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1959
+   },
+   "discipline": "Physique",
+   "id": "DEC256",
+   "label": "Inversion de population dans une décharge gazeuse",
+   "reference": {
+    "locator": "Notice de l’article.",
+    "title": "Possibility of Production of Negative Temperature in Gas Discharges, Physical Review Letters 3, 87-89 (1959)",
+    "url": "https://doi.org/10.1103/PhysRevLett.3.87"
+   },
+   "short": "Javan",
+   "status": "public",
+   "summary": "Javan étudie la possibilité d’obtenir une « température négative », c’est-à-dire une inversion de population, dans une décharge gazeuse.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Ali_Javan"
+  },
+  "DEC257": {
+   "authors": [
+    "Édouard Branly"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1890
+   },
+   "discipline": "Physique",
+   "id": "DEC257",
+   "label": "Radioconducteur à limaille",
+   "reference": {
+    "locator": "Lodge, p. 20-21 et appendice « Work of Monsieur Branly », p. 95-108 ; note originale non lue.",
+    "title": "Variations de conductibilité sous diverses influences électriques, Comptes rendus de l’Académie des sciences 111, p. 785 (1890), d’après Lodge",
+    "url": "https://archive.org/details/signallingthroug00lodg"
+   },
+   "short": "Branly",
+   "status": "public",
+   "summary": "Branly observe que la conductibilité d’un tube de limaille métallique change sous l’effet de décharges électriques voisines : ce sera le premier détecteur des ondes hertziennes.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/%C3%89douard_Branly"
+  },
+  "DEC258": {
+   "authors": [
+    "Oliver Lodge"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1894
+   },
+   "discipline": "Physique",
+   "id": "DEC258",
+   "label": "Le cohéreur et la détection des ondes de Hertz",
+   "reference": {
+    "locator": "Conférence à la Royal Institution du 1er juin 1894, p. 1-42.",
+    "title": "O. Lodge, Signalling through space without wires: the work of Hertz and his successors (Londres, 1900)",
+    "url": "https://archive.org/details/signallingthroug00lodg"
+   },
+   "short": "Lodge",
+   "status": "public",
+   "summary": "Dans une conférence sur l’œuvre de Hertz, Lodge montre le « cohéreur », perfectionné à partir du tube de Branly, et la détection d’ondes à plusieurs dizaines de mètres.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Oliver_Lodge"
+  },
+  "DEC259": {
+   "authors": [
+    "Alexandre Popov"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1895
+   },
+   "discipline": "Physique",
+   "id": "DEC259",
+   "label": "Récepteur d’ondes pour enregistrer les orages",
+   "reference": {
+    "locator": "p. 49 et 60-62 ; travail original non lu.",
+    "title": "O. Lodge, Signalling through space without wires: the work of Hertz and his successors (Londres, 1900)",
+    "url": "https://archive.org/details/signallingthroug00lodg"
+   },
+   "short": "Popov",
+   "status": "public",
+   "summary": "Popov construit en 1895 un récepteur à cohéreur, première application télégraphique selon Lodge.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Alexandre_Popov"
+  },
+  "DEC260": {
+   "authors": [
+    "Louis Daguerre"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1839
+   },
+   "discipline": "Chimie",
+   "id": "DEC260",
+   "label": "Daguerréotype",
+   "reference": {
+    "locator": "Rapport d’Arago, description du procédé, convention de cession.",
+    "title": "Historique et description des procédés du daguerréotype et du diorama (Paris, 1839)",
+    "url": "https://archive.org/details/bub_gb_Ae4TAAAAQAAJ"
+   },
+   "short": "Daguerre",
+   "status": "public",
+   "summary": "Daguerre fixe l’image de la chambre noire sur une plaque d’argent sensibilisée à l’iode et développée aux vapeurs de mercure ; l’État achète le procédé et le rend public.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Daguerr%C3%A9otype"
+  },
+  "DEC261": {
+   "authors": [
+    "Nicéphore Niépce"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1827
+   },
+   "discipline": "Chimie",
+   "id": "DEC261",
+   "label": "Héliographie",
+   "reference": {
+    "locator": "« Notice sur l’héliographie, par J.-N. Niepce » et rapport d’Arago.",
+    "title": "Historique et description des procédés du daguerréotype et du diorama (Paris, 1839)",
+    "url": "https://archive.org/details/bub_gb_Ae4TAAAAQAAJ"
+   },
+   "short": "Niépce",
+   "status": "public",
+   "summary": "Niépce obtient des images durables par l’action de la lumière, sur métal et sur verre ; Arago date de 1827 sa maîtrise du procédé.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Nic%C3%A9phore_Ni%C3%A9pce"
+  },
+  "DEC262": {
+   "authors": [
+    "Thomas Wedgwood",
+    "Humphry Davy"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1802
+   },
+   "discipline": "Chimie",
+   "id": "DEC262",
+   "label": "Copier des images par la lumière sur le nitrate d’argent",
+   "reference": {
+    "locator": "Notice de la traduction ; Arago date le mémoire de juin 1802.",
+    "title": "Traduction allemande de l’article du Journal of the Royal Institution (1802) : Annalen der Physik 13, 113-119 (1803)",
+    "url": "https://doi.org/10.1002/andp.18030130105"
+   },
+   "short": "Wedgwood et Davy",
+   "status": "public",
+   "summary": "Wedgwood et Davy obtiennent des silhouettes et des copies sur papier enduit de sel d’argent, sans parvenir à les fixer.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Thomas_Wedgwood"
+  },
+  "DEC263": {
+   "authors": [
+    "Carl Wilhelm Scheele"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1777
+   },
+   "discipline": "Chimie",
+   "id": "DEC263",
+   "label": "Noircissement du chlorure d’argent par la lumière violette",
+   "reference": {
+    "locator": "Passage sur le « Hornsilber » dans le spectre.",
+    "title": "Chemische Abhandlung von der Luft und dem Feuer (Upsal et Leipzig, 1777)",
+    "url": "https://archive.org/details/CarlWilhelmSche00Sche"
+   },
+   "short": "Scheele",
+   "status": "public",
+   "summary": "Scheele place du chlorure d’argent dans le spectre d’un prisme : il noircit plus vite dans le violet que dans les autres couleurs.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Carl_Wilhelm_Scheele"
+  },
+  "DEC264": {
+   "authors": [
+    "John Herschel"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1819
+   },
+   "discipline": "Chimie",
+   "id": "DEC264",
+   "label": "Les hyposulfites dissolvent le chlorure d’argent",
+   "reference": {
+    "locator": "« dissolving muriate of silver ».",
+    "title": "On the hyposulphurous acid and its compounds, Edinburgh Philosophical Journal 1 (1819)",
+    "url": "https://archive.org/details/dli.bengal.10689.13898"
+   },
+   "short": "Herschel",
+   "status": "public",
+   "summary": "Herschel montre que les solutions d’hyposulfite dissolvent le chlorure d’argent : ce sera le moyen de fixer les images photographiques.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/John_Herschel"
+  },
+  "DEC265": {
+   "authors": [
+    "Johann Heinrich Schulze"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1727
+   },
+   "discipline": "Chimie",
+   "id": "DEC265",
+   "label": "Une préparation d’argent noircit à la lumière du soleil",
+   "reference": {
+    "locator": "Observation CCXXXIII (archive.org).",
+    "title": "Scotophorus pro phosphoro inventus, seu experimentum curiosum de effectu radiorum solarium, Acta Physico-Medica Academiae Caesareae 1 (1727), observation 233",
+    "url": "https://archive.org/details/actaphysicomedic11727acad"
+   },
+   "short": "Schulze",
+   "status": "public",
+   "summary": "Schulze observe qu’une préparation contenant de l’argent noircit sous les rayons du soleil, et non sous l’effet de la chaleur ; il y découpe des lettres en pochoir.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Johann_Heinrich_Schulze"
+  },
+  "DEC266": {
+   "authors": [
+    "Thomas Edison"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1879
+   },
+   "discipline": "Électricité",
+   "id": "DEC266",
+   "label": "Lampe à incandescence à filament de carbone",
+   "reference": {
+    "locator": "Demande déposée le 4 novembre 1879 ; texte de la description.",
+    "title": "Electric lamp, brevet US 223898",
+    "url": "https://patents.google.com/patent/US223898A/en"
+   },
+   "short": "Edison",
+   "status": "public",
+   "summary": "Edison brevette une lampe dont le filament de carbone de grande résistance brille dans une ampoule de verre vidée d’air, reliée au circuit par des fils de platine.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Lampe_%C3%A0_incandescence"
+  },
+  "DEC267": {
+   "authors": [
+    "James Prescott Joule"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1841
+   },
+   "discipline": "Physique",
+   "id": "DEC267",
+   "label": "Chaleur dégagée par le courant dans un conducteur",
+   "reference": {
+    "locator": "Notice de l’article.",
+    "title": "On the heat evolved by metallic conductors of electricity, and in the cells of a battery during electrolysis, Philosophical Magazine 19, 260-277 (1841)",
+    "url": "https://doi.org/10.1080/14786444108650416"
+   },
+   "short": "Joule",
+   "status": "public",
+   "summary": "Joule étudie la chaleur dégagée par les conducteurs métalliques parcourus par un courant.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Effet_Joule"
+  },
+  "DEC268": {
+   "authors": [
+    "Hermann Sprengel"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1865
+   },
+   "discipline": "Physique",
+   "id": "DEC268",
+   "label": "Pompe à vide à mercure",
+   "reference": {
+    "locator": "Notice de l’article.",
+    "title": "Researches on the vacuum, Journal of the Chemical Society 18, 9-21 (1865)",
+    "url": "https://doi.org/10.1039/js865180009b"
+   },
+   "short": "Sprengel",
+   "status": "public",
+   "summary": "Sprengel décrit ses recherches sur le vide et une pompe à mercure qui permet d’obtenir des vides très poussés.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Hermann_Sprengel"
+  },
+  "DEC269": {
+   "authors": [
+    "Tim Berners-Lee"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1989
+   },
+   "discipline": "Numérique",
+   "id": "DEC269",
+   "label": "World Wide Web",
+   "reference": {
+    "locator": "Texte de la proposition (version HTML du W3C).",
+    "title": "T. Berners-Lee, Information Management: A Proposal (CERN, mars 1989)",
+    "url": "https://www.w3.org/History/1989/proposal.html"
+   },
+   "short": "Berners-Lee",
+   "status": "public",
+   "summary": "Berners-Lee propose au CERN un système d’information hypertexte réparti sur le réseau, où chaque document peut renvoyer à n’importe quel autre : c’est le projet du World Wide Web.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/World_Wide_Web"
+  },
+  "DEC270": {
+   "authors": [
+    "Tim Berners-Lee"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1980
+   },
+   "discipline": "Numérique",
+   "id": "DEC270",
+   "label": "Enquire, programme de notes reliées",
+   "reference": {
+    "locator": "Section « Personal experience with hypertext ».",
+    "title": "T. Berners-Lee, Information Management: A Proposal (CERN, mars 1989)",
+    "url": "https://www.w3.org/History/1989/proposal.html"
+   },
+   "short": "Berners-Lee",
+   "status": "public",
+   "summary": "Au CERN, Berners-Lee écrit Enquire, un programme où l’on relie librement des fiches d’information et où l’on navigue de lien en lien.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/ENQUIRE"
+  },
+  "DEC271": {
+   "authors": [
+    "Ted Nelson"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1965
+   },
+   "discipline": "Numérique",
+   "id": "DEC271",
+   "label": "Hypertexte",
+   "reference": {
+    "locator": "Notice de l’article.",
+    "title": "Complex information processing: a file structure for the complex, the changing and the indeterminate, ACM National Conference 1965, 84-100",
+    "url": "https://doi.org/10.1145/800197.806036"
+   },
+   "short": "Nelson",
+   "status": "public",
+   "summary": "Nelson propose une structure de fichiers pour des textes complexes et changeants, reliés entre eux : il y nomme l’hypertexte.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Hypertexte"
+  },
+  "DEC272": {
+   "authors": [
+    "J. C. R. Licklider"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1960
+   },
+   "discipline": "Numérique",
+   "id": "DEC272",
+   "label": "Symbiose homme-machine",
+   "reference": {
+    "locator": "Notice de l’article.",
+    "title": "Man-Computer Symbiosis, IRE Transactions on Human Factors in Electronics HFE-1, 4-11 (1960)",
+    "url": "https://doi.org/10.1109/THFE2.1960.4503259"
+   },
+   "short": "Licklider",
+   "status": "public",
+   "summary": "Licklider décrit une coopération étroite entre l’homme et l’ordinateur, interactif et en réseau.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/J._C._R._Licklider"
+  },
+  "DEC273": {
+   "authors": [
+    "Paul Baran"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1964
+   },
+   "discipline": "Numérique",
+   "id": "DEC273",
+   "label": "Réseaux de communication distribués",
+   "reference": {
+    "locator": "Notice de l’article.",
+    "title": "On Distributed Communications: I. Introduction to Distributed Communications Networks, RAND RM-3420 (1964)",
+    "url": "https://doi.org/10.7249/RM3420"
+   },
+   "short": "Baran",
+   "status": "public",
+   "summary": "Baran étudie des réseaux distribués, sans centre, où les messages découpés en blocs empruntent des chemins variés.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Paul_Baran"
+  },
+  "DEC274": {
+   "authors": [
+    "Vinton Cerf",
+    "Robert Kahn"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1974
+   },
+   "discipline": "Numérique",
+   "id": "DEC274",
+   "label": "Protocole d’interconnexion des réseaux (TCP)",
+   "reference": {
+    "locator": "Notice de l’article.",
+    "title": "A Protocol for Packet Network Intercommunication, IEEE Transactions on Communications 22, 637-648 (1974)",
+    "url": "https://doi.org/10.1109/TCOM.1974.1092259"
+   },
+   "short": "Cerf et Kahn",
+   "status": "public",
+   "summary": "Cerf et Kahn décrivent un protocole pour faire communiquer entre eux des réseaux à commutation de paquets différents.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Transmission_Control_Protocol"
+  },
+  "DEC275": {
+   "authors": [
+    "Douglas Engelbart"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1962
+   },
+   "discipline": "Numérique",
+   "id": "DEC275",
+   "label": "Augmenter l’intellect humain",
+   "reference": {
+    "locator": "Notice de l’article.",
+    "title": "Augmenting Human Intellect: A Conceptual Framework, SRI (1962)",
+    "url": "https://doi.org/10.21236/AD0289565"
+   },
+   "short": "Engelbart",
+   "status": "public",
+   "summary": "Engelbart propose un cadre pour augmenter les capacités intellectuelles humaines à l’aide de l’ordinateur.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Douglas_Engelbart"
+  },
+  "DEC276": {
+   "authors": [
+    "Sergey Brin",
+    "Lawrence Page"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1998
+   },
+   "discipline": "Numérique",
+   "id": "DEC276",
+   "label": "Moteur de recherche Google et PageRank",
+   "reference": {
+    "locator": "Texte de la conférence WWW7 (copie archivée) : § 1.1 et 2.1.",
+    "title": "The Anatomy of a Large-Scale Hypertextual Web Search Engine, Computer Networks and ISDN Systems 30, 107-117 (1998)",
+    "url": "https://doi.org/10.1016/S0169-7552(98)00110-X"
+   },
+   "short": "Brin et Page",
+   "status": "public",
+   "summary": "Brin et Page décrivent Google, un moteur de recherche qui classe les pages du Web selon le graphe de leurs liens, comme on mesure l’importance d’un article par ses citations.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/PageRank"
+  },
+  "DEC277": {
+   "authors": [
+    "Eugene Garfield"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1955
+   },
+   "discipline": "Information",
+   "id": "DEC277",
+   "label": "Index de citations",
+   "reference": {
+    "locator": "Notice de l’article.",
+    "title": "Citation Indexes for Science, Science 122, 108-111 (1955)",
+    "url": "https://doi.org/10.1126/science.122.3159.108"
+   },
+   "short": "Garfield",
+   "status": "public",
+   "summary": "Garfield propose d’indexer la littérature scientifique par ses citations, pour suivre les idées d’un article à l’autre.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Eugene_Garfield"
+  },
+  "DEC278": {
+   "authors": [
+    "Gerard Salton",
+    "Andrew Wong",
+    "Chung-Shu Yang"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1975
+   },
+   "discipline": "Information",
+   "id": "DEC278",
+   "label": "Modèle vectoriel pour l’indexation automatique",
+   "reference": {
+    "locator": "Notice de l’article.",
+    "title": "A vector space model for automatic indexing, Communications of the ACM 18, 613-620 (1975)",
+    "url": "https://doi.org/10.1145/361219.361220"
+   },
+   "short": "Salton",
+   "status": "public",
+   "summary": "Salton et ses collègues représentent documents et requêtes comme des vecteurs de termes pour indexer et retrouver les textes automatiquement.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Gerard_Salton"
+  },
+  "DEC279": {
+   "authors": [
+    "Oliver McBryan"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1994
+   },
+   "discipline": "Numérique",
+   "id": "DEC279",
+   "label": "World Wide Web Worm",
+   "reference": {
+    "locator": "§ 1.1 et références [McBryan 94] ; travail original non lu.",
+    "title": "S. Brin et L. Page, The Anatomy of a Large-Scale Hypertextual Web Search Engine (WWW7, 1998)",
+    "url": "https://web.archive.org/web/20051124224729/http://www7.scu.edu.au:80/1921/com1921.htm"
+   },
+   "short": "McBryan",
+   "status": "public",
+   "summary": "McBryan lance l’un des premiers moteurs de recherche du Web, qui indexe 110 000 pages selon Brin et Page.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://en.wikipedia.org/wiki/World_Wide_Web_Worm"
+  },
+  "DEC280": {
+   "authors": [
+    "Brian Pinkerton"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1994
+   },
+   "discipline": "Numérique",
+   "id": "DEC280",
+   "label": "WebCrawler",
+   "reference": {
+    "locator": "Références [Pinkerton 94] ; travail original non lu.",
+    "title": "S. Brin et L. Page, The Anatomy of a Large-Scale Hypertextual Web Search Engine (WWW7, 1998)",
+    "url": "https://web.archive.org/web/20051124224729/http://www7.scu.edu.au:80/1921/com1921.htm"
+   },
+   "short": "Pinkerton",
+   "status": "public",
+   "summary": "Pinkerton présente WebCrawler, moteur qui parcourt le Web pour en indexer le texte des pages.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/WebCrawler"
+  },
+  "DEC281": {
+   "authors": [
+    "Jimmy Wales",
+    "Larry Sanger"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 2001
+   },
+   "discipline": "Numérique",
+   "id": "DEC281",
+   "label": "Wikipédia",
+   "reference": {
+    "locator": "« We started work in January 2001 ».",
+    "title": "Page d’accueil de wikipedia.com, mars 2001 (archive)",
+    "url": "https://web.archive.org/web/20010306074258/http://www.wikipedia.com:80"
+   },
+   "short": "Wikipédia",
+   "status": "public",
+   "summary": "Une encyclopédie libre, écrite par tous et modifiable par chacun grâce au wiki : commencée en janvier 2001, elle compte plus de 3 000 pages deux mois plus tard.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Wikip%C3%A9dia"
+  },
+  "DEC282": {
+   "authors": [
+    "Ward Cunningham"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1995
+   },
+   "discipline": "Numérique",
+   "id": "DEC282",
+   "label": "WikiWikiWeb, premier wiki",
+   "reference": {
+    "locator": "« This began on March 25, 1995 ».",
+    "title": "W. Cunningham, page WikiHistory du WikiWikiWeb",
+    "url": "https://c2.com/wiki/remodel/pages/WikiHistory"
+   },
+   "short": "Cunningham",
+   "status": "public",
+   "summary": "Cunningham ouvre le premier wiki, site web dont chaque lecteur peut modifier les pages, comme complément du Portland Pattern Repository.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/WikiWikiWeb"
+  },
+  "DEC283": {
+   "authors": [
+    "Jimmy Wales",
+    "Larry Sanger"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 2000
+   },
+   "discipline": "Numérique",
+   "id": "DEC283",
+   "label": "Nupedia",
+   "reference": {
+    "locator": "Site en ligne en avril 2000 (première capture complète du 7 avril 2000) ; page de janvier 2001.",
+    "title": "Page d’accueil de nupedia.com (archive)",
+    "url": "https://web.archive.org/web/20010118225800/http://www.nupedia.com:80/"
+   },
+   "short": "Nupedia",
+   "status": "public",
+   "summary": "Nupedia veut bâtir une encyclopédie en ligne libre, rédigée par des spécialistes et relue par des pairs.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Nupedia"
+  },
+  "DEC284": {
+   "authors": [
+    "Netflix"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 2007
+   },
+   "discipline": "Numérique",
+   "id": "DEC284",
+   "label": "Netflix : films regardés instantanément en ligne",
+   "reference": {
+    "locator": "Premier paragraphe.",
+    "title": "Netflix, communiqué du 16 janvier 2007 : Netflix Offers Subscribers the Option of Instantly Watching Movies on Their PCs (archive)",
+    "url": "https://web.archive.org/web/20071224054722/http://www.netflix.com:80/MediaCenter?id=5384"
+   },
+   "short": "Netflix",
+   "status": "public",
+   "summary": "Netflix permet à ses abonnés de regarder immédiatement films et séries sur leur ordinateur, en plus des DVD envoyés par la poste.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Netflix"
+  },
+  "DEC285": {
+   "authors": [
+    "Netflix"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1998
+   },
+   "discipline": "Numérique",
+   "id": "DEC285",
+   "label": "Location de films par Internet",
+   "reference": {
+    "locator": "Déclaration de Reed Hastings.",
+    "title": "Netflix, communiqué du 16 janvier 2007 : Netflix Offers Subscribers the Option of Instantly Watching Movies on Their PCs (archive)",
+    "url": "https://web.archive.org/web/20071224054722/http://www.netflix.com:80/MediaCenter?id=5384"
+   },
+   "short": "Netflix",
+   "status": "public",
+   "summary": "Netflix est fondée sur l’idée que la location de films par Internet servirait d’abord le service et le choix, puis la livraison même des films.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Reed_Hastings"
+  },
+  "DEC286": {
+   "authors": [
+    "Nasir Ahmed",
+    "T. Natarajan",
+    "K. R. Rao"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1974
+   },
+   "discipline": "Information",
+   "id": "DEC286",
+   "label": "Transformée en cosinus discrète",
+   "reference": {
+    "locator": "Notice de l’article.",
+    "title": "Discrete Cosine Transform, IEEE Transactions on Computers C-23, 90-93 (1974)",
+    "url": "https://doi.org/10.1109/T-C.1974.223784"
+   },
+   "short": "Ahmed, Natarajan et Rao",
+   "status": "public",
+   "summary": "Ahmed, Natarajan et Rao définissent la transformée en cosinus discrète, qui deviendra le cœur de la compression des images et des vidéos.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Transform%C3%A9e_en_cosinus_discr%C3%A8te"
+  },
+  "DEC287": {
+   "authors": [
+    "Thomas Wiegand",
+    "Gary J. Sullivan",
+    "Gisle Bjøntegaard",
+    "Ajay Luthra"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 2003
+   },
+   "discipline": "Information",
+   "id": "DEC287",
+   "label": "Norme de compression vidéo H.264/AVC",
+   "reference": {
+    "locator": "Notice de l’article.",
+    "title": "Overview of the H.264/AVC video coding standard, IEEE Transactions on Circuits and Systems for Video Technology 13, 560-576 (2003)",
+    "url": "https://doi.org/10.1109/TCSVT.2003.815165"
+   },
+   "short": "Wiegand et al.",
+   "status": "public",
+   "summary": "La norme H.264/AVC compresse la vidéo bien plus efficacement que les précédentes.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/H.264"
+  },
+  "DEC288": {
+   "authors": [
+    "Harvey Fletcher"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1940
+   },
+   "discipline": "Acoustique",
+   "id": "DEC288",
+   "label": "Masquage auditif et bandes critiques",
+   "reference": {
+    "locator": "Notice de l’article.",
+    "title": "Auditory Patterns, Reviews of Modern Physics 12, 47-65 (1940)",
+    "url": "https://doi.org/10.1103/RevModPhys.12.47"
+   },
+   "short": "Fletcher",
+   "status": "public",
+   "summary": "Fletcher étudie comment un son en masque un autre et décrit les « bandes critiques » de l’oreille.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Harvey_Fletcher"
+  },
+  "DEC289": {
+   "authors": [
+    "James D. Johnston"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1988
+   },
+   "discipline": "Information",
+   "id": "DEC289",
+   "label": "Codage audio selon des critères perceptifs",
+   "reference": {
+    "locator": "Notice de l’article.",
+    "title": "Transform coding of audio signals using perceptual noise criteria, IEEE Journal on Selected Areas in Communications 6, 314-323 (1988)",
+    "url": "https://doi.org/10.1109/49.608"
+   },
+   "short": "Johnston",
+   "status": "public",
+   "summary": "Johnston code le son en n’allouant des bits qu’à ce que l’oreille peut percevoir.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Psychoacoustique"
+  },
+  "DEC290": {
+   "authors": [
+    "Gerhard Stoll",
+    "Peter Noll"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1994
+   },
+   "discipline": "Information",
+   "id": "DEC290",
+   "label": "Norme de codage audio MPEG",
+   "reference": {
+    "locator": "Notice de l’article.",
+    "title": "ISO/MPEG-Audio: A Generic Concept for High Quality Audio Coding of Two-channel and 5+1 Multichannel Sound, Signal Processing of HDTV V, 85-96 (1994)",
+    "url": "https://doi.org/10.1016/B978-0-444-81844-7.50016-4"
+   },
+   "short": "Stoll et Noll",
+   "status": "public",
+   "summary": "La norme ISO/MPEG-Audio fixe un codage générique du son de haute qualité, dont la couche III donnera le MP3.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/MP3"
+  },
+  "DEC291": {
+   "authors": [
+    "Spotify"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 2008
+   },
+   "discipline": "Numérique",
+   "id": "DEC291",
+   "label": "Spotify",
+   "reference": {
+    "locator": "« Since its launch in 2008 ».",
+    "title": "Spotify, page « Company info » du newsroom",
+    "url": "https://newsroom.spotify.com/company-info/"
+   },
+   "short": "Spotify",
+   "status": "public",
+   "summary": "Spotify lance l’écoute de musique en streaming, à la demande, sur un vaste catalogue.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Spotify"
+  },
+  "DEC292": {
+   "authors": [
+    "Daniel Marhely"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 2007
+   },
+   "discipline": "Numérique",
+   "id": "DEC292",
+   "label": "Deezer",
+   "reference": {
+    "locator": "Chronologie : « 2007 Blogmusik devient Deezer ».",
+    "title": "Deezer, page « À propos »",
+    "url": "https://www.deezer.com/fr/company/about"
+   },
+   "short": "Deezer",
+   "status": "public",
+   "summary": "Blogmusik devient Deezer, service français d’écoute de musique en ligne.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Deezer"
+  },
+  "DEC293": {
+   "authors": [
+    "Daniel Marhely"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 2006
+   },
+   "discipline": "Numérique",
+   "id": "DEC293",
+   "label": "Blogmusik",
+   "reference": {
+    "locator": "Chronologie : « 2006 Daniel Marhely crée Blogmusik ».",
+    "title": "Deezer, page « À propos »",
+    "url": "https://www.deezer.com/fr/company/about"
+   },
+   "short": "Marhely",
+   "status": "public",
+   "summary": "Daniel Marhely crée Blogmusik, site d’écoute de musique en ligne.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Daniel_Marhely"
   }
  }
 }

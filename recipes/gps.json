@@ -1,0 +1,41 @@
+{
+ "id": "gps",
+ "title": "GPS",
+ "kind": "invention",
+ "discipline": "Navigation",
+ "question": "Comment en est-on venu à se situer partout sur Terre grâce à des satellites ?",
+ "target": "DEC228",
+ "status": "candidat",
+ "source_recipe": "GEN-GPS-15",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Relativité",
+   "milestones": [
+    "C02",
+    "DEC171",
+    "C15",
+    "DEC232"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Mesurer le temps",
+   "milestones": [
+    "DEC231"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Suivre un satellite",
+   "milestones": [
+    "DEC229",
+    "DEC230"
+   ]
+  }
+ ],
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

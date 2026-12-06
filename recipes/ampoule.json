@@ -1,0 +1,39 @@
+{
+ "id": "ampoule",
+ "title": "Ampoule électrique",
+ "kind": "invention",
+ "discipline": "Électricité",
+ "question": "Comment en est-on venu à éclairer à l’électricité ?",
+ "target": "DEC266",
+ "source_recipe": "GEN-AMPOULE-22",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Courant électrique",
+   "milestones": [
+    "DEC123",
+    "DEC126",
+    "DEC025"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Chaleur du courant",
+   "milestones": [
+    "DEC267"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Le vide",
+   "milestones": [
+    "DEC268"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

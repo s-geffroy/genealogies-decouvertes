@@ -1,0 +1,33 @@
+{
+ "id": "briquet",
+ "title": "Briquet",
+ "kind": "invention",
+ "discipline": "Objets techniques",
+ "question": "Comment en est-on venu à faire du feu d’un geste du pouce ?",
+ "target": "DEC223",
+ "status": "candidat",
+ "source_recipe": "GEN-BRIQUET-13",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Combustion et gaz",
+   "milestones": [
+    "DEC115",
+    "DEC117",
+    "DEC120"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Allumer sans flamme",
+   "milestones": [
+    "DEC224",
+    "DEC225"
+   ]
+  }
+ ],
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention. Les brevets sont datés à leur dépôt."
+ }
+}

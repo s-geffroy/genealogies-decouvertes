@@ -1,0 +1,33 @@
+{
+ "id": "stylo_bille",
+ "title": "Stylo à bille",
+ "kind": "invention",
+ "discipline": "Instruments d’écriture",
+ "question": "Comment en est-on venu à écrire avec une bille qui roule ?",
+ "target": "DEC217",
+ "status": "candidat",
+ "source_recipe": "GEN-STYLO-12",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Capillarité",
+   "milestones": [
+    "DEC218",
+    "DEC219",
+    "DEC220"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Stylos à réservoir",
+   "milestones": [
+    "DEC221",
+    "DEC222"
+   ]
+  }
+ ],
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention. Les brevets sont datés à leur dépôt."
+ }
+}

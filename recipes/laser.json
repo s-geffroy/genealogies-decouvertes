@@ -1,0 +1,40 @@
+{
+ "id": "laser",
+ "title": "Laser",
+ "kind": "invention",
+ "discipline": "Physique",
+ "question": "Comment en est-on venu à amplifier la lumière ?",
+ "target": "DEC251",
+ "source_recipe": "GEN-LASER-19",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Émission stimulée",
+   "milestones": [
+    "DEC238",
+    "DEC252"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Pompage optique",
+   "milestones": [
+    "DEC253"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Du maser au laser",
+   "milestones": [
+    "DEC254",
+    "DEC255",
+    "DEC256"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

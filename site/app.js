@@ -457,7 +457,7 @@
     $("g-kind").textContent = g.status === "fictif" ? "Démonstration" : KIND[g.kind] || KIND.decouverte;
     $("g-title").textContent = g.title;
     const t = M(g.target);
-    $("g-sub").textContent = g.question || `${t.label}, ${who(t)}, ${fmtDate(g.target_date)}`;
+    $("g-sub").textContent = (g.question || `${t.label}, ${who(t)}, ${fmtDate(g.target_date)}`).replace(/ ([?!:;])/g, "\u00a0$1");   // typographie française
     const n = g.branches.reduce((a, b) => a + b.milestones.length, 0);
     $("g-partial").hidden = n >= 5 || g.status === "fictif";
     $("g-partial").textContent = `Frise en cours de constitution : ${n} jalon${n > 1 ? "s" : ""} pour l’instant. Elle ne montre pas encore toute l’histoire de cette ${(KIND[g.kind] || KIND.decouverte).toLowerCase()}.`;

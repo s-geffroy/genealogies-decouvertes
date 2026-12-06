@@ -1,0 +1,39 @@
+{
+ "id": "wikipedia",
+ "title": "Wikipédia",
+ "kind": "service",
+ "discipline": "Numérique",
+ "question": "Comment en est-on venu à une encyclopédie écrite par tous ?",
+ "target": "DEC281",
+ "source_recipe": "GEN-WIKIPEDIA-25",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Hypertexte et Web",
+   "milestones": [
+    "DEC271",
+    "DEC270",
+    "DEC269"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Le wiki",
+   "milestones": [
+    "DEC282"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Encyclopédie libre",
+   "milestones": [
+    "DEC283"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur le service."
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "id": "atome",
+ "title": "Structure de l’atome",
+ "kind": "decouverte",
+ "discipline": "Physique",
+ "question": "Comment a-t-on compris de quoi est fait l’atome ?",
+ "target": "DEC238",
+ "source_recipe": "GEN-ATOME-17",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Spectres",
+   "milestones": [
+    "DEC239"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Électron et noyau",
+   "milestones": [
+    "DEC240",
+    "DEC243",
+    "DEC244"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Quanta",
+   "milestones": [
+    "DEC241",
+    "DEC242"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

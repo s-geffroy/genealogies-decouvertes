@@ -1,0 +1,33 @@
+{
+ "id": "rayons_x",
+ "title": "Rayons X",
+ "kind": "decouverte",
+ "discipline": "Physique",
+ "question": "Comment a-t-on découvert un rayonnement qui traverse la matière ?",
+ "target": "DEC233",
+ "source_recipe": "GEN-RAYONSX-16",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Décharges dans les gaz",
+   "milestones": [
+    "DEC234",
+    "DEC235"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Rayons cathodiques",
+   "milestones": [
+    "DEC236",
+    "DEC250",
+    "DEC237"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

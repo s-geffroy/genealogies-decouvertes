@@ -1,0 +1,40 @@
+{
+ "id": "radio",
+ "title": "Radio",
+ "kind": "invention",
+ "discipline": "Physique",
+ "question": "Comment en est-on venu à transmettre des signaux sans fil ?",
+ "target": "DEC215",
+ "source_recipe": "GEN-RADIO-20",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Ondes électromagnétiques",
+   "milestones": [
+    "DEC025",
+    "C04",
+    "DEC214"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Détecter les ondes",
+   "milestones": [
+    "DEC257",
+    "DEC258"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Premiers récepteurs",
+   "milestones": [
+    "DEC259"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

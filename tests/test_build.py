@@ -21,17 +21,23 @@ DEC5 = "/curation/lots/lot05_imprimerie"
 DEC6 = "/curation/lots/lot06_vapeur"
 DEC7 = "/curation/lots/lot07_vaccination"
 DEC8 = "/curation/lots/lot08_telephone"
+DEC9 = "/curation/lots/lot09_transistor"
+DEC10 = "/curation/lots/lot10_television"
+DEC11_13 = ["/curation/lots/lot11_telephone_portable", "/curation/lots/lot12_stylo_bille", "/curation/lots/lot13_briquet",
+            "/curation/lots/lot14_theorie_germes", "/curation/lots/lot15_gps", "/curation/lots/lot16_rayons_x", "/curation/lots/lot17_structure_atome", "/curation/lots/lot18_tableau_periodique", "/curation/lots/lot19_laser", "/curation/lots/lot20_radio", "/curation/lots/lot21_photographie", "/curation/lots/lot22_ampoule", "/curation/lots/lot23_web", "/curation/lots/lot24_moteur_recherche", "/curation/lots/lot25_wikipedia", "/curation/lots/lot26_netflix", "/curation/lots/lot27_spotify", "/curation/lots/lot28_deezer"]
 EMC2_V3 = "/curation/decision_publication_emc2_PROPOSITION_v3.json"
 EMC2_OK = "/curation/decision_publication_emc2_APPROVED.json"
-TOUTES = "/curation/decision_publication_paquet1_PROPOSITION.json"
+TOUTES = "/curation/decision_publication_paquet2_PROPOSITION.json"
+PAQUET1 = "/curation/decision_publication_paquet1_PROPOSITION.json"
 TOUTES_OK = "/curation/decision_publication_toutes_APPROVED.json"
 PAQUET1_OK = "/curation/decision_publication_paquet1_APPROVED.json"
+PAQUET2_OK = "/curation/decision_publication_paquet2_APPROVED.json"
 DATES = "/specs/archives/dates_20261204_proposition.json"
 
 
 def run(*extra, fixtures=True, mode="preview", recipes=None):
     t = tempfile.mkdtemp()
-    args = ["--recipes", str(recipes or G / "recipes"), "--v2", V2, "--discoveries", DEC, "--discoveries", DEC2, "--discoveries", DEC3, "--discoveries", DEC3B, "--discoveries", DEC3C, "--discoveries", DEC3D, "--discoveries", DEC4, "--discoveries", DEC5, "--discoveries", DEC6, "--discoveries", DEC7, "--discoveries", DEC8, "--mode", mode, "--out", t,
+    args = ["--recipes", str(recipes or G / "recipes"), "--v2", V2, "--discoveries", DEC, "--discoveries", DEC2, "--discoveries", DEC3, "--discoveries", DEC3B, "--discoveries", DEC3C, "--discoveries", DEC3D, "--discoveries", DEC4, "--discoveries", DEC5, "--discoveries", DEC6, "--discoveries", DEC7, "--discoveries", DEC8, "--discoveries", DEC9, "--discoveries", DEC10, *[a for l in DEC11_13 for a in ("--discoveries", l)], "--mode", mode, "--out", t,
             "--gaps", f"{t}/gaps.txt", *extra]
     if fixtures:
         args += ["--fixtures", str(G / "fixtures/demo_fictive.json")]
@@ -48,10 +54,8 @@ class Build(unittest.TestCase):
 
     def test_genealogies_et_jalons(self):
         self.assertEqual(self.code, 0)
-        self.assertEqual(sorted(self.g), ["FIX-A", "FIX-B", "adn", "calcul", "chimie", "economie", "emc2", "evolution",
-                                          "expansion", "gpt", "gravitation", "heredite", "imprimerie", "information", "maxwell", "ocean",
-                                          "penicilline", "poynting", "relativite", "telephone", "turing", "vaccination", "vapeur"])
-        self.assertEqual(len([g for g in self.g.values() if g["status"] != "fictif"]), 21)
+        self.assertEqual(sorted(self.g), ["FIX-A", "FIX-B", "adn", "ampoule", "atome", "briquet", "calcul", "chimie", "deezer", "economie", "emc2", "evolution", "expansion", "germes", "gps", "gpt", "gravitation", "heredite", "imprimerie", "information", "laser", "maxwell", "moteur_recherche", "netflix", "ocean", "penicilline", "photographie", "portable", "poynting", "radio", "rayons_x", "relativite", "spotify", "stylo_bille", "tableau_periodique", "telephone", "television", "transistor", "turing", "vaccination", "vapeur", "web", "wikipedia"])
+        self.assertEqual(len([g for g in self.g.values() if g["status"] != "fictif"]), 41)
         self.assertEqual(self.g["vapeur"]["kind"], "invention")
         dl = next(l for l in self.g["poynting"]["links"] if l["id"] == "DL029")       # découverte <- invention
         self.assertEqual((dl["source"], dl["target"], dl["type"]), ("C12", "DEC183", "DEPENDS_ON"))
@@ -302,8 +306,8 @@ class Lot04EtApercu(unittest.TestCase):
     def test_toutes_les_frises_en_essai(self):
         code, d, t = run("--decision", TOUTES, "--trial", mode="publish", fixtures=False)
         self.assertEqual(code, 0)
-        self.assertEqual(len(d["genealogies"]), 21)
-        self.assertEqual({g["id"] for g in d["genealogies"] if g.get("kind") == "invention"}, {"imprimerie", "telephone", "vaccination", "vapeur"})
+        self.assertEqual(len(d["genealogies"]), 41)
+        self.assertEqual({g["id"] for g in d["genealogies"] if g.get("kind") == "invention"}, {"ampoule", "briquet", "gps", "imprimerie", "laser", "photographie", "portable", "radio", "stylo_bille", "telephone", "television", "transistor", "vaccination", "vapeur", "web"})
         self.assertTrue(all(g["status"] == "public" and not g["id"].startswith("FIX") for g in d["genealogies"]))
         self.assertNotIn("DL014", {l["id"] for g in d["genealogies"] for l in g["links"]})
         M = d["milestones"]
@@ -321,12 +325,23 @@ class Lot04EtApercu(unittest.TestCase):
         self.assertEqual(run("--decision", TOUTES_OK, mode="publish", fixtures=False)[0], 2)
 
     def test_paquet1_approuve_identique_a_la_proposition(self):
-        p, ok = json.loads(Path(TOUTES).read_text()), json.loads(Path(PAQUET1_OK).read_text())
+        p, ok = json.loads(Path(PAQUET1).read_text()), json.loads(Path(PAQUET1_OK).read_text())
         self.assertEqual(ok["status"], "APPROVED")
         for k in ("genealogies", "objects", "wikipedia", "reserves", "verification", "scope_notice", "credit", "license"):
             self.assertEqual(ok[k], p[k], k)
         code, d, _ = run("--decision", PAQUET1_OK, mode="publish", fixtures=False)
         self.assertEqual((code, len(d["genealogies"])), (0, 21))
+        _, d2, _ = run("--decision", TOUTES, "--trial", mode="publish", fixtures=False)
+        g2 = {g["id"]: g for g in d2["genealogies"]}
+        self.assertEqual([g for g in d["genealogies"]], [g2[g["id"]] for g in d["genealogies"]])   # paquet 2 n'altère pas le paquet 1
+
+    def test_paquet2_approuve_identique_a_la_proposition(self):
+        p, ok = json.loads(Path(TOUTES).read_text()), json.loads(Path(PAQUET2_OK).read_text())
+        self.assertEqual(ok["status"], "APPROVED")
+        for k in ("genealogies", "objects", "wikipedia", "reserves", "verification", "scope_notice", "credit", "license"):
+            self.assertEqual(ok[k], p[k], k)
+        code, d, _ = run("--decision", PAQUET2_OK, mode="publish", fixtures=False)
+        self.assertEqual((code, len(d["genealogies"])), (0, 41))
         _, d2, _ = run("--decision", TOUTES, "--trial", mode="publish", fixtures=False)
         self.assertEqual(d["genealogies"], d2["genealogies"])
 
