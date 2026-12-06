@@ -1,0 +1,35 @@
+{
+ "id": "panneau_solaire",
+ "title": "Panneau solaire",
+ "kind": "invention",
+ "discipline": "Physique",
+ "question": "Comment en est-on venu à tirer du courant électrique de la lumière du Soleil ?",
+ "target": "DEC891",
+ "source_recipe": "GEN-PANNEAU_SOLAIRE-135",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "La lumière fait naître un courant",
+   "milestones": [
+    "DEC892",
+    "DEC208",
+    "DEC893",
+    "DEC894",
+    "DEC242"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Le silicium et la jonction p-n",
+   "milestones": [
+    "DEC895",
+    "DEC297"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

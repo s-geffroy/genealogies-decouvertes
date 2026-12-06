@@ -1,0 +1,36 @@
+{
+ "id": "micro_ondes",
+ "title": "Four à micro-ondes",
+ "kind": "invention",
+ "discipline": "Électricité",
+ "question": "Comment en est-on venu à cuire les aliments par micro-ondes ?",
+ "target": "DEC784",
+ "source_recipe": "GEN-MICRO_ONDES-118",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Ondes et générateurs d'ondes courtes",
+   "milestones": [
+    "DEC214",
+    "DEC785",
+    "DEC786",
+    "DEC790",
+    "DEC428"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Chauffer les aliments par la haute fréquence",
+   "milestones": [
+    "DEC787",
+    "DEC788",
+    "DEC789"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "id": "pneumatique",
+ "title": "Pneumatique",
+ "kind": "invention",
+ "discipline": "Technique",
+ "question": "Comment en est-on venu au pneumatique gonflé à l'air des cycles ?",
+ "target": "DEC854",
+ "source_recipe": "GEN-PNEUMATIQUE-129",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Le caoutchouc, matière élastique et étanche",
+   "milestones": [
+    "DEC855",
+    "DEC856"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "La vulcanisation",
+   "milestones": [
+    "DEC857",
+    "DEC486"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "La roue sur coussin d'air",
+   "milestones": [
+    "DEC858"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

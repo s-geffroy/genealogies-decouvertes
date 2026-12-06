@@ -1,0 +1,33 @@
+{
+ "id": "rasoir",
+ "title": "Rasoir de sûreté",
+ "kind": "invention",
+ "discipline": "Technique",
+ "question": "Comment en est-on venu au rasoir de sûreté à lames jetables ?",
+ "target": "DEC808",
+ "source_recipe": "GEN-RASOIR-122",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Protéger le visage : garde et rasoir de sûreté",
+   "milestones": [
+    "DEC809",
+    "DEC811",
+    "DEC812"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "L'acier des lames",
+   "milestones": [
+    "DEC638",
+    "DEC810"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

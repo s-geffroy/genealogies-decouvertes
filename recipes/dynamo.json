@@ -1,0 +1,33 @@
+{
+ "id": "dynamo",
+ "title": "Dynamo",
+ "kind": "invention",
+ "discipline": "Technique",
+ "question": "Comment en est-on venu à produire l’électricité avec une machine ?",
+ "target": "DEC604",
+ "source_recipe": "GEN-DYNAMO-90",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Courant et induction",
+   "milestones": [
+    "DEC123",
+    "DEC025"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Machines à induction",
+   "milestones": [
+    "DEC605",
+    "DEC606",
+    "DEC607"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

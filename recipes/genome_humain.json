@@ -1,0 +1,35 @@
+{
+ "id": "genome_humain",
+ "title": "Génome humain",
+ "kind": "decouverte",
+ "discipline": "Biologie",
+ "question": "Comment en est-on venu à lire tout l’ADN humain ?",
+ "target": "DEC598",
+ "source_recipe": "GEN-GENOME-89",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Lire l’ADN",
+   "milestones": [
+    "DEC012",
+    "DEC599",
+    "DEC600",
+    "DEC458",
+    "DEC601"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Des génomes entiers",
+   "milestones": [
+    "DEC602",
+    "DEC603"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

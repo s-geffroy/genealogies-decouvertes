@@ -1,0 +1,35 @@
+{
+ "id": "assurance",
+ "title": "Assurance",
+ "kind": "invention",
+ "discipline": "Économie",
+ "question": "Comment en est-on venu à mutualiser les risques et à les calculer ?",
+ "target": "DEC765",
+ "source_recipe": "GEN-ASSURANCE-115",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Partager les pertes du commerce et de la mer",
+   "milestones": [
+    "DEC766",
+    "DEC767",
+    "DEC768",
+    "DEC770"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Mesurer la mortalité et calculer les rentes",
+   "milestones": [
+    "DEC769",
+    "DEC771",
+    "DEC772"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

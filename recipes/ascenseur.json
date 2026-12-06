@@ -1,0 +1,33 @@
+{
+ "id": "ascenseur",
+ "title": "Ascenseur",
+ "kind": "invention",
+ "discipline": "Technique",
+ "question": "Comment en est-on venu à monter dans les étages en cabine, sans crainte que le câble ne casse ?",
+ "target": "DEC641",
+ "source_recipe": "GEN-ASCENSEUR-96",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Treuils et freins",
+   "milestones": [
+    "DEC642",
+    "DEC644",
+    "DEC646"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Lever par la pression de l'eau",
+   "milestones": [
+    "DEC643",
+    "DEC645"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

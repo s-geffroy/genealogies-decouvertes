@@ -1,0 +1,40 @@
+{
+ "id": "horloge",
+ "title": "Horloge",
+ "kind": "invention",
+ "discipline": "Technique",
+ "question": "Comment en est-on venu à des horloges réglées par un cristal de quartz ?",
+ "target": "DEC727",
+ "source_recipe": "GEN-HORLOGE-109",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Oscillateurs mécaniques : pendule et balancier",
+   "milestones": [
+    "DEC150",
+    "DEC728",
+    "DEC729"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "L'horloge et l'électricité",
+   "milestones": [
+    "DEC730"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Piézoélectricité et quartz",
+   "milestones": [
+    "DEC731",
+    "DEC732"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

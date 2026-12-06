@@ -1,0 +1,40 @@
+{
+ "id": "moteur_electrique",
+ "title": "Moteur électrique",
+ "kind": "invention",
+ "discipline": "Électricité",
+ "question": "Comment en est-on venu au moteur électrique rotatif ?",
+ "target": "DEC871",
+ "source_recipe": "GEN-MOTEUR_ELECTRIQUE-132",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Le courant agit sur l'aimant",
+   "milestones": [
+    "DEC124",
+    "DEC125"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Rotations continues",
+   "milestones": [
+    "DEC872",
+    "DEC873"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "L'électroaimant comme moteur",
+   "milestones": [
+    "DEC874",
+    "DEC875"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

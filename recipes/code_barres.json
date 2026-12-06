@@ -1,0 +1,40 @@
+{
+ "id": "code_barres",
+ "title": "Code-barres",
+ "kind": "invention",
+ "discipline": "Technique",
+ "question": "Comment en est-on venu au code-barres lu à la caisse du supermarché ?",
+ "target": "DEC796",
+ "source_recipe": "GEN-CODE_BARRES-120",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Coder l'information",
+   "milestones": [
+    "DEC043",
+    "DEC797"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Lire des marques par la lumière",
+   "milestones": [
+    "DEC208",
+    "DEC799",
+    "DEC800"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Le commerce en libre-service",
+   "milestones": [
+    "DEC798"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

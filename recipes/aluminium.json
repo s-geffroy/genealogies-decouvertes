@@ -1,0 +1,33 @@
+{
+ "id": "aluminium",
+ "title": "Aluminium",
+ "kind": "invention",
+ "discipline": "Chimie",
+ "question": "Comment en est-on venu à produire l'aluminium en grand par électrolyse ?",
+ "target": "DEC791",
+ "source_recipe": "GEN-ALUMINIUM-119",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Isoler le métal par voie chimique",
+   "milestones": [
+    "DEC792",
+    "DEC793",
+    "DEC795"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "L'électricité au service de la métallurgie",
+   "milestones": [
+    "DEC794",
+    "DEC604"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

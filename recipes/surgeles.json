@@ -1,0 +1,40 @@
+{
+ "id": "surgeles",
+ "title": "Surgelés",
+ "kind": "invention",
+ "discipline": "Alimentation",
+ "question": "Comment en est-on venu aux aliments surgelés vendus en blocs emballés ?",
+ "target": "DEC779",
+ "source_recipe": "GEN-SURGELES-117",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Conserver par le froid naturel ou les mélanges réfrigérants",
+   "milestones": [
+    "DEC780",
+    "DEC781",
+    "DEC782"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Machines frigorifiques",
+   "milestones": [
+    "DEC717",
+    "DEC718"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Le produit surgelé emballé",
+   "milestones": [
+    "DEC783"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "id": "microscope_electronique",
+ "title": "Microscope électronique",
+ "kind": "invention",
+ "discipline": "Physique",
+ "question": "Comment en est-on venu à voir avec des électrons ?",
+ "target": "DEC582",
+ "source_recipe": "GEN-MICROSCOPE-85",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Faisceaux d’électrons",
+   "milestones": [
+    "DEC240",
+    "DEC211",
+    "DEC585"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Les limites de la lumière",
+   "milestones": [
+    "DEC583",
+    "DEC309"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "id": "feux_signalisation",
+ "title": "Feux de signalisation",
+ "kind": "invention",
+ "discipline": "Technique",
+ "question": "Comment en est-on venu aux feux qui règlent les carrefours ?",
+ "target": "DEC836",
+ "source_recipe": "GEN-FEUX_SIGNALISATION-126",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Des signaux du rail à la rue",
+   "milestones": [
+    "DEC837",
+    "DEC838"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Les signaux de carrefour américains",
+   "milestones": [
+    "DEC839",
+    "DEC840",
+    "DEC841"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "id": "serrure",
+ "title": "Serrure",
+ "kind": "invention",
+ "discipline": "Technique",
+ "question": "Comment en est-on venu à la serrure à cylindre et goupilles de Yale ?",
+ "target": "DEC903",
+ "source_recipe": "GEN-SERRURE-137",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Clés et verrous anciens",
+   "milestones": [
+    "DEC904"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Serrures à gorges et course à l'inviolabilité",
+   "milestones": [
+    "DEC905",
+    "DEC906",
+    "DEC907",
+    "DEC908"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Serrures à goupilles américaines",
+   "milestones": [
+    "DEC909"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

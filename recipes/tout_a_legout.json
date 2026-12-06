@@ -1,0 +1,34 @@
+{
+ "id": "tout_a_legout",
+ "title": "Tout-à-l'égout",
+ "kind": "invention",
+ "discipline": "Technique",
+ "question": "Comment en est-on venu à évacuer les eaux usées des grandes villes par un réseau d'égouts collecteurs ?",
+ "target": "DEC654",
+ "source_recipe": "GEN-TOUT_A_LEGOUT-98",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Égouts antiques et hygiène des égouts",
+   "milestones": [
+    "DEC655",
+    "DEC656",
+    "DEC657"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Réforme sanitaire et choléra à Londres",
+   "milestones": [
+    "DEC658",
+    "DEC085",
+    "DEC659"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

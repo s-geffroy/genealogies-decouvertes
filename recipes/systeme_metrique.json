@@ -1,0 +1,34 @@
+{
+ "id": "systeme_metrique",
+ "title": "Système métrique",
+ "kind": "invention",
+ "discipline": "Métrologie",
+ "question": "Comment en est-on venu à une mesure universelle, décimale et tirée de la nature : le mètre ?",
+ "target": "DEC751",
+ "source_recipe": "GEN-SYSTEME_METRIQUE-113",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "L'idée d'une mesure naturelle et décimale",
+   "milestones": [
+    "DEC752",
+    "DEC753",
+    "DEC754"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "La réforme révolutionnaire",
+   "milestones": [
+    "DEC755",
+    "DEC756",
+    "DEC757"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "id": "vaccin_polio",
+ "title": "Vaccin contre la polio",
+ "kind": "invention",
+ "discipline": "Médecine",
+ "question": "Comment en est-on venu à vacciner contre la poliomyélite ?",
+ "target": "DEC594",
+ "source_recipe": "GEN-POLIO-88",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Vacciner",
+   "milestones": [
+    "DEC189",
+    "DEC194"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Cultiver et classer le virus",
+   "milestones": [
+    "DEC595",
+    "DEC596",
+    "DEC597"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

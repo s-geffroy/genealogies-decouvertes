@@ -1,0 +1,42 @@
+{
+ "id": "lunettes",
+ "title": "Lunettes de correction",
+ "kind": "invention",
+ "discipline": "Optique",
+ "question": "Comment en est-on venu à corriger la vue par des verres adaptés à chaque œil ?",
+ "target": "DEC924",
+ "source_recipe": "GEN-LUNETTES-140",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Les premières lunettes",
+   "milestones": [
+    "DEC925",
+    "DEC926",
+    "DEC928"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Comprendre l'image dans l'œil",
+   "milestones": [
+    "DEC410",
+    "DEC413",
+    "DEC927",
+    "DEC929"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Corriger l'astigmatisme",
+   "milestones": [
+    "DEC930"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

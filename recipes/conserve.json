@@ -1,0 +1,33 @@
+{
+ "id": "conserve",
+ "title": "Conserve",
+ "kind": "invention",
+ "discipline": "Alimentation",
+ "question": "Comment en est-on venu à conserver les aliments en les chauffant dans des récipients fermés ?",
+ "target": "DEC702",
+ "source_recipe": "GEN-CONSERVE-105",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Cuire et chauffer en récipient fermé",
+   "milestones": [
+    "DEC186",
+    "DEC391",
+    "DEC704"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Ce que la chaleur fait aux germes des infusions",
+   "milestones": [
+    "DEC703",
+    "DEC080"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

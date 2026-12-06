@@ -1,0 +1,33 @@
+{
+ "id": "streptomycine",
+ "title": "Streptomycine",
+ "kind": "decouverte",
+ "discipline": "Médecine",
+ "question": "Comment a-t-on trouvé le premier médicament contre la tuberculose ?",
+ "target": "DEC590",
+ "source_recipe": "GEN-STREPTO-87",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Le bacille de la tuberculose",
+   "milestones": [
+    "DEC226"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Les antibiotiques",
+   "milestones": [
+    "DEC011",
+    "DEC591",
+    "DEC592",
+    "DEC593"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

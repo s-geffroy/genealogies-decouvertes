@@ -1,0 +1,36 @@
+{
+ "id": "jeu_video",
+ "title": "Jeu vidéo",
+ "kind": "invention",
+ "discipline": "Informatique",
+ "question": "Comment en est-on venu à jouer sur l'écran de son téléviseur ?",
+ "target": "DEC876",
+ "source_recipe": "GEN-JEU_VIDEO-133",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Le tube cathodique, la télévision et le pistolet optique",
+   "milestones": [
+    "DEC211",
+    "DEC207",
+    "DEC877",
+    "DEC880"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Des calculateurs qui jouent",
+   "milestones": [
+    "DEC294",
+    "DEC878",
+    "DEC879",
+    "DEC881"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "id": "lessive",
+ "title": "Lessive",
+ "kind": "invention",
+ "discipline": "Chimie",
+ "question": "Comment en est-on venu aux lessives synthétiques qui lavent en eau dure ?",
+ "target": "DEC720",
+ "source_recipe": "GEN-LESSIVE-108",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Alcalis et agents de blanchiment",
+   "milestones": [
+    "DEC721",
+    "DEC670",
+    "DEC722",
+    "DEC723"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Les tensioactifs de synthèse",
+   "milestones": [
+    "DEC724",
+    "DEC725"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Adoucir l'eau : les phosphates",
+   "milestones": [
+    "DEC726"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

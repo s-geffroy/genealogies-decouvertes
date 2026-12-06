@@ -1,0 +1,33 @@
+{
+ "id": "bicyclette",
+ "title": "Bicyclette",
+ "kind": "invention",
+ "discipline": "Technique",
+ "question": "Comment en est-on venu à la bicyclette à chaîne et roue arrière motrice ?",
+ "target": "DEC859",
+ "source_recipe": "GEN-BICYCLETTE-130",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "La draisienne, poussée par les pieds",
+   "milestones": [
+    "DEC860",
+    "DEC861",
+    "DEC862"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Le vélocipède à pédales",
+   "milestones": [
+    "DEC863",
+    "DEC864"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

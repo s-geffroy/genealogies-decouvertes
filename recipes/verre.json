@@ -1,0 +1,43 @@
+{
+ "id": "verre",
+ "title": "Verre plat",
+ "kind": "invention",
+ "discipline": "Matériaux",
+ "question": "Comment en est-on venu à fabriquer en continu du verre plat parfaitement lisse pour nos fenêtres ?",
+ "target": "DEC616",
+ "source_recipe": "GEN-VERRE-93",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Verre soufflé puis aplati",
+   "milestones": [
+    "DEC617",
+    "DEC619",
+    "DEC620",
+    "DEC621"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Verre coulé et étiré",
+   "milestones": [
+    "DEC618",
+    "DEC624",
+    "DEC625"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Verre posé sur métal fondu",
+   "milestones": [
+    "DEC622",
+    "DEC623"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

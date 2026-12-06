@@ -1,0 +1,33 @@
+{
+ "id": "greffe_rein",
+ "title": "Greffe d’organe",
+ "kind": "invention",
+ "discipline": "Médecine",
+ "question": "Comment en est-on venu à greffer un organe ?",
+ "target": "DEC611",
+ "source_recipe": "GEN-GREFFE-92",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Chirurgie",
+   "milestones": [
+    "DEC612",
+    "DEC615"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Comprendre le rejet",
+   "milestones": [
+    "DEC343",
+    "DEC613",
+    "DEC614"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

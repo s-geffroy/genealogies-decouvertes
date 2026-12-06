@@ -1,0 +1,40 @@
+{
+ "id": "aspirateur",
+ "title": "Aspirateur",
+ "kind": "invention",
+ "discipline": "Technique",
+ "question": "Comment en est-on venu à l'aspirateur électrique portatif ?",
+ "target": "DEC910",
+ "source_recipe": "GEN-ASPIRATEUR-138",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Balais mécaniques et courant d'air",
+   "milestones": [
+    "DEC911",
+    "DEC912",
+    "DEC913"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Souffler ou aspirer la poussière",
+   "milestones": [
+    "DEC914",
+    "DEC915"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Le moteur électrique",
+   "milestones": [
+    "DEC871"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

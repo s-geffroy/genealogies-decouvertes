@@ -1,0 +1,33 @@
+{
+ "id": "machine_a_ecrire",
+ "title": "Machine à écrire et clavier",
+ "kind": "invention",
+ "discipline": "Technique",
+ "question": "Comment en est-on venu à écrire en frappant des touches ?",
+ "target": "DEC842",
+ "source_recipe": "GEN-MACHINE_A_ECRIRE-127",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Imprimer à la main avec des caractères",
+   "milestones": [
+    "DEC843",
+    "DEC844",
+    "DEC845"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Le clavier à touches",
+   "milestones": [
+    "DEC846",
+    "DEC847"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

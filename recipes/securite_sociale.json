@@ -1,0 +1,33 @@
+{
+ "id": "securite_sociale",
+ "title": "Sécurité sociale",
+ "kind": "invention",
+ "discipline": "Droit",
+ "question": "Comment en est-on venu à protéger tous les travailleurs contre la maladie, l'accident et la vieillesse ?",
+ "target": "DEC773",
+ "source_recipe": "GEN-SECURITE_SOCIALE-116",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Les assurances sociales de Bismarck",
+   "milestones": [
+    "DEC774",
+    "DEC775",
+    "DEC776"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Accidents, santé et chômage en France et au Royaume-Uni",
+   "milestones": [
+    "DEC777",
+    "DEC778"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

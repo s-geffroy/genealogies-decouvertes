@@ -1,0 +1,35 @@
+{
+ "id": "eau_potable",
+ "title": "Eau potable",
+ "kind": "invention",
+ "discipline": "Médecine",
+ "question": "Comment en est-on venu à désinfecter en continu l'eau distribuée aux villes ?",
+ "target": "DEC647",
+ "source_recipe": "GEN-EAU_POTABLE-97",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Filtrer l'eau des villes",
+   "milestones": [
+    "DEC648",
+    "DEC649",
+    "DEC652",
+    "DEC085"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Désinfecter par le chlore",
+   "milestones": [
+    "DEC650",
+    "DEC651",
+    "DEC653"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

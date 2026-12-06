@@ -1,0 +1,42 @@
+{
+ "id": "refrigerateur",
+ "title": "Réfrigérateur",
+ "kind": "invention",
+ "discipline": "Technique",
+ "question": "Comment en est-on venu au réfrigérateur domestique et à son fluide frigorigène sans danger ?",
+ "target": "DEC712",
+ "source_recipe": "GEN-REFRIGERATEUR-107",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Le froid de l'évaporation et de la liquéfaction",
+   "milestones": [
+    "DEC713",
+    "DEC423"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Machines à glace : compression, détente, absorption",
+   "milestones": [
+    "DEC714",
+    "DEC715",
+    "DEC716",
+    "DEC717",
+    "DEC718"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Le réfrigérateur domestique",
+   "milestones": [
+    "DEC719"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "id": "engrais_azotes",
+ "title": "Engrais azotés",
+ "kind": "invention",
+ "discipline": "Chimie",
+ "question": "Comment en est-on venu à fabriquer l'ammoniac des engrais à partir de l'azote de l'air ?",
+ "target": "DEC705",
+ "source_recipe": "GEN-ENGRAIS_AZOTES-106",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "L'azote, aliment des cultures",
+   "milestones": [
+    "DEC706",
+    "DEC707"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Fixer l'azote autrement : arc électrique et nitrates",
+   "milestones": [
+    "DEC709",
+    "DEC708"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "L'équilibre de l'ammoniac",
+   "milestones": [
+    "DEC710",
+    "DEC711"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

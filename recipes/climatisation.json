@@ -1,0 +1,36 @@
+{
+ "id": "climatisation",
+ "title": "Climatisation",
+ "kind": "invention",
+ "discipline": "Technique",
+ "question": "Comment en est-on venu à régler la température et l'humidité de l'air intérieur ?",
+ "target": "DEC896",
+ "source_recipe": "GEN-CLIMATISATION-136",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Le froid par évaporation et les machines à refroidir l'air",
+   "milestones": [
+    "DEC713",
+    "DEC897",
+    "DEC715",
+    "DEC902"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Mesurer l'humidité de l'air (psychrométrie)",
+   "milestones": [
+    "DEC898",
+    "DEC899",
+    "DEC900",
+    "DEC901"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

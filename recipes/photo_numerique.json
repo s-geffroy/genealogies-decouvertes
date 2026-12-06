@@ -1,0 +1,45 @@
+{
+ "id": "photo_numerique",
+ "title": "Appareil photo numérique",
+ "kind": "invention",
+ "discipline": "Électronique",
+ "question": "Comment en est-on venu à photographier sans pellicule, en enregistrant l'image sous forme de nombres ?",
+ "target": "DEC882",
+ "source_recipe": "GEN-PHOTO_NUMERIQUE-134",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Photographie et caméras de télévision",
+   "milestones": [
+    "DEC260",
+    "DEC207",
+    "DEC885"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Le capteur à semi-conducteurs",
+   "milestones": [
+    "DEC242",
+    "DEC884",
+    "DEC886",
+    "DEC887",
+    "DEC888",
+    "DEC889"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Image numérique et couleur",
+   "milestones": [
+    "DEC883",
+    "DEC890"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

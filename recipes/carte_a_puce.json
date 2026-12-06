@@ -1,0 +1,34 @@
+{
+ "id": "carte_a_puce",
+ "title": "Carte à puce",
+ "kind": "invention",
+ "discipline": "Informatique",
+ "question": "Comment en est-on venu à la carte bancaire à puce ?",
+ "target": "DEC848",
+ "source_recipe": "GEN-CARTE_A_PUCE-128",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Le circuit intégré",
+   "milestones": [
+    "DEC296",
+    "DEC851"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "La carte de crédit qui calcule",
+   "milestones": [
+    "DEC849",
+    "DEC850",
+    "DEC852",
+    "DEC853"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

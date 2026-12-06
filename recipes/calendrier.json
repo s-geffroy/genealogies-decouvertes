@@ -1,0 +1,34 @@
+{
+ "id": "calendrier",
+ "title": "Calendrier",
+ "kind": "service",
+ "discipline": "Astronomie",
+ "question": "Comment en est-on venu au calendrier grégorien que nous utilisons ?",
+ "target": "DEC738",
+ "source_recipe": "GEN-CALENDRIER-111",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "L'année solaire : de César à Copernic",
+   "milestones": [
+    "DEC739",
+    "DEC743",
+    "DEC744"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Le comput de Pâques",
+   "milestones": [
+    "DEC740",
+    "DEC741",
+    "DEC742"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur le service."
+ }
+}

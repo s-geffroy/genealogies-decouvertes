@@ -1,0 +1,39 @@
+{
+ "id": "lave_linge",
+ "title": "Lave-linge",
+ "kind": "invention",
+ "discipline": "Technique",
+ "question": "Comment en est-on venu à la machine à laver électrique ?",
+ "target": "DEC681",
+ "source_recipe": "GEN-LAVE_LINGE-102",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Laver sans frotter : les machines à bras",
+   "milestones": [
+    "DEC682",
+    "DEC683"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Le tambour tournant",
+   "milestones": [
+    "DEC684",
+    "DEC686"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "L'essorage",
+   "milestones": [
+    "DEC685"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

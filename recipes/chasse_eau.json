@@ -1,0 +1,34 @@
+{
+ "id": "chasse_eau",
+ "title": "Chasse d'eau",
+ "kind": "invention",
+ "discipline": "Technique",
+ "question": "Comment en est-on venu à la chasse d'eau à siphon des toilettes ?",
+ "target": "DEC660",
+ "source_recipe": "GEN-CHASSE_EAU-99",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Le cabinet à eau, de Harington à Bramah",
+   "milestones": [
+    "DEC661",
+    "DEC663",
+    "DEC664"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Garde d'eau et chasse par siphon",
+   "milestones": [
+    "DEC662",
+    "DEC665",
+    "DEC666"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

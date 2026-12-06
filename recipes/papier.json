@@ -1,0 +1,34 @@
+{
+ "id": "papier",
+ "title": "Papier",
+ "kind": "invention",
+ "discipline": "Technique",
+ "question": "Comment en est-on venu à fabriquer le papier avec du bois plutôt qu'avec des chiffons ?",
+ "target": "DEC813",
+ "source_recipe": "GEN-PAPIER-123",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Chercher d'autres fibres que le chiffon",
+   "milestones": [
+    "DEC176",
+    "DEC814",
+    "DEC815",
+    "DEC816"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "La pâte chimique de bois",
+   "milestones": [
+    "DEC817",
+    "DEC818"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

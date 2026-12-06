@@ -1,0 +1,42 @@
+{
+ "id": "machine_a_coudre",
+ "title": "Machine à coudre",
+ "kind": "invention",
+ "discipline": "Technique",
+ "question": "Comment en est-on venu à la machine à coudre pratique ?",
+ "target": "DEC672",
+ "source_recipe": "GEN-MACHINE_A_COUDRE-101",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Premières machines et brevets (1755-1842)",
+   "milestones": [
+    "DEC673",
+    "DEC674",
+    "DEC675",
+    "DEC676"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Le point noué à aiguille et navette",
+   "milestones": [
+    "DEC677",
+    "DEC680"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Point de chaînette et entraînement du tissu",
+   "milestones": [
+    "DEC678",
+    "DEC679"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

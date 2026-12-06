@@ -1,0 +1,33 @@
+{
+ "id": "savon",
+ "title": "Savon",
+ "kind": "decouverte",
+ "discipline": "Chimie",
+ "question": "Comment en est-on venu à comprendre la chimie du savon et à fabriquer la soude qui le produit ?",
+ "target": "DEC667",
+ "source_recipe": "GEN-SAVON-100",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Comprendre les corps gras et la saponification",
+   "milestones": [
+    "DEC668",
+    "DEC669",
+    "DEC671",
+    "DEC006"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Produire la soude",
+   "milestones": [
+    "DEC670"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

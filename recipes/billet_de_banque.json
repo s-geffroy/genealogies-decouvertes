@@ -1,0 +1,34 @@
+{
+ "id": "billet_de_banque",
+ "title": "Billet de banque",
+ "kind": "invention",
+ "discipline": "Économie",
+ "question": "Comment en est-on venu à payer avec du papier émis par une banque ?",
+ "target": "DEC758",
+ "source_recipe": "GEN-BILLET_DE_BANQUE-114",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Le papier-monnaie chinois vu par les voyageurs",
+   "milestones": [
+    "DEC759",
+    "DEC760",
+    "DEC761"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Crédit marchand et banque en Europe",
+   "milestones": [
+    "DEC762",
+    "DEC763",
+    "DEC764"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

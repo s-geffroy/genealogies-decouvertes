@@ -1,0 +1,34 @@
+{
+ "id": "sucre",
+ "title": "Sucre",
+ "kind": "invention",
+ "discipline": "Alimentation",
+ "question": "Comment le sucre, d'abord rare et tiré de la canne, est-il devenu un produit courant ?",
+ "target": "DEC801",
+ "source_recipe": "GEN-SUCRE-121",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Le sucre de canne",
+   "milestones": [
+    "DEC802",
+    "DEC805"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Le sucre de betterave",
+   "milestones": [
+    "DEC803",
+    "DEC804",
+    "DEC806",
+    "DEC807"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

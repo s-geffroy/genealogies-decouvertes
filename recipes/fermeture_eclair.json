@@ -1,0 +1,33 @@
+{
+ "id": "fermeture_eclair",
+ "title": "Fermeture Éclair",
+ "kind": "invention",
+ "discipline": "Technique",
+ "question": "Comment en est-on venu à la fermeture à glissière ?",
+ "target": "DEC696",
+ "source_recipe": "GEN-FERMETURE_ECLAIR-104",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Un précurseur : les fermoirs coulissants",
+   "milestones": [
+    "DEC697"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "De Judson à Sundback : le curseur à came",
+   "milestones": [
+    "DEC698",
+    "DEC699",
+    "DEC700",
+    "DEC701"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

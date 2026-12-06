@@ -1,0 +1,35 @@
+{
+ "id": "aspirine",
+ "title": "Aspirine",
+ "kind": "invention",
+ "discipline": "Chimie",
+ "question": "Comment en est-on venu à l'aspirine (acide acétylsalicylique) ?",
+ "target": "DEC916",
+ "source_recipe": "GEN-ASPIRINE-139",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Du saule à la salicine",
+   "milestones": [
+    "DEC917",
+    "DEC918",
+    "DEC919",
+    "DEC923"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Chimie des dérivés salicylés",
+   "milestones": [
+    "DEC920",
+    "DEC921",
+    "DEC922"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

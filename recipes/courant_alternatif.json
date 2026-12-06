@@ -1,0 +1,41 @@
+{
+ "id": "courant_alternatif",
+ "title": "Courant alternatif",
+ "kind": "invention",
+ "discipline": "Électricité",
+ "question": "Comment en est-on venu aux réseaux électriques à courant alternatif ?",
+ "target": "DEC745",
+ "source_recipe": "GEN-COURANT_ALTERNATIF-112",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Induction et machines magnéto-électriques",
+   "milestones": [
+    "DEC025",
+    "DEC605"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Transformateurs et distribution",
+   "milestones": [
+    "DEC748",
+    "DEC749",
+    "DEC750"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Le champ tournant",
+   "milestones": [
+    "DEC746",
+    "DEC747"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

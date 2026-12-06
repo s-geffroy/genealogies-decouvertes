@@ -1,0 +1,36 @@
+{
+ "id": "beton",
+ "title": "Ciment et béton armé",
+ "kind": "invention",
+ "discipline": "Matériaux",
+ "question": "Comment en est-on venu au béton armé, le matériau de nos immeubles, ponts et planchers ?",
+ "target": "DEC626",
+ "source_recipe": "GEN-BETON-94",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Des liants qui durcissent sous l'eau",
+   "milestones": [
+    "DEC627",
+    "DEC628",
+    "DEC629",
+    "DEC630"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Le fer noyé dans le béton",
+   "milestones": [
+    "DEC631",
+    "DEC632",
+    "DEC633",
+    "DEC634"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

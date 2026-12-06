@@ -1,0 +1,44 @@
+{
+ "id": "dentifrice",
+ "title": "Dentifrice au fluor",
+ "kind": "invention",
+ "discipline": "Médecine",
+ "question": "Comment en est-on venu à mettre du fluor dans le dentifrice pour prévenir la carie ?",
+ "target": "DEC819",
+ "source_recipe": "GEN-DENTIFRICE-124",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Hygiène dentaire et cause de la carie",
+   "milestones": [
+    "DEC820",
+    "DEC821"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Le fluor de l'eau de boisson",
+   "milestones": [
+    "DEC822",
+    "DEC823",
+    "DEC824",
+    "DEC825"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Fluorures appliqués sur les dents",
+   "milestones": [
+    "DEC826",
+    "DEC827",
+    "DEC828",
+    "DEC829"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

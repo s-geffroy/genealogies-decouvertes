@@ -1,0 +1,33 @@
+{
+ "id": "acier",
+ "title": "Acier de masse",
+ "kind": "invention",
+ "discipline": "Matériaux",
+ "question": "Comment en est-on venu à produire l'acier en masse, en quelques minutes, sans combustible ?",
+ "target": "DEC635",
+ "source_recipe": "GEN-ACIER-95",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Comprendre l'acier",
+   "milestones": [
+    "DEC636",
+    "DEC637",
+    "DEC639"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Procédés industriels de l'acier et du fer",
+   "milestones": [
+    "DEC638",
+    "DEC640"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "id": "fuseaux_horaires",
+ "title": "Fuseaux horaires",
+ "kind": "service",
+ "discipline": "Astronomie",
+ "question": "Comment en est-on venu à une heure commune découpée en fuseaux horaires ?",
+ "target": "DEC733",
+ "source_recipe": "GEN-FUSEAUX_HORAIRES-110",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Diffuser l'heure : télégraphe et signaux",
+   "milestones": [
+    "DEC043",
+    "DEC734"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Des heures normales par fuseaux",
+   "milestones": [
+    "DEC735",
+    "DEC736",
+    "DEC737"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur le service."
+ }
+}

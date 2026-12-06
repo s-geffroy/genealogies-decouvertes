@@ -1,0 +1,39 @@
+{
+ "id": "raffinage_petrole",
+ "title": "Raffinage du pétrole",
+ "kind": "invention",
+ "discipline": "Chimie",
+ "question": "Comment en est-on venu à fabriquer l'essence par craquage du pétrole ?",
+ "target": "DEC865",
+ "source_recipe": "GEN-RAFFINAGE_PETROLE-131",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Huiles d'éclairage tirées des bitumes",
+   "milestones": [
+    "DEC866",
+    "DEC867"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Le pétrole de Pennsylvanie",
+   "milestones": [
+    "DEC868",
+    "DEC869"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Distiller sous pression : le craquage",
+   "milestones": [
+    "DEC870"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}
