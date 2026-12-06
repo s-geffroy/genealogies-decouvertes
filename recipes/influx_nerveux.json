@@ -1,0 +1,33 @@
+{
+ "id": "influx_nerveux",
+ "title": "Influx nerveux",
+ "kind": "decouverte",
+ "discipline": "Biologie",
+ "question": "Comment a-t-on compris le signal électrique des nerfs ?",
+ "target": "DEC542",
+ "source_recipe": "GEN-INFLUX-78",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Électricité animale",
+   "milestones": [
+    "DEC366",
+    "DEC543"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "L’axone géant du calmar",
+   "milestones": [
+    "DEC544",
+    "DEC545",
+    "DEC546"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

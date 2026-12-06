@@ -1,0 +1,39 @@
+{
+ "id": "youtube",
+ "title": "YouTube",
+ "kind": "service",
+ "discipline": "Numérique",
+ "question": "Comment en est-on venu à ce que chacun diffuse ses vidéos ?",
+ "target": "DEC360",
+ "source_recipe": "GEN-YOUTUBE-43",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Compresser la vidéo",
+   "milestones": [
+    "DEC286",
+    "DEC287"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Le Web",
+   "milestones": [
+    "DEC269"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Contenus des utilisateurs",
+   "milestones": [
+    "DEC282",
+    "DEC281"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur le service."
+ }
+}

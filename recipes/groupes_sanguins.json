@@ -1,0 +1,39 @@
+{
+ "id": "groupes_sanguins",
+ "title": "Groupes sanguins",
+ "kind": "decouverte",
+ "discipline": "Médecine",
+ "question": "Comment a-t-on compris pourquoi une transfusion peut tuer ou sauver ?",
+ "target": "DEC343",
+ "source_recipe": "GEN-SANG-40",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Circulation",
+   "milestones": [
+    "DEC348"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Transfuser",
+   "milestones": [
+    "DEC344",
+    "DEC345",
+    "DEC346"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Réactions du sang",
+   "milestones": [
+    "DEC347"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "id": "vaccin_arn",
+ "title": "Vaccin à ARN messager",
+ "kind": "invention",
+ "discipline": "Médecine",
+ "question": "Comment en est-on venu à vacciner avec de l’ARN messager ?",
+ "target": "DEC547",
+ "source_recipe": "GEN-ARNM-79",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Faire entrer l’ARN dans les cellules",
+   "milestones": [
+    "DEC548",
+    "DEC549",
+    "DEC550",
+    "DEC553"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Un ARN toléré",
+   "milestones": [
+    "DEC551",
+    "DEC552"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

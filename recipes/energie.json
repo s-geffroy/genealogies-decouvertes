@@ -1,0 +1,33 @@
+{
+ "id": "energie",
+ "title": "Conservation de l’énergie",
+ "kind": "decouverte",
+ "discipline": "Physique",
+ "question": "Comment a-t-on compris que l’énergie se transforme sans se perdre ?",
+ "target": "C06",
+ "source_recipe": "GEN-ENERGIE-55",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Chaleur et mouvement",
+   "milestones": [
+    "DEC415",
+    "C12"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Équivalent mécanique de la chaleur",
+   "milestones": [
+    "DEC267",
+    "DEC416",
+    "DEC417"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

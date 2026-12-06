@@ -1,0 +1,34 @@
+{
+ "id": "exoplanete",
+ "title": "Exoplanète",
+ "kind": "decouverte",
+ "discipline": "Astronomie",
+ "question": "Comment a-t-on trouvé une planète autour d’une autre étoile ?",
+ "target": "DEC496",
+ "source_recipe": "GEN-EXOPLANETE-70",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Mesurer la vitesse des étoiles",
+   "milestones": [
+    "DEC129",
+    "DEC497",
+    "DEC501"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Premiers compagnons",
+   "milestones": [
+    "DEC498",
+    "DEC499",
+    "DEC500"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

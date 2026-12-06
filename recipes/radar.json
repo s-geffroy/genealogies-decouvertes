@@ -1,0 +1,40 @@
+{
+ "id": "radar",
+ "title": "Radar",
+ "kind": "invention",
+ "discipline": "Technique",
+ "question": "Comment en est-on venu à repérer des avions par des ondes radio ?",
+ "target": "DEC428",
+ "source_recipe": "GEN-RADAR-58",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Ondes réfléchies",
+   "milestones": [
+    "DEC214",
+    "DEC429",
+    "DEC430"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Sonder par impulsions",
+   "milestones": [
+    "DEC431",
+    "DEC432"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Détecter des objets",
+   "milestones": [
+    "DEC433"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

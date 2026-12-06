@@ -1,0 +1,33 @@
+{
+ "id": "telescope",
+ "title": "Télescope",
+ "kind": "invention",
+ "discipline": "Astronomie",
+ "question": "Comment en est-on venu à regarder le ciel avec une lunette ?",
+ "target": "DEC409",
+ "source_recipe": "GEN-TELESCOPE-54",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Optique",
+   "milestones": [
+    "DEC410",
+    "DEC413"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Verres associés",
+   "milestones": [
+    "DEC411",
+    "DEC412",
+    "DEC414"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

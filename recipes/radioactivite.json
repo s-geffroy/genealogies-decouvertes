@@ -1,0 +1,39 @@
+{
+ "id": "radioactivite",
+ "title": "Radioactivité",
+ "kind": "decouverte",
+ "discipline": "Physique",
+ "question": "Comment a-t-on compris que des atomes se transforment d’eux-mêmes ?",
+ "target": "DEC305",
+ "source_recipe": "GEN-RADIOACTIVITE-32",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Rayons nouveaux",
+   "milestones": [
+    "DEC233",
+    "DEC139"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Substances radioactives",
+   "milestones": [
+    "DEC306",
+    "DEC307"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Électron",
+   "milestones": [
+    "DEC240"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

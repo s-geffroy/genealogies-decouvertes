@@ -1,0 +1,40 @@
+{
+ "id": "fission",
+ "title": "Fission nucléaire",
+ "kind": "decouverte",
+ "discipline": "Physique",
+ "question": "Comment a-t-on découvert qu’on peut briser un noyau d’atome ?",
+ "target": "DEC312",
+ "source_recipe": "GEN-FISSION-34",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Le noyau",
+   "milestones": [
+    "DEC244",
+    "DEC313",
+    "DEC315"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Bombarder l’uranium",
+   "milestones": [
+    "DEC314",
+    "DEC316"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Masse et énergie",
+   "milestones": [
+    "C03"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

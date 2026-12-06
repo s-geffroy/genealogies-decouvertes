@@ -1,0 +1,33 @@
+{
+ "id": "positon",
+ "title": "Antimatière (positon)",
+ "kind": "decouverte",
+ "discipline": "Physique",
+ "question": "Comment a-t-on découvert la première particule d’antimatière ?",
+ "target": "DEC448",
+ "source_recipe": "GEN-POSITON-62",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Théorie de Dirac",
+   "milestones": [
+    "DEC450",
+    "DEC452",
+    "DEC453"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Voir les particules",
+   "milestones": [
+    "DEC449",
+    "DEC451"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

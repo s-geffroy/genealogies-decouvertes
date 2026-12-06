@@ -1,0 +1,39 @@
+{
+ "id": "satellite",
+ "title": "Fusée et satellite",
+ "kind": "invention",
+ "discipline": "Technique",
+ "question": "Comment en est-on venu à placer un objet en orbite autour de la Terre ?",
+ "target": "DEC333",
+ "source_recipe": "GEN-SATELLITE-38",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Mécanique céleste",
+   "milestones": [
+    "DEC147",
+    "DEC023"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Fusées",
+   "milestones": [
+    "DEC334"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Projets de satellites",
+   "milestones": [
+    "DEC335",
+    "DEC336"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

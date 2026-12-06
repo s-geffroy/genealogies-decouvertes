@@ -1,0 +1,39 @@
+{
+ "id": "smartphone",
+ "title": "Smartphone",
+ "kind": "invention",
+ "discipline": "Numérique",
+ "question": "Comment en est-on venu à tenir un ordinateur connecté dans la main ?",
+ "target": "DEC361",
+ "source_recipe": "GEN-SMARTPHONE-44",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Téléphone mobile",
+   "milestones": [
+    "DEC213"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Électronique",
+   "milestones": [
+    "DEC296",
+    "DEC362"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Réseau et Web",
+   "milestones": [
+    "DEC301",
+    "DEC269"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "id": "crispr",
+ "title": "CRISPR-Cas9",
+ "kind": "invention",
+ "discipline": "Biologie",
+ "question": "Comment en est-on venu à modifier l’ADN à un endroit précis ?",
+ "target": "DEC461",
+ "source_recipe": "GEN-CRISPR-64",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Des répétitions mystérieuses",
+   "milestones": [
+    "DEC462",
+    "DEC463",
+    "DEC464"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Une immunité bactérienne",
+   "milestones": [
+    "DEC465",
+    "DEC466",
+    "DEC467"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

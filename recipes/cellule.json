@@ -1,0 +1,34 @@
+{
+ "id": "cellule",
+ "title": "Théorie cellulaire",
+ "kind": "decouverte",
+ "discipline": "Biologie",
+ "question": "Comment a-t-on compris que tous les êtres vivants sont faits de cellules ?",
+ "target": "DEC057",
+ "source_recipe": "GEN-CELLULE-47",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Premiers microscopes",
+   "milestones": [
+    "DEC056",
+    "DEC079",
+    "DEC371"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Cellule et noyau",
+   "milestones": [
+    "DEC372",
+    "DEC373",
+    "DEC374"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

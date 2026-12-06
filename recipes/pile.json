@@ -1,0 +1,40 @@
+{
+ "id": "pile",
+ "title": "Pile électrique",
+ "kind": "invention",
+ "discipline": "Physique",
+ "question": "Comment en est-on venu à produire un courant électrique continu ?",
+ "target": "DEC123",
+ "source_recipe": "GEN-PILE-45",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Électricité statique",
+   "milestones": [
+    "DEC138",
+    "DEC185",
+    "DEC363"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Accumuler la charge",
+   "milestones": [
+    "DEC364",
+    "DEC365"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Électricité animale",
+   "milestones": [
+    "DEC366"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "id": "helice_alpha",
+ "title": "Hélice alpha",
+ "kind": "decouverte",
+ "discipline": "Chimie",
+ "question": "Comment a-t-on compris la forme des protéines ?",
+ "target": "DEC536",
+ "source_recipe": "GEN-HELICE-77",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "La liaison chimique",
+   "milestones": [
+    "DEC537",
+    "DEC541"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Rayons X des protéines",
+   "milestones": [
+    "DEC538",
+    "DEC539",
+    "DEC540"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

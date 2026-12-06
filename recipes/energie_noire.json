@@ -1,0 +1,34 @@
+{
+ "id": "energie_noire",
+ "title": "Énergie noire",
+ "kind": "decouverte",
+ "discipline": "Astronomie",
+ "question": "Comment a-t-on découvert que l’expansion de l’Univers s’accélère ?",
+ "target": "DEC565",
+ "source_recipe": "GEN-ENOIRE-82",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "La constante cosmologique",
+   "milestones": [
+    "DEC136",
+    "DEC566"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Les supernovæ comme chandelles",
+   "milestones": [
+    "DEC134",
+    "DEC567",
+    "DEC568",
+    "DEC569"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

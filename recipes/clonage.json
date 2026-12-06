@@ -1,0 +1,33 @@
+{
+ "id": "clonage",
+ "title": "Clonage (Dolly)",
+ "kind": "decouverte",
+ "discipline": "Biologie",
+ "question": "Comment en est-on venu à cloner un mammifère adulte ?",
+ "target": "DEC513",
+ "source_recipe": "GEN-CLONAGE-73",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Grenouilles",
+   "milestones": [
+    "DEC514",
+    "DEC515"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Mammifères",
+   "milestones": [
+    "DEC516",
+    "DEC517",
+    "DEC518"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

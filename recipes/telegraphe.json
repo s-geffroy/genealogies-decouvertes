@@ -1,0 +1,36 @@
+{
+ "id": "telegraphe",
+ "title": "Télégraphe électrique",
+ "kind": "invention",
+ "discipline": "Technique",
+ "question": "Comment en est-on venu à envoyer des messages par un fil électrique ?",
+ "target": "DEC043",
+ "source_recipe": "GEN-TELEGRAPHE-46",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Courant et magnétisme",
+   "milestones": [
+    "DEC123",
+    "DEC124",
+    "DEC125",
+    "DEC025"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Premiers télégraphes",
+   "milestones": [
+    "DEC367",
+    "DEC368",
+    "DEC369",
+    "DEC370"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "id": "ordinateur",
+ "title": "Ordinateur",
+ "kind": "invention",
+ "discipline": "Numérique",
+ "question": "Comment en est-on venu à des machines qui exécutent n’importe quel programme ?",
+ "target": "DEC294",
+ "source_recipe": "GEN-ORDINATEUR-29",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Calcul et logique",
+   "milestones": [
+    "DEC160",
+    "DEC041",
+    "DEC042"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Machines programmables",
+   "milestones": [
+    "DEC161",
+    "DEC009"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Neurones logiques",
+   "milestones": [
+    "DEC047"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

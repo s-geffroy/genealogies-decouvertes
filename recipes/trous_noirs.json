@@ -1,0 +1,40 @@
+{
+ "id": "trous_noirs",
+ "title": "Trous noirs",
+ "kind": "decouverte",
+ "discipline": "Astronomie",
+ "question": "Comment a-t-on conçu des astres dont même la lumière ne peut sortir ?",
+ "target": "DEC434",
+ "source_recipe": "GEN-TROUS-NOIRS-59",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Astres obscurs",
+   "milestones": [
+    "DEC435",
+    "DEC436"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Relativité générale",
+   "milestones": [
+    "DEC174",
+    "DEC437"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Fin de vie des étoiles",
+   "milestones": [
+    "DEC438",
+    "DEC439"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

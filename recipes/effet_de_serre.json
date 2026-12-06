@@ -1,0 +1,33 @@
+{
+ "id": "effet_de_serre",
+ "title": "Effet de serre",
+ "kind": "decouverte",
+ "discipline": "Sciences de la Terre",
+ "question": "Comment a-t-on compris que le gaz carbonique réchauffe la Terre ?",
+ "target": "DEC530",
+ "source_recipe": "GEN-SERRE-76",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "L’atmosphère retient la chaleur",
+   "milestones": [
+    "DEC531",
+    "DEC532",
+    "DEC535"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Les gaz qui absorbent",
+   "milestones": [
+    "DEC533",
+    "DEC534"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

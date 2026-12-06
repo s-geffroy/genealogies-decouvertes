@@ -1,0 +1,33 @@
+{
+ "id": "photosynthese",
+ "title": "Photosynthèse",
+ "kind": "decouverte",
+ "discipline": "Biologie",
+ "question": "Comment a-t-on découvert que les plantes refont l’air à la lumière ?",
+ "target": "DEC375",
+ "source_recipe": "GEN-PHOTOSYNTHESE-48",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Physiologie des plantes",
+   "milestones": [
+    "DEC113",
+    "DEC376"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Chimie des airs",
+   "milestones": [
+    "DEC377",
+    "DEC034",
+    "DEC116"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

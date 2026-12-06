@@ -1,0 +1,34 @@
+{
+ "id": "electron",
+ "title": "Électron",
+ "kind": "decouverte",
+ "discipline": "Physique",
+ "question": "Comment a-t-on découvert le premier constituant de l’atome ?",
+ "target": "DEC240",
+ "source_recipe": "GEN-ELECTRON-56",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Tubes à vide",
+   "milestones": [
+    "DEC236",
+    "DEC418",
+    "DEC237"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Particules chargées",
+   "milestones": [
+    "DEC419",
+    "DEC250",
+    "DEC421"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

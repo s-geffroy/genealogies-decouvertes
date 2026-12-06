@@ -1,0 +1,33 @@
+{
+ "id": "matiere_noire",
+ "title": "Matière noire",
+ "kind": "decouverte",
+ "discipline": "Astronomie",
+ "question": "Comment a-t-on compris qu’une masse invisible tient les galaxies ?",
+ "target": "DEC570",
+ "source_recipe": "GEN-MNOIRE-83",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Masse manquante",
+   "milestones": [
+    "DEC571",
+    "DEC572",
+    "DEC575"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Rotation des galaxies",
+   "milestones": [
+    "DEC573",
+    "DEC574"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

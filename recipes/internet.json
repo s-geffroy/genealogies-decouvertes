@@ -1,0 +1,40 @@
+{
+ "id": "internet",
+ "title": "Internet",
+ "kind": "invention",
+ "discipline": "Numérique",
+ "question": "Comment en est-on venu à relier entre eux tous les réseaux d’ordinateurs ?",
+ "target": "DEC301",
+ "source_recipe": "GEN-INTERNET-31",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "L’ordinateur en réseau",
+   "milestones": [
+    "DEC272"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Commutation de paquets",
+   "milestones": [
+    "DEC273",
+    "DEC303",
+    "DEC304"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "ARPANET et interconnexion",
+   "milestones": [
+    "DEC302",
+    "DEC274"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "id": "pcr",
+ "title": "PCR",
+ "kind": "invention",
+ "discipline": "Biologie",
+ "question": "Comment en est-on venu à copier l’ADN des millions de fois ?",
+ "target": "DEC454",
+ "source_recipe": "GEN-PCR-63",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Copier l’ADN",
+   "milestones": [
+    "DEC012",
+    "DEC455",
+    "DEC458"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Une enzyme qui résiste à la chaleur",
+   "milestones": [
+    "DEC456",
+    "DEC457"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Réaction en chaîne",
+   "milestones": [
+    "DEC459",
+    "DEC460"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

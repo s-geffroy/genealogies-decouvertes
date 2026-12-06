@@ -1,0 +1,33 @@
+{
+ "id": "neutron",
+ "title": "Neutron",
+ "kind": "decouverte",
+ "discipline": "Physique",
+ "question": "Comment a-t-on découvert la particule neutre du noyau ?",
+ "target": "DEC313",
+ "source_recipe": "GEN-NEUTRON-61",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Le noyau",
+   "milestones": [
+    "DEC240",
+    "DEC244",
+    "DEC446"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Bombarder les noyaux",
+   "milestones": [
+    "DEC445",
+    "DEC447"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

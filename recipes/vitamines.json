@@ -1,0 +1,39 @@
+{
+ "id": "vitamines",
+ "title": "Vitamines",
+ "kind": "decouverte",
+ "discipline": "Biologie",
+ "question": "Comment a-t-on compris qu’on peut mourir d’un manque dans l’alimentation ?",
+ "target": "DEC390",
+ "source_recipe": "GEN-VITAMINES-51",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Scorbut",
+   "milestones": [
+    "DEC391",
+    "DEC395"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Béribéri",
+   "milestones": [
+    "DEC393"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Nourritures purifiées",
+   "milestones": [
+    "DEC392",
+    "DEC394"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

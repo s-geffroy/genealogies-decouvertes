@@ -1,0 +1,40 @@
+{
+ "id": "ondes_gravitationnelles",
+ "title": "Ondes gravitationnelles",
+ "kind": "decouverte",
+ "discipline": "Physique",
+ "question": "Comment en est-on venu à capter les vibrations de l’espace-temps ?",
+ "target": "DEC440",
+ "source_recipe": "GEN-OG-60",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Relativité générale",
+   "milestones": [
+    "DEC174",
+    "C15"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Détecteurs",
+   "milestones": [
+    "DEC441",
+    "DEC442"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Preuve indirecte",
+   "milestones": [
+    "DEC443",
+    "DEC444"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

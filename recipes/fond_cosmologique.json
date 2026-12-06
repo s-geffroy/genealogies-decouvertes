@@ -1,0 +1,33 @@
+{
+ "id": "fond_cosmologique",
+ "title": "Fond diffus cosmologique",
+ "kind": "decouverte",
+ "discipline": "Astronomie",
+ "question": "Comment a-t-on capté la lumière la plus ancienne de l’Univers ?",
+ "target": "DEC491",
+ "source_recipe": "GEN-CMB-69",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Un Univers primitif chaud",
+   "milestones": [
+    "DEC015",
+    "DEC492",
+    "DEC493"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Écouter le ciel en radio",
+   "milestones": [
+    "DEC494",
+    "DEC495"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

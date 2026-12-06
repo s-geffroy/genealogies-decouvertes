@@ -1,0 +1,33 @@
+{
+ "id": "code_genetique",
+ "title": "Code génétique",
+ "kind": "decouverte",
+ "discipline": "Biologie",
+ "question": "Comment a-t-on lu le premier mot du code génétique ?",
+ "target": "DEC508",
+ "source_recipe": "GEN-CODE-72",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "L’idée d’un code",
+   "milestones": [
+    "DEC012",
+    "DEC509"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "La machinerie des protéines",
+   "milestones": [
+    "DEC510",
+    "DEC511",
+    "DEC512"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "id": "trou_ozone",
+ "title": "Trou d’ozone",
+ "kind": "decouverte",
+ "discipline": "Sciences de la Terre",
+ "question": "Comment a-t-on découvert que la couche d’ozone s’amincit ?",
+ "target": "DEC524",
+ "source_recipe": "GEN-OZONE-75",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Chimie de l’ozone",
+   "milestones": [
+    "DEC525",
+    "DEC526",
+    "DEC527",
+    "DEC529"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Mesurer en Antarctique",
+   "milestones": [
+    "DEC528"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

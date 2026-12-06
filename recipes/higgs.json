@@ -1,0 +1,33 @@
+{
+ "id": "higgs",
+ "title": "Boson de Higgs",
+ "kind": "decouverte",
+ "discipline": "Physique",
+ "question": "Comment en est-on venu à expliquer la masse des particules ?",
+ "target": "DEC502",
+ "source_recipe": "GEN-HIGGS-71",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "L’analogie de la supraconductivité",
+   "milestones": [
+    "DEC503",
+    "DEC504",
+    "DEC507"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Symétries brisées",
+   "milestones": [
+    "DEC505",
+    "DEC506"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

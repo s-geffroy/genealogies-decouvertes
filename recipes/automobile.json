@@ -1,0 +1,35 @@
+{
+ "id": "automobile",
+ "title": "Automobile",
+ "kind": "invention",
+ "discipline": "Technique",
+ "question": "Comment en est-on venu à la voiture à moteur ?",
+ "target": "DEC383",
+ "source_recipe": "GEN-AUTOMOBILE-50",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Vapeur",
+   "milestones": [
+    "DEC183",
+    "DEC384",
+    "DEC385"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Moteur à combustion interne",
+   "milestones": [
+    "DEC386",
+    "DEC387",
+    "DEC388",
+    "DEC389"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

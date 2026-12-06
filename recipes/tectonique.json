@@ -1,0 +1,41 @@
+{
+ "id": "tectonique",
+ "title": "Tectonique des plaques",
+ "kind": "decouverte",
+ "discipline": "Géologie",
+ "question": "Comment a-t-on compris que la surface de la Terre est faite de plaques qui bougent ?",
+ "target": "DEC396",
+ "source_recipe": "GEN-TECTONIQUE-52",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Continents mobiles",
+   "milestones": [
+    "DEC397",
+    "DEC402"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Fonds océaniques",
+   "milestones": [
+    "DEC035",
+    "DEC144",
+    "DEC037",
+    "DEC403"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Failles",
+   "milestones": [
+    "DEC401"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

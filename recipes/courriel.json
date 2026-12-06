@@ -1,0 +1,33 @@
+{
+ "id": "courriel",
+ "title": "Courrier électronique",
+ "kind": "service",
+ "discipline": "Numérique",
+ "question": "Comment en est-on venu à s’écrire par le réseau ?",
+ "target": "DEC356",
+ "source_recipe": "GEN-COURRIEL-42",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Réseau",
+   "milestones": [
+    "DEC272",
+    "DEC302"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Messages sur l’ARPANET",
+   "milestones": [
+    "DEC357",
+    "DEC358",
+    "DEC359"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur le service."
+ }
+}

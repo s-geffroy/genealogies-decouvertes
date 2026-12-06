@@ -1,0 +1,40 @@
+{
+ "id": "insuline",
+ "title": "Insuline",
+ "kind": "decouverte",
+ "discipline": "Médecine",
+ "question": "Comment a-t-on trouvé l’hormone qui soigne le diabète ?",
+ "target": "DEC349",
+ "source_recipe": "GEN-INSULINE-41",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Le sucre du corps",
+   "milestones": [
+    "DEC350"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Pancréas et diabète",
+   "milestones": [
+    "DEC351",
+    "DEC352"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Chercher la sécrétion interne",
+   "milestones": [
+    "DEC353",
+    "DEC354",
+    "DEC355"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

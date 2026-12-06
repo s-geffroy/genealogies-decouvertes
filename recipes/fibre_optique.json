@@ -1,0 +1,40 @@
+{
+ "id": "fibre_optique",
+ "title": "Fibre optique",
+ "kind": "invention",
+ "discipline": "Technique",
+ "question": "Comment en est-on venu à transporter la lumière dans un fil de verre ?",
+ "target": "DEC468",
+ "source_recipe": "GEN-FIBRE-65",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Lumière guidée",
+   "milestones": [
+    "DEC469",
+    "DEC470"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Fibres de verre",
+   "milestones": [
+    "DEC471",
+    "DEC472",
+    "DEC473"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Source de lumière",
+   "milestones": [
+    "DEC251"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

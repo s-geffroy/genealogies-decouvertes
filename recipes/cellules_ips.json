@@ -1,0 +1,34 @@
+{
+ "id": "cellules_ips",
+ "title": "Cellules souches induites (iPS)",
+ "kind": "decouverte",
+ "discipline": "Biologie",
+ "question": "Comment en est-on venu à rajeunir une cellule adulte ?",
+ "target": "DEC519",
+ "source_recipe": "GEN-IPS-74",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Reprogrammer un noyau",
+   "milestones": [
+    "DEC515",
+    "DEC513",
+    "DEC522",
+    "DEC523"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Cellules souches embryonnaires",
+   "milestones": [
+    "DEC520",
+    "DEC521"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

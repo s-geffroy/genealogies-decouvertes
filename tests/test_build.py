@@ -24,14 +24,16 @@ DEC8 = "/curation/lots/lot08_telephone"
 DEC9 = "/curation/lots/lot09_transistor"
 DEC10 = "/curation/lots/lot10_television"
 DEC11_13 = ["/curation/lots/lot11_telephone_portable", "/curation/lots/lot12_stylo_bille", "/curation/lots/lot13_briquet",
-            "/curation/lots/lot14_theorie_germes", "/curation/lots/lot15_gps", "/curation/lots/lot16_rayons_x", "/curation/lots/lot17_structure_atome", "/curation/lots/lot18_tableau_periodique", "/curation/lots/lot19_laser", "/curation/lots/lot20_radio", "/curation/lots/lot21_photographie", "/curation/lots/lot22_ampoule", "/curation/lots/lot23_web", "/curation/lots/lot24_moteur_recherche", "/curation/lots/lot25_wikipedia", "/curation/lots/lot26_netflix", "/curation/lots/lot27_spotify", "/curation/lots/lot28_deezer"]
+            "/curation/lots/lot14_theorie_germes", "/curation/lots/lot15_gps", "/curation/lots/lot16_rayons_x", "/curation/lots/lot17_structure_atome", "/curation/lots/lot18_tableau_periodique", "/curation/lots/lot19_laser", "/curation/lots/lot20_radio", "/curation/lots/lot21_photographie", "/curation/lots/lot22_ampoule", "/curation/lots/lot23_web", "/curation/lots/lot24_moteur_recherche", "/curation/lots/lot25_wikipedia", "/curation/lots/lot26_netflix", "/curation/lots/lot27_spotify", "/curation/lots/lot28_deezer", "/curation/lots/lot29_ordinateur", "/curation/lots/lot30_circuit_integre", "/curation/lots/lot31_internet", "/curation/lots/lot32_radioactivite", "/curation/lots/lot33_mecanique_quantique", "/curation/lots/lot34_fission", "/curation/lots/lot35_cinema", "/curation/lots/lot36_enregistrement_sonore", "/curation/lots/lot37_avion", "/curation/lots/lot38_satellite", "/curation/lots/lot39_irm", "/curation/lots/lot40_groupes_sanguins", "/curation/lots/lot41_insuline", "/curation/lots/lot42_courriel", "/curation/lots/lot43_youtube", "/curation/lots/lot44_smartphone", "/curation/lots/lot45_pile", "/curation/lots/lot46_telegraphe", "/curation/lots/lot47_cellule", "/curation/lots/lot48_photosynthese", "/curation/lots/lot49_anesthesie", "/curation/lots/lot50_automobile", "/curation/lots/lot51_vitamines", "/curation/lots/lot52_tectonique", "/curation/lots/lot53_heliocentrisme", "/curation/lots/lot54_telescope", "/curation/lots/lot55_energie", "/curation/lots/lot56_electron", "/curation/lots/lot57_supraconductivite", "/curation/lots/lot58_radar", "/curation/lots/lot59_trous_noirs", "/curation/lots/lot60_ondes_gravitationnelles", "/curation/lots/lot61_neutron", "/curation/lots/lot62_positon", "/curation/lots/lot63_pcr", "/curation/lots/lot64_crispr", "/curation/lots/lot65_fibre_optique", "/curation/lots/lot66_pulsar", "/curation/lots/lot67_quarks", "/curation/lots/lot68_plastique", "/curation/lots/lot69_fond_cosmologique", "/curation/lots/lot70_exoplanete", "/curation/lots/lot71_higgs", "/curation/lots/lot72_code_genetique", "/curation/lots/lot73_clonage", "/curation/lots/lot74_cellules_ips", "/curation/lots/lot75_trou_ozone", "/curation/lots/lot76_effet_de_serre", "/curation/lots/lot77_helice_alpha", "/curation/lots/lot78_influx_nerveux", "/curation/lots/lot79_vaccin_arn", "/curation/lots/lot80_batterie_lithium", "/curation/lots/lot81_led_bleue", "/curation/lots/lot82_energie_noire", "/curation/lots/lot83_matiere_noire", "/curation/lots/lot84_neutrino"]
 EMC2_V3 = "/curation/decision_publication_emc2_PROPOSITION_v3.json"
 EMC2_OK = "/curation/decision_publication_emc2_APPROVED.json"
-TOUTES = "/curation/decision_publication_paquet2_PROPOSITION.json"
+TOUTES = "/curation/decision_publication_paquet3_PROPOSITION.json"
+PAQUET2 = "/curation/decision_publication_paquet2_PROPOSITION.json"
 PAQUET1 = "/curation/decision_publication_paquet1_PROPOSITION.json"
 TOUTES_OK = "/curation/decision_publication_toutes_APPROVED.json"
 PAQUET1_OK = "/curation/decision_publication_paquet1_APPROVED.json"
 PAQUET2_OK = "/curation/decision_publication_paquet2_APPROVED.json"
+PAQUET3_OK = "/curation/decision_publication_paquet3_APPROVED.json"
 DATES = "/specs/archives/dates_20261204_proposition.json"
 
 
@@ -46,6 +48,11 @@ def run(*extra, fixtures=True, mode="preview", recipes=None):
     return code, data, t
 
 
+
+def sans_ajouts_valides(g):
+    """Ajouts au contenu publié décidés par l'utilisateur après approbation : lien DL118 (Helmholtz -> Carnot, 2026-12-06)."""
+    return {**g, "links": [l for l in g["links"] if l["id"] != "DL118"]}
+
 class Build(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -54,8 +61,8 @@ class Build(unittest.TestCase):
 
     def test_genealogies_et_jalons(self):
         self.assertEqual(self.code, 0)
-        self.assertEqual(sorted(self.g), ["FIX-A", "FIX-B", "adn", "ampoule", "atome", "briquet", "calcul", "chimie", "deezer", "economie", "emc2", "evolution", "expansion", "germes", "gps", "gpt", "gravitation", "heredite", "imprimerie", "information", "laser", "maxwell", "moteur_recherche", "netflix", "ocean", "penicilline", "photographie", "portable", "poynting", "radio", "rayons_x", "relativite", "spotify", "stylo_bille", "tableau_periodique", "telephone", "television", "transistor", "turing", "vaccination", "vapeur", "web", "wikipedia"])
-        self.assertEqual(len([g for g in self.g.values() if g["status"] != "fictif"]), 41)
+        self.assertEqual(sorted(self.g), ["FIX-A", "FIX-B", "adn", "ampoule", "anesthesie", "atome", "automobile", "avion", "batterie_lithium", "briquet", "calcul", "cellule", "cellules_ips", "chimie", "cinema", "circuit_integre", "clonage", "code_genetique", "courriel", "crispr", "deezer", "economie", "effet_de_serre", "electron", "emc2", "energie", "energie_noire", "enregistrement_sonore", "evolution", "exoplanete", "expansion", "fibre_optique", "fission", "fond_cosmologique", "germes", "gps", "gpt", "gravitation", "groupes_sanguins", "helice_alpha", "heliocentrisme", "heredite", "higgs", "imprimerie", "influx_nerveux", "information", "insuline", "internet", "irm", "laser", "led_bleue", "matiere_noire", "maxwell", "mecanique_quantique", "moteur_recherche", "netflix", "neutrino", "neutron", "ocean", "ondes_gravitationnelles", "ordinateur", "pcr", "penicilline", "photographie", "photosynthese", "pile", "plastique", "portable", "positon", "poynting", "pulsar", "quarks", "radar", "radio", "radioactivite", "rayons_x", "relativite", "satellite", "smartphone", "spotify", "stylo_bille", "supraconductivite", "tableau_periodique", "tectonique", "telegraphe", "telephone", "telescope", "television", "transistor", "trou_ozone", "trous_noirs", "turing", "vaccin_arn", "vaccination", "vapeur", "vitamines", "web", "wikipedia", "youtube"])
+        self.assertEqual(len([g for g in self.g.values() if g["status"] != "fictif"]), 97)
         self.assertEqual(self.g["vapeur"]["kind"], "invention")
         dl = next(l for l in self.g["poynting"]["links"] if l["id"] == "DL029")       # découverte <- invention
         self.assertEqual((dl["source"], dl["target"], dl["type"]), ("C12", "DEC183", "DEPENDS_ON"))
@@ -161,6 +168,17 @@ class Build(unittest.TestCase):
             self.assertIn("reference", m, i)
             self.assertTrue(m["reference"]["url"].startswith("https://"), i)
         self.assertEqual(self.d["milestones"]["C06"]["reference"].get("note"), "notice du texte d'origine")
+
+    def test_pas_de_jalon_en_double(self):
+        """Un même article (DOI) ne doit pas donner deux jalons. Doppler 1842 (DEC229 de gps) a été
+        fusionné dans DEC129 sur décision de l'utilisateur (2026-12-06)."""
+        vus = {}
+        for i, m in self.d["milestones"].items():
+            u = m.get("reference", {}).get("url", "").lower().rstrip("/")
+            if "doi.org/" in u or "wikisource.org/wiki/%c3%9cber_das_farbige" in u:
+                vus.setdefault(u, []).append(i)
+        doubles = sorted(v for v in vus.values() if len(v) > 1)
+        self.assertEqual(doubles, [])
 
     def test_evidence_et_orientation(self):
         ev = {l["id"]: (l["source"], l["target"], l["evidence"]) for l in self.g["emc2"]["links"]}
@@ -306,8 +324,8 @@ class Lot04EtApercu(unittest.TestCase):
     def test_toutes_les_frises_en_essai(self):
         code, d, t = run("--decision", TOUTES, "--trial", mode="publish", fixtures=False)
         self.assertEqual(code, 0)
-        self.assertEqual(len(d["genealogies"]), 41)
-        self.assertEqual({g["id"] for g in d["genealogies"] if g.get("kind") == "invention"}, {"ampoule", "briquet", "gps", "imprimerie", "laser", "photographie", "portable", "radio", "stylo_bille", "telephone", "television", "transistor", "vaccination", "vapeur", "web"})
+        self.assertEqual(len(d["genealogies"]), 97)
+        self.assertEqual({g["id"] for g in d["genealogies"] if g.get("kind") == "invention"}, {"ampoule", "anesthesie", "automobile", "avion", "batterie_lithium", "briquet", "cinema", "circuit_integre", "crispr", "enregistrement_sonore", "fibre_optique", "gps", "imprimerie", "internet", "irm", "laser", "led_bleue", "ordinateur", "pcr", "photographie", "pile", "plastique", "portable", "radar", "radio", "satellite", "smartphone", "stylo_bille", "telegraphe", "telephone", "telescope", "television", "transistor", "vaccin_arn", "vaccination", "vapeur", "web"})
         self.assertTrue(all(g["status"] == "public" and not g["id"].startswith("FIX") for g in d["genealogies"]))
         self.assertNotIn("DL014", {l["id"] for g in d["genealogies"] for l in g["links"]})
         M = d["milestones"]
@@ -333,15 +351,32 @@ class Lot04EtApercu(unittest.TestCase):
         self.assertEqual((code, len(d["genealogies"])), (0, 21))
         _, d2, _ = run("--decision", TOUTES, "--trial", mode="publish", fixtures=False)
         g2 = {g["id"]: g for g in d2["genealogies"]}
-        self.assertEqual([g for g in d["genealogies"]], [g2[g["id"]] for g in d["genealogies"]])   # paquet 2 n'altère pas le paquet 1
+        self.assertEqual([g for g in d["genealogies"]], [sans_ajouts_valides(g2[g["id"]]) for g in d["genealogies"]])   # paquet 2 n'altère pas le paquet 1
 
     def test_paquet2_approuve_identique_a_la_proposition(self):
-        p, ok = json.loads(Path(TOUTES).read_text()), json.loads(Path(PAQUET2_OK).read_text())
+        p, ok = json.loads(Path(PAQUET2).read_text()), json.loads(Path(PAQUET2_OK).read_text())
         self.assertEqual(ok["status"], "APPROVED")
         for k in ("genealogies", "objects", "wikipedia", "reserves", "verification", "scope_notice", "credit", "license"):
             self.assertEqual(ok[k], p[k], k)
-        code, d, _ = run("--decision", PAQUET2_OK, mode="publish", fixtures=False)
+        # Seul écart admis depuis l'approbation : Doppler DEC229 fusionné dans DEC129 (décision du 2026-12-06).
+        self.assertIn("DEC229", ok["objects"])
+        fusion = json.loads(Path(PAQUET2_OK).read_text().replace('"DEC229"', '"DEC129"'))
+        fusion["objects"] = list(dict.fromkeys(fusion["objects"]))
+        with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as f:
+            json.dump(fusion, f)
+        code, d, _ = run("--decision", f.name, mode="publish", fixtures=False)
         self.assertEqual((code, len(d["genealogies"])), (0, 41))
+        _, d2, _ = run("--decision", TOUTES, "--trial", mode="publish", fixtures=False)
+        g2 = {g["id"]: g for g in d2["genealogies"]}
+        self.assertEqual(d["genealogies"], [sans_ajouts_valides(g2[g["id"]]) for g in d["genealogies"]])   # paquet 3 n'altère pas le paquet 2
+
+    def test_paquet3_approuve_identique_a_la_proposition(self):
+        p, ok = json.loads(Path(TOUTES).read_text()), json.loads(Path(PAQUET3_OK).read_text())
+        self.assertEqual(ok["status"], "APPROVED")
+        for k in ("genealogies", "objects", "wikipedia", "reserves", "verification", "scope_notice", "credit", "license"):
+            self.assertEqual(ok[k], p[k], k)
+        code, d, _ = run("--decision", PAQUET3_OK, mode="publish", fixtures=False)
+        self.assertEqual((code, len(d["genealogies"])), (0, 97))
         _, d2, _ = run("--decision", TOUTES, "--trial", mode="publish", fixtures=False)
         self.assertEqual(d["genealogies"], d2["genealogies"])
 

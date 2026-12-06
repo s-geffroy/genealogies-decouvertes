@@ -1,0 +1,40 @@
+{
+ "id": "cinema",
+ "title": "Cinéma",
+ "kind": "invention",
+ "discipline": "Technique",
+ "question": "Comment en est-on venu à projeter des images qui bougent ?",
+ "target": "DEC317",
+ "source_recipe": "GEN-CINEMA-35",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Photographie",
+   "milestones": [
+    "DEC260",
+    "DEC321"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Décomposer le mouvement",
+   "milestones": [
+    "DEC319",
+    "DEC318",
+    "DEC320"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Voir les images animées",
+   "milestones": [
+    "DEC322"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

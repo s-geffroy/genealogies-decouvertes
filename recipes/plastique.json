@@ -1,0 +1,33 @@
+{
+ "id": "plastique",
+ "title": "Plastique",
+ "kind": "invention",
+ "discipline": "Chimie",
+ "question": "Comment en est-on venu aux matières plastiques ?",
+ "target": "DEC485",
+ "source_recipe": "GEN-PLASTIQUE-68",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Transformer des matières naturelles",
+   "milestones": [
+    "DEC486",
+    "DEC487",
+    "DEC488"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Résines de phénol",
+   "milestones": [
+    "DEC489",
+    "DEC490"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

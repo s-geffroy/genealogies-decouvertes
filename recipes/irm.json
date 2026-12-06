@@ -1,0 +1,39 @@
+{
+ "id": "irm",
+ "title": "IRM",
+ "kind": "invention",
+ "discipline": "Médecine",
+ "question": "Comment en est-on venu à voir l’intérieur du corps grâce au magnétisme des noyaux ?",
+ "target": "DEC337",
+ "source_recipe": "GEN-IRM-39",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Résonance magnétique nucléaire",
+   "milestones": [
+    "DEC338",
+    "DEC339",
+    "DEC340"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Reconstruire une image",
+   "milestones": [
+    "DEC342"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Usage médical",
+   "milestones": [
+    "DEC341"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

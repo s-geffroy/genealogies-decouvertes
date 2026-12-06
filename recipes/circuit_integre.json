@@ -1,0 +1,34 @@
+{
+ "id": "circuit_integre",
+ "title": "Circuit intégré",
+ "kind": "invention",
+ "discipline": "Électronique",
+ "question": "Comment en est-on venu à graver tout un circuit dans un seul cristal ?",
+ "target": "DEC296",
+ "source_recipe": "GEN-CI-30",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Transistor",
+   "milestones": [
+    "DEC205",
+    "DEC199",
+    "DEC297"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Matériau semi-conducteur",
+   "milestones": [
+    "DEC298",
+    "DEC299",
+    "DEC300"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

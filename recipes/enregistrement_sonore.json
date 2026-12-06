@@ -1,0 +1,39 @@
+{
+ "id": "enregistrement_sonore",
+ "title": "Enregistrement sonore",
+ "kind": "invention",
+ "discipline": "Technique",
+ "question": "Comment en est-on venu à graver la voix pour la réentendre ?",
+ "target": "DEC323",
+ "source_recipe": "GEN-SON-36",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Inscrire les vibrations",
+   "milestones": [
+    "DEC325",
+    "DEC324"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Analyser le son",
+   "milestones": [
+    "DEC326"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Transmettre la voix",
+   "milestones": [
+    "DEC198",
+    "DEC044"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

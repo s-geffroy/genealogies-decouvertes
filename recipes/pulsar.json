@@ -1,0 +1,34 @@
+{
+ "id": "pulsar",
+ "title": "Pulsar",
+ "kind": "decouverte",
+ "discipline": "Astronomie",
+ "question": "Comment a-t-on découvert des étoiles qui battent comme des horloges ?",
+ "target": "DEC474",
+ "source_recipe": "GEN-PULSAR-66",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Étoiles à neutrons",
+   "milestones": [
+    "DEC313",
+    "DEC439",
+    "DEC475",
+    "DEC477",
+    "DEC478"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Radioastronomie",
+   "milestones": [
+    "DEC476"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

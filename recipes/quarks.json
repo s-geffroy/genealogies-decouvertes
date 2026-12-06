@@ -1,0 +1,34 @@
+{
+ "id": "quarks",
+ "title": "Quarks",
+ "kind": "decouverte",
+ "discipline": "Physique",
+ "question": "Comment a-t-on compris que protons et neutrons ont des constituants ?",
+ "target": "DEC479",
+ "source_recipe": "GEN-QUARKS-67",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Modèles composites",
+   "milestones": [
+    "DEC313",
+    "DEC480",
+    "DEC481"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Symétrie SU(3)",
+   "milestones": [
+    "DEC482",
+    "DEC483",
+    "DEC484"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

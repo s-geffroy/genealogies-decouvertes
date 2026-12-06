@@ -1,0 +1,33 @@
+{
+ "id": "heliocentrisme",
+ "title": "Héliocentrisme",
+ "kind": "decouverte",
+ "discipline": "Astronomie",
+ "question": "Comment en est-on venu à placer le Soleil au centre du monde ?",
+ "target": "DEC146",
+ "source_recipe": "GEN-HELIO-53",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Une Terre mobile chez les Anciens",
+   "milestones": [
+    "DEC404",
+    "DEC405"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "L’astronomie de Ptolémée",
+   "milestones": [
+    "DEC406",
+    "DEC407",
+    "DEC408"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

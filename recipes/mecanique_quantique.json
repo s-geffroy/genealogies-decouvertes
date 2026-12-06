@@ -1,0 +1,40 @@
+{
+ "id": "mecanique_quantique",
+ "title": "Mécanique quantique",
+ "kind": "decouverte",
+ "discipline": "Physique",
+ "question": "Comment a-t-on trouvé les lois du monde atomique ?",
+ "target": "DEC308",
+ "source_recipe": "GEN-QUANTIQUE-33",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Quanta",
+   "milestones": [
+    "DEC241",
+    "DEC242",
+    "DEC238"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Ondes de matière",
+   "milestones": [
+    "DEC309"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Matrices",
+   "milestones": [
+    "DEC310",
+    "DEC311"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

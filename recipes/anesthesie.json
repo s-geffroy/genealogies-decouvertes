@@ -1,0 +1,33 @@
+{
+ "id": "anesthesie",
+ "title": "Anesthésie",
+ "kind": "invention",
+ "discipline": "Médecine",
+ "question": "Comment en est-on venu à opérer sans douleur ?",
+ "target": "DEC378",
+ "source_recipe": "GEN-ANESTHESIE-49",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Protoxyde d’azote",
+   "milestones": [
+    "DEC377",
+    "DEC380",
+    "DEC382"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Éther",
+   "milestones": [
+    "DEC379",
+    "DEC381"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

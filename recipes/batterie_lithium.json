@@ -1,0 +1,33 @@
+{
+ "id": "batterie_lithium",
+ "title": "Batterie lithium-ion",
+ "kind": "invention",
+ "discipline": "Technique",
+ "question": "Comment en est-on venu aux batteries de nos téléphones ?",
+ "target": "DEC554",
+ "source_recipe": "GEN-LITHIUM-80",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Piles et accumulateurs",
+   "milestones": [
+    "DEC123",
+    "DEC555"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Insérer le lithium",
+   "milestones": [
+    "DEC556",
+    "DEC557",
+    "DEC558"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}
