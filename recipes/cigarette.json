@@ -1,0 +1,34 @@
+{
+ "id": "cigarette",
+ "title": "La cigarette industrielle",
+ "kind": "invention",
+ "discipline": "Technique",
+ "question": "Comment en est-on venu à la cigarette fabriquée à la machine ?",
+ "target": "DEC1072",
+ "source_recipe": "GEN-CIGARETTE-165",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Le tabac venu d'Amérique",
+   "milestones": [
+    "DEC1073",
+    "DEC1074",
+    "DEC1075",
+    "DEC1076"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Mécaniser le roulage",
+   "milestones": [
+    "DEC1077",
+    "DEC1078"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

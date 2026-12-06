@@ -1,0 +1,33 @@
+{
+ "id": "recyclage",
+ "title": "Collecte des déchets et recyclage",
+ "kind": "service",
+ "discipline": "Droit",
+ "question": "Comment en est-on venu au tri des déchets ménagers dans des bacs séparés pour le recyclage ?",
+ "target": "DEC1123",
+ "source_recipe": "GEN-RECYCLAGE-172",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Enlever les ordures de la ville",
+   "milestones": [
+    "DEC1124",
+    "DEC658",
+    "DEC1126",
+    "DEC1127"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Réutiliser la matière",
+   "milestones": [
+    "DEC1125"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur le service."
+ }
+}

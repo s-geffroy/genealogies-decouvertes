@@ -1573,6 +1573,42 @@
    "branches": [
     {
      "id": "f1",
+     "label": "Le tabac venu d'Amérique",
+     "milestones": [
+      "DEC1073",
+      "DEC1074",
+      "DEC1075",
+      "DEC1076"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Mécaniser le roulage",
+     "milestones": [
+      "DEC1077",
+      "DEC1078"
+     ]
+    }
+   ],
+   "discipline": "Technique",
+   "id": "cigarette",
+   "kind": "invention",
+   "links": [],
+   "question": "Comment en est-on venu à la cigarette fabriquée à la machine ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention.",
+   "status": "public",
+   "target": "DEC1072",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1880
+   },
+   "title": "La cigarette industrielle"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
      "label": "Photographie",
      "milestones": [
       "DEC260",
@@ -2094,6 +2130,68 @@
     "year": 1958
    },
    "title": "Pilule contraceptive"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Combattre l'odeur et la sueur",
+     "milestones": [
+      "DEC1080",
+      "DEC1081",
+      "DEC1082"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Appliquer par une bille",
+     "milestones": [
+      "DEC222",
+      "DEC1083",
+      "DEC1084",
+      "DEC217"
+     ]
+    }
+   ],
+   "discipline": "Technique",
+   "id": "cosmetiques",
+   "kind": "invention",
+   "links": [
+    {
+     "evidence": "anteriorite",
+     "id": "DL325",
+     "justification": "Le brevet du roll-on cite le distributeur de parfum à bille de Testa dans ses références : « References Cited in the file of this patent [...] 1,977,414 Testa [...] Oct. 16, 1934 ».",
+     "source": "DEC1079",
+     "target": "DEC1084",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL326",
+     "justification": "Le brevet du roll-on cite le flacon de parfum de Le Boeuf : « References Cited in the file of this patent [...] 1,714,030 Le Boeuf [...] May 21, 1929 ».",
+     "source": "DEC1079",
+     "target": "DEC1083",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL327",
+     "justification": "Le brevet du roll-on cite le stylo à bille de Biro : « References Cited in the file of this patent [...] 2,390,636 Biro [...] Dec. 11, 1945 ».",
+     "source": "DEC1079",
+     "target": "DEC217",
+     "type": "PRECEDES"
+    }
+   ],
+   "question": "Comment en est-on venu au déodorant à bille ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention.",
+   "status": "public",
+   "target": "DEC1079",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1952
+   },
+   "title": "Déodorants et cosmétiques"
   },
   {
    "branches": [
@@ -3738,6 +3836,59 @@
    "branches": [
     {
      "id": "f1",
+     "label": "Le gaz qui sort de terre",
+     "milestones": [
+      "DEC1118",
+      "DEC1119",
+      "DEC1121",
+      "DEC1122"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Distribuer le gaz par canalisation",
+     "milestones": [
+      "DEC948",
+      "DEC1120"
+     ]
+    }
+   ],
+   "discipline": "Technique",
+   "id": "gaz_naturel",
+   "kind": "invention",
+   "links": [
+    {
+     "evidence": "anteriorite",
+     "id": "DL334",
+     "justification": "Sadtler cite les échantillons rapportés en 1866 par le géologue français : « These were afterwards analysed… and the results are published in Compt. rendus LXVII. p. 1045 ».",
+     "source": "DEC1122",
+     "target": "DEC1121",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL335",
+     "justification": "La brochure rappelle le précédent de Fredonia : « The gas well at Fredonia, N. Y., is believed to be the first whose product was employed commercially ».",
+     "source": "DEC1117",
+     "target": "DEC1120",
+     "type": "PRECEDES"
+    }
+   ],
+   "question": "Comment en est-on venu à chauffer les maisons et les usines au gaz naturel venu par canalisation ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention.",
+   "status": "public",
+   "target": "DEC1117",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1886
+   },
+   "title": "Le gaz naturel, énergie de la maison"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
      "label": "Lire l’ADN",
      "milestones": [
       "DEC012",
@@ -4967,6 +5118,65 @@
    "branches": [
     {
      "id": "f1",
+     "label": "Apprendre en jouant",
+     "milestones": [
+      "DEC1086",
+      "DEC1087"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Jeux de construction assemblables",
+     "milestones": [
+      "DEC1088",
+      "DEC1090"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Briques qui s'emboîtent",
+     "milestones": [
+      "DEC1089",
+      "DEC1091"
+     ]
+    }
+   ],
+   "discipline": "Technique",
+   "id": "jouets",
+   "kind": "invention",
+   "links": [
+    {
+     "evidence": "anteriorite",
+     "id": "DL328",
+     "justification": "Le brevet LEGO cite le bloc de Frost parmi ses références : « References Cited in the file of this patent [...] 879,455 Frost [...] Feb. 18, 1908 ».",
+     "source": "DEC1085",
+     "target": "DEC1089",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL329",
+     "justification": "Le brevet LEGO cite le bloc de Finch parmi ses références : « References Cited in the file of this patent [...] 1,191,884 Finch [...] July 18, 1916 ».",
+     "source": "DEC1085",
+     "target": "DEC1090",
+     "type": "PRECEDES"
+    }
+   ],
+   "question": "Comment en est-on venu à la brique LEGO ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention.",
+   "status": "public",
+   "target": "DEC1085",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1958
+   },
+   "title": "Jouets de construction"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
      "label": "Émission stimulée",
      "milestones": [
       "DEC238",
@@ -5209,6 +5419,52 @@
     "year": 1944
    },
    "title": "Lessive"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Loteries publiques et leur encadrement",
+     "milestones": [
+      "DEC1110",
+      "DEC1111",
+      "DEC1112",
+      "DEC1115",
+      "DEC1116"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Calcul des chances",
+     "milestones": [
+      "DEC1113",
+      "DEC1114"
+     ]
+    }
+   ],
+   "discipline": "Droit",
+   "id": "loterie",
+   "kind": "service",
+   "links": [
+    {
+     "evidence": "dependance",
+     "id": "DL333",
+     "justification": "La première partie de l'Ars conjectandi reproduit et annote le traité de Huygens, tenu pour les premiers éléments de l'art : « Ima continet Illustris Hugenii Diatribam de Ratiociniis in Aleae Ludo cum Annotationibus ».",
+     "source": "DEC1114",
+     "target": "DEC1113",
+     "type": "DEPENDS_ON"
+    }
+   ],
+   "question": "Comment en est-on venu à une loterie nationale encadrée par la loi au profit de « bonnes causes » ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur le service.",
+   "status": "public",
+   "target": "DEC1109",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1993
+   },
+   "title": "Loteries et jeux de hasard encadrés"
   },
   {
    "branches": [
@@ -5589,6 +5845,51 @@
     "year": 1890
    },
    "title": "Métro et tramway électriques"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Modèles et production en série",
+     "milestones": [
+      "DEC1093",
+      "DEC1094"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Expédier en pièces détachées",
+     "milestones": [
+      "DEC1095",
+      "DEC1096",
+      "DEC1097",
+      "DEC1098"
+     ]
+    }
+   ],
+   "discipline": "Technique",
+   "id": "meuble_kit",
+   "kind": "invention",
+   "links": [
+    {
+     "evidence": "anteriorite",
+     "id": "DL330",
+     "justification": "Le brevet de Reinhold cite celui de Metzger dans ses références : « References Cited in the file of this patent [...] 1,297,714 Metzger [...] Mar. 18, 1919 ».",
+     "source": "DEC1092",
+     "target": "DEC1098",
+     "type": "PRECEDES"
+    }
+   ],
+   "question": "Comment en est-on venu au meuble livré en kit ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention.",
+   "status": "public",
+   "target": "DEC1092",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1950
+   },
+   "title": "Meubles démontables"
   },
   {
    "branches": [
@@ -7783,6 +8084,41 @@
    "branches": [
     {
      "id": "f1",
+     "label": "Enlever les ordures de la ville",
+     "milestones": [
+      "DEC1124",
+      "DEC658",
+      "DEC1126",
+      "DEC1127"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Réutiliser la matière",
+     "milestones": [
+      "DEC1125"
+     ]
+    }
+   ],
+   "discipline": "Droit",
+   "id": "recyclage",
+   "kind": "service",
+   "links": [],
+   "question": "Comment en est-on venu au tri des déchets ménagers dans des bacs séparés pour le recyclage ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur le service.",
+   "status": "public",
+   "target": "DEC1123",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1990
+   },
+   "title": "Collecte des déchets et recyclage"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
      "label": "Le froid de l'évaporation et de la liquéfaction",
      "milestones": [
       "DEC713",
@@ -7923,6 +8259,50 @@
     "year": 1916
    },
    "title": "Relativité générale"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Manger hors de chez soi : de la gargote au restaurant",
+     "milestones": [
+      "DEC1129",
+      "DEC1130",
+      "DEC1132"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "La carte et le métier de restaurateur",
+     "milestones": [
+      "DEC1131",
+      "DEC1133"
+     ]
+    }
+   ],
+   "discipline": "Économie",
+   "id": "restauration_rapide",
+   "kind": "service",
+   "links": [
+    {
+     "evidence": "anteriorite",
+     "id": "DL336",
+     "justification": "Brillat-Savarin cite le livre du restaurateur : « Beauvilliers publia, vers la fin de sa vie, un ouvrage en deux volumes in-8°, intitulé : l'Art du cuisinier ».",
+     "source": "DEC1128",
+     "target": "DEC1133",
+     "type": "PRECEDES"
+    }
+   ],
+   "question": "Comment en est-on venu à manger dehors, à l'heure voulue, des plats choisis sur une carte à prix fixes ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur le service.",
+   "status": "public",
+   "target": "DEC1128",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1825
+   },
+   "title": "Le restaurant et le repas servi à la demande"
   },
   {
    "branches": [
@@ -9207,6 +9587,62 @@
     "year": 1785
    },
    "title": "Filature et tissage mécaniques du coton"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Guides de voyage",
+     "milestones": [
+      "DEC1100",
+      "DEC1101",
+      "DEC1102",
+      "DEC1103",
+      "DEC1104",
+      "DEC1106",
+      "DEC1108"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Transport de masse et excursion",
+     "milestones": [
+      "DEC1105",
+      "DEC1107"
+     ]
+    }
+   ],
+   "discipline": "Économie",
+   "id": "tourisme",
+   "kind": "service",
+   "links": [
+    {
+     "evidence": "dependance",
+     "id": "DL331",
+     "justification": "Baedeker déclare que le guide de Murray sert de base à son ouvrage : « Die Grundlage bildet wieder Murray's berühmtes Reisehandbuch (Handbook for Travellers in Switzerland) ».",
+     "source": "DEC1108",
+     "target": "DEC1106",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL332",
+     "justification": "La préface du Handbook reconnaît la dette envers Ebel : « it is upon the foundation of the materials collected by him that every succeeding work of the same kind… has been laid ».",
+     "source": "DEC1106",
+     "target": "DEC1104",
+     "type": "DEPENDS_ON"
+    }
+   ],
+   "question": "Comment en est-on venu au voyage organisé « tout compris » ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur le service.",
+   "status": "public",
+   "target": "DEC1099",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1873
+   },
+   "title": "Tourisme et voyages organisés"
   },
   {
    "branches": [
@@ -14034,6 +14470,183 @@
    "summary": "Approuvées le 28 octobre 1858, les règles du Sheffield FC interdisent coups de pied à l'adversaire et croche-pieds, de tenir le ballon ou de le ramasser, et fixent le coup d'envoi et la remise en jeu.",
    "wikipedia": "https://fr.wikipedia.org/wiki/R%C3%A8gles_de_Sheffield"
   },
+  "DEC1072": {
+   "authors": [
+    "James A. Bonsack"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1880
+   },
+   "discipline": "Technique",
+   "id": "DEC1072",
+   "label": "La machine à cigarettes en continu de Bonsack",
+   "reference": {
+    "locator": "Spécification, p. 1 (« The object of my invention is to provide a machine which shall uniformly feed and distribute the tobacco upon a continuous paper ribbon, then form the same into a continuous roll, then paste the paper around it, and, finally, cut off the same into definite lengths ») ; année = dépôt (4 septembre 1880) ; couche texte du fac-similé",
+    "title": "J. A. Bonsack, « Cigarette-machine », brevet américain US 238,640, 8 mars 1881 (demande du 4 septembre 1880)",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US238640.pdf"
+   },
+   "short": "Bonsack",
+   "status": "public",
+   "summary": "Bonsack décrit une machine qui répartit le tabac sur un ruban de papier continu, le roule en boudin, colle le papier puis coupe les cigarettes à longueur, en une suite d'opérations automatiques.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Cigarette"
+  },
+  "DEC1073": {
+   "authors": [
+    "Christophe Colomb",
+    "Bartolomé de las Casas"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1492
+   },
+   "discipline": "Technique",
+   "id": "DEC1073",
+   "label": "Les Taïnos et leurs « sahumerios » de feuilles roulées",
+   "reference": {
+    "locator": "t. I, p. 202-203, « Martes 6 de Noviembre » (« Hallaron los dos cristianos por el camino mucha gente [...] con un tizón en la mano, yerbas para tomar sus sahumerios que acostumbraban ») et note 1 citant Las Casas (« llaman ellos tabacos ») ; OCR archive.org",
+    "title": "Cristóbal Colón, Diario del primer viaje (abrégé de Bartolomé de las Casas), entrée du mardi 6 novembre 1492, dans M. Fernández de Navarrete (éd.), Colección de los viages y descubrimientos, t. I, Madrid, Imprenta Real, 1825",
+    "url": "https://archive.org/details/coleccindelosv01nava"
+   },
+   "short": "Colomb (Las Casas)",
+   "status": "public",
+   "summary": "Le journal du premier voyage, dans l'abrégé de Las Casas, rapporte que deux Espagnols envoyés à terre croisent des hommes et des femmes « avec un tison à la main, des herbes pour prendre leurs fumigations » ; la note de l'éditeur cite Las Casas décrivant des herbes sèches roulées dans une feuille, que les indigènes appellent « tabacos ».",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Tabac"
+  },
+  "DEC1074": {
+   "authors": [
+    "André Thevet"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1557
+   },
+   "discipline": "Technique",
+   "id": "DEC1074",
+   "label": "Le petun roulé dans une feuille de palmier",
+   "reference": {
+    "locator": "Chap. XXXII, manchette « Petun herbe, et comme ils en usent » (« Ils enueloppent, estant seiche, quelque quantité de ceste herbe en une fueille de palmier [...] et la rollent comme de la longueur d'une chandelle, puis mettent le feu par un bout ») ; texte vérifié aussi dans l'éd. de 1558 (archive.org lessingularitezd00thev)",
+    "title": "A. Thevet, Les Singularitez de la France antarctique, Paris, 1557 (texte établi par P. Gaffarel, Maisonneuve, 1878), chap. XXXII",
+    "url": "https://fr.wikisource.org/wiki/Les_Singularitez_de_la_France_antarctique/32"
+   },
+   "short": "Thevet",
+   "status": "public",
+   "summary": "Thevet décrit l'herbe que les Indiens du Brésil nomment petun : séchée, enveloppée dans une feuille de palmier roulée de la longueur d'une chandelle, allumée par un bout, dont ils aspirent la fumée par le nez et la bouche.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Andr%C3%A9%20Thevet"
+  },
+  "DEC1075": {
+   "authors": [
+    "Charles Estienne",
+    "Jean Liébault"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1570
+   },
+   "discipline": "Technique",
+   "id": "DEC1075",
+   "label": "La « nicotiane » de Jean Nicot",
+   "reference": {
+    "locator": "Chapitre « Nicotiane » (« Celle herbe est appellee Nicotiane, du nom de celuy qui en a ainsi nommee, ou la premiere cognoissance en ce royaume » ; « Plusieurs luy ont donné le nom de Petum ») ; OCR archive.org",
+    "title": "C. Estienne et J. Liébault, L'Agriculture et maison rustique, Paris, Jacques Du-Puys, 1570, livre II, chapitre « Nicotiane »",
+    "url": "https://archive.org/details/ARes39303"
+   },
+   "short": "Estienne & Liébault",
+   "status": "public",
+   "summary": "Le chapitre « Nicotiane » de la Maison rustique, augmentée par Liébault, présente l'herbe venue d'Amérique comme la première des plantes médicinales et raconte comment Jean Nicot, ambassadeur au Portugal, l'a envoyée en France ; elle est aussi appelée herbe de la reine mère ou petun.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Jean%20Nicot"
+  },
+  "DEC1076": {
+   "authors": [
+    "Jacques Ier d'Angleterre"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1604
+   },
+   "discipline": "Technique",
+   "id": "DEC1076",
+   "label": "Le roi Jacques contre le tabac",
+   "reference": {
+    "locator": "p. 35-36 de la réimpression (« the manifolde abuses of this vile custome of Tobacco taking » ; « the first invention of Tobacco taking, and of the first entry thereof among us ») ; page de titre « Imprinted at London by R. B. Anno 1604 »",
+    "title": "James I, A Counterblaste to Tobacco, Londres, R. B., 1604 ; réimpr. dans R. S. Rait (éd.), A Royal Rhetorician, Westminster, A. Constable, 1900",
+    "url": "https://archive.org/details/royalrhetorician00jameiala"
+   },
+   "short": "Jacques Ier",
+   "status": "public",
+   "summary": "Le roi Jacques Ier publie un pamphlet contre la « vile coutume » de prendre du tabac, qu'il fait remonter aux Indiens d'Amérique et dont il dénonce la diffusion récente en Angleterre."
+  },
+  "DEC1077": {
+   "authors": [
+    "Joseph de Susini Ruiseco"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1873
+   },
+   "discipline": "Technique",
+   "id": "DEC1077",
+   "label": "La machine à cigarettes du comte de Susini",
+   "reference": {
+    "locator": "Spécification (« My invention refers to a new or improved cigarette-making machine. In using this machine, the tobacco is placed in a receiver above a distributing apparatus ») ; année = dépôt ; couche texte du fac-similé",
+    "title": "J. de S. Ruiseco, « Improvement in cigarette-machines », brevet américain US 144,478, 11 novembre 1873 (demande du 19 juillet 1873)",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US144478.pdf"
+   },
+   "short": "Susini Ruiseco",
+   "status": "public",
+   "summary": "Le comte de Susini, de Paris, brevète une machine où un distributeur dose le tabac, qui est comprimé, roulé puis inséré dans un tube de papier formé feuille à feuille sur une tige."
+  },
+  "DEC1078": {
+   "authors": [
+    "Charles G. Emery",
+    "William H. Emery"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1879
+   },
+   "discipline": "Technique",
+   "id": "DEC1078",
+   "label": "La cigarette continue des frères Emery",
+   "reference": {
+    "locator": "Spécification (« a machine by means of which loose tobacco can be formed into a continuous filler and a continuous inclosing-wrapper [...] forming a continuous cigarette, which is fed forward and cut into suitable lengths ») ; année = dépôt ; couche texte du fac-similé",
+    "title": "C. G. et W. H. Emery, « Improvement in cigarette-machines », brevet américain US 216,164, 3 juin 1879 (demande du 19 avril 1879)",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US216164.pdf"
+   },
+   "short": "Emery",
+   "status": "public",
+   "summary": "Les Emery décrivent une machine qui forme le tabac en un boudin continu, l'enveloppe d'un papier continu collé sur ses bords, puis coupe cette cigarette continue à longueur, de façon entièrement automatique."
+  },
+  "DEC1079": {
+   "authors": [
+    "Ralph Henry Thomas"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1952
+   },
+   "discipline": "Technique",
+   "id": "DEC1079",
+   "label": "Le flacon applicateur à bille (« roll-on »)",
+   "reference": {
+    "locator": "Col. 1 (« ball-top containers for dispensing liquid, pasty or creamy fluids such as deodorants, lotions and the like » ; « a revolvable ball-dispensing valve adapted to be pressed against and rolled over the surface ») ; année = dépôt (4 septembre 1952) ; couche texte du fac-similé",
+    "title": "R. H. Thomas (Bristol-Myers), « Dispenser », brevet américain US 2,749,566, 12 juin 1956 (demande du 4 septembre 1952)",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US2749566.pdf"
+   },
+   "short": "Thomas",
+   "status": "public",
+   "summary": "Ralph Henry Thomas, pour Bristol-Myers, dépose un flacon fermé par une bille rotative qu'on presse et fait rouler sur la peau pour appliquer déodorants et lotions, sans fuite ni évaporation.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/D%C3%A9odorant"
+  },
   "DEC108": {
    "authors": [
     "David Ricardo"
@@ -14055,6 +14668,220 @@
    "summary": "Articule prix du blé, rente et profits et critique les restrictions sur les importations.",
    "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
   },
+  "DEC1080": {
+   "authors": [
+    "Abby Day Slocomb",
+    "Jennie Whiting Day"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1882
+   },
+   "discipline": "Technique",
+   "id": "DEC1080",
+   "label": "Une poudre contre l'odeur de transpiration",
+   "reference": {
+    "locator": "Spécification (« a new and useful composition of matter to be used for the prevention or removal of odors caused by perspiration » ; « bicarbonate of soda, four parts; corn-starch, one part; rice-flour, one part ») ; année = dépôt ; couche texte du fac-similé",
+    "title": "A. D. Slocomb et J. W. Day, « Deodorizing perspiration-powder », brevet américain US 279,195, 12 juin 1883 (demande du 26 décembre 1882)",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US279195.pdf"
+   },
+   "short": "Slocomb & Day",
+   "status": "public",
+   "summary": "Deux habitantes de La Nouvelle-Orléans brevètent une poudre de bicarbonate de soude, d'amidon de maïs et de farine de riz parfumée, à poudrer sur la peau pour supprimer l'odeur de transpiration sans gêner les pores."
+  },
+  "DEC1081": {
+   "authors": [
+    "Sarah G. Hull"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1890
+   },
+   "discipline": "Technique",
+   "id": "DEC1081",
+   "label": "L'alun contre les odeurs des aisselles",
+   "reference": {
+    "locator": "Spécification (« the prevention of offensive odors from [...] the more perspirable portions of the human body—such, for instance, as the armpits and feet » ; « burnt and pulverized alum and quinine ») ; année = dépôt ; couche texte du fac-similé",
+    "title": "S. G. Hull, « Perspiration-powder », brevet américain US 446,778, 17 février 1891 (demande du 18 novembre 1890)",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US446778.pdf"
+   },
+   "short": "Hull",
+   "status": "public",
+   "summary": "Sarah Hull brevète un composé d'alun calciné et de quinine, frotté sur les aisselles et les pieds pour empêcher les odeurs, l'alun agissant comme astringent."
+  },
+  "DEC1082": {
+   "authors": [
+    "Lena H. Tate"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1920
+   },
+   "discipline": "Technique",
+   "id": "DEC1082",
+   "label": "Le chlorure d'aluminium arrête la transpiration",
+   "reference": {
+    "locator": "Spécification (« One part aluminum chlorid (crystals) » ; « The office of the aluminum chlorid is to stop the perspiration ») ; année = dépôt ; couche texte du fac-similé",
+    "title": "L. H. Tate, « Composition for stopping perspiration », brevet américain US 1,371,822, 15 mars 1921 (demande du 1er avril 1920)",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US1371822.pdf"
+   },
+   "short": "Tate",
+   "status": "public",
+   "summary": "Lena Tate brevète une solution de chlorure d'aluminium, de borax et d'alun à appliquer le soir sur les aisselles ou les pieds pour arrêter la transpiration : c'est un antitranspirant, pas seulement un désodorisant."
+  },
+  "DEC1083": {
+   "authors": [
+    "Frank Le Boeuf"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1928
+   },
+   "discipline": "Technique",
+   "id": "DEC1083",
+   "label": "Le flacon de parfum de sac étanche",
+   "reference": {
+    "locator": "Spécification (« dispensing containers for dispensing liquids such as perfumes and the like » ; « a perfume dispenser which is rendered non-leakable ») ; année = dépôt ; couche texte du fac-similé",
+    "title": "F. Le Boeuf, « Dispensing device », brevet américain US 1,714,030, 21 mai 1929 (demande du 13 juillet 1928)",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US1714030.pdf"
+   },
+   "short": "Le Boeuf",
+   "status": "public",
+   "summary": "Frank Le Boeuf brevète un petit flacon distributeur de parfum, à glisser dans un sac à main, rendu étanche par une garniture et une valve à ressort cachées dans le bouchon."
+  },
+  "DEC1084": {
+   "authors": [
+    "Anthony Testa"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1934
+   },
+   "discipline": "Technique",
+   "id": "DEC1084",
+   "label": "Le bouchon à bille qui dépose le parfum",
+   "reference": {
+    "locator": "Spécification (« a perfume dispenser [...] having a ball protruding upwardly from a stopper » ; « as the ball thereof is rubbed over an object will dispense perfume ») ; année = dépôt ; couche texte du fac-similé",
+    "title": "A. Testa, « Perfume dispenser », brevet américain US 1,977,414, 16 octobre 1934 (demande du 18 avril 1934)",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US1977414.pdf"
+   },
+   "short": "Testa",
+   "status": "public",
+   "summary": "Anthony Testa brevète un bouchon de flacon de parfum muni d'une bille libre : en frottant la bille sur l'objet, le parfum se dépose d'un côté tandis que l'air entre de l'autre ; un capuchon bloque la bille pour éviter les fuites."
+  },
+  "DEC1085": {
+   "authors": [
+    "Godtfred Kirk Christiansen"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1958
+   },
+   "discipline": "Technique",
+   "id": "DEC1085",
+   "label": "La brique LEGO à tenons et tubes",
+   "reference": {
+    "locator": "Col. 1 (« toy building bricks or blocks adapted to be connected together by means of projections extending from the faces of the elements » ; « improved coupling means for clamping such building bricks together ») ; année = priorité danoise (28 janvier 1958) ; couche texte du fac-similé",
+    "title": "G. K. Christiansen (Interlego A.G.), « Toy building brick », brevet américain US 3,005,282, 24 octobre 1961 (demande du 28 juillet 1958, priorité Danemark 28 janvier 1958)",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US3005282.pdf"
+   },
+   "short": "Christiansen",
+   "status": "public",
+   "summary": "Godtfred Kirk Christiansen (Billund) brevète une brique creuse dont les tenons du dessus se serrent contre les parois et des saillies internes de la brique posée dessus, ce qui permet d'assembler solidement les briques dans toutes les positions.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Lego"
+  },
+  "DEC1086": {
+   "authors": [
+    "John Locke"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1693
+   },
+   "discipline": "Technique",
+   "id": "DEC1086",
+   "label": "Des dés à lettres pour apprendre en jouant",
+   "reference": {
+    "locator": "§ 123 « Play-things » (« Play-things I think Children should have, and of all sorts ») et section « Reading », p. 175-176 (« There may be Dice and Play-things, with the Letters on them, to teach Children the Alphabet by playing ») ; OCR archive.org",
+    "title": "J. Locke, Some Thoughts concerning Education, Londres, 1693",
+    "url": "https://archive.org/details/bim_early-english-books-1641-1700_some-thoughts-concerning_locke-john_1693"
+   },
+   "short": "Locke",
+   "status": "public",
+   "summary": "Locke veut que les enfants aient des jouets de toutes sortes, un seul à la fois, et propose des dés et jouets portant des lettres pour leur apprendre l'alphabet en jouant."
+  },
+  "DEC1087": {
+   "authors": [
+    "Friedrich Fröbel"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1826
+   },
+   "discipline": "Technique",
+   "id": "DEC1087",
+   "label": "Le jeu, plus haut degré du développement de l'enfant",
+   "reference": {
+    "locator": "Die Menschenerziehung, § 30 « Spielen » (« Spiel ist die höchste Stufe der Kindesentwickelung dieser Zeit ») et passage « Spiel, Bauen, Gestalten die ersten zarten Jugendblüthen » ; OCR archive.org (texte original allemand, réédition 1863)",
+    "title": "F. Fröbel, Die Menschenerziehung (1826), dans W. Lange (éd.), Friedrich Fröbel's gesammelte pädagogische Schriften, 1re partie, t. 2, Berlin, Enslin, 1863",
+    "url": "https://archive.org/details/10762804bsb"
+   },
+   "short": "Fröbel",
+   "status": "public",
+   "summary": "Dans L'Éducation de l'homme, Fröbel fait du jeu l'activité essentielle de la petite enfance et place « jeu, construction, façonnage » parmi ses premières manifestations.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Friedrich%20Fr%C3%B6bel"
+  },
+  "DEC1088": {
+   "authors": [
+    "Frank Hornby"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1901
+   },
+   "discipline": "Technique",
+   "id": "DEC1088",
+   "label": "Le Meccano de Hornby",
+   "reference": {
+    "locator": "Spécification (« some device which will enable them to construct mechanical objects without the laboriousness of turning, boring, and careful adjustment ») ; année = protection britannique et dépôt américain (1901) ; couche texte du fac-similé",
+    "title": "F. Hornby, « Toy or educational device », brevet américain US 810,148, 16 janvier 1906 (demande du 22 juillet 1901 ; protection provisoire britannique n° 587 du 9 janvier 1901)",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US810148.pdf"
+   },
+   "short": "Hornby",
+   "status": "public",
+   "summary": "Frank Hornby brevète un jouet éducatif fait de pièces percées standard qu'on assemble pour construire des objets mécaniques sans tourner, percer ni ajuster.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Meccano"
+  },
+  "DEC1089": {
+   "authors": [
+    "Charles W. Frost"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1907
+   },
+   "discipline": "Technique",
+   "id": "DEC1089",
+   "label": "Le bloc de construction à saillies et rainures",
+   "reference": {
+    "locator": "Spécification (« a series of grooves or channels [...] and on its opposite face a series of projections, adapted to set and fit into the seats in a corresponding block ») ; année = dépôt ; couche texte du fac-similé",
+    "title": "C. W. Frost, « Toy building-block », brevet américain US 879,455, 18 février 1908 (demande du 29 mai 1907)",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US879455.pdf"
+   },
+   "short": "Frost",
+   "status": "public",
+   "summary": "Charles Frost brevète un bloc de jeu dont une face porte des rainures croisées et l'autre des saillies qui viennent s'emboîter dans les logements du bloc voisin."
+  },
   "DEC109": {
    "authors": [
     "Thomas Robert Malthus"
@@ -14075,6 +14902,221 @@
    "status": "public",
    "summary": "Analyse la rente foncière dans le contexte de la production agricole.",
    "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC1090": {
+   "authors": [
+    "Stanley W. Finch"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1916
+   },
+   "discipline": "Technique",
+   "id": "DEC1090",
+   "label": "Des blocs reliés par des connecteurs élastiques",
+   "reference": {
+    "locator": "Spécification (« to produce a simple, strong and universal set of toy building-blocks, which may be economically produced and readily assembled by a child ») ; année = dépôt ; couche texte du fac-similé",
+    "title": "S. W. Finch, « Building-block », brevet américain US 1,191,884, 18 juillet 1916 (demande du 8 février 1916)",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US1191884.pdf"
+   },
+   "short": "Finch",
+   "status": "public",
+   "summary": "Stanley Finch brevète un jeu de blocs de construction en bois reliés par des connecteurs compressibles qui se coincent par ressort dans des rainures, pour un assemblage simple et solide par l'enfant."
+  },
+  "DEC1091": {
+   "authors": [
+    "Hilary Fisher Page"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1939
+   },
+   "discipline": "Technique",
+   "id": "DEC1091",
+   "label": "La brique creuse à tenons de Kiddicraft",
+   "reference": {
+    "locator": "Abrégé et données bibliographiques de la page Google Patents (« A toy building block [...] of hollow form with a plurality of bosses [...] so as to engage within the inner surfaces of the lateral walls of a super-imposed block ») ; année = dépôt (17 avril 1939) ; texte intégral non lu",
+    "title": "H. F. Page, « Improvements in toy building blocks », brevet britannique GB 529,580, publié le 25 novembre 1940 (demande du 17 avril 1939) — abrégé",
+    "url": "https://patents.google.com/patent/GB529580A/en"
+   },
+   "short": "Page",
+   "status": "public",
+   "summary": "Hilary Page brevète une brique de jeu creuse en résine synthétique, portant sur sa face supérieure des bossages qui viennent toucher les parois intérieures de la brique posée dessus et l'empêchent de glisser.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC1092": {
+   "authors": [
+    "Oscar A. Reinhold"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1950
+   },
+   "discipline": "Technique",
+   "id": "DEC1092",
+   "label": "Le fauteuil rembourré démontable sans outils",
+   "reference": {
+    "locator": "Col. 1 (« the necessity of shipping articles of furniture over long distances » ; « may be knocked down to enable same to be packed in an extremely small, substantially symmetrical package » ; « disassembled in a matter of minutes without the use of tools ») ; année = dépôt (24 juin 1950) ; couche texte du fac-similé",
+    "title": "O. A. Reinhold, « Knockdown chair », brevet américain US 2,660,228, 24 novembre 1953 (demande du 24 juin 1950)",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US2660228.pdf"
+   },
+   "short": "Reinhold",
+   "status": "public",
+   "summary": "Oscar Reinhold dépose un fauteuil rembourré qui se démonte en quelques minutes sans outils pour être expédié dans un petit colis compact, afin d'éviter les grands emballages coûteux et fragiles."
+  },
+  "DEC1093": {
+   "authors": [
+    "Thomas Chippendale"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1754
+   },
+   "discipline": "Technique",
+   "id": "DEC1093",
+   "label": "Le catalogue de modèles de Chippendale",
+   "reference": {
+    "locator": "Page de titre (« Elegant and Useful Designs of Houshold Furniture » ; « the Dimensions of each Design specified » ; « One Hundred and Sixty Copper-Plates ») et préface ; OCR archive.org",
+    "title": "T. Chippendale, The Gentleman and Cabinet-Maker's Director, Londres, imprimé pour l'auteur, 1754",
+    "url": "https://archive.org/details/gentlemancabine00Chip"
+   },
+   "short": "Chippendale",
+   "status": "public",
+   "summary": "Chippendale publie un recueil de 160 planches gravées de modèles de meubles (bibliothèques, commodes, tables, chaises, lits…) avec leurs dimensions et des directives pour les exécuter, destiné aux ébénistes et à leurs clients.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Thomas%20Chippendale"
+  },
+  "DEC1094": {
+   "authors": [
+    "Michael Thonet"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1834
+   },
+   "discipline": "Technique",
+   "id": "DEC1094",
+   "label": "Le bois courbé de Thonet",
+   "reference": {
+    "locator": "p. 401-402 et note (« die Einführung der Möbel aus gebogenem Holze durch Michael Thonet » ; « In diesem Jahre [1834] machte er die ersten Versuche Längenholz in jede beliebige Form bleibend zu biegen ») ; récit d'Exner, pas de texte de Thonet",
+    "title": "W. F. Exner, Beiträge zur Geschichte der Gewerbe und Erfindungen Oesterreichs von der Mitte des XVIII. Jahrhunderts bis zur Gegenwart, 1873",
+    "url": "https://archive.org/details/bub_gb_4HO0K5WlV34C"
+   },
+   "short": "Thonet",
+   "status": "public",
+   "summary": "Selon Exner, Michael Thonet commence en 1834 à courber durablement le bois long dans n'importe quelle forme ; il fonde en 1850 à Vienne une grande fabrique de meubles en bois courbé, dont les usines produisent ensuite environ 1 500 meubles par jour.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Michael%20Thonet"
+  },
+  "DEC1095": {
+   "authors": [
+    "Volney Stockton"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1871
+   },
+   "discipline": "Technique",
+   "id": "DEC1095",
+   "label": "La chaise démontable expédiée en pièces",
+   "reference": {
+    "locator": "Spécification (« an improvement in what are called knock-down chairs » ; « whereby the chair may be shipped piecemeal so as to occupy the smallest possible compass ») ; année = date du brevet (pas de date de dépôt imprimée) ; couche texte du fac-similé",
+    "title": "V. Stockton, « Improvement in knock-down chairs », brevet américain US 117,012, 11 juillet 1871",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US117012.pdf"
+   },
+   "short": "Stockton",
+   "status": "public",
+   "summary": "Volney Stockton améliore les chaises dites « knock-down » par un assemblage des pieds, traverses et barreaux qui permet d'expédier la chaise en pièces dans le plus petit volume, puis de la remonter facilement."
+  },
+  "DEC1096": {
+   "authors": [
+    "Daniel L. Akers"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1872
+   },
+   "discipline": "Technique",
+   "id": "DEC1096",
+   "label": "Le siège tressé fixé après expédition",
+   "reference": {
+    "locator": "Spécification (« what are termed knock-down chairs, or chairs which are shipped or transported in pieces and put together after reaching their destination ») ; année = date du brevet ; couche texte du fac-similé",
+    "title": "D. L. Akers, « Improvement in chairs », brevet américain US 133,555, 3 décembre 1872",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US133555.pdf"
+   },
+   "short": "Akers",
+   "status": "public",
+   "summary": "Daniel Akers propose de fixer autrement le siège tressé des chaises « knock-down », fabriquées en masse là où le bois et la main-d'œuvre sont bon marché, pour pouvoir les expédier en pièces et les monter à destination."
+  },
+  "DEC1097": {
+   "authors": [
+    "Ezra P. Wright"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1876
+   },
+   "discipline": "Technique",
+   "id": "DEC1097",
+   "label": "Les pieds vissés de la table démontable",
+   "reference": {
+    "locator": "Spécification (« an adjustable leg for knock-down tables » ; « the table knocked down and packed in the least possible space for shipping ») ; année = dépôt ; couche texte du fac-similé",
+    "title": "E. P. Wright, « Improvement in tables », brevet américain US 183,358, 17 octobre 1876 (demande du 8 août 1876)",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US183358.pdf"
+   },
+   "short": "Wright",
+   "status": "public",
+   "summary": "Ezra Wright brevète des pieds de table en deux parties réunies par une vis à double filetage, pour démonter la table et l'emballer dans le moindre volume pour l'expédition."
+  },
+  "DEC1098": {
+   "authors": [
+    "Charles T. Metzger"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1918
+   },
+   "discipline": "Technique",
+   "id": "DEC1098",
+   "label": "Le mobilier rembourré démontable (Pullman Couch)",
+   "reference": {
+    "locator": "Spécification (« The purpose of this invention is to provide an improved knock-down construction of an article of furniture, such as a chair, rocker, davenport, sofa or the like ») ; année = dépôt ; couche texte du fac-similé",
+    "title": "C. T. Metzger (Pullman Couch Co.), « Knockdown furniture », brevet américain US 1,297,714, 18 mars 1919 (demande du 16 décembre 1918)",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US1297714.pdf"
+   },
+   "short": "Metzger",
+   "status": "public",
+   "summary": "Charles Metzger, pour la Pullman Couch Company de Chicago, brevète une construction démontable pour fauteuils, rocking-chairs, canapés et sofas."
+  },
+  "DEC1099": {
+   "authors": [
+    "Thomas Cook & Son (Cook, Son & Jenkins)"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1873
+   },
+   "discipline": "Économie",
+   "id": "DEC1099",
+   "label": "Le voyage accompagné tout compris de Cook",
+   "reference": {
+    "locator": "« Price for this tour : $500 in gold. This includes… »",
+    "title": "Programme of Cook's eighth personally-conducted tour to Vienna and Italy, New York, Cook, Son & Jenkins, 1873 (archive.org)",
+    "url": "https://archive.org/details/programmeofcooks00thom_0"
+   },
+   "short": "Cook, Son & Jenkins",
+   "status": "public",
+   "summary": "Le programme du huitième voyage « personnellement accompagné » vers Vienne et l'Italie vend pour 500 dollars or un circuit de 96 jours comprenant traversées, trains, hôtels, repas, porteurs, omnibus et un accompagnateur servant de guide et d'interprète.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Thomas_Cook"
   },
   "DEC110": {
    "authors": [
@@ -14098,6 +15140,222 @@
    "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
    "wikipedia": "https://fr.wikipedia.org/wiki/Exp%C3%A9rience_de_Torricelli"
   },
+  "DEC1100": {
+   "authors": [
+    "Pausanias"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "approx",
+    "year": 170
+   },
+   "discipline": "Économie",
+   "id": "DEC1100",
+   "label": "La Périégèse de Pausanias, guide de la Grèce",
+   "reference": {
+    "locator": "I, 1, 1",
+    "title": "Pausanias, Ἑλλάδος περιήγησις, livre I (Ἀττικά), éd. F. Spiro, Leipzig, Teubner, 1903, Wikisource grec",
+    "url": "https://el.wikisource.org/wiki/%CE%95%CE%BB%CE%BB%CE%AC%CE%B4%CE%BF%CF%82_%CF%80%CE%B5%CF%81%CE%B9%CE%AE%CE%B3%CE%B7%CF%83%CE%B9%CF%82/%CE%91%CF%84%CF%84%CE%B9%CE%BA%CE%AC"
+   },
+   "short": "Pausanias",
+   "status": "public",
+   "summary": "Pausanias décrit la Grèce région par région, en suivant l'itinéraire du voyageur qui aborde l'Attique par le cap Sounion et en signalant temples, monuments et curiosités.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Description_de_la_Gr%C3%A8ce"
+  },
+  "DEC1101": {
+   "authors": [
+    "Aymeric Picaud (attribution)"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "approx",
+    "year": 1140
+   },
+   "discipline": "Économie",
+   "id": "DEC1101",
+   "label": "Le guide du pèlerin de Saint-Jacques",
+   "reference": {
+    "locator": "Caput I, « De viis sancti Jacobi apostoli », p. 2-3",
+    "title": "Le codex de Saint-Jacques-de-Compostelle (Liber de miraculis S. Jacobi), livre IV, éd. F. Fita et J. Vinson, Paris, Maisonneuve, 1882 (archive.org)",
+    "url": "https://archive.org/details/lecodexdesaintja00fita"
+   },
+   "short": "Codex de Compostelle",
+   "status": "public",
+   "summary": "Le livre du Codex de Compostelle destiné aux pèlerins décrit les quatre routes qui mènent à Saint-Jacques et se rejoignent à Puente la Reina, avec étapes, sanctuaires à visiter et péages."
+  },
+  "DEC1102": {
+   "authors": [
+    "Richard Lassels"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1670
+   },
+   "discipline": "Économie",
+   "id": "DEC1102",
+   "label": "Le « Grand Tour » nommé par Lassels",
+   "reference": {
+    "locator": "« A Preface to the Reader concerning Travelling »",
+    "title": "Richard Lassels, The voyage of Italy, or A compleat journey through Italy, Paris / Londres, John Starkey, 1670 (archive.org)",
+    "url": "https://archive.org/details/gri_33125009310760"
+   },
+   "short": "Lassels",
+   "status": "public",
+   "summary": "Itinéraire complet de l'Italie à l'usage des jeunes nobles, précédé d'une préface sur l'utilité du voyage où apparaît l'expression « Grand Tour of France ».",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Grand_Tour"
+  },
+  "DEC1103": {
+   "authors": [
+    "Thomas Nugent"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1749
+   },
+   "discipline": "Économie",
+   "id": "DEC1103",
+   "label": "Le guide du Grand Tour de Nugent",
+   "reference": {
+    "locator": "t. II, page de titre et table",
+    "title": "Thomas Nugent, The Grand Tour, containing an exact description of most of the cities, towns and remarkable places of Europe, t. II, Londres, S. Birt, 1749 (archive.org)",
+    "url": "https://archive.org/details/bub_gb_8stCAAAAYAAJ"
+   },
+   "short": "Nugent",
+   "status": "public",
+   "summary": "Guide en plusieurs volumes décrivant les villes d'Europe, les routes de poste et leurs étapes avec les distances, et donnant des indications sur la manière et le coût du voyage d'un pays à l'autre."
+  },
+  "DEC1104": {
+   "authors": [
+    "Johann Gottfried Ebel"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1804
+   },
+   "discipline": "Économie",
+   "id": "DEC1104",
+   "label": "Le manuel d'Ebel pour voyager en Suisse",
+   "reference": {
+    "locator": "Vorbericht",
+    "title": "J. G. Ebel, Anleitung, auf die nützlichste und genussvollste Art die Schweitz zu bereisen, 2e éd., t. I, Zurich, Orell, Füssli und Compagnie, 1804 (archive.org)",
+    "url": "https://archive.org/details/10715507bsb"
+   },
+   "short": "Ebel",
+   "status": "public",
+   "summary": "Manuel en plusieurs parties : la première prépare le voyage en Suisse, la seconde se veut un « handbook » indispensable pendant le voyage lui-même (deuxième édition, refondue et augmentée)."
+  },
+  "DEC1105": {
+   "authors": [
+    "Henry Booth"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1830
+   },
+   "discipline": "Économie",
+   "id": "DEC1105",
+   "label": "Le chemin de fer Liverpool-Manchester",
+   "reference": {
+    "locator": "p. 90-91 et post-scriptum p. 104",
+    "title": "Henry Booth, An account of the Liverpool and Manchester Railway, Liverpool, Wales and Baines, 1830 (archive.org)",
+    "url": "https://archive.org/details/accountofliverpo00boot"
+   },
+   "short": "Booth",
+   "status": "public",
+   "summary": "Le trésorier de la compagnie décrit la nouvelle ligne et annonce que la locomotive fera passer la vitesse habituelle du voyage de huit ou dix milles à l'heure à quinze ou vingt, avec ouverture au public prévue à l'été 1830.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Liverpool_and_Manchester_Railway"
+  },
+  "DEC1106": {
+   "authors": [
+    "John Murray (éditeur)"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1839
+   },
+   "discipline": "Économie",
+   "id": "DEC1106",
+   "label": "Le Handbook de Murray pour la Suisse",
+   "reference": {
+    "locator": "Preface, p. v-vi",
+    "title": "A Handbook for travellers in Switzerland and the Alps of Savoy and Piedmont, new edition enlarged, Londres, John Murray, 1839 (archive.org)",
+    "url": "https://archive.org/details/handbookfortrav21firgoog"
+   },
+   "short": "Murray",
+   "status": "public",
+   "summary": "Guide de poche pour voyageurs anglais, conçu parce que l'ouvrage d'Ebel, trop volumineux et vieilli, ne tenait plus compte des nouvelles routes, des cols et des bateaux à vapeur (nouvelle édition augmentée)."
+  },
+  "DEC1107": {
+   "authors": [
+    "Thomas Cook"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1841
+   },
+   "discipline": "Économie",
+   "id": "DEC1107",
+   "label": "Le premier train d'excursion de Thomas Cook",
+   "reference": {
+    "locator": "chap. « The first excursion by rail », p. 21-22",
+    "title": "W. Fraser Rae, The business of travel : a fifty years' record of progress, Londres / New York, Thomas Cook and Son, 1891 (archive.org)",
+    "url": "https://archive.org/details/cu31924011771668"
+   },
+   "short": "Cook (récit de Rae)",
+   "status": "public",
+   "summary": "Le 5 juillet 1841, un train négocié par Thomas Cook auprès de la compagnie emmène plusieurs centaines de voyageurs de Leicester à Loughborough et retour pour un shilling par tête, pour une réunion de tempérance ; l'ouvrage du cinquantenaire le présente comme le premier train d'excursion annoncé publiquement en Angleterre.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Thomas_Cook"
+  },
+  "DEC1108": {
+   "authors": [
+    "Karl Baedeker"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1844
+   },
+   "discipline": "Économie",
+   "id": "DEC1108",
+   "label": "Le premier Baedeker de la Suisse",
+   "reference": {
+    "locator": "Vorrede",
+    "title": "K. Baedeker, Die Schweiz : Handbüchlein für Reisende, nach eigener Anschauung und den besten Hülfsquellen bearbeitet, Coblence, K. Bädeker, 1844 (archive.org)",
+    "url": "https://archive.org/details/11156164bsb"
+   },
+   "short": "Baedeker",
+   "status": "public",
+   "summary": "Karl Baedeker publie un « Handbüchlein » pour voyager en Suisse qui vise avant tout l'utilité pratique, en prenant pour cadre le guide de Murray et en sollicitant les corrections des voyageurs.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Baedeker"
+  },
+  "DEC1109": {
+   "authors": [
+    "Parlement du Royaume-Uni"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1993
+   },
+   "discipline": "Droit",
+   "id": "DEC1109",
+   "label": "La loterie nationale britannique",
+   "reference": {
+    "locator": "s. 1 et s. 22 « Apportionment of money in Distribution Fund »",
+    "title": "National Lottery etc. Act 1993 (c. 39), version d'origine, legislation.gov.uk",
+    "url": "https://www.legislation.gov.uk/ukpga/1993/39/section/22/enacted"
+   },
+   "short": "Parlement britannique",
+   "status": "public",
+   "summary": "La loi crée la National Lottery, confiée à un exploitant titulaire d'une licence, et répartit ses recettes nettes par parts de 20 % entre les arts, le sport, le patrimoine, les œuvres caritatives et les projets du millénaire."
+  },
   "DEC111": {
    "authors": [
     "Robert Boyle"
@@ -14118,6 +15376,223 @@
    "status": "public",
    "summary": "Soumet à la critique expérimentale les doctrines des éléments aristotéliciens et des principes alchimiques.",
    "wikipedia": "https://en.wikipedia.org/wiki/The_Sceptical_Chymist"
+  },
+  "DEC1110": {
+   "authors": [
+    "Suétone"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "approx",
+    "year": 121
+   },
+   "discipline": "Droit",
+   "id": "DEC1110",
+   "label": "Les lots à l'aveugle d'Auguste",
+   "reference": {
+    "locator": "chap. 75",
+    "title": "Suétone, De vita Caesarum, Vita divi Augusti, Wikisource latin",
+    "url": "https://la.wikisource.org/wiki/De_vita_Caesarum_libri_VIII/Vita_divi_Augusti"
+   },
+   "short": "Suétone",
+   "status": "public",
+   "summary": "Suétone raconte qu'Auguste mettait en vente dans ses banquets des lots de valeur très inégale et des tableaux retournés, l'acheteur gagnant ou perdant selon un hasard incertain.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Vies_des_douze_C%C3%A9sars"
+  },
+  "DEC1111": {
+   "authors": [
+    "Couronne d'Angleterre (Élisabeth Ire)"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1567
+   },
+   "discipline": "Droit",
+   "id": "DEC1111",
+   "label": "La première loterie d'État anglaise",
+   "reference": {
+    "locator": "en-tête et liste des prix",
+    "title": "A very rich lotterie generall, without any blanckes…, Londres, 1567 (affiche, Early English Books, archive.org)",
+    "url": "https://archive.org/details/bim_early-english-books-1475-1640_a-very-rich-lotterie-gen_england-proclamations-i_1567"
+   },
+   "short": "Élisabeth Ire",
+   "status": "public",
+   "summary": "Affiche annonçant une loterie « sans blancs » de 400 000 billets à dix shillings, érigée par ordre de la reine, dont le bénéfice doit servir à réparer les ports et à d'autres travaux publics."
+  },
+  "DEC1112": {
+   "authors": [
+    "Virginia Company of London"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1615
+   },
+   "discipline": "Droit",
+   "id": "DEC1112",
+   "label": "La grande loterie de la Virginia Company",
+   "reference": {
+    "locator": "texte de l'affiche",
+    "title": "A declaration for the certaine time of drawing the great standing lottery, Londres, Virginia Company, 1615 (affiche, archive.org)",
+    "url": "https://archive.org/details/bim_early-english-books-1475-1640_a-declaration-for-the-ce_virginia-company_1615"
+   },
+   "short": "Virginia Company",
+   "status": "public",
+   "summary": "La compagnie fixe la date du tirage de sa « great standing lottery » destinée à financer la colonie ; qui mise douze livres dix shillings peut recevoir à la place de ses lots une part d'aventure en Virginie."
+  },
+  "DEC1113": {
+   "authors": [
+    "Christiaan Huygens"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1657
+   },
+   "discipline": "Droit",
+   "id": "DEC1113",
+   "label": "Huygens calcule les chances aux jeux de hasard",
+   "reference": {
+    "locator": "p. 517-521 (Ad lectorem, lettre de Huygens) et propositions I-III",
+    "title": "Christiaan Huygens, « De ratiociniis in ludo aleae », dans F. van Schooten, Exercitationum mathematicarum libri quinque, Leyde, J. Elzevier, 1657, livre V (archive.org)",
+    "url": "https://archive.org/details/DeRatiociniisInLudoAleae"
+   },
+   "short": "Huygens",
+   "status": "public",
+   "summary": "Premier traité imprimé sur le raisonnement dans les jeux de dés, publié par Van Schooten : Huygens y montre que ce qui est fortuit et incertain se laisse soumettre au calcul.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Christian_Huygens"
+  },
+  "DEC1114": {
+   "authors": [
+    "Jacques Bernoulli"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1713
+   },
+   "discipline": "Droit",
+   "id": "DEC1114",
+   "label": "L'Art de conjecturer appliqué aux loteries",
+   "reference": {
+    "locator": "préface de l'éditeur ; Pars tertia, p. 138",
+    "title": "Jacques Bernoulli, Ars conjectandi, opus posthumum, Bâle, Thurneysen, 1713 (archive.org)",
+    "url": "https://archive.org/details/jacobibernoulli00bern"
+   },
+   "short": "Bernoulli",
+   "status": "public",
+   "summary": "Ouvrage posthume dont la troisième partie applique la théorie des permutations et combinaisons au calcul des espérances des joueurs dans diverses « sortitiones » (tirages au sort) et jeux de hasard.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Ars_Conjectandi"
+  },
+  "DEC1115": {
+   "authors": [
+    "Parlement du Royaume-Uni"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1934
+   },
+   "discipline": "Droit",
+   "id": "DEC1115",
+   "label": "Toutes les loteries déclarées illégales",
+   "reference": {
+    "locator": "s. 21 « Illegality of lotteries »",
+    "title": "Betting and Lotteries Act 1934 (24 & 25 Geo. 5 c. 58), version d'origine, legislation.gov.uk",
+    "url": "https://www.legislation.gov.uk/ukpga/Geo5/24-25/58/section/21/enacted"
+   },
+   "short": "Parlement britannique",
+   "status": "public",
+   "summary": "La loi sur les paris et loteries pose en principe que, sauf exceptions prévues par cette partie de la loi, toutes les loteries sont illégales."
+  },
+  "DEC1116": {
+   "authors": [
+    "Parlement du Royaume-Uni"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1975
+   },
+   "discipline": "Droit",
+   "id": "DEC1116",
+   "label": "Loteries des associations et des collectivités",
+   "reference": {
+    "locator": "s. 1",
+    "title": "Lotteries Act 1975 (c. 58), version d'origine, legislation.gov.uk",
+    "url": "https://www.legislation.gov.uk/ukpga/1975/58/section/1/enacted"
+   },
+   "short": "Parlement britannique",
+   "status": "public",
+   "summary": "La loi rend licites les loteries organisées par des associations enregistrées à but caritatif, sportif ou culturel et celles organisées par les collectivités locales."
+  },
+  "DEC1117": {
+   "authors": [
+    "Philadelphia Company (Pittsburgh)"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1886
+   },
+   "discipline": "Technique",
+   "id": "DEC1117",
+   "label": "Le gaz naturel canalisé jusqu'à Pittsburgh",
+   "reference": {
+    "locator": "carte des conduites ; « About natural gas »",
+    "title": "Natural gas : how to get it, and how to use it as fuel, Pittsburgh, Philadelphia Company, août 1886 (archive.org)",
+    "url": "https://archive.org/details/naturalgashowtog00phil"
+   },
+   "short": "Philadelphia Company",
+   "status": "public",
+   "summary": "La compagnie présidée par George Westinghouse explique à ses abonnés comment recevoir et utiliser comme combustible le gaz naturel amené par ses conduites depuis Murraysville, à 22 milles, avec régulateurs de pression et consignes de sécurité.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Gaz_naturel"
+  },
+  "DEC1118": {
+   "authors": [
+    "Song Yingxing"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1637
+   },
+   "discipline": "Technique",
+   "id": "DEC1118",
+   "label": "Les « puits de feu » du Sichuan",
+   "reference": {
+    "locator": "§ « 西川有火井 »",
+    "title": "宋應星, 天工開物, chapitre 井鹽 (Le sel des puits), Wikisource chinois",
+    "url": "https://zh.wikisource.org/wiki/%E5%A4%A9%E5%B7%A5%E9%96%8B%E7%89%A9/%E4%BA%95%E9%B9%BD"
+   },
+   "short": "Song Yingxing",
+   "status": "public",
+   "summary": "L'encyclopédie technique chinoise décrit les puits de feu du Sichuan occidental : un long bambou évidé et calfaté conduit le gaz du puits jusque sous la chaudière, où la saumure se met à bouillir.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Tiangong_Kaiwu"
+  },
+  "DEC1119": {
+   "authors": [
+    "Alessandro Volta"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1776
+   },
+   "discipline": "Technique",
+   "id": "DEC1119",
+   "label": "Volta découvre l'air inflammable des marais",
+   "reference": {
+    "locator": "Première lettre, au P. Charles Joseph Campi (lettres datées de Côme, novembre 1776 - mai 1777)",
+    "title": "Lettres de Mr. Alexandre Volta… sur l'air inflammable des marais, traduites de l'italien, Strasbourg, J. H. Heitz, 1778 (archive.org)",
+    "url": "https://archive.org/details/b3053446x_0001"
+   },
+   "short": "Volta",
+   "status": "public",
+   "summary": "Dans des lettres au P. Campi, Volta étudie l'« air inflammable » qui se dégage de la vase des marais et des sources, le recueille et le fait brûler.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/M%C3%A9thane"
   },
   "DEC112": {
    "authors": [
@@ -14141,6 +15616,221 @@
    "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
    "wikipedia": "https://fr.wikipedia.org/wiki/Loi_de_Boyle-Mariotte"
   },
+  "DEC1120": {
+   "authors": [
+    "Correspondant anonyme (« Communicated »)"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1830
+   },
+   "discipline": "Technique",
+   "id": "DEC1120",
+   "label": "Un village éclairé au gaz naturel",
+   "reference": {
+    "locator": "p. 398-399",
+    "title": "« A village lighted by natural gas », The American Journal of Science and Arts, vol. 17, janvier 1830, Miscellanies n° 4 (archive.org)",
+    "url": "https://archive.org/details/sim_american-journal-of-science_1830-01_17"
+   },
+   "short": "American Journal of Science",
+   "status": "public",
+   "summary": "À Fredonia (État de New York), un gaz inflammable sortant du ruisseau a été capté par un forage, stocké dans un gazomètre et distribué par des tuyaux à une centaine de becs dans tout le village, pour un dollar et demi par an."
+  },
+  "DEC1121": {
+   "authors": [
+    "F. Foucou"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1868
+   },
+   "discipline": "Technique",
+   "id": "DEC1121",
+   "label": "Analyse des gaz des régions pétrolières américaines",
+   "reference": {
+    "locator": "p. 1041-1045",
+    "title": "F. Foucou, « Sur les gisements de cinq séries de gaz hydrocarbonés provenant des roches paléozoïques de l'Amérique du Nord », Comptes rendus de l'Académie des sciences, t. 67, n° 21, 23 novembre 1868 (archive.org)",
+    "url": "https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1868-11-23_67_21"
+   },
+   "short": "Foucou",
+   "status": "public",
+   "summary": "Un géologue français ayant parcouru en 1866 les régions à pétrole d'Amérique du Nord rapporte des échantillons de gaz de cinq gisements, dont celui qui éclaire la ville de Fredonia, et les classe selon leur teneur en carbone."
+  },
+  "DEC1122": {
+   "authors": [
+    "Samuel P. Sadtler"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1876
+   },
+   "discipline": "Technique",
+   "id": "DEC1122",
+   "label": "Composition du gaz des puits de Pennsylvanie",
+   "reference": {
+    "locator": "lu le 18 février 1876, p. 206 sq.",
+    "title": "Samuel P. Sadtler, « On the composition of the natural gas from certain wells in Western Pennsylvania », Proceedings of the American Philosophical Society, vol. 16, 1876 (archive.org, JSTOR Early Journal Content)",
+    "url": "https://archive.org/details/jstor-982429"
+   },
+   "short": "Sadtler",
+   "status": "public",
+   "summary": "Sadtler analyse le gaz de plusieurs puits de l'ouest de la Pennsylvanie, déjà utilisé dans la sidérurgie, et le trouve composé surtout de « gaz des marais » et d'hydrocarbures voisins."
+  },
+  "DEC1123": {
+   "authors": [
+    "Parlement du Royaume-Uni"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1990
+   },
+   "discipline": "Droit",
+   "id": "DEC1123",
+   "label": "Bacs séparés et plans de recyclage obligatoires",
+   "reference": {
+    "locator": "s. 46 (2) « Receptacles for household waste » et s. 49 « Waste recycling plans by collection authorities »",
+    "title": "Environmental Protection Act 1990 (c. 43), version d'origine, legislation.gov.uk",
+    "url": "https://www.legislation.gov.uk/ukpga/1990/43/section/46/enacted"
+   },
+   "short": "Parlement britannique",
+   "status": "public",
+   "summary": "La loi permet aux collectivités d'imposer aux habitants des récipients séparés pour les déchets à recycler et oblige chaque autorité de collecte à étudier et publier un plan de recyclage des déchets ménagers et commerciaux.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Recyclage_des_d%C3%A9chets"
+  },
+  "DEC1124": {
+   "authors": [
+    "Aristote (attribuée)"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "approx",
+    "year": -330
+   },
+   "discipline": "Droit",
+   "id": "DEC1124",
+   "label": "Athènes éloigne les ordures de la ville",
+   "reference": {
+    "locator": "chap. L, § 2",
+    "title": "Ἀθηναίων πολιτεία, Wikisource grec",
+    "url": "https://el.wikisource.org/wiki/%CE%91%CE%B8%CE%B7%CE%BD%CE%B1%CE%AF%CF%89%CE%BD_%CE%A0%CE%BF%CE%BB%CE%B9%CF%84%CE%B5%CE%AF%CE%B1_(%CE%91%CF%81%CE%B9%CF%83%CF%84%CE%BF%CF%84%CE%AD%CE%BB%CE%B7%CF%82)"
+   },
+   "short": "Aristote (école d')",
+   "status": "public",
+   "summary": "La Constitution d'Athènes indique que les astynomes veillent à ce qu'aucun vidangeur (koprologos) ne dépose d'ordures à moins de dix stades des remparts.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Constitution_d%27Ath%C3%A8nes"
+  },
+  "DEC1125": {
+   "authors": [
+    "Justus Claproth"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1774
+   },
+   "discipline": "Droit",
+   "id": "DEC1125",
+   "label": "Refaire du papier neuf avec du papier imprimé",
+   "reference": {
+    "locator": "p. 3-4",
+    "title": "Justus Claproth, Eine Erfindung aus gedrucktem Papier wiederum neues Papier zu machen, und die Druckerfarbe völlig heraus zu waschen, Göttingen, J. A. Barmeier, 1774 (archive.org)",
+    "url": "https://archive.org/details/kpbc.umk.pl.claproth_eine_erfindung_001_233787"
+   },
+   "short": "Claproth",
+   "status": "public",
+   "summary": "Contre l'avis des papetiers, pour qui le papier imprimé ne servait qu'à faire du carton, Claproth fait laver l'encre de vieux livres à l'huile de térébenthine et à la terre à foulon, et en tire du papier neuf."
+  },
+  "DEC1126": {
+   "authors": [
+    "Philippe Marcombes"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1899
+   },
+   "discipline": "Droit",
+   "id": "DEC1126",
+   "label": "La poubelle et le tri des immondices urbaines",
+   "reference": {
+    "locator": "p. 9-14 ; passage sur les fours de Londres et le triage",
+    "title": "Philippe Marcombes, De l'enlèvement des immondices urbaines dans ses rapports avec l'hygiène publique, Lyon, A. Rey, 1899 (archive.org)",
+    "url": "https://archive.org/details/IA41545302_0029"
+   },
+   "short": "Marcombes",
+   "status": "public",
+   "summary": "Thèse d'hygiène qui décrit la boîte à ordures appelée « poubelle » d'après l'arrêté du préfet Poubelle, réclame des poubelles fermées et décrit le tri préalable des balayures avant leur incinération à Londres.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Poubelle"
+  },
+  "DEC1127": {
+   "authors": [
+    "Parlement du Royaume-Uni"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1936
+   },
+   "discipline": "Droit",
+   "id": "DEC1127",
+   "label": "Collecte des ordures et poubelles couvertes",
+   "reference": {
+    "locator": "s. 72 « Removal of house refuse » et s. 75 « Regulation dustbins »",
+    "title": "Public Health Act 1936 (26 Geo. 5 & 1 Edw. 8 c. 49), version d'origine, legislation.gov.uk",
+    "url": "https://www.legislation.gov.uk/ukpga/Geo5and1Edw8/26/49/section/75/enacted"
+   },
+   "short": "Parlement britannique",
+   "status": "public",
+   "summary": "La loi permet aux collectivités locales d'assurer l'enlèvement des ordures ménagères et d'exiger des propriétaires ou occupants des poubelles couvertes conformes à leurs prescriptions."
+  },
+  "DEC1128": {
+   "authors": [
+    "Jean Anthelme Brillat-Savarin"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1825
+   },
+   "discipline": "Économie",
+   "id": "DEC1128",
+   "label": "Le restaurant défini par Brillat-Savarin",
+   "reference": {
+    "locator": "§ 137-139 et § 144",
+    "title": "Jean Anthelme Brillat-Savarin, Physiologie du goût (1825), Méditation XXVIII « Des restaurateurs », Wikisource (éd. de 1867)",
+    "url": "https://fr.wikisource.org/wiki/Physiologie_du_go%C3%BBt/M%C3%A9ditation_XXVIII"
+   },
+   "short": "Brillat-Savarin",
+   "status": "public",
+   "summary": "Brillat-Savarin définit le restaurateur comme celui qui offre au public un repas toujours prêt, détaillé en portions à prix fixe choisies sur une carte, et en énumère les avantages : dîner à l'heure voulue sans dépasser la somme prévue.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Physiologie_du_go%C3%BBt"
+  },
+  "DEC1129": {
+   "authors": [
+    "Suétone"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "approx",
+    "year": 121
+   },
+   "discipline": "Économie",
+   "id": "DEC1129",
+   "label": "Néron réglemente les gargotes de Rome",
+   "reference": {
+    "locator": "chap. 16, 2",
+    "title": "Suétone, De vita Caesarum, Vita Neronis, Wikisource latin",
+    "url": "https://la.wikisource.org/wiki/De_vita_Caesarum_libri_VIII/Vita_Neronis"
+   },
+   "short": "Suétone",
+   "status": "public",
+   "summary": "Parmi les mesures de Néron, Suétone cite l'interdiction de vendre dans les gargotes (popinae) d'autres plats cuits que des légumes, alors qu'on y proposait auparavant toutes sortes de mets.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Vies_des_douze_C%C3%A9sars"
+  },
   "DEC113": {
    "authors": [
     "Stephen Hales"
@@ -14161,6 +15851,91 @@
    "status": "public",
    "summary": "Développe des expériences quantitatives sur l’air dégagé ou absorbé par des substances et les végétaux.",
    "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC1130": {
+   "authors": [
+    "Denis Diderot"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1767
+   },
+   "discipline": "Économie",
+   "id": "DEC1130",
+   "label": "Diderot apprécie le restaurateur",
+   "reference": {
+    "locator": "p. 251-255",
+    "title": "Denis Diderot, Lettres à Sophie Volland, lettre CVII (Au Grandval, 28 septembre 1767), éd. Assézat et Tourneux, Garnier, 1876, t. XIX, Wikisource",
+    "url": "https://fr.wikisource.org/wiki/Lettres_%C3%A0_Sophie_Volland/108"
+   },
+   "short": "Diderot",
+   "status": "public",
+   "summary": "Dans une lettre à Sophie Volland, Diderot dit avoir pris un goût infini pour le restaurateur : on y sert bien, un peu cher, mais à l'heure que l'on veut."
+  },
+  "DEC1131": {
+   "authors": [
+    "Louis-Sébastien Mercier"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1800
+   },
+   "discipline": "Économie",
+   "id": "DEC1131",
+   "label": "Les cartes imprimées des restaurateurs",
+   "reference": {
+    "locator": "p. 63-65",
+    "title": "Louis-Sébastien Mercier, Le Nouveau Paris, t. 6, chap. CCXXXV « Cartes de restaurateurs », Brunswick, 1800 (archive.org)",
+    "url": "https://archive.org/details/lenouveauparis06merc"
+   },
+   "short": "Mercier",
+   "status": "public",
+   "summary": "Mercier décrit la carte in-folio imprimée que l'on reçoit en entrant chez le restaurateur, aux prix « fixes et invariables », et raille l'exiguïté des portions servies."
+  },
+  "DEC1132": {
+   "authors": [
+    "Alexandre Balthazar Laurent Grimod de La Reynière"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1803
+   },
+   "discipline": "Économie",
+   "id": "DEC1132",
+   "label": "L'essor des restaurateurs parisiens",
+   "reference": {
+    "locator": "« Restaurateurs », p. 161-164",
+    "title": "[Grimod de La Reynière], Almanach des gourmands, ou Calendrier nutritif…, par un vieux amateur, Paris, Maradan, an XI (1803) (archive.org)",
+    "url": "https://archive.org/details/gri_33125008532588"
+   },
+   "short": "Grimod de La Reynière",
+   "status": "public",
+   "summary": "Le premier Almanach des gourmands constate qu'on compte à Paris « cent restaurateurs pour un libraire » et attribue la fortune des Beauvilliers, Naudet ou Legacque aux nouveaux riches et aux législateurs sans domicile de la Révolution."
+  },
+  "DEC1133": {
+   "authors": [
+    "Antoine Beauvilliers"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1814
+   },
+   "discipline": "Économie",
+   "id": "DEC1133",
+   "label": "Un restaurateur publie sa cuisine",
+   "reference": {
+    "locator": "page de titre et épître dédicatoire",
+    "title": "A. Beauvilliers, L'Art du cuisinier, t. I, Paris, Pilet, 1814 (archive.org)",
+    "url": "https://archive.org/details/lartducuisinier01beau"
+   },
+   "short": "Beauvilliers",
+   "status": "public",
+   "summary": "Le restaurateur de la « Grande Taverne de Londres », rue de Richelieu, ancien officier de bouche du comte de Provence, publie en deux volumes son traité de l'art du cuisinier.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Antoine_Beauvilliers"
   },
   "DEC114": {
    "authors": [

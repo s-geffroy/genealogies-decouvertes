@@ -1,0 +1,37 @@
+{
+ "id": "tourisme",
+ "title": "Tourisme et voyages organisés",
+ "kind": "service",
+ "discipline": "Économie",
+ "question": "Comment en est-on venu au voyage organisé « tout compris » ?",
+ "target": "DEC1099",
+ "source_recipe": "GEN-TOURISME-169",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Guides de voyage",
+   "milestones": [
+    "DEC1100",
+    "DEC1101",
+    "DEC1102",
+    "DEC1103",
+    "DEC1104",
+    "DEC1106",
+    "DEC1108"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Transport de masse et excursion",
+   "milestones": [
+    "DEC1105",
+    "DEC1107"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur le service."
+ }
+}

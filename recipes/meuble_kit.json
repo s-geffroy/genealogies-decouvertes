@@ -1,0 +1,34 @@
+{
+ "id": "meuble_kit",
+ "title": "Meubles démontables",
+ "kind": "invention",
+ "discipline": "Technique",
+ "question": "Comment en est-on venu au meuble livré en kit ?",
+ "target": "DEC1092",
+ "source_recipe": "GEN-MEUBLE_KIT-168",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Modèles et production en série",
+   "milestones": [
+    "DEC1093",
+    "DEC1094"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Expédier en pièces détachées",
+   "milestones": [
+    "DEC1095",
+    "DEC1096",
+    "DEC1097",
+    "DEC1098"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

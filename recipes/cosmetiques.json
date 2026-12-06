@@ -1,0 +1,35 @@
+{
+ "id": "cosmetiques",
+ "title": "Déodorants et cosmétiques",
+ "kind": "invention",
+ "discipline": "Technique",
+ "question": "Comment en est-on venu au déodorant à bille ?",
+ "target": "DEC1079",
+ "source_recipe": "GEN-COSMETIQUES-166",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Combattre l'odeur et la sueur",
+   "milestones": [
+    "DEC1080",
+    "DEC1081",
+    "DEC1082"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Appliquer par une bille",
+   "milestones": [
+    "DEC222",
+    "DEC1083",
+    "DEC1084",
+    "DEC217"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

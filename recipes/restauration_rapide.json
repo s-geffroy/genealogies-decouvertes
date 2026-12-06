@@ -1,0 +1,33 @@
+{
+ "id": "restauration_rapide",
+ "title": "Le restaurant et le repas servi à la demande",
+ "kind": "service",
+ "discipline": "Économie",
+ "question": "Comment en est-on venu à manger dehors, à l'heure voulue, des plats choisis sur une carte à prix fixes ?",
+ "target": "DEC1128",
+ "source_recipe": "GEN-RESTAURATION_RAPIDE-173",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Manger hors de chez soi : de la gargote au restaurant",
+   "milestones": [
+    "DEC1129",
+    "DEC1130",
+    "DEC1132"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "La carte et le métier de restaurateur",
+   "milestones": [
+    "DEC1131",
+    "DEC1133"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur le service."
+ }
+}

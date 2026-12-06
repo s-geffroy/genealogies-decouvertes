@@ -1,0 +1,40 @@
+{
+ "id": "jouets",
+ "title": "Jouets de construction",
+ "kind": "invention",
+ "discipline": "Technique",
+ "question": "Comment en est-on venu à la brique LEGO ?",
+ "target": "DEC1085",
+ "source_recipe": "GEN-JOUETS-167",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Apprendre en jouant",
+   "milestones": [
+    "DEC1086",
+    "DEC1087"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Jeux de construction assemblables",
+   "milestones": [
+    "DEC1088",
+    "DEC1090"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Briques qui s'emboîtent",
+   "milestones": [
+    "DEC1089",
+    "DEC1091"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

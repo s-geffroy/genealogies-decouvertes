@@ -1,0 +1,35 @@
+{
+ "id": "loterie",
+ "title": "Loteries et jeux de hasard encadrés",
+ "kind": "service",
+ "discipline": "Droit",
+ "question": "Comment en est-on venu à une loterie nationale encadrée par la loi au profit de « bonnes causes » ?",
+ "target": "DEC1109",
+ "source_recipe": "GEN-LOTERIE-170",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Loteries publiques et leur encadrement",
+   "milestones": [
+    "DEC1110",
+    "DEC1111",
+    "DEC1112",
+    "DEC1115",
+    "DEC1116"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Calcul des chances",
+   "milestones": [
+    "DEC1113",
+    "DEC1114"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur le service."
+ }
+}
