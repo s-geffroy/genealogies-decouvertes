@@ -1931,6 +1931,50 @@
    "branches": [
     {
      "id": "f1",
+     "label": "Le graphite anglais et le crayon de bois",
+     "milestones": [
+      "DEC1004",
+      "DEC1005",
+      "DEC1006"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "La chimie de la plombagine",
+     "milestones": [
+      "DEC1007",
+      "DEC639"
+     ]
+    }
+   ],
+   "discipline": "Technique",
+   "id": "crayon",
+   "kind": "invention",
+   "links": [
+    {
+     "evidence": "anteriorite",
+     "id": "DL306",
+     "justification": "Le mémoire de 1786 reprend la composition de la plombagine établie par Scheele : « Il regarde, avec M. Schéele, la plombagine comme composée d'air fixe & de phlogistique ».",
+     "source": "DEC639",
+     "target": "DEC1007",
+     "type": "PRECEDES"
+    }
+   ],
+   "question": "Comment en est-on venu au crayon à mine de graphite et d'argile cuite ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention.",
+   "status": "public",
+   "target": "DEC1003",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1795
+   },
+   "title": "Crayon à papier"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
      "label": "Des répétitions mystérieuses",
      "milestones": [
       "DEC462",
@@ -3020,6 +3064,50 @@
     "year": 1927
    },
    "title": "Expansion de l’Univers"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Le fer chauffé au feu, au charbon ou au gaz",
+     "milestones": [
+      "DEC993",
+      "DEC994",
+      "DEC995"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "La chaleur électrique",
+     "milestones": [
+      "DEC267",
+      "DEC266"
+     ]
+    }
+   ],
+   "discipline": "Technique",
+   "id": "fer_a_repasser",
+   "kind": "invention",
+   "links": [
+    {
+     "evidence": "dependance",
+     "id": "DL063",
+     "justification": "La lampe repose sur l’échauffement par le courant d’un conducteur de grande résistance ; le brevet ne nomme pas Joule.",
+     "source": "DEC266",
+     "target": "DEC267",
+     "type": "DEPENDS_ON"
+    }
+   ],
+   "question": "Comment en est-on venu au fer à repasser chauffé par l'électricité ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention.",
+   "status": "public",
+   "target": "DEC992",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1881
+   },
+   "title": "Fer à repasser électrique"
   },
   {
    "branches": [
@@ -4476,6 +4564,49 @@
     "year": 1973
    },
    "title": "IRM"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Le chlore et le blanchiment",
+     "milestones": [
+      "DEC989",
+      "DEC721"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Désinfecter l'air, les salles et les mains",
+     "milestones": [
+      "DEC990",
+      "DEC991",
+      "DEC084"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Le chlore dans l'eau potable",
+     "milestones": [
+      "DEC650",
+      "DEC653"
+     ]
+    }
+   ],
+   "discipline": "Médecine",
+   "id": "javel",
+   "kind": "invention",
+   "links": [],
+   "question": "Comment en est-on venu à désinfecter les plaies avec une solution d'hypochlorite (liqueur de Dakin) ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention.",
+   "status": "public",
+   "target": "DEC988",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1915
+   },
+   "title": "Eau de Javel et désinfectants chlorés"
   },
   {
    "branches": [
@@ -6194,6 +6325,48 @@
    "branches": [
     {
      "id": "f1",
+     "label": "Images électrostatiques",
+     "milestones": [
+      "DEC1021",
+      "DEC1024",
+      "DEC1025"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "La photoconductivité",
+     "milestones": [
+      "DEC208"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Copier le bureau sans presse",
+     "milestones": [
+      "DEC1022",
+      "DEC1023"
+     ]
+    }
+   ],
+   "discipline": "Technique",
+   "id": "photocopieur",
+   "kind": "invention",
+   "links": [],
+   "question": "Comment en est-on venu à copier un document avec de la lumière, des charges électriques et de la poudre ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention.",
+   "status": "public",
+   "target": "DEC1020",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1939
+   },
+   "title": "Photocopieur et xérographie"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
      "label": "Sels d’argent et lumière",
      "milestones": [
       "DEC265",
@@ -6524,6 +6697,47 @@
    "branches": [
     {
      "id": "f1",
+     "label": "Relais d'État",
+     "milestones": [
+      "DEC1009"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Postes urbaines à bas prix",
+     "milestones": [
+      "DEC1010",
+      "DEC1012",
+      "DEC1013"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Le port d'un penny",
+     "milestones": [
+      "DEC1011"
+     ]
+    }
+   ],
+   "discipline": "Communication",
+   "id": "poste",
+   "kind": "service",
+   "links": [],
+   "question": "Comment en est-on venu au port payé d'avance, uniforme et bon marché ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur le service.",
+   "status": "public",
+   "target": "DEC1008",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1837
+   },
+   "title": "Poste et timbre"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
      "label": "Charges et sources électriques",
      "milestones": [
       "DEC122",
@@ -6614,6 +6828,87 @@
     "year": 1884
    },
    "title": "Flux d’énergie électromagnétique"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Se préserver de la vérole",
+     "milestones": [
+      "DEC984",
+      "DEC985"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Du caoutchouc vulcanisé au latex trempé",
+     "milestones": [
+      "DEC857",
+      "DEC486",
+      "DEC986",
+      "DEC987"
+     ]
+    }
+   ],
+   "discipline": "Médecine",
+   "id": "preservatif",
+   "kind": "invention",
+   "links": [
+    {
+     "evidence": "anteriorite",
+     "id": "DL304",
+     "justification": "Turner discute aussitôt après le « condum » le préservatif proposé par Fallope : « Fallopius, I own, has with greater Vivacity than, I fear, Veracity, communicated a Prophylactick ».",
+     "source": "DEC985",
+     "target": "DEC984",
+     "type": "PRECEDES"
+    }
+   ],
+   "question": "Comment en est-on venu au préservatif en latex fabriqué par trempage ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention.",
+   "status": "public",
+   "target": "DEC983",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1937
+   },
+   "title": "Préservatif masculin"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Le journal quotidien",
+     "milestones": [
+      "DEC175",
+      "DEC1015"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "De la presse à platine au cylindre",
+     "milestones": [
+      "DEC1016",
+      "DEC1017",
+      "DEC1018",
+      "DEC1019"
+     ]
+    }
+   ],
+   "discipline": "Communication",
+   "id": "presse_quotidienne",
+   "kind": "invention",
+   "links": [],
+   "question": "Comment en est-on venu à imprimer les journaux sur des cylindres tournants ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention.",
+   "status": "public",
+   "target": "DEC1014",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1847
+   },
+   "title": "Presse quotidienne et rotative"
   },
   {
    "branches": [
@@ -8405,6 +8700,51 @@
     "year": 1868
    },
    "title": "Thermomètre médical"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Mécaniser le métier à tisser",
+     "milestones": [
+      "DEC997",
+      "DEC999"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Mécaniser la filature",
+     "milestones": [
+      "DEC998",
+      "DEC1000",
+      "DEC1001",
+      "DEC1002"
+     ]
+    }
+   ],
+   "discipline": "Technique",
+   "id": "tissage",
+   "kind": "invention",
+   "links": [
+    {
+     "evidence": "influence",
+     "id": "DL305",
+     "justification": "Cartwright raconte que l'idée lui vint d'une conversation sur les machines d'Arkwright : « the conversation turned on Arkwright's spinning machinery » ; il répondit qu'« Arkwright must then set his wits to work to invent a weaving mill ».",
+     "source": "DEC996",
+     "target": "DEC1000",
+     "type": "INFLUENCES"
+    }
+   ],
+   "question": "Comment en est-on venu au métier à tisser mécanique ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention.",
+   "status": "public",
+   "target": "DEC996",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1785
+   },
+   "title": "Filature et tissage mécaniques du coton"
   },
   {
    "branches": [
@@ -11503,6 +11843,230 @@
    "summary": "Expose la doctrine mercantiliste de l’excédent du commerce extérieur.",
    "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
   },
+  "DEC1000": {
+   "authors": [
+    "Richard Arkwright"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1769
+   },
+   "discipline": "Technique",
+   "id": "DEC1000",
+   "label": "La machine à filer à cylindres d'Arkwright (water frame)",
+   "reference": {
+    "locator": "p. 151-153 (« by one pair of Rollers moving quicker than the other, draws it finer for twisting ») ; texte de la spécification reproduit par Baines",
+    "title": "R. Arkwright, brevet anglais de 1769 (spécification enregistrée le 15 juillet 1769), reproduite dans E. Baines, History of the cotton manufacture in Great Britain, Londres, H. Fisher, R. Fisher et P. Jackson, 1835",
+    "url": "https://archive.org/details/historyofcottonm00bain"
+   },
+   "short": "Arkwright",
+   "status": "public",
+   "summary": "Arkwright brevette une machine à filer le coton mue par un cheval, où quatre paires de cylindres, l'une tournant plus vite que l'autre, étirent les mèches que des broches à ailettes tordent et enroulent.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Water_frame"
+  },
+  "DEC1001": {
+   "authors": [
+    "James Hargreaves"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1770
+   },
+   "discipline": "Technique",
+   "id": "DEC1001",
+   "label": "La spinning jenny (Hargreaves)",
+   "reference": {
+    "locator": "p. 155 (extrait des Transactions of the Society of Arts : « in the year 1770 he obtained a patent for the invention ») et p. 162 ; récit postérieur, brevet non lu",
+    "title": "E. Baines, History of the cotton manufacture in Great Britain, Londres, H. Fisher, R. Fisher et P. Jackson, 1835",
+    "url": "https://archive.org/details/historyofcottonm00bain"
+   },
+   "short": "Hargreaves",
+   "status": "public",
+   "summary": "Le tisserand James Hargreaves construit une machine qui file d'abord onze fils à la fois, la spinning jenny, et la fait breveter en 1770.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Spinning_jenny"
+  },
+  "DEC1002": {
+   "authors": [
+    "Samuel Crompton"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1779
+   },
+   "discipline": "Technique",
+   "id": "DEC1002",
+   "label": "La mule de Crompton",
+   "reference": {
+    "locator": "p. 198-199, lettre de Crompton citée (« In regard to the mule, the date of its being first completed was in the year 1779 ») ; récit postérieur",
+    "title": "E. Baines, History of the cotton manufacture in Great Britain, Londres, H. Fisher, R. Fisher et P. Jackson, 1835",
+    "url": "https://archive.org/details/historyofcottonm00bain"
+   },
+   "short": "Crompton",
+   "status": "public",
+   "summary": "Samuel Crompton achève en 1779 la mule, qui combine les cylindres de la machine d'Arkwright et le chariot mobile de la jenny pour filer un fil plus fin.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Mule-jenny"
+  },
+  "DEC1003": {
+   "authors": [
+    "Nicolas-Jacques Conté"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1795
+   },
+   "discipline": "Technique",
+   "id": "DEC1003",
+   "label": "Mine de crayon en graphite et argile cuite",
+   "reference": {
+    "locator": "t. I, brevet n° 32, p. 234-237 (date imprimée « 11 pluviôse an III (3 janvier 1795) »)",
+    "title": "« Brevet de dix années pour des crayons artificiels, au citoyen Nicolas-Jacques Conté, de Paris » (11 pluviôse an III), dans Description des machines et procédés spécifiés dans les brevets d'invention, de perfectionnement et d'importation dont la durée est expirée, t. I, Paris, 1811",
+    "url": "https://archive.org/details/descriptiondesm00premgoog"
+   },
+   "short": "Conté",
+   "status": "public",
+   "summary": "Conté mêle du « carbure de fer, connu sous le nom de mine de plomb » calciné et broyé à de l'argile pure, puis cuit les baguettes : plus d'argile et de cuisson donnent des crayons plus durs, ce qui permet de régler la dureté à volonté.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Nicolas-Jacques_Cont%C3%A9"
+  },
+  "DEC1004": {
+   "authors": [
+    "Conrad Gesner"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1565
+   },
+   "discipline": "Technique",
+   "id": "DEC1004",
+   "label": "Premier dessin d'un crayon de mine dans un manche de bois",
+   "reference": {
+    "locator": "passage « Stylus inferius depictus, ad scribendum factus est… in manubrium ligneum inserto », avec la gravure du stylet",
+    "title": "C. Gesner, De rerum fossilium, lapidum et gemmarum maximè, figuris & similitudinibus liber, Zurich, 1565 (partie de De omni rerum fossilium genere)",
+    "url": "https://archive.org/details/ConradiGesneriD00Gess"
+   },
+   "short": "Gesner",
+   "status": "public",
+   "summary": "Gesner figure un stylet à écrire fait d'une sorte de « plomb » taillé en pointe et inséré dans un manche de bois, matière que certains, dit-il, appellent « Stimmi Anglicum ».",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Conrad_Gessner"
+  },
+  "DEC1005": {
+   "authors": [
+    "Christopher Merrett"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1667
+   },
+   "discipline": "Technique",
+   "id": "DEC1005",
+   "label": "La mine de plomb noire de Keswick nommée",
+   "reference": {
+    "locator": "p. 218, rubrique des terres (« Nigrica fabrilis, Black lead… ad Keswick in Cumbria »)",
+    "title": "C. Merrett, Pinax rerum naturalium Britannicarum, continens vegetabilia, animalia, et fossilia, Londres, T. Roycroft pour C. Pulleyn, 1667",
+    "url": "https://archive.org/details/bub_gb_JBZkLxXftR8C"
+   },
+   "short": "Merrett",
+   "status": "public",
+   "summary": "Dans son inventaire des productions naturelles de Grande-Bretagne, Merrett nomme « Nigrica fabrilis, Black lead », terre propre à l'Angleterre qu'il situe à Keswick, en Cumberland.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Christopher_Merrett"
+  },
+  "DEC1006": {
+   "authors": [
+    "Paul Henri Thiry d'Holbach"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1754
+   },
+   "discipline": "Technique",
+   "id": "DEC1006",
+   "label": "Le crayon de mine de plomb d'Angleterre décrit dans l'Encyclopédie",
+   "reference": {
+    "locator": "t. IV, article CRAION (fac-similé Wikisource, page 434 du djvu)",
+    "title": "[d'Holbach], « Craion », dans Encyclopédie ou Dictionnaire raisonné des sciences, des arts et des métiers, t. IV, Paris, 1754",
+    "url": "https://fr.wikisource.org/wiki/L%E2%80%99Encyclop%C3%A9die/1re_%C3%A9dition/CRAION"
+   },
+   "short": "d'Holbach (Encyclopédie)",
+   "status": "public",
+   "summary": "L'article décrit la mine de plomb (molybdena) coupée en baguettes et revêtue de bois ; les meilleurs crayons viennent d'Angleterre, d'une mine unique du Cumberland dont l'exportation est interdite.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Encyclop%C3%A9die_ou_Dictionnaire_raisonn%C3%A9_des_sciences%2C_des_arts_et_des_m%C3%A9tiers"
+  },
+  "DEC1007": {
+   "authors": [
+    "Carl Wilhelm Scheele"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1779
+   },
+   "discipline": "Technique",
+   "id": "DEC1007",
+   "label": "La plombagine est une sorte de charbon minéral",
+   "reference": {
+    "locator": "Essay XIII, p. 243-251 (§ VIII, p. 250) ; traduction anglaise du mémoire publié en 1779 dans les Kongl. Vetenskaps Academiens Handlingar",
+    "title": "C. W. Scheele, « Experiments on Plumbago » (1779), dans The chemical essays of Charles-William Scheele, translated from the Transactions of the Academy of Sciences at Stockholm, Londres, 1786",
+    "url": "https://archive.org/details/b28039403"
+   },
+   "short": "Scheele",
+   "status": "public",
+   "summary": "Scheele distingue la mine de plomb du commerce (plombagine) de la molybdène et conclut de ses essais qu'elle est une sorte de soufre ou de charbon minéral, formé d'« acide aérien » et de phlogistique, le fer n'y étant que mêlé.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Carl_Wilhelm_Scheele"
+  },
+  "DEC1008": {
+   "authors": [
+    "Rowland Hill"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1837
+   },
+   "discipline": "Communication",
+   "id": "DEC1008",
+   "label": "Réforme postale : port uniforme d'un penny et timbre",
+   "reference": {
+    "locator": "p. 27-28 (port uniforme d'un penny ; enveloppes timbrées), p. 30 (« a bit of paper just large enough to bear the stamp… glutinous wash »)",
+    "title": "R. Hill, Post Office Reform: its Importance and Practicability, 3e éd., Londres, C. Knight, 1837",
+    "url": "https://archive.org/details/ldpd_6404201_000"
+   },
+   "short": "R. Hill",
+   "status": "public",
+   "summary": "Hill propose un port uniforme d'un penny par demi-once dans tout le Royaume-Uni, payé d'avance au moyen d'enveloppes et feuilles timbrées vendues au public, ou d'un petit morceau de papier timbré enduit au dos d'un lavis gommé.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Rowland_Hill"
+  },
+  "DEC1009": {
+   "authors": [
+    "Suétone"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "approx",
+    "year": 121
+   },
+   "discipline": "Communication",
+   "id": "DEC1009",
+   "label": "Les relais de messagers et de voitures d'Auguste",
+   "reference": {
+    "locator": "ch. 49 (« iuvenes primo modicis intervallis per militaris vias, dehinc vehicula disposuit »)",
+    "title": "Suétone, De vita Caesarum, Vita divi Augusti, ch. 49 (texte latin)",
+    "url": "https://la.wikisource.org/wiki/De_vita_Caesarum_libri_VIII/Vita_divi_Augusti"
+   },
+   "short": "Suétone",
+   "status": "public",
+   "summary": "Suétone rapporte qu'Auguste, pour être vite informé de ce qui se passait dans les provinces, plaça d'abord des jeunes gens à intervalles réguliers sur les routes militaires, puis des voitures.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Cursus_publicus"
+  },
   "DEC101": {
    "authors": [
     "Henry Martyn (attribution)"
@@ -11522,6 +12086,229 @@
    },
    "status": "public",
    "summary": "Défend les gains procurés par les biens étrangers produits à moindre coût ; passage à collationner.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC1010": {
+   "authors": [
+    "J. Loret"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1653
+   },
+   "discipline": "Communication",
+   "id": "DEC1010",
+   "label": "Boîtes aux lettres dans les rues de Paris, port d'un sou",
+   "reference": {
+    "locator": "t. I, livre IV, lettre XXX (16 août 1653), v. 193-246, p. 398-399 env.",
+    "title": "J. Loret, La Muze historique, lettre XXX du 16 août 1653, dans La Muze historique, éd. J. Ravenel et Ed. V. de La Pelouze, t. I, Paris, P. Jannet, 1857",
+    "url": "https://archive.org/details/lamuzehistorique01loreuoft"
+   },
+   "short": "Loret",
+   "status": "public",
+   "summary": "Loret annonce l'installation prochaine, pour Paris seulement, de nombreuses boîtes dans les rues où chacun pourra déposer billets et lettres, relevés et portés par des commis dans toute la ville pour « un sou tapé ».",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Jean_Loret"
+  },
+  "DEC1011": {
+   "authors": [
+    "John Hill"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1659
+   },
+   "discipline": "Communication",
+   "id": "DEC1011",
+   "label": "Plaidoyer pour un port d'un penny en Angleterre",
+   "reference": {
+    "locator": "passage sur les tarifs (« a penny for England, two pence for Scotland, & four pence for Ireland ») ; auteur et date d'après la notice du catalogue",
+    "title": "[J. Hill], A Penny Post: or a Vindication of the Liberty of every Englishman, in carrying Merchants and other mens Letters, Londres, 1659",
+    "url": "https://archive.org/details/bim_eighteenth-century_a-penny-post-_hill-john-of-york_1659"
+   },
+   "short": "John Hill",
+   "status": "public",
+   "summary": "Ce pamphlet défend la liberté de porter les lettres et annonce des tarifs d'un penny pour l'Angleterre, deux pour l'Écosse et quatre pour l'Irlande, jugeant absurde de payer trois pence ce qui peut se faire pour un penny."
+  },
+  "DEC1012": {
+   "authors": [
+    "William Dockwra"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1681
+   },
+   "discipline": "Communication",
+   "id": "DEC1012",
+   "label": "Le penny post de Londres et ses tampons",
+   "reference": {
+    "locator": "p. 1-3 (« for a Penny a Letter or Parcel » ; « an acknowledgment that the Penny-Post is paid »)",
+    "title": "W. Dockwra, The Practical Method of the Penny-Post: being a Sheet very necessary for all Persons to have by them…, Londres, G. Larkin, 1681",
+    "url": "https://archive.org/details/bim_early-english-books-1641-1700_the-practical-method-of-_docwra-william_1681"
+   },
+   "short": "Dockwra",
+   "status": "public",
+   "summary": "Dockwra et ses associés transportent lettres et paquets d'une livre au plus dans toute l'agglomération de Londres pour un penny ; des tampons marquent l'heure d'expédition et attestent que le port est payé, avec levées toutes les heures."
+  },
+  "DEC1013": {
+   "authors": [
+    "Claude-Humbert Piarron de Chamousset"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1758
+   },
+   "discipline": "Communication",
+   "id": "DEC1013",
+   "label": "La petite poste de Paris de Chamousset",
+   "reference": {
+    "locator": "t. I, Éloge, p. cii-ciii (lettres patentes du 8 mars 1758, reproduites au t. II, p. 143-150, absent de cet exemplaire)",
+    "title": "J.-B. Cotton des Houssayes, « Éloge de M. de Chamousset », dans Œuvres complettes de M. de Chamousset, t. I, Paris, Ph.-D. Pierres, 1783",
+    "url": "https://archive.org/details/oeuvrescomplette00cham"
+   },
+   "short": "Chamousset",
+   "status": "public",
+   "summary": "Selon l'éloge placé en tête de ses œuvres, Chamousset obtint des lettres patentes (8 mars 1758) pour établir à Paris une petite poste, à l'image de celle que Londres possédait depuis 1680.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Claude_Humbert_Piarron_de_Chamousset"
+  },
+  "DEC1014": {
+   "authors": [
+    "Richard M. Hoe"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1847
+   },
+   "discipline": "Communication",
+   "id": "DEC1014",
+   "label": "Presse rotative à forme cylindrique de Hoe",
+   "reference": {
+    "locator": "spécification et revendications 1-3 ; date de délivrance (24 juillet 1847), la date de dépôt n'est pas lisible",
+    "title": "R. M. Hoe, « Improvement in Rotary Printing-Presses », brevet américain US 5,199, 24 juillet 1847",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US5199.pdf"
+   },
+   "short": "Hoe",
+   "status": "public",
+   "summary": "Hoe fixe la forme de caractères sur un segment d'un cylindre central autour duquel sont disposés plusieurs cylindres d'impression et rouleaux encreurs : à chaque tour, autant de feuilles sont imprimées qu'il y a de cylindres d'impression.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Richard_March_Hoe"
+  },
+  "DEC1015": {
+   "authors": [
+    "E. Mallet (éditeur)"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1702
+   },
+   "discipline": "Communication",
+   "id": "DEC1015",
+   "label": "Premier quotidien de Londres",
+   "reference": {
+    "locator": "avis « Advertisement » au bas du numéro (« This Courant (as the Title shews) will be Publish'd Daily »)",
+    "title": "The Daily Courant, n° 1, Londres, E. Mallet, mercredi 11 mars 1702",
+    "url": "https://archive.org/details/sim_daily-courant_1702-03-11_1"
+   },
+   "short": "Daily Courant",
+   "status": "public",
+   "summary": "Le premier numéro du Daily Courant traduit des nouvelles tirées des gazettes étrangères, en citant chaque fois sa source, et annonce qu'il paraîtra chaque jour, à l'arrivée de chaque courrier.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/The_Daily_Courant"
+  },
+  "DEC1016": {
+   "authors": [
+    "William Nicholson"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1790
+   },
+   "discipline": "Communication",
+   "id": "DEC1016",
+   "label": "Imprimer avec des caractères fixés sur un cylindre",
+   "reference": {
+    "locator": "p. 97-98 (A.D. 1790, April 29, N° 1748)",
+    "title": "W. Nicholson, brevet anglais n° 1748 du 29 avril 1790, résumé dans Patents for Inventions. Abridgments of Specifications relating to Printing, Londres, Great Britain Patent Office, 1859",
+    "url": "https://archive.org/details/patentsforinven87offigoog"
+   },
+   "short": "Nicholson",
+   "status": "public",
+   "summary": "Nicholson brevète une machine où les caractères, amincis vers le pied, sont imposés sur la surface d'un cylindre, encrés par un cylindre encreur, le papier passant entre deux cylindres en mouvement égal.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/William_Nicholson_%28chimiste%29"
+  },
+  "DEC1017": {
+   "authors": [
+    "Friedrich Koenig"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1811
+   },
+   "discipline": "Communication",
+   "id": "DEC1017",
+   "label": "Presse mécanique à cylindre d'impression",
+   "reference": {
+    "locator": "p. 122-123 (A.D. 1811, October 30, N° 3496) ; brevet initial n° 3321 du 29 mars 1810, p. 121",
+    "title": "F. Koenig, « Further improvements on my method of printing by machinery », brevet anglais n° 3496 du 30 octobre 1811, résumé dans Patents for Inventions. Abridgments of Specifications relating to Printing, Londres, Great Britain Patent Office, 1859",
+    "url": "https://archive.org/details/patentsforinven87offigoog"
+   },
+   "short": "Koenig",
+   "status": "public",
+   "summary": "Koenig ajoute à sa presse mécanique de 1810 un « cylindre d'impression » portant trois tympans : la forme plate passe dessous en va-et-vient, le cylindre tournant d'un tiers de tour à chaque impression ; encrage par cylindres.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Friedrich_Koenig"
+  },
+  "DEC1018": {
+   "authors": [
+    "Richard Mackenzie Bacon",
+    "Bryan Donkin"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1813
+   },
+   "discipline": "Communication",
+   "id": "DEC1018",
+   "label": "Forme prismatique tournant sur un axe",
+   "reference": {
+    "locator": "p. 128-129 (A.D. 1813, November 23, N° 3757)",
+    "title": "R. M. Bacon et B. Donkin, brevet anglais n° 3757 du 23 novembre 1813, résumé dans Patents for Inventions. Abridgments of Specifications relating to Printing, Londres, Great Britain Patent Office, 1859",
+    "url": "https://archive.org/details/patentsforinven87offigoog"
+   },
+   "short": "Bacon et Donkin",
+   "status": "public",
+   "summary": "Bacon et Donkin fixent les surfaces imprimantes en forme de prisme sur un axe qui tourne face à une seconde pièce tournante (la « platine ») ; l'encrage se fait par un cylindre recouvert d'une composition de mélasse et de colle.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Bryan_Donkin"
+  },
+  "DEC1019": {
+   "authors": [
+    "Edward Cowper"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1816
+   },
+   "discipline": "Communication",
+   "id": "DEC1019",
+   "label": "Clichés courbés fixés sur un cylindre",
+   "reference": {
+    "locator": "p. 134 (A.D. 1816, January 10, N° 3974)",
+    "title": "E. Cowper, « A method of printing paper for paper hanging, and other purposes », brevet anglais n° 3974 du 10 janvier 1816, résumé dans Patents for Inventions. Abridgments of Specifications relating to Printing, Londres, Great Britain Patent Office, 1859",
+    "url": "https://archive.org/details/patentsforinven87offigoog"
+   },
+   "short": "Cowper",
+   "status": "public",
+   "summary": "Cowper imprime avec des clichés stéréotypes courbés à chaud entre des cylindres, puis fixés sur un cylindre porte-caractères qui passe au contact des rouleaux encreurs en tournant.",
    "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
   },
   "DEC102": {
@@ -11545,6 +12332,139 @@
    "summary": "Décrit comment monnaie et prix peuvent corriger un déséquilibre commercial.",
    "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
    "wikipedia": "https://en.wikipedia.org/wiki/Price%E2%80%93specie_flow_mechanism"
+  },
+  "DEC1020": {
+   "authors": [
+    "Chester F. Carlson"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1939
+   },
+   "discipline": "Technique",
+   "id": "DEC1020",
+   "label": "Électrophotographie : image électrostatique révélée par une poudre",
+   "reference": {
+    "locator": "spécification (matériaux photoconducteurs, poudrage) ; année de la demande (4 avril 1939), continuation partielle de la demande n° 169,630 du 18 octobre 1937",
+    "title": "C. F. Carlson, « Electrophotography », brevet américain US 2,297,691 (demande du 4 avril 1939, n° 265,925, délivré en 1942)",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US2297691.pdf"
+   },
+   "short": "Carlson",
+   "status": "public",
+   "summary": "Carlson charge une couche photoconductrice isolante (soufre, anthracène…) sur une plaque de métal, l'expose à l'image : la charge fuit aux endroits éclairés ; on saupoudre, on souffle l'excès, la poudre restante forme l'image, transférable sur papier.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Chester_Carlson"
+  },
+  "DEC1021": {
+   "authors": [
+    "Georg Christoph Lichtenberg"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1778
+   },
+   "discipline": "Technique",
+   "id": "DEC1021",
+   "label": "Figures de poussière sur la résine électrisée, imprimées sur papier",
+   "reference": {
+    "locator": "t. VIII, p. 168 et suiv., passage p. 172-173 (« novum hoc Typographiae genus »)",
+    "title": "G. C. Lichtenberg, « De nova methodo naturam ac motum fluidi electrici investigandi. Commentatio prior », Novi commentarii Societatis Regiae Scientiarum Gottingensis, t. VIII, 1778 (lu le 21 février 1778)",
+    "url": "https://archive.org/details/s4id13296800"
+   },
+   "short": "Lichtenberg",
+   "status": "public",
+   "summary": "Lichtenberg voit une fine poussière de résine se ranger en étoiles sur le plateau électrisé de son électrophore ; en y pressant un papier noir enduit d'une matière visqueuse, il en tire des empreintes, « nouveau genre de typographie ».",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Figure_de_Lichtenberg"
+  },
+  "DEC1022": {
+   "authors": [
+    "Pasquier"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1804
+   },
+   "discipline": "Technique",
+   "id": "DEC1022",
+   "label": "Six copies d'un coup grâce au papier carboné",
+   "reference": {
+    "locator": "p. 108-109 (A.D. 1804, December 19, N° 2797 : « a leaf of carbonated paper »)",
+    "title": "Pasquier, brevet anglais n° 2797 du 19 décembre 1804, résumé dans Patents for Inventions. Abridgments of Specifications relating to Printing, Londres, Great Britain Patent Office, 1859",
+    "url": "https://archive.org/details/patentsforinven87offigoog"
+   },
+   "short": "Pasquier",
+   "status": "public",
+   "summary": "Pour son système d'écriture, Pasquier place une feuille de « papier carboné » entre chaque feuille et presse les caractères avec un style de métal : un seul geste produit six copies sur les feuilles du dessous.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Papier_carbone"
+  },
+  "DEC1023": {
+   "authors": [
+    "Thomas A. Edison"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1876
+   },
+   "discipline": "Technique",
+   "id": "DEC1023",
+   "label": "Impression autographique au stencil perforé",
+   "reference": {
+    "locator": "spécification, préambule ; année de la demande (13 mars 1876)",
+    "title": "T. A. Edison, « Improvement in Autographic Printing », brevet américain US 180,857 (demande du 13 mars 1876, délivré le 8 août 1876)",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US180857.pdf"
+   },
+   "short": "Edison",
+   "status": "public",
+   "summary": "Edison perfore une feuille de papier avec un stylet tenu comme une plume, puis imprime en faisant passer une encre semi-liquide permanente à travers les trous du stencil, dans une presse qui tient le stencil et la feuille.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Mim%C3%A9ographe"
+  },
+  "DEC1024": {
+   "authors": [
+    "Chester F. Carlson"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1938
+   },
+   "discipline": "Technique",
+   "id": "DEC1024",
+   "label": "Photographie électronique sur feuille isolante",
+   "reference": {
+    "locator": "spécification, fig. 1 ; année de la demande (8 septembre 1938)",
+    "title": "C. F. Carlson, « Electron Photography », brevet américain US 2,221,776 (demande du 8 septembre 1938, n° 228,905, délivré le 19 novembre 1940)",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US2221776.pdf"
+   },
+   "short": "Carlson",
+   "status": "public",
+   "summary": "Dans cette première demande, Carlson projette l'image d'un document sur une couche photoélectrique placée face à une feuille isolante, afin d'y former une image électrique destinée à la reproduction de textes et de dessins.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Chester_Carlson"
+  },
+  "DEC1025": {
+   "authors": [
+    "P. Selényi"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1938
+   },
+   "discipline": "Technique",
+   "id": "DEC1025",
+   "label": "Enregistrement électrographique des phénomènes rapides",
+   "reference": {
+    "locator": "vol. 9, n° 10, p. 637-641 (métadonnées Crossref)",
+    "title": "P. Selényi, « On the Electrographic Recording of Fast Electrical Phenomena », Journal of Applied Physics, vol. 9, n° 10, p. 637-641, 1938",
+    "url": "https://doi.org/10.1063/1.1710368"
+   },
+   "short": "Selényi",
+   "status": "public",
+   "summary": "Article de P. Selényi (laboratoire Tungsram, Újpest) sur l'enregistrement électrographique de phénomènes électriques rapides.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
   },
   "DEC103": {
    "authors": [
@@ -31334,6 +32254,379 @@
    "short": "Gamgee",
    "status": "public",
    "summary": "Gamgee rend la gaze absorbante en la blanchissant et enveloppe du coton absorbant dans cette gaze ; ces compresses boivent comme du buvard et peuvent être imprégnées d'iode, de borax ou de tanin."
+  },
+  "DEC983": {
+   "authors": [
+    "John R. Gammeter"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1937
+   },
+   "discipline": "Médecine",
+   "id": "DEC983",
+   "label": "Préservatifs en latex trempé à couches croisées (Gammeter)",
+   "reference": {
+    "locator": "Description (« methods for making dipped rubber articles, such as prophylactic rubber articles, finger cots, toy balloons ») ; texte lu sur la page Google Patents du brevet (le PDF n'a pas de couche texte) ; année retenue : date de dépôt, 1937",
+    "title": "J. R. Gammeter, « Dipped rubber article and method for making the same », brevet US 2,139,545, délivré le 6 décembre 1938 (demande du 11 mai 1937)",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US2139545.pdf"
+   },
+   "short": "Gammeter",
+   "status": "public",
+   "summary": "Gammeter décrit la fabrication d'articles en caoutchouc trempé, dont les préservatifs, en plongeant des formes dans du latex ; en inversant la rotation des formes entre deux trempages, il croise le « grain » des deux couches pour les rendre plus résistantes.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Pr%C3%A9servatif"
+  },
+  "DEC984": {
+   "authors": [
+    "Gabriele Falloppio"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1564
+   },
+   "discipline": "Médecine",
+   "id": "DEC984",
+   "label": "Fallope : un linge imbibé pour se préserver de la vérole",
+   "reference": {
+    "locator": "Chap. LXXXVIII « De praeservatione a carie Gallica » (« babeat linteolum ad mensuram glandis preparatum » ; « ego feci experimentum in centum, & mille hominibus ») ; OCR imparfait de l'édition originale",
+    "title": "G. Falloppio, De morbo gallico liber absolutissimus, Padoue, L. Bertelli, 1564",
+    "url": "https://archive.org/details/b33351053"
+   },
+   "short": "Fallope",
+   "status": "public",
+   "summary": "Fallope recommande, après le rapport, de placer sur le gland un petit linge préparé et imbibé d'un médicament, sous le prépuce, pour se préserver de la « carie gallique » ; il dit l'avoir essayé sur plus de mille hommes sans infection.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Gabriel_Fallope"
+  },
+  "DEC985": {
+   "authors": [
+    "Daniel Turner"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1717
+   },
+   "discipline": "Médecine",
+   "id": "DEC985",
+   "label": "Le « condum », meilleur préservatif des libertins (Turner)",
+   "reference": {
+    "locator": "Passage sur les moyens préventifs (« The Condum being the best, if not the only Preservative our Libertines have found out at present ») ; OCR de l'édition de 1717",
+    "title": "D. Turner, Syphilis. A practical dissertation on the venereal disease, Londres, R. Bonwicke et al., 1717",
+    "url": "https://archive.org/details/syphilispractica00turn"
+   },
+   "short": "Turner",
+   "status": "public",
+   "summary": "Le chirurgien londonien Daniel Turner note que le « condum » est le meilleur, sinon le seul, préservatif que les libertins aient trouvé contre la vérole, mais qu'il émousse la sensation."
+  },
+  "DEC986": {
+   "authors": [
+    "Philip Schidrowitz"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1922
+   },
+   "discipline": "Médecine",
+   "id": "DEC986",
+   "label": "Vulcaniser le latex sans le coaguler (Schidrowitz)",
+   "reference": {
+    "locator": "Description (« rubber latex may be vulcanized while in the substantially uncoagulated state » ; « building up a continuous film from the vulcanized fluid ») ; texte lu sur la page Google Patents ; année retenue : date de dépôt, 1922",
+    "title": "P. Schidrowitz, « Rubber composition and method of making the same », brevet US 1,443,149, délivré le 23 janvier 1923 (demande du 2 février 1922)",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US1443149.pdf"
+   },
+   "short": "Schidrowitz",
+   "status": "public",
+   "summary": "Schidrowitz vulcanise le latex de caoutchouc à l'état liquide, rendu alcalin par exemple avec de l'ammoniac, et obtient un fluide de caoutchouc vulcanisé dont on peut tirer des films continus."
+  },
+  "DEC987": {
+   "authors": [
+    "John R. Gammeter"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1930
+   },
+   "discipline": "Médecine",
+   "id": "DEC987",
+   "label": "Machine à tremper des articles directement dans le latex (Gammeter)",
+   "reference": {
+    "locator": "Description (« Heretofore, the only commercially practical procedure for making dipped rubber goods has been to provide a solution of crude rubber in a solvent such as naptha ») ; texte lu sur la page Google Patents ; année retenue : date de dépôt, 1930",
+    "title": "J. R. Gammeter, « Method and apparatus for making dipped rubber articles », brevet US 2,021,299, délivré le 19 novembre 1935 (demande du 20 janvier 1930)",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US2021299.pdf"
+   },
+   "short": "Gammeter",
+   "status": "public",
+   "summary": "Gammeter conçoit une installation à convoyeur qui trempe des formes dans du latex, les sèche et les vulcanise, pour remplacer le trempage dans une solution de caoutchouc dans le naphte, inflammable et coûteuse."
+  },
+  "DEC988": {
+   "authors": [
+    "Henry D. Dakin"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1915
+   },
+   "discipline": "Médecine",
+   "id": "DEC988",
+   "label": "La solution d'hypochlorite neutralisée pour les plaies (Dakin)",
+   "reference": {
+    "locator": "p. 151-152 (« Il était donc utile de trouver le moyen de préparer un hypochlorite de composition constante » ; « 200g de chlorure de chaux sont mêlés à 10l d'eau ») ; OCR archive.org ; version anglaise : BMJ, 1915, vol. 2, n° 2852, p. 318-320, DOI 10.1136/bmj.2.2852.318 (métadonnées Crossref vérifiées, texte non lu)",
+    "title": "H. D. Dakin, « Sur certaines substances chlorées antiseptiques propres au traitement des plaies », Comptes rendus hebdomadaires des séances de l'Académie des sciences, t. 161, séance du 9 août 1915 (note présentée le 2 août), p. 150-153",
+    "url": "https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1915-08-09_161_6"
+   },
+   "short": "Dakin",
+   "status": "public",
+   "summary": "Dakin prépare un hypochlorite de composition constante, à partir de chlorure de chaux et de carbonate de soude neutralisés par l'acide borique ; cette solution à environ 0,5 % irrigue les plaies infectées sans irriter la peau.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Solution_de_Dakin"
+  },
+  "DEC989": {
+   "authors": [
+    "Carl Wilhelm Scheele"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1774
+   },
+   "discipline": "Médecine",
+   "id": "DEC989",
+   "label": "L'acide muriatique déphlogistiqué (chlore) décolore les végétaux (Scheele)",
+   "reference": {
+    "locator": "Sections XXIV-XXV, p. 70-71 de la traduction (« Paper coloured with lacmus became nearly white; all vegetable red, blue, and yellow flowers grew likewise white ») ; traduction anglaise, original suédois (Kongl. Vetenskaps Academiens Handlingar, 1774) non consulté",
+    "title": "C. W. Scheele, « On manganese, manganesium, or magnesia vitrariorum » (1774), dans The chemical essays of Charles-William Scheele, traduits des mémoires de l'Académie des sciences de Stockholm, Londres, Scott, Greenwood, 1901",
+    "url": "https://archive.org/details/chemicalessaysof00scheuoft"
+   },
+   "short": "Scheele",
+   "status": "public",
+   "summary": "En étudiant la manganèse (dioxyde de manganèse), Scheele obtient en la chauffant avec l'acide muriatique un fluide aérien jaune, l'acide muriatique déphlogistiqué, qui blanchit le papier de tournesol, les fleurs et les végétaux verts.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Carl_Wilhelm_Scheele"
+  },
+  "DEC990": {
+   "authors": [
+    "Louis-Bernard Guyton de Morveau"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1801
+   },
+   "discipline": "Médecine",
+   "id": "DEC990",
+   "label": "Désinfecter l'air par les fumigations d'acide muriatique oxygéné (Guyton de Morveau)",
+   "reference": {
+    "locator": "§ 114-115 (« La découverte de l'acide muriatique oxigéné [...] deviendra, j'ose le prédire, le spécifique le plus sûr, le préservatif le plus familier ») ; OCR de l'édition de 1801",
+    "title": "L.-B. Guyton de Morveau, Traité des moyens de désinfecter l'air, de prévenir la contagion, et d'en arrêter les progrès, Paris, Bernard, 1801",
+    "url": "https://archive.org/details/traitdesmoyensde00guyt"
+   },
+   "short": "Guyton de Morveau",
+   "status": "public",
+   "summary": "Guyton de Morveau rassemble ses expériences sur l'air putride et conclut que l'acide muriatique oxygéné (le chlore) est le plus puissant moyen de désinfecter l'air et de prévenir la contagion, dans les hôpitaux, prisons et lazarets.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Louis-Bernard_Guyton-Morveau"
+  },
+  "DEC991": {
+   "authors": [
+    "Antoine-Germain Labarraque"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1825
+   },
+   "discipline": "Médecine",
+   "id": "DEC991",
+   "label": "Les chlorures de soude et de chaux comme désinfectants (Labarraque)",
+   "reference": {
+    "locator": "Introduction (« propager ces puissans désinfectans dans les Antilles ») ; observation p. 22 (pansement « avec de la charpie imprégnée du même liquide étendu dans quatre parties d'eau ») ; OCR de l'édition de 1825",
+    "title": "A.-G. Labarraque, De l'emploi des chlorures d'oxide de sodium et de chaux, Paris, chez l'auteur et Mme Huzard, 1825",
+    "url": "https://archive.org/details/b30362374"
+   },
+   "short": "Labarraque",
+   "status": "public",
+   "summary": "Le pharmacien Labarraque publie une instruction sur l'emploi des chlorures d'oxyde de sodium et de chaux pour désinfecter cadavres, latrines, salles de malades et plaies gangreneuses, avec des observations de chirurgiens parisiens.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Antoine_Germain_Labarraque"
+  },
+  "DEC992": {
+   "authors": [
+    "Henry W. Seely"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1881
+   },
+   "discipline": "Technique",
+   "id": "DEC992",
+   "label": "Le fer à repasser électrique (Seely)",
+   "reference": {
+    "locator": "Description (« to utilize electric currents [...] for the purpose of heating flat-irons, fluting-irons » ; « a resistance, preferably of carbon ») ; texte lu sur la page Google Patents ; année retenue : date de dépôt, 1881",
+    "title": "H. W. Seely, « Electric flat-iron », brevet US 259,054, délivré le 6 juin 1882 (demande du 8 décembre 1881)",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US259054.pdf"
+   },
+   "short": "Seely",
+   "status": "public",
+   "summary": "Seely loge près de la semelle du fer une résistance en carbone, isolée par du plâtre ; le courant d'un réseau d'éclairage électrique, pris dans une douille de lampe, chauffe ainsi fers à repasser et fers à tuyauter.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Fer_%C3%A0_repasser"
+  },
+  "DEC993": {
+   "authors": [
+    "John Taggart"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1856
+   },
+   "discipline": "Technique",
+   "id": "DEC993",
+   "label": "Le fer à braises avec soufflet (Taggart)",
+   "reference": {
+    "locator": "Description (« in the form of a box, or with a furnace or chamber a, for the reception of charcoal or other fuel » ; « bellows G ») ; texte lu sur la page Google Patents ; date de dépôt non indiquée, année retenue : délivrance, 1856",
+    "title": "J. Taggart, « Furnace smoothing-iron », brevet US 15,723, daté du 9 septembre 1856",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US15723.pdf"
+   },
+   "short": "Taggart",
+   "status": "public",
+   "summary": "Taggart brevette un fer en forme de boîte dont le foyer reçoit du charbon de bois ; un couvercle à cheminée et un petit soufflet actionné par la poignée attisent le feu pendant le repassage."
+  },
+  "DEC994": {
+   "authors": [
+    "Robert Drake"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1865
+   },
+   "discipline": "Technique",
+   "id": "DEC994",
+   "label": "Le fer chauffé au gaz par un tuyau souple (Drake)",
+   "reference": {
+    "locator": "Description (« a sad-iron, to be heated by the combustion of gas in the interior portion thereof, and supplied thereto through any suitable flexible pipe ») ; texte lu sur la page Google Patents ; date de dépôt non indiquée, année retenue : délivrance, 1865",
+    "title": "R. Drake, « Improvement in sad-irons », brevet US 48,129, daté du 6 juin 1865",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US48129.pdf"
+   },
+   "short": "Drake",
+   "status": "public",
+   "summary": "Drake améliore le fer chauffé par la combustion du gaz d'éclairage dans sa chambre intérieure, alimenté par un tuyau souple ; une sole inclinée guide la flamme le long de la semelle pour mieux brûler le gaz."
+  },
+  "DEC995": {
+   "authors": [
+    "Mary F. Potts"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1870
+   },
+   "discipline": "Technique",
+   "id": "DEC995",
+   "label": "Le fer isolé à deux pointes (Mary Potts)",
+   "reference": {
+    "locator": "Description (« filled with a material, D, which is a non-conductor of heat [...] such as plaster of paris, cement, clay ») ; texte lu sur la page Google Patents ; date de dépôt non indiquée (signature du 24 mars 1870), année retenue : délivrance, 1870",
+    "title": "M. F. Potts, « Improved sad-iron », brevet US 103,501, daté du 24 mai 1870",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US103501.pdf"
+   },
+   "short": "Potts",
+   "status": "public",
+   "summary": "Mary Potts brevette un fer à deux pointes dont le dessus et les côtés sont enrobés d'une matière isolante (plâtre, ciment, argile), si bien que la chaleur ne sort que par la semelle et que la poignée en bois ne brûle pas la main."
+  },
+  "DEC996": {
+   "authors": [
+    "Edmund Cartwright"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1785
+   },
+   "discipline": "Technique",
+   "id": "DEC996",
+   "label": "Le métier à tisser mécanique (Cartwright)",
+   "reference": {
+    "locator": "p. 21, A.D. 1785, April 4 (« It is worked by a mechanical force » ; « the web winds up gradually as it is woven ») ; résumé officiel citant la description du breveté ; année retenue : date du brevet (pas de date de dépôt à cette époque)",
+    "title": "E. Cartwright, brevet anglais n° 1470 du 4 avril 1785 (vertical power loom), résumé dans Patents for inventions. Abridgments of specifications relating to weaving, Londres, Great Seal Patent Office (B. Woodcroft), 1861",
+    "url": "https://archive.org/details/patentsforinvent11grea"
+   },
+   "short": "Cartwright",
+   "status": "public",
+   "summary": "Cartwright brevette un métier mû par une force mécanique : la chaîne est tendue verticalement, la navette est lancée par un ressort, un pendule ou un marteau, et la toile s'enroule à mesure qu'elle est tissée.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Edmond_Cartwright"
+  },
+  "DEC997": {
+   "authors": [
+    "John Kay"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1733
+   },
+   "discipline": "Technique",
+   "id": "DEC997",
+   "label": "La navette volante (Kay)",
+   "reference": {
+    "locator": "p. 3-4, A.D. 1733, May 26 (« by a small pull at the cord casts or moves the said new invented shuttle from side to side at pleasure ») ; résumé officiel citant le brevet",
+    "title": "J. Kay, brevet anglais n° 542 du 26 mai 1733, résumé dans Patents for inventions. Abridgments of specifications relating to weaving, Londres, Great Seal Patent Office (B. Woodcroft), 1861",
+    "url": "https://archive.org/details/patentsforinvent11grea"
+   },
+   "short": "Kay",
+   "status": "public",
+   "summary": "Kay brevette une navette plus légère, montée sur roulettes, que le tisserand assis au milieu du métier lance d'un côté à l'autre en tirant une petite corde, ce qui permet de tisser vite des étoffes larges.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Navette_%28tissage%29"
+  },
+  "DEC998": {
+   "authors": [
+    "Lewis Paul"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1738
+   },
+   "discipline": "Technique",
+   "id": "DEC998",
+   "label": "La filature par cylindres étireurs (Paul)",
+   "reference": {
+    "locator": "p. 122-123 (« a succession of other Rowlers, Cillinders, or Cones moveing proportionably faster than the first ») ; texte de la spécification reproduit par Baines",
+    "title": "L. Paul, brevet anglais du 24 juin 1738 « for the spinning of wool and cotton », spécification reproduite dans E. Baines, History of the cotton manufacture in Great Britain, Londres, H. Fisher, R. Fisher et P. Jackson, 1835",
+    "url": "https://archive.org/details/historyofcottonm00bain"
+   },
+   "short": "Paul",
+   "status": "public",
+   "summary": "Le brevet de Lewis Paul décrit une machine qui file la laine ou le coton en faisant passer la mèche entre des paires de cylindres tournant de plus en plus vite, qui l'étirent à la finesse voulue.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Lewis_Paul"
+  },
+  "DEC999": {
+   "authors": [
+    "John Kay",
+    "Joseph Stell"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1745
+   },
+   "discipline": "Technique",
+   "id": "DEC999",
+   "label": "Un métier à rubans mené par un arbre à cames (Kay et Stell)",
+   "reference": {
+    "locator": "p. 5-6, A.D. 1745, April 18 (« sundry tapits, which [...] performs the office of treading the necessary treadles, and moves the batting or lath ») ; résumé officiel citant le brevet (nom imprimé « Steel » dans le titre de la notice, « Stell » dans l'index)",
+    "title": "J. Kay et J. Stell, brevet anglais n° 612 du 18 avril 1745, résumé dans Patents for inventions. Abridgments of specifications relating to weaving, Londres, Great Seal Patent Office (B. Woodcroft), 1861",
+    "url": "https://archive.org/details/patentsforinvent11grea"
+   },
+   "short": "Kay, Stell",
+   "status": "public",
+   "summary": "Kay et Stell ajoutent au métier hollandais à rubans un arbre tournant muni de cames qui abaisse les marches et meut le battant, de sorte que le métier tisse ou s'arrête à volonté par un levier.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
   }
  }
 }

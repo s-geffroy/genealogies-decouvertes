@@ -1,0 +1,41 @@
+{
+ "id": "javel",
+ "title": "Eau de Javel et désinfectants chlorés",
+ "kind": "invention",
+ "discipline": "Médecine",
+ "question": "Comment en est-on venu à désinfecter les plaies avec une solution d'hypochlorite (liqueur de Dakin) ?",
+ "target": "DEC988",
+ "source_recipe": "GEN-JAVEL-150",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Le chlore et le blanchiment",
+   "milestones": [
+    "DEC989",
+    "DEC721"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Désinfecter l'air, les salles et les mains",
+   "milestones": [
+    "DEC990",
+    "DEC991",
+    "DEC084"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Le chlore dans l'eau potable",
+   "milestones": [
+    "DEC650",
+    "DEC653"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

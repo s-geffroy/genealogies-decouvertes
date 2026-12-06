@@ -1,0 +1,33 @@
+{
+ "id": "fer_a_repasser",
+ "title": "Fer à repasser électrique",
+ "kind": "invention",
+ "discipline": "Technique",
+ "question": "Comment en est-on venu au fer à repasser chauffé par l'électricité ?",
+ "target": "DEC992",
+ "source_recipe": "GEN-FER_A_REPASSER-151",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Le fer chauffé au feu, au charbon ou au gaz",
+   "milestones": [
+    "DEC993",
+    "DEC994",
+    "DEC995"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "La chaleur électrique",
+   "milestones": [
+    "DEC267",
+    "DEC266"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "id": "presse_quotidienne",
+ "title": "Presse quotidienne et rotative",
+ "kind": "invention",
+ "discipline": "Communication",
+ "question": "Comment en est-on venu à imprimer les journaux sur des cylindres tournants ?",
+ "target": "DEC1014",
+ "source_recipe": "GEN-PRESSE_QUOTIDIENNE-155",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Le journal quotidien",
+   "milestones": [
+    "DEC175",
+    "DEC1015"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "De la presse à platine au cylindre",
+   "milestones": [
+    "DEC1016",
+    "DEC1017",
+    "DEC1018",
+    "DEC1019"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

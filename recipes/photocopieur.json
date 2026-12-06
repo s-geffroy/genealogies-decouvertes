@@ -1,0 +1,40 @@
+{
+ "id": "photocopieur",
+ "title": "Photocopieur et xérographie",
+ "kind": "invention",
+ "discipline": "Technique",
+ "question": "Comment en est-on venu à copier un document avec de la lumière, des charges électriques et de la poudre ?",
+ "target": "DEC1020",
+ "source_recipe": "GEN-PHOTOCOPIEUR-156",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Images électrostatiques",
+   "milestones": [
+    "DEC1021",
+    "DEC1025",
+    "DEC1024"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "La photoconductivité",
+   "milestones": [
+    "DEC208"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Copier le bureau sans presse",
+   "milestones": [
+    "DEC1022",
+    "DEC1023"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

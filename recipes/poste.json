@@ -1,0 +1,39 @@
+{
+ "id": "poste",
+ "title": "Poste et timbre",
+ "kind": "service",
+ "discipline": "Communication",
+ "question": "Comment en est-on venu au port payé d'avance, uniforme et bon marché ?",
+ "target": "DEC1008",
+ "source_recipe": "GEN-POSTE-154",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Relais d'État",
+   "milestones": [
+    "DEC1009"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Postes urbaines à bas prix",
+   "milestones": [
+    "DEC1010",
+    "DEC1012",
+    "DEC1013"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Le port d'un penny",
+   "milestones": [
+    "DEC1011"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur le service."
+ }
+}

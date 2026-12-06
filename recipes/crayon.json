@@ -1,0 +1,33 @@
+{
+ "id": "crayon",
+ "title": "Crayon à papier",
+ "kind": "invention",
+ "discipline": "Technique",
+ "question": "Comment en est-on venu au crayon à mine de graphite et d'argile cuite ?",
+ "target": "DEC1003",
+ "source_recipe": "GEN-CRAYON-153",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Le graphite anglais et le crayon de bois",
+   "milestones": [
+    "DEC1004",
+    "DEC1005",
+    "DEC1006"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "La chimie de la plombagine",
+   "milestones": [
+    "DEC1007",
+    "DEC639"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

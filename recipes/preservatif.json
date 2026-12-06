@@ -1,0 +1,34 @@
+{
+ "id": "preservatif",
+ "title": "Préservatif masculin",
+ "kind": "invention",
+ "discipline": "Médecine",
+ "question": "Comment en est-on venu au préservatif en latex fabriqué par trempage ?",
+ "target": "DEC983",
+ "source_recipe": "GEN-PRESERVATIF-149",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Se préserver de la vérole",
+   "milestones": [
+    "DEC984",
+    "DEC985"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Du caoutchouc vulcanisé au latex trempé",
+   "milestones": [
+    "DEC857",
+    "DEC486",
+    "DEC986",
+    "DEC987"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

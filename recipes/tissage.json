@@ -1,0 +1,34 @@
+{
+ "id": "tissage",
+ "title": "Filature et tissage mécaniques du coton",
+ "kind": "invention",
+ "discipline": "Technique",
+ "question": "Comment en est-on venu au métier à tisser mécanique ?",
+ "target": "DEC996",
+ "source_recipe": "GEN-TISSAGE-152",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Mécaniser le métier à tisser",
+   "milestones": [
+    "DEC997",
+    "DEC999"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Mécaniser la filature",
+   "milestones": [
+    "DEC998",
+    "DEC1000",
+    "DEC1001",
+    "DEC1002"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}
