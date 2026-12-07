@@ -1,0 +1,34 @@
+{
+ "id": "froid_absorption",
+ "title": "Le froid par absorption",
+ "kind": "invention",
+ "discipline": "Thermodynamique appliquée",
+ "question": "Comment est-on arrivé à produire de la glace en faisant absorber puis relâcher un gaz comme l'ammoniac ?",
+ "target": "DEC717",
+ "source_recipe": "GEN-FROID_ABSORPTION-206",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Le froid par évaporation",
+   "milestones": [
+    "DEC713",
+    "DEC1317",
+    "DEC714"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "L'ammoniac absorbé puis liquéfié",
+   "milestones": [
+    "DEC1318",
+    "DEC423",
+    "DEC1319"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "id": "selenium",
+ "title": "La photosensibilité du sélénium",
+ "kind": "decouverte",
+ "discipline": "Physique",
+ "question": "Comment a-t-on découvert que la lumière change la résistance électrique du sélénium ?",
+ "target": "DEC208",
+ "source_recipe": "GEN-SELENIUM-207",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Le sélénium, corps nouveau",
+   "milestones": [
+    "DEC1320",
+    "DEC1322"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Conduction et lumière",
+   "milestones": [
+    "DEC1321",
+    "DEC892"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Essais des câbles télégraphiques",
+   "milestones": [
+    "DEC1323"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

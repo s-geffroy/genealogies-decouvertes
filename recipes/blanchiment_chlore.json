@@ -1,0 +1,39 @@
+{
+ "id": "blanchiment_chlore",
+ "title": "Blanchiment au chlore",
+ "kind": "invention",
+ "discipline": "Chimie",
+ "question": "Comment est-on passé du blanchiment des toiles sur le pré au blanchiment rapide par le chlore ?",
+ "target": "DEC721",
+ "source_recipe": "GEN-BLANCHIMENT_CHLORE-214",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Le gaz qui décolore : de Scheele à Berthollet",
+   "milestones": [
+    "DEC989",
+    "DEC1349"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "L'oxygène, principe des acides",
+   "milestones": [
+    "DEC118"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Techniques de laboratoire et de blanchisserie",
+   "milestones": [
+    "DEC1350",
+    "DEC1351"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "id": "hypocauste",
+ "title": "Hypocauste et bains chauffés",
+ "kind": "invention",
+ "discipline": "Architecture",
+ "question": "Comment les Anciens en sont-ils venus à chauffer des salles de bains par un foyer placé sous le sol ?",
+ "target": "DEC953",
+ "source_recipe": "GEN-HYPOCAUSTE-216",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Bains chauds et étuves grecs",
+   "milestones": [
+    "DEC1357",
+    "DEC1358",
+    "DEC1359"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Salles chauffées par un foyer ou la vapeur",
+   "milestones": [
+    "DEC1361",
+    "DEC1360"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

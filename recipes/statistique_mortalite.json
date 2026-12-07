@@ -1,0 +1,35 @@
+{
+ "id": "statistique_mortalite",
+ "title": "Compter les morts : les bulletins de mortalité",
+ "kind": "decouverte",
+ "discipline": "Démographie / Statistique",
+ "question": "Comment John Graunt a-t-il pu tirer des régularités des listes de décès de Londres ?",
+ "target": "DEC769",
+ "source_recipe": "GEN-STATISTIQUE_MORTALITE-226",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Registres paroissiaux et bulletins de mortalité",
+   "milestones": [
+    "DEC1395",
+    "DEC1396",
+    "DEC1397",
+    "DEC1399",
+    "DEC1400"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "L'histoire naturelle selon Bacon",
+   "milestones": [
+    "DEC1280",
+    "DEC1398"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

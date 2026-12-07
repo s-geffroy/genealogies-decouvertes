@@ -1,0 +1,41 @@
+{
+ "id": "effet_doppler",
+ "title": "L'effet Doppler",
+ "kind": "decouverte",
+ "discipline": "Physique et astronomie",
+ "question": "Comment en est-on venu à prévoir que le mouvement d'une source change la couleur de sa lumière ou la hauteur de son son ?",
+ "target": "DEC129",
+ "source_recipe": "GEN-EFFET_DOPPLER-223",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Vitesse de la lumière et aberration",
+   "milestones": [
+    "DEC1248",
+    "DEC1249"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Lumière ondulatoire et couleurs",
+   "milestones": [
+    "DEC1254",
+    "DEC1387"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Étoiles doubles colorées",
+   "milestones": [
+    "DEC1385",
+    "DEC1386",
+    "DEC1388"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

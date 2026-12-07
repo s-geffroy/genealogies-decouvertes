@@ -1,0 +1,42 @@
+{
+ "id": "calorimetrie",
+ "title": "La calorimétrie de Lavoisier et Laplace",
+ "kind": "decouverte",
+ "discipline": "Physique et chimie de la chaleur",
+ "question": "Comment Lavoisier et Laplace en sont-ils venus à mesurer la chaleur de la combustion et de la respiration ?",
+ "target": "DEC120",
+ "source_recipe": "GEN-CALORIMETRIE-218",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Mesurer la chaleur des corps",
+   "milestones": [
+    "DEC1362",
+    "DEC1366"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "La respiration altère l'air",
+   "milestones": [
+    "DEC113",
+    "DEC1363",
+    "DEC116",
+    "DEC1364"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "La combustion selon Lavoisier",
+   "milestones": [
+    "DEC1365",
+    "DEC118"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

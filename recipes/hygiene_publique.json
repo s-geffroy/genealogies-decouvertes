@@ -1,0 +1,41 @@
+{
+ "id": "hygiene_publique",
+ "title": "L'hygiène publique : le rapport Chadwick",
+ "kind": "service",
+ "discipline": "Santé publique",
+ "question": "Comment Chadwick en est-il venu à faire de l'assainissement des villes une mission publique ?",
+ "target": "DEC658",
+ "source_recipe": "GEN-HYGIENE_PUBLIQUE-237",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Médecins et casernes, villes et fièvres",
+   "milestones": [
+    "DEC1441",
+    "DEC1442",
+    "DEC1443"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "L'hygiène publique en France",
+   "milestones": [
+    "DEC657",
+    "DEC1446"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Les enquêtes de la commission des pauvres",
+   "milestones": [
+    "DEC1444",
+    "DEC1445"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur le service."
+ }
+}

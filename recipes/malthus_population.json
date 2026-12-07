@@ -1,0 +1,41 @@
+{
+ "id": "malthus_population",
+ "title": "Principe de population",
+ "kind": "decouverte",
+ "discipline": "Économie politique / démographie",
+ "question": "Comment Malthus est-il parvenu à opposer la croissance de la population aux moyens de subsistance ?",
+ "target": "DEC075",
+ "source_recipe": "GEN-MALTHUS_POPULATION-231",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Arithmétique de la population",
+   "milestones": [
+    "DEC1418",
+    "DEC765"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Économie politique écossaise",
+   "milestones": [
+    "DEC1417",
+    "DEC029"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Perfectibilité et égalité",
+   "milestones": [
+    "DEC1419",
+    "DEC1420",
+    "DEC1421"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "id": "airs_priestley",
+ "title": "Les différentes espèces d'air de Priestley",
+ "kind": "decouverte",
+ "discipline": "Chimie",
+ "question": "Comment Priestley en est-il venu à distinguer et étudier de nombreuses « espèces d'air » ?",
+ "target": "DEC377",
+ "source_recipe": "GEN-AIRS_PRIESTLEY-210",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Recueillir et mesurer les airs",
+   "milestones": [
+    "DEC113",
+    "DEC115",
+    "DEC1332"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "L'air fixe et ses propriétés",
+   "milestones": [
+    "DEC114",
+    "DEC1037",
+    "DEC1333",
+    "DEC1334"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "id": "sucre_hepatique",
+ "title": "Le foie fabrique du sucre",
+ "kind": "decouverte",
+ "discipline": "Physiologie",
+ "question": "Comment Claude Bernard en est-il venu à montrer que le foie produit du sucre, même chez un animal nourri de viande ?",
+ "target": "DEC350",
+ "source_recipe": "GEN-SUCRE_HEPATIQUE-235",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Digérer l'amidon en sucre",
+   "milestones": [
+    "DEC1432",
+    "DEC1433",
+    "DEC1437"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "L'animal fabrique-t-il ses principes ?",
+   "milestones": [
+    "DEC120",
+    "DEC1434",
+    "DEC1431",
+    "DEC1436"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Les expériences de Bernard",
+   "milestones": [
+    "DEC1435"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

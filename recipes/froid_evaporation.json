@@ -1,0 +1,39 @@
+{
+ "id": "froid_evaporation",
+ "title": "Le froid produit par l'évaporation",
+ "kind": "decouverte",
+ "discipline": "Physique de la chaleur",
+ "question": "Comment William Cullen a-t-il montré que l'évaporation des liquides produit du froid ?",
+ "target": "DEC713",
+ "source_recipe": "GEN-FROID_EVAPORATION-221",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Le thermomètre",
+   "milestones": [
+    "DEC967"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Liquides volatils et mélanges frigorifiques",
+   "milestones": [
+    "DEC1374",
+    "DEC1375"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Le thermomètre mouillé",
+   "milestones": [
+    "DEC1376",
+    "DEC1377"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

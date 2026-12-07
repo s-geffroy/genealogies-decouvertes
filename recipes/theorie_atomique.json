@@ -35,6 +35,13 @@
     "DEC898",
     "DEC1167"
    ]
+  },
+  {
+   "id": "f4",
+   "label": "Autres travaux cités",
+   "milestones": [
+    "DEC1366"
+   ]
   }
  ],
  "status": "candidat",

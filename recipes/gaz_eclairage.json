@@ -1,0 +1,33 @@
+{
+ "id": "gaz_eclairage",
+ "title": "L'éclairage au gaz de houille",
+ "kind": "invention",
+ "discipline": "Énergie / Éclairage",
+ "question": "Comment en est-on venu à éclairer usines et rues avec le gaz tiré de la houille ?",
+ "target": "DEC948",
+ "source_recipe": "GEN-GAZ_ECLAIRAGE-212",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "L'« esprit » inflammable de la houille",
+   "milestones": [
+    "DEC1340",
+    "DEC113",
+    "DEC1341"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Industrie de la distillation de la houille",
+   "milestones": [
+    "DEC1342",
+    "DEC1343"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

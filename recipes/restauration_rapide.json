@@ -23,6 +23,13 @@
     "DEC1131",
     "DEC1133"
    ]
+  },
+  {
+   "id": "f3",
+   "label": "Conserver les aliments",
+   "milestones": [
+    "DEC702"
+   ]
   }
  ],
  "status": "candidat",

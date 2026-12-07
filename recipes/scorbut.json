@@ -1,0 +1,40 @@
+{
+ "id": "scorbut",
+ "title": "Le scorbut et les agrumes",
+ "kind": "decouverte",
+ "discipline": "Médecine / Nutrition",
+ "question": "Comment a-t-on compris que le scorbut se guérit par les fruits et les végétaux frais ?",
+ "target": "DEC391",
+ "source_recipe": "GEN-SCORBUT-228",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Récits de navigation",
+   "milestones": [
+    "DEC1404",
+    "DEC1406"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Premiers traités médicaux",
+   "milestones": [
+    "DEC1405",
+    "DEC1407"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Végétaux frais et agrumes",
+   "milestones": [
+    "DEC1408",
+    "DEC1409"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

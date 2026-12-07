@@ -1,0 +1,40 @@
+{
+ "id": "electricite_animale",
+ "title": "L'électricité animale de Galvani",
+ "kind": "decouverte",
+ "discipline": "Physiologie et électricité",
+ "question": "Comment Galvani en est-il venu à attribuer la contraction musculaire à une électricité propre aux animaux ?",
+ "target": "DEC366",
+ "source_recipe": "GEN-ELECTRICITE_ANIMALE-234",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "L'électricité de laboratoire",
+   "milestones": [
+    "DEC364",
+    "DEC365"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Les poissons électriques",
+   "milestones": [
+    "DEC1428",
+    "DEC1429"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "L'électricité et le corps humain",
+   "milestones": [
+    "DEC1427",
+    "DEC1430"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

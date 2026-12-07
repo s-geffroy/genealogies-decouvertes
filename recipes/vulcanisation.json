@@ -1,0 +1,40 @@
+{
+ "id": "vulcanisation",
+ "title": "Vulcanisation du caoutchouc",
+ "kind": "invention",
+ "discipline": "Chimie industrielle",
+ "question": "Comment est-on parvenu à rendre le caoutchouc insensible à la chaleur et au froid ?",
+ "target": "DEC486",
+ "source_recipe": "GEN-VULCANISATION-205",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Le caoutchouc, matière nouvelle",
+   "milestones": [
+    "DEC855"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Tissus caoutchoutés et mise en œuvre",
+   "milestones": [
+    "DEC856",
+    "DEC1314"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Stabiliser le caoutchouc (acides, soufre)",
+   "milestones": [
+    "DEC1315",
+    "DEC1316",
+    "DEC857"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

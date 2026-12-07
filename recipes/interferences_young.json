@@ -1,0 +1,41 @@
+{
+ "id": "interferences_young",
+ "title": "Young et le principe d'interférence",
+ "kind": "decouverte",
+ "discipline": "Optique",
+ "question": "Comment Thomas Young en est-il venu à expliquer les couleurs de la lumière par la superposition des ondes ?",
+ "target": "DEC153",
+ "source_recipe": "GEN-INTERFERENCES_YOUNG-236",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "La lumière comme onde",
+   "milestones": [
+    "DEC056",
+    "DEC1254",
+    "DEC1438"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Couleurs et franges observées",
+   "milestones": [
+    "DEC1253",
+    "DEC1255"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Le son et la superposition",
+   "milestones": [
+    "DEC1439",
+    "DEC1440"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

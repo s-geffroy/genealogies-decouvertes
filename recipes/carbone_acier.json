@@ -1,0 +1,39 @@
+{
+ "id": "carbone_acier",
+ "title": "Le carbone, clé du fer, de l'acier et de la fonte",
+ "kind": "decouverte",
+ "discipline": "Chimie / Métallurgie",
+ "question": "Comment a-t-on compris que le carbone fait la différence entre fer, acier et fonte ?",
+ "target": "DEC639",
+ "source_recipe": "GEN-CARBONE_ACIER-209",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Métallurgie de la cémentation",
+   "milestones": [
+    "DEC637"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Analyse chimique du fer et de la plombagine",
+   "milestones": [
+    "DEC1329",
+    "DEC1330",
+    "DEC1007"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Chimie des gaz et de l'eau",
+   "milestones": [
+    "DEC1331"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

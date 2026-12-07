@@ -1,0 +1,39 @@
+{
+ "id": "barometre",
+ "title": "Le baromètre de Torricelli",
+ "kind": "decouverte",
+ "discipline": "Physique",
+ "question": "Comment Torricelli en est-il venu à expliquer le vide du tube de mercure par le poids de l'air ?",
+ "target": "DEC110",
+ "source_recipe": "GEN-BAROMETRE-220",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Le refus du vide",
+   "milestones": [
+    "DEC1260"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Galilée et ses correspondants",
+   "milestones": [
+    "DEC1261",
+    "DEC1373",
+    "DEC1372"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "La hauteur de l'atmosphère",
+   "milestones": [
+    "DEC1371"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

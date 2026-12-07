@@ -1,0 +1,34 @@
+{
+ "id": "force_centrifuge",
+ "title": "Force centrifuge",
+ "kind": "decouverte",
+ "discipline": "Mécanique",
+ "question": "Comment Huygens est-il parvenu aux lois de la force centrifuge et de l'horloge à pendule cycloïdal ?",
+ "target": "DEC150",
+ "source_recipe": "GEN-FORCE_CENTRIFUGE-233",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Mouvement circulaire et tendance à s'éloigner du centre",
+   "milestones": [
+    "DEC022",
+    "DEC1262",
+    "DEC1426"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Chute des graves et cycloïde",
+   "milestones": [
+    "DEC149",
+    "DEC1424",
+    "DEC1425"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

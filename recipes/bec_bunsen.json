@@ -1,0 +1,39 @@
+{
+ "id": "bec_bunsen",
+ "title": "Le bec Bunsen",
+ "kind": "invention",
+ "discipline": "Chimie / Instruments de laboratoire",
+ "question": "Comment est-on arrivé à une flamme de gaz chaude, sans suie, réglable par l'air ?",
+ "target": "DEC951",
+ "source_recipe": "GEN-BEC_BUNSEN-229",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Le gaz d'éclairage",
+   "milestones": [
+    "DEC948"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Mélanges explosifs et propagation de la flamme",
+   "milestones": [
+    "DEC1411",
+    "DEC1412"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Brûleurs à gaz prémélangés",
+   "milestones": [
+    "DEC1410",
+    "DEC1413"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

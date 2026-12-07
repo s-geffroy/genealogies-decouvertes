@@ -1,0 +1,34 @@
+{
+ "id": "liquefaction_gaz",
+ "title": "La liquéfaction des gaz",
+ "kind": "decouverte",
+ "discipline": "Chimie physique",
+ "question": "Comment est-on parvenu à changer un gaz comme le chlore en liquide ?",
+ "target": "DEC423",
+ "source_recipe": "GEN-LIQUEFACTION_GAZ-224",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Le chlore et son hydrate",
+   "milestones": [
+    "DEC989",
+    "DEC990",
+    "DEC1391"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Froid, compression et chaleur en vase clos",
+   "milestones": [
+    "DEC1389",
+    "DEC1390",
+    "DEC1392"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "id": "acier_creuset",
+ "title": "L'acier fondu au creuset",
+ "kind": "invention",
+ "discipline": "Métallurgie",
+ "question": "Comment est-on arrivé à fondre l'acier dans un creuset pour l'obtenir homogène ?",
+ "target": "DEC638",
+ "source_recipe": "GEN-ACIER_CREUSET-225",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Faire l'acier : fonte et cémentation",
+   "milestones": [
+    "DEC636",
+    "DEC637",
+    "DEC1393"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Fondre au creuset",
+   "milestones": [
+    "DEC1394",
+    "DEC809"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

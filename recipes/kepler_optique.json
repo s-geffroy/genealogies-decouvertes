@@ -1,0 +1,41 @@
+{
+ "id": "kepler_optique",
+ "title": "L'optique de Kepler et l'image rétinienne",
+ "kind": "decouverte",
+ "discipline": "Optique",
+ "question": "Sur quels travaux Kepler s'est-il appuyé pour expliquer la vision par une image formée sur la rétine ?",
+ "target": "DEC413",
+ "source_recipe": "GEN-KEPLER_OPTIQUE-208",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "L'optique géométrique antique et médiévale",
+   "milestones": [
+    "DEC1324",
+    "DEC410",
+    "DEC1325"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Chambre noire et anatomie de l'œil",
+   "milestones": [
+    "DEC1326",
+    "DEC1327"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Astronomie et réfraction",
+   "milestones": [
+    "DEC406",
+    "DEC1328"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "id": "acides_anhydres",
+ "title": "Les acides organiques anhydres",
+ "kind": "decouverte",
+ "discipline": "Chimie organique",
+ "question": "Comment Gerhardt est-il parvenu à préparer les acides organiques anhydres ?",
+ "target": "DEC920",
+ "source_recipe": "GEN-ACIDES_ANHYDRES-211",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Radicaux et types",
+   "milestones": [
+    "DEC1335",
+    "DEC1336",
+    "DEC1337"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Éthérification et type eau",
+   "milestones": [
+    "DEC1338",
+    "DEC1339"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

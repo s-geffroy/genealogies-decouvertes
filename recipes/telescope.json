@@ -23,6 +23,13 @@
     "DEC412",
     "DEC414"
    ]
+  },
+  {
+   "id": "f3",
+   "label": "L'astronomie de Copernic",
+   "milestones": [
+    "DEC146"
+   ]
   }
  ],
  "status": "candidat",

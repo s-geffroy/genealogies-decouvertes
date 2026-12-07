@@ -1,0 +1,33 @@
+{
+ "id": "dynamo_auto_excitee",
+ "title": "Dynamo auto-excitée",
+ "kind": "invention",
+ "discipline": "Électrotechnique",
+ "question": "Comment est-on parvenu à produire de l'électricité par la force mécanique sans aimant permanent ?",
+ "target": "DEC606",
+ "source_recipe": "GEN-DYNAMO_AUTO_EXCITEE-230",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Induction et machines magnéto-électriques",
+   "milestones": [
+    "DEC025",
+    "DEC605",
+    "DEC1415"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Renforcer le champ par le courant produit",
+   "milestones": [
+    "DEC1414",
+    "DEC1416"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

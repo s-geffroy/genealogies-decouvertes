@@ -1,0 +1,39 @@
+{
+ "id": "libre_service",
+ "title": "Le magasin en libre-service",
+ "kind": "invention",
+ "discipline": "Commerce / Distribution",
+ "question": "Comment en est-on venu à laisser le client se servir lui-même et payer à la sortie ?",
+ "target": "DEC798",
+ "source_recipe": "GEN-LIBRE_SERVICE-227",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Encaisser et compter à la sortie",
+   "milestones": [
+    "DEC1401",
+    "DEC1403"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Canaliser le passage des clients",
+   "milestones": [
+    "DEC1402"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Se servir sans vendeur",
+   "milestones": [
+    "DEC1145",
+    "DEC1146"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

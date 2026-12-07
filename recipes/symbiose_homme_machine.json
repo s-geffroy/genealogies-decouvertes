@@ -1,0 +1,35 @@
+{
+ "id": "symbiose_homme_machine",
+ "title": "La symbiose homme-machine",
+ "kind": "decouverte",
+ "discipline": "Informatique",
+ "question": "Comment en est-on venu à penser l'ordinateur comme un partenaire de pensée de l'homme ?",
+ "target": "DEC272",
+ "source_recipe": "GEN-SYMBIOSE_HOMME_MACHINE-222",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Jeux et apprentissage",
+   "milestones": [
+    "DEC1378",
+    "DEC1380",
+    "DEC1383",
+    "DEC1379"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Résolution de problèmes et langages",
+   "milestones": [
+    "DEC1381",
+    "DEC1382",
+    "DEC1384"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

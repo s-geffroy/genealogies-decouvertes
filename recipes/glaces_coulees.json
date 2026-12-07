@@ -1,0 +1,40 @@
+{
+ "id": "glaces_coulees",
+ "title": "Glaces coulées",
+ "kind": "invention",
+ "discipline": "Matériaux",
+ "question": "Comment la France est-elle passée des miroirs soufflés à la vénitienne aux grandes glaces coulées sur table ?",
+ "target": "DEC618",
+ "source_recipe": "GEN-GLACES_COULEES-215",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Le verre soufflé en feuilles",
+   "milestones": [
+    "DEC617"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Traités de l'art du verre",
+   "milestones": [
+    "DEC1354",
+    "DEC1355",
+    "DEC1356"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "La manufacture royale des glaces",
+   "milestones": [
+    "DEC1352",
+    "DEC1353"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

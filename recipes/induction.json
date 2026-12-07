@@ -1,0 +1,42 @@
+{
+ "id": "induction",
+ "title": "Induction électromagnétique",
+ "kind": "decouverte",
+ "discipline": "Physique",
+ "question": "Comment Faraday est-il parvenu à tirer un courant électrique d'un aimant ?",
+ "target": "DEC025",
+ "source_recipe": "GEN-INDUCTION-213",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Électromagnétisme : courants et aimants",
+   "milestones": [
+    "DEC125",
+    "DEC872",
+    "DEC1348"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Le magnétisme de rotation (disque d'Arago)",
+   "milestones": [
+    "DEC746",
+    "DEC1344",
+    "DEC1345",
+    "DEC1346"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Électricité ordinaire et voltaïque",
+   "milestones": [
+    "DEC1347"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

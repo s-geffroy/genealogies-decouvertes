@@ -1,0 +1,39 @@
+{
+ "id": "air_fixe",
+ "title": "L'air fixe de Joseph Black",
+ "kind": "decouverte",
+ "discipline": "Chimie",
+ "question": "Comment Joseph Black a-t-il découvert l'air fixe contenu dans la magnésie, la craie et les alcalis ?",
+ "target": "DEC114",
+ "source_recipe": "GEN-AIR_FIXE-219",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Les airs contenus dans les corps",
+   "milestones": [
+    "DEC113"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "La magnésie blanche",
+   "milestones": [
+    "DEC1367",
+    "DEC1370"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Chaux et terres calcaires",
+   "milestones": [
+    "DEC1369",
+    "DEC1368"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}
