@@ -6,6 +6,10 @@
   --muted: #5b6573;
   --rule: #d9dde2;
   --accent: #1f5f99;
+  /* catégories de frises : marques pleines (barre, point d'arrivée), jamais des lignes, pour ne pas se confondre avec les familles */
+  --k-decouverte: #3f3d9e;
+  --k-invention: #a8481b;
+  --k-service: #0b6f68;
   --serif: Charter, "Bitstream Charter", "Iowan Old Style", "Source Serif Pro", Georgia, serif;
   --sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
@@ -154,3 +158,16 @@ main { padding: 0 clamp(1rem, 3vw, 2.4rem) 2rem; }
 }
 .verif { margin: -.2rem 0 .6rem; font-size: .88rem; color: #5b6573; font-style: italic }
 .g-kind { margin: 0 0 .1rem; font-size: .9rem; color: #5b6573 }
+
+/* couleur par catégorie */
+.k-decouverte { --k: var(--k-decouverte); }
+.k-invention { --k: var(--k-invention); }
+.k-service { --k: var(--k-service); }
+.entries li { padding-left: .9rem; box-shadow: inset 4px 0 0 var(--k, transparent); }
+.entries .meta .k { color: var(--k, var(--muted)); font-weight: 600; }
+.sig-target { fill: var(--k, var(--ink)); }
+.target circle { fill: var(--k, var(--ink)); }
+.g-kind { color: var(--k, #5b6573); font: 600 14px var(--sans); }
+.kinds { display: flex; flex-wrap: wrap; gap: .3rem 1.6rem; margin: 0 0 .9rem; padding: 0; list-style: none; font: 14px var(--sans); color: var(--muted); }
+.kinds .sw { display: inline-block; width: 4px; height: 1.05em; margin-right: .5rem; vertical-align: -.15em; background: var(--k); }
+.kinds b { color: var(--k); font-weight: 600; }

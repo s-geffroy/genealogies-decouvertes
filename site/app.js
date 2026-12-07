@@ -139,15 +139,21 @@
     const demo = S.data.genealogies.filter((g) => g.status === "fictif" && match(g)).sort(byDate);
     const entry = (g) => {
       const t = M(g.target);
-      return h("li", { class: g.status === "fictif" ? "fictive" : "" },
+      return h("li", { class: g.status === "fictif" ? "fictive" : `k-${KIND[g.kind] ? g.kind : "decouverte"}` },
         h("span", { class: "year" }, yearTxt(t.date)),
         h("span", { class: "what" },
           h("a", { href: `#/g/${g.id}` }, g.title),
-          h("span", { class: "meta" }, `${g.status === "fictif" ? "Données fictives" : `${KIND[g.kind] || KIND.decouverte}. ${g.discipline || t.discipline}`}. ${who(t).replace(/\.$/, "")}. ${counts(g)}.`)),
+          h("span", { class: "meta" }, g.status === "fictif" ? "Données fictives" : h("span", { class: "k" }, KIND[g.kind] || KIND.decouverte),
+            `${g.status === "fictif" ? "" : `. ${g.discipline || t.discipline}`}. ${who(t).replace(/\.$/, "")}. ${counts(g)}.`)),
         signature(g, 720, 44, g.status === "fictif" ? 0 : shared));
     };
     const parts = [];
-    if (real.length) parts.push(h("ul", { class: "entries" }, real.map(entry)));
+    if (real.length) {
+      const n = (k) => real.filter((g) => (KIND[g.kind] ? g.kind : "decouverte") === k).length;
+      parts.push(h("ul", { class: "kinds", "aria-label": "Catégories" }, Object.keys(KIND).filter(n).map((k) =>
+        h("li", { class: `k-${k}` }, h("span", { class: "sw", "aria-hidden": "true" }), h("b", {}, `${KIND[k]}s`), ` ${n(k)}`))));
+      parts.push(h("ul", { class: "entries" }, real.map(entry)));
+    }
     if (demo.length) parts.push(h("section", { class: "group" }, h("h2", {}, "Démonstrations du moteur (données fictives)"), h("ul", { class: "entries" }, demo.map(entry))));
     $("catalog").replaceChildren(...(parts.length ? parts
       : [h("p", { class: "empty" }, "Aucune frise ne correspond à cette recherche. Essayez un nom, une discipline ou une année.")]));
@@ -455,6 +461,7 @@
     $("home").hidden = true; $("frise").hidden = false;
     document.title = `${g.title} : généalogie`;
     $("g-kind").textContent = g.status === "fictif" ? "Démonstration" : KIND[g.kind] || KIND.decouverte;
+    $("frise").className = g.status === "fictif" ? "" : `k-${KIND[g.kind] ? g.kind : "decouverte"}`;
     $("g-title").textContent = g.title;
     const t = M(g.target);
     $("g-sub").textContent = (g.question || `${t.label}, ${who(t)}, ${fmtDate(g.target_date)}`).replace(/ ([?!:;])/g, "\u00a0$1");   // typographie française
