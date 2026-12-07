@@ -1,0 +1,34 @@
+{
+ "id": "temps_geologique",
+ "title": "Temps géologique",
+ "kind": "decouverte",
+ "discipline": "Géologie",
+ "question": "Comment les géologues ont-ils appris à lire une longue histoire de la Terre dans les roches ?",
+ "target": "DEC072",
+ "source_recipe": "GEN-TEMPS_GEOLOGIQUE-189",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Lire les strates et leurs fossiles",
+   "milestones": [
+    "DEC1228",
+    "DEC1231",
+    "DEC070"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Théories de la Terre et temps long",
+   "milestones": [
+    "DEC1229",
+    "DEC071",
+    "DEC1230"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

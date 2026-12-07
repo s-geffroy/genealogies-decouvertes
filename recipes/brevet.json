@@ -1,0 +1,41 @@
+{
+ "id": "brevet",
+ "title": "Le brevet d'invention",
+ "kind": "service",
+ "discipline": "Droit",
+ "question": "Comment l'invention est-elle devenue une propriété protégée par la loi ?",
+ "target": "DEC1240",
+ "source_recipe": "GEN-BREVET-191",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Des privilèges aux patentes d'inventeur",
+   "milestones": [
+    "DEC1241",
+    "DEC1242"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Privilèges exclusifs en France",
+   "milestones": [
+    "DEC618",
+    "DEC1243"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "L'Amérique et la Révolution française",
+   "milestones": [
+    "DEC1244",
+    "DEC1245",
+    "DEC1246"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur le service."
+ }
+}

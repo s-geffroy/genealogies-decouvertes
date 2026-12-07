@@ -1,0 +1,43 @@
+{
+ "id": "incompletude",
+ "title": "Incomplétude",
+ "kind": "decouverte",
+ "discipline": "Mathématiques",
+ "question": "Comment en est-on venu à démontrer que tout système formel de l'arithmétique est incomplet ?",
+ "target": "DEC165",
+ "source_recipe": "GEN-INCOMPLETUDE-181",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Logique formelle",
+   "milestones": [
+    "DEC162",
+    "DEC163",
+    "DEC164"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Arithmétique, ensembles et paradoxes",
+   "milestones": [
+    "DEC1176",
+    "DEC1178",
+    "DEC1177"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Programme de Hilbert",
+   "milestones": [
+    "DEC1179",
+    "DEC1180",
+    "DEC1181"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

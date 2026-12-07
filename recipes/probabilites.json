@@ -1,0 +1,33 @@
+{
+ "id": "probabilites",
+ "title": "Le calcul des probabilités",
+ "kind": "decouverte",
+ "discipline": "Mathématiques",
+ "question": "Comment en est-on venu à calculer les chances aux jeux de hasard ?",
+ "target": "DEC1113",
+ "source_recipe": "GEN-PROBABILITES-183",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Le problème des partis",
+   "milestones": [
+    "DEC1054",
+    "DEC1188",
+    "DEC1189",
+    "DEC1190"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Dénombrer les coups de dés",
+   "milestones": [
+    "DEC1187"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

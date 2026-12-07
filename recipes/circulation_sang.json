@@ -1,0 +1,40 @@
+{
+ "id": "circulation_sang",
+ "title": "Circulation du sang",
+ "kind": "decouverte",
+ "discipline": "Médecine",
+ "question": "Comment a-t-on découvert que le sang circule dans le corps ?",
+ "target": "DEC348",
+ "source_recipe": "GEN-CIRCULATION_SANG-178",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Galien et l'anatomie antique",
+   "milestones": [
+    "DEC1156"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Le passage par les poumons",
+   "milestones": [
+    "DEC1158",
+    "DEC1159",
+    "DEC1160"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "L'anatomie de Padoue : cœur et valvules",
+   "milestones": [
+    "DEC1157",
+    "DEC1161"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

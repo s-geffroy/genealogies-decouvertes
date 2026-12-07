@@ -1,0 +1,41 @@
+{
+ "id": "revue_scientifique",
+ "title": "La revue scientifique et la sélection des articles",
+ "kind": "service",
+ "discipline": "Communication",
+ "question": "Comment les savants en sont-ils venus à publier leurs travaux dans des revues dont un comité choisit les articles ?",
+ "target": "DEC1232",
+ "source_recipe": "GEN-REVUE_SCIENTIFIQUE-190",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Le projet d'une société savante",
+   "milestones": [
+    "DEC1233",
+    "DEC1234"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Les premiers journaux savants",
+   "milestones": [
+    "DEC1235",
+    "DEC1236",
+    "DEC1238"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Publier au nom d'un groupe et relire avant de publier",
+   "milestones": [
+    "DEC1237",
+    "DEC1239"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur le service."
+ }
+}

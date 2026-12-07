@@ -1100,6 +1100,58 @@
    "branches": [
     {
      "id": "f1",
+     "label": "Des privilèges aux patentes d'inventeur",
+     "milestones": [
+      "DEC1241",
+      "DEC1242"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Privilèges exclusifs en France",
+     "milestones": [
+      "DEC618",
+      "DEC1243"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "L'Amérique et la Révolution française",
+     "milestones": [
+      "DEC1244",
+      "DEC1245",
+      "DEC1246"
+     ]
+    }
+   ],
+   "discipline": "Droit",
+   "id": "brevet",
+   "kind": "service",
+   "links": [
+    {
+     "evidence": "influence",
+     "id": "DL471",
+     "justification": "Boufflers donne l'exemple américain pour justifier qu'on imite les Anglais : « ces fiers et sages Américains […] qui, dans leur nouvelle Constitution, ont adopté la législation de l'industrie anglaise ».",
+     "source": "DEC1246",
+     "target": "DEC1244",
+     "type": "INFLUENCES"
+    }
+   ],
+   "question": "Comment l'invention est-elle devenue une propriété protégée par la loi ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur le service.",
+   "status": "public",
+   "target": "DEC1240",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1791
+   },
+   "title": "Le brevet d'invention"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
      "label": "Combustion et gaz",
      "milestones": [
       "DEC115",
@@ -1907,6 +1959,222 @@
     "year": 1959
    },
    "title": "Circuit intégré"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Galien et l'anatomie antique",
+     "milestones": [
+      "DEC1156"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Le passage par les poumons",
+     "milestones": [
+      "DEC1158",
+      "DEC1159",
+      "DEC1160"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "L'anatomie de Padoue : cœur et valvules",
+     "milestones": [
+      "DEC1157",
+      "DEC1161"
+     ]
+    }
+   ],
+   "discipline": "Médecine",
+   "id": "circulation_sang",
+   "kind": "decouverte",
+   "links": [
+    {
+     "evidence": "anteriorite",
+     "id": "DL383",
+     "justification": "Harvey invoque les mots mêmes de Galien sur les valvules de la veine artérieuse : « ex ipsius etiam Galeni verbis hanc veritatem confirmari posse sciant » (note : Galen. de usu part. libr. VI cap. 10).",
+     "source": "DEC348",
+     "target": "DEC1156",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL384",
+     "justification": "Harvey reprend à son compte le passage du sang par les poumons défendu par Colombo : « cum Columbo, peritissimo doctissimoque anatomico, idem assererent et crederent ».",
+     "source": "DEC348",
+     "target": "DEC1159",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL385",
+     "justification": "Pour sa troisième supposition, Harvey s'appuie sur les valvules des veines : « Hieronymus Fabricius ab Aquapendente [...] primus in venis membraneas valvulas delineavit ».",
+     "source": "DEC348",
+     "target": "DEC1161",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL386",
+     "justification": "Harvey discute la description des fibres du cœur par Vésale : « tametsi divini Vesalii adducto exemplo confirmatum, de vimineo circulo ».",
+     "source": "DEC348",
+     "target": "DEC1157",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL387",
+     "justification": "Vésale reprend Galien sur les orifices du cœur : « quod in sexto de Partium usu arteriae magnae orificium amplius venosae arteriae orificio esse asserit ».",
+     "source": "DEC1157",
+     "target": "DEC1156",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL388",
+     "justification": "Servet renvoie à Galien : « Si quis haec conferat cum iis, quae scribit Galenus lib. 6. et 7. de usu partium, veritatem penitus intelliget ».",
+     "source": "DEC1158",
+     "target": "DEC1156",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL389",
+     "justification": "Dans son livre sur le cœur, Colombo nomme et corrige Galien : « at, quicquid Galenus dicat, qui ridendus in hoc est ».",
+     "source": "DEC1159",
+     "target": "DEC1156",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL390",
+     "justification": "Cesalpino décrit la circulation pulmonaire en se séparant de Galien : « non tamen osculis communicantes, ut putavit Galenus ».",
+     "source": "DEC1160",
+     "target": "DEC1156",
+     "type": "PRECEDES"
+    }
+   ],
+   "question": "Comment a-t-on découvert que le sang circule dans le corps ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
+   "status": "public",
+   "target": "DEC348",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1628
+   },
+   "title": "Circulation du sang"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Le secret du chiffre : de Kerckhoffs à Shannon",
+     "milestones": [
+      "DEC1201",
+      "DEC1202",
+      "DEC010",
+      "DEC1203"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Fonctions à sens unique et complexité",
+     "milestones": [
+      "DEC1204",
+      "DEC1205",
+      "DEC1206"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Distribution de clés sur canal public",
+     "milestones": [
+      "DEC1207"
+     ]
+    }
+   ],
+   "discipline": "Informatique",
+   "id": "cle_publique",
+   "kind": "invention",
+   "links": [
+    {
+     "evidence": "anteriorite",
+     "id": "DL427",
+     "justification": "Diffie et Hellman renvoient à Shannon (réf. [3]) pour la sécurité inconditionnelle : « Shannon [3] showed that the one time pad system, which had been in use since the late twenties offered \"perfect secrecy\" ».",
+     "source": "DEC1200",
+     "target": "DEC1203",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL428",
+     "justification": "Les auteurs citent le travail parallèle de Merkle (réf. [1], « submitted to Communications of the ACM ») : « Merkle [1] has independently studied the problem of distributing keys over an insecure channel ».",
+     "source": "DEC1200",
+     "target": "DEC1207",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL429",
+     "justification": "Dans leur perspective historique, les auteurs nomment Kerckhoffs (via Kahn) : « This principle was codified by Kerckhoffs [2, p. 235] who wrote in 1881 that the compromise of a cryptographic system should cause no inconvenience to the correspondents ».",
+     "source": "DEC1200",
+     "target": "DEC1201",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL430",
+     "justification": "Les auteurs s'appuient sur la NP-complétude : « Karp has identified a subclass of the NP problems, called NP complete… Karp lists 21 problems which are NP complete, including all of the problems mentioned above [14] ».",
+     "source": "DEC1200",
+     "target": "DEC1204",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL431",
+     "justification": "À propos des fonctions à sens unique : « They are also discussed in two recent papers [10], [11] » ; et p. 652 : « Evans et al. [10] have a different approach to the problem of constructing a one-way function from a block cipher ».",
+     "source": "DEC1200",
+     "target": "DEC1205",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL432",
+     "justification": "Les auteurs citent Purdy comme exemple de fonction à sens unique : « Purdy [11] has suggested the use of sparse polynomials of very high degree over finite fields ».",
+     "source": "DEC1200",
+     "target": "DEC1206",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL433",
+     "justification": "Shannon nomme le système de Vernam comme réalisation du secret parfait : « This type of perfect secrecy is realized by the Vernam system. » (sa note 6 renvoie à l'article de Vernam de 1926 dans le Journal AIEE, qui décrit ce même système).",
+     "source": "DEC1203",
+     "target": "DEC1202",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL434",
+     "justification": "Shannon présente son travail comme une application de sa théorie de 1948 : « The problems of cryptography and secrecy systems furnish an interesting application of communication theory » (note 1 : « A Mathematical Theory of Communication », BSTJ, 1948).",
+     "source": "DEC1203",
+     "target": "DEC010",
+     "type": "DEPENDS_ON"
+    }
+   ],
+   "question": "Comment deux inconnus peuvent-ils convenir d'un secret sur un canal public ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention.",
+   "status": "public",
+   "target": "DEC1200",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1976
+   },
+   "title": "Cryptographie à clé publique"
   },
   {
    "branches": [
@@ -2808,6 +3076,67 @@
    "branches": [
     {
      "id": "f1",
+     "label": "Les libertés anglaises",
+     "milestones": [
+      "DEC1192",
+      "DEC1193",
+      "DEC1194"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Droit naturel, séparation des pouvoirs et contrat social",
+     "milestones": [
+      "DEC1195",
+      "DEC1196",
+      "DEC1197"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Les déclarations américaines",
+     "milestones": [
+      "DEC1198",
+      "DEC1199"
+     ]
+    }
+   ],
+   "discipline": "Droit",
+   "id": "droits_homme",
+   "kind": "service",
+   "links": [
+    {
+     "evidence": "dependance",
+     "id": "DL425",
+     "justification": "La Pétition fonde sa demande sur la Grande Charte (citée dans sa réédition de 9 Hen. III, c. 29) : « by the Statute called The great Charter of the Liberties of England, It is declared and enacted, That no Freeman may be taken or imprisoned ».",
+     "source": "DEC1193",
+     "target": "DEC1192",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL426",
+     "justification": "Rousseau reprend explicitement un principe de Montesquieu : « La liberté n'étant pas un fruit de tous les Climats n'est pas à la portée de tous les peuples. Plus on médite ce principe établi par Montesquieu, plus on en sent la vérité. »",
+     "source": "DEC1197",
+     "target": "DEC1196",
+     "type": "DEPENDS_ON"
+    }
+   ],
+   "question": "Comment en est-on venu à proclamer des droits naturels et égaux pour tous les citoyens ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur le service.",
+   "status": "public",
+   "target": "DEC1191",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1789
+   },
+   "title": "Droits de l'homme"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
      "label": "Courant et induction",
      "milestones": [
       "DEC123",
@@ -3276,7 +3605,8 @@
      "label": "Chaleur et mouvement",
      "milestones": [
       "DEC415",
-      "C12"
+      "C12",
+      "DEC1223"
      ]
     },
     {
@@ -3315,6 +3645,22 @@
      "justification": "Dans les notes ajoutées en 1881, Helmholtz signale que Mayer avait publié en 1842 son article « Über die Kräfte der unbelebten Natur ».",
      "source": "C06",
      "target": "DEC416",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL459",
+     "justification": "Clapeyron dit reprendre la théorie de Carnot (traduction allemande de 1843) : « Ich glaube daher, daß es einiges Interesse habe, diese Theorie wieder aufzunehmen. Hr. S. Carnot vermeidet den Gebrauch der mathematischen Analyse ».",
+     "source": "DEC1223",
+     "target": "C12",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL460",
+     "justification": "Helmholtz examine le travail de Clapeyron : « in welchem Verhältniss die Versuche von Clapeyron und Holtzmann, das Kraftäquivalent der Wärme herzuleiten, zu dem unsrigen stehn » (note : Poggd. Ann. Bd. LIX 446).",
+     "source": "C06",
+     "target": "DEC1223",
      "type": "PRECEDES"
     }
    ],
@@ -3482,6 +3828,163 @@
     "year": 1877
    },
    "title": "Enregistrement sonore"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "La puissance motrice du feu (Carnot et ses lecteurs)",
+     "milestones": [
+      "C12",
+      "DEC1223",
+      "DEC1224"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "L'équivalence de la chaleur et du travail",
+     "milestones": [
+      "DEC416",
+      "DEC417"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Le second principe de Clausius et Thomson",
+     "milestones": [
+      "DEC1225",
+      "DEC1226",
+      "DEC1227"
+     ]
+    }
+   ],
+   "discipline": "Physique",
+   "id": "entropie",
+   "kind": "decouverte",
+   "links": [
+    {
+     "evidence": "dependance",
+     "id": "DL447",
+     "justification": "Clausius part de la grandeur U qu'il a introduite en 1850 : « welche ich zuerst in meiner Abhandlung von 1850 in die Wärmelehre eingeführt » (note : Ann. Bd. LXXIX).",
+     "source": "C13",
+     "target": "DEC1225",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL448",
+     "justification": "Clausius renvoie à sa forme générale du second principe : « In meiner Abhandlung »über eine veränderte Form des zweiten Hauptsatzes der mechanischen Wärmetheorie« (diese Ann. Bd. XCIII) ».",
+     "source": "C13",
+     "target": "DEC1227",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL449",
+     "justification": "Pour l'application à l'Univers, Clausius cite Thomson : « führt zu einem Schlusse, auf den zuerst W. Thomson aufmerksam gemacht hat » (note : Phil. Mag. 4. Ser. Vol. IV).",
+     "source": "C13",
+     "target": "DEC1226",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL450",
+     "justification": "Clausius part de Carnot : « Die wichtigste hierher gehörige Untersuchung rührt von S. Carnot her » (note : Réflexions sur la puissance motrice du feu, Paris 1824).",
+     "source": "DEC1225",
+     "target": "C12",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL451",
+     "justification": "Clausius connaît Carnot par Clapeyron : « die Ideen dieses Autors sind später noch auf eine sehr geschickte Weise von Clapeyron analytisch dargestellt » (note : Journ. de l'école polytechnique, 1834).",
+     "source": "DEC1225",
+     "target": "DEC1223",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL452",
+     "justification": "Clausius discute l'exposé de Thomson : « Viel klarer ist der Unterschied der beiden Betrachtungsweisen von W. Thomson aufgefaßt, welcher die Carnot'sche Abhandlung […] vervollständigt hat » (note : Transact. of the Royal Soc. of Edinb. V. XVI).",
+     "source": "DEC1225",
+     "target": "DEC1224",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL453",
+     "justification": "Clausius signale la détermination antérieure de l'équivalent par Mayer : « wie es schon früher von Meyer geschehen ist » (note : Ann. der Chem. und Pharm. Bd. XLII, S. 239).",
+     "source": "DEC1225",
+     "target": "DEC416",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL454",
+     "justification": "Clausius reprend son mémoire de 1850 : « In meiner Abhandlung »über die bewegende Kraft der Wärme […]« habe ich gezeigt, daß der Satz von der Aequivalenz von Wärme und Arbeit und der Carnot'sche Satz » se concilient.",
+     "source": "DEC1227",
+     "target": "DEC1225",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL455",
+     "justification": "Thomson adopte le principe de Carnot : « I shall refer to Carnot's fundamental principle, in all that follows, as if its truth were thoroughly established ».",
+     "source": "DEC1224",
+     "target": "C12",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL456",
+     "justification": "Thomson reprend la méthode graphique de Clapeyron : « following graphical method of representing the mechanical effect […] taken from Mons. Clapeyron's paper, is extremely convenient ».",
+     "source": "DEC1224",
+     "target": "DEC1223",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL457",
+     "justification": "Thomson cite les découvertes de Joule : « The extremely important discoveries recently made by Mr Joule of Manchester » (note : « On the Calorific Effects of Magneto-Electricity, and on the Mechanical Value of Heat », Phil. Mag. vol. xxiii).",
+     "source": "DEC1224",
+     "target": "DEC417",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL458",
+     "justification": "Thomson part explicitement de Carnot : « the remarkable consequences which follow from Carnot's proposition, that there is an absolute waste of mechanical energy ».",
+     "source": "DEC1226",
+     "target": "C12",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL459",
+     "justification": "Clapeyron dit reprendre la théorie de Carnot (traduction allemande de 1843) : « Ich glaube daher, daß es einiges Interesse habe, diese Theorie wieder aufzunehmen. Hr. S. Carnot vermeidet den Gebrauch der mathematischen Analyse ».",
+     "source": "DEC1223",
+     "target": "C12",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "R17",
+     "justification": "Les ouvrages datent de 1824 et 1865; l’antériorité ne suffit pas à documenter le chemin exact de transmission.",
+     "source": "C12",
+     "target": "C13",
+     "type": "PRECEDES"
+    }
+   ],
+   "question": "Comment Clausius en est-il venu à nommer et définir l'entropie ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
+   "status": "public",
+   "target": "C13",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1865
+   },
+   "title": "Entropie"
   },
   {
    "branches": [
@@ -4210,6 +4713,123 @@
     "year": 2001
    },
    "title": "Génome humain"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Le postulat et ses commentateurs",
+     "milestones": [
+      "DEC019",
+      "DEC1169",
+      "DEC1172"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Raisonnements par l'absurde",
+     "milestones": [
+      "DEC1170",
+      "DEC1171"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Premières géométries nouvelles",
+     "milestones": [
+      "DEC1173",
+      "DEC1174",
+      "DEC1175"
+     ]
+    }
+   ],
+   "discipline": "Mathématiques",
+   "id": "geometrie_non_euclidienne",
+   "kind": "decouverte",
+   "links": [
+    {
+     "evidence": "anteriorite",
+     "id": "DL397",
+     "justification": "Lobatchevski situe son travail par rapport à l'état où Euclide a laissé la géométrie : « aus demjenigen Zustande, in welchem sie uns von Euclid überkommen ist ».",
+     "source": "DEC1168",
+     "target": "DEC019",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL398",
+     "justification": "Lobatchevski discute les tentatives de Legendre : « Die Bemühungen Legendre's haben zu dieser Theorie nichts hinzugefügt ».",
+     "source": "DEC1168",
+     "target": "DEC1172",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL399",
+     "justification": "Lobatchevski présente l'ouvrage comme l'aboutissement de son premier essai : « Meinen ersten Versuch über die Anfangsgründe der Geometrie veröffentlichte ich im „Kasan'schen Boten“ für das Jahr 1829 ».",
+     "source": "DEC1168",
+     "target": "DEC1174",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL400",
+     "justification": "Saccheri examine d'abord la démonstration de Proclus : « SCHOLION I. In quo expenditur conatus Procli. […] Incipio a Proclo ».",
+     "source": "DEC1170",
+     "target": "DEC1169",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL401",
+     "justification": "Proclus cite le cinquième postulat d'Euclide puis déclare : « Τοῦτο καὶ παντελῶς διαγράφειν χρὴ τῶν αἰτημάτων· θεώρημα γάρ ἐστι ».",
+     "source": "DEC1169",
+     "target": "DEC019",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL402",
+     "justification": "Saccheri entend défendre l'axiome d'Euclide, qu'il cite : « ubi Euclides sic pronunciat : Si in duas rectas lineas […] inter se mutuo incident ».",
+     "source": "DEC1170",
+     "target": "DEC019",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL403",
+     "justification": "Lambert part de la difficulté des Éléments : « eine Schwierigkeit, die […] schon seit Euklid's Zeiten denjenigen anstössig gewesen ».",
+     "source": "DEC1171",
+     "target": "DEC019",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL404",
+     "justification": "Legendre discute la demande d'Euclide : « Par les différents essais qui ont été faits jusqu'ici pour suppléer à la demande d'Euclide ». Lu dans la 6e édition (1806).",
+     "source": "DEC1172",
+     "target": "DEC019",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL405",
+     "justification": "Le titre même situe l'ouvrage par rapport à Euclide : « a veritate aut falsitate Axiomatis XI Euclidei (a priori haud unquam decidenda) independentem ».",
+     "source": "DEC1175",
+     "target": "DEC019",
+     "type": "PRECEDES"
+    }
+   ],
+   "question": "Comment est-on passé des doutes sur le postulat des parallèles à une géométrie non euclidienne cohérente ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
+   "status": "public",
+   "target": "DEC1168",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1840
+   },
+   "title": "Géométrie non euclidienne"
   },
   {
    "branches": [
@@ -5143,6 +5763,116 @@
    "branches": [
     {
      "id": "f1",
+     "label": "Logique formelle",
+     "milestones": [
+      "DEC162",
+      "DEC163",
+      "DEC164"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Arithmétique, ensembles et paradoxes",
+     "milestones": [
+      "DEC1176",
+      "DEC1177",
+      "DEC1178"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Programme de Hilbert",
+     "milestones": [
+      "DEC1179",
+      "DEC1180",
+      "DEC1181"
+     ]
+    }
+   ],
+   "discipline": "Mathématiques",
+   "id": "incompletude",
+   "kind": "decouverte",
+   "links": [
+    {
+     "evidence": "dependance",
+     "id": "DL406",
+     "justification": "Gödel construit son système P sur la logique des Principia : « P ist im wesentlichen das System, welches man erhält, wenn man die Peanoschen Axiome mit der Logik der PM überbaut ».",
+     "source": "DEC165",
+     "target": "DEC163",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL407",
+     "justification": "Le système P ajoute les axiomes de Peano à la logique des Principia : « wenn man die Peanoschen Axiome mit der Logik der PM überbaut ».",
+     "source": "DEC165",
+     "target": "DEC1176",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL408",
+     "justification": "Gödel adopte la notation de Hilbert et Ackermann : « wird die Hilbertsche Symbolik verwendet. Vgl. Hilbert-Ackermann, Grundzüge der theoretischen Logik, Berlin 1928 ».",
+     "source": "DEC165",
+     "target": "DEC164",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL409",
+     "justification": "Gödel rapproche son raisonnement du paradoxe de Richard : « Die Analogie dieses Schlusses mit der Antinomie Richard springt in die Augen ».",
+     "source": "DEC165",
+     "target": "DEC1177",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL410",
+     "justification": "Gödel vise aussi la théorie des ensembles : « das Zermelo-Fraenkelsche (von J. v. Neumann weiter ausgebildete) Axiomensystem der Mengenlehre ».",
+     "source": "DEC165",
+     "target": "DEC1178",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL411",
+     "justification": "Gödel renvoie à Hilbert sur les types transfinis : « (Vgl. D. Hilbert, Über das Unendliche, Math. Ann. 95, S. 184) ».",
+     "source": "DEC165",
+     "target": "DEC1179",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL412",
+     "justification": "Gödel suit un procédé de von Neumann : « (analog bei J. v. Neumann, Zur Hilbertschen Beweistheorie, Math. Zeitschr. 26, 1927) ».",
+     "source": "DEC165",
+     "target": "DEC1180",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL413",
+     "justification": "Gödel rattache son résultat à un problème de Hilbert : « Vgl. Problem III in D. Hilberts Vortrag: Probleme der Grundlegung der Mathematik. Math. Ann. 102 ».",
+     "source": "DEC165",
+     "target": "DEC1181",
+     "type": "PRECEDES"
+    }
+   ],
+   "question": "Comment en est-on venu à démontrer que tout système formel de l'arithmétique est incomplet ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
+   "status": "public",
+   "target": "DEC165",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1931
+   },
+   "title": "Incomplétude"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
      "label": "Électricité animale",
      "milestones": [
       "DEC366",
@@ -5800,6 +6530,83 @@
     "year": 1944
    },
    "title": "Lessive"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Progressions arithmétiques et géométriques",
+     "milestones": [
+      "DEC1182",
+      "DEC1183",
+      "DEC1184"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Trigonométrie et tables de sinus",
+     "milestones": [
+      "DEC1185",
+      "DEC146",
+      "DEC1186"
+     ]
+    }
+   ],
+   "discipline": "Mathématiques",
+   "id": "logarithmes",
+   "kind": "decouverte",
+   "links": [
+    {
+     "evidence": "anteriorite",
+     "id": "DL417",
+     "justification": "Napier renvoie aux démonstrations de Regiomontanus pour les règles des triangles sphériques : « quod fusius a Regiomontano, Copernico, Lansbergio, Pitisco, & aliis demonstratur ».",
+     "source": "DEC092",
+     "target": "DEC1185",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL418",
+     "justification": "Napier cite Copernic parmi ceux qui ont démontré ces règles : « quod fusius a Regiomontano, Copernico, Lansbergio, Pitisco, & aliis demonstratur ».",
+     "source": "DEC092",
+     "target": "DEC146",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL419",
+     "justification": "Napier cite Pitiscus parmi ceux qui ont démontré ces règles : « quod fusius a Regiomontano, Copernico, Lansbergio, Pitisco, & aliis demonstratur ».",
+     "source": "DEC092",
+     "target": "DEC1186",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL420",
+     "justification": "Pitiscus discute la proportion des sinus telle que Regiomontanus la nommait : « cur Regiomontanus hanc proportionem directam appellarit ».",
+     "source": "DEC1186",
+     "target": "DEC1185",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL421",
+     "justification": "Dans ses problèmes astronomiques, Pitiscus reprend des valeurs de Copernic : « quam differentiam Copernicus dicit & probat esse 24 ».",
+     "source": "DEC1186",
+     "target": "DEC146",
+     "type": "PRECEDES"
+    }
+   ],
+   "question": "Comment est-on arrivé aux logarithmes, qui changent les multiplications en additions ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
+   "status": "public",
+   "target": "DEC092",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1614
+   },
+   "title": "Les logarithmes"
   },
   {
    "branches": [
@@ -6781,6 +7588,84 @@
     "year": 1932
    },
    "title": "Neutron"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Racines « impossibles » des équations",
+     "milestones": [
+      "DEC1209",
+      "DEC1210",
+      "DEC020",
+      "DEC1214"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Analyse : arcs, exponentielles et module",
+     "milestones": [
+      "DEC1211",
+      "DEC1212",
+      "DEC1216"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Représentation géométrique dans le plan",
+     "milestones": [
+      "DEC1213",
+      "DEC1215"
+     ]
+    }
+   ],
+   "discipline": "Mathématiques",
+   "id": "nombres_complexes",
+   "kind": "decouverte",
+   "links": [
+    {
+     "evidence": "anteriorite",
+     "id": "DL435",
+     "justification": "Dans son adresse aux lecteurs, Bombelli cite l'ouvrage de Cardan : « il Cardano Melanese nella sua arte magna, oue di questa scientia assai disse, ma nel dire fù oscuro ».",
+     "source": "DEC1210",
+     "target": "DEC1209",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL436",
+     "justification": "Gauss renvoie à l'Introductio pour la démonstration usuelle par les imaginaires : « Theorema praecedens plerumque adiumento quantitatum imaginariarum demonstratur, vid. Euler Introd. in Anal. Inf. T. I. p. 110 ».",
+     "source": "DEC1214",
+     "target": "DEC1212",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL437",
+     "justification": "Gauss dit que son point de vue sur les imaginaires se lit déjà dans sa thèse : « aufmerksame Leser die Spuren davon in der 1799 erschienenen Schrift über die Gleichungen … leicht wiederfinden werden ».",
+     "source": "DEC1208",
+     "target": "DEC1214",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL438",
+     "justification": "Cauchy nomme le résultat de De Moivre sur la factorisation des trinômes x^2n ± 2r^n x^n cos ζ + r^2n : « la première est le théorème de Moivre, et la seconde celui de Cotes ».",
+     "source": "DEC1216",
+     "target": "DEC1211",
+     "type": "PRECEDES"
+    }
+   ],
+   "question": "Comment les racines de nombres négatifs sont-elles devenues des nombres à part entière ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
+   "status": "public",
+   "target": "DEC1208",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1831
+   },
+   "title": "Nombres complexes"
   },
   {
    "branches": [
@@ -8046,6 +8931,58 @@
    "branches": [
     {
      "id": "f1",
+     "label": "Le problème des partis",
+     "milestones": [
+      "DEC1054",
+      "DEC1188",
+      "DEC1189",
+      "DEC1190"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Dénombrer les coups de dés",
+     "milestones": [
+      "DEC1187"
+     ]
+    }
+   ],
+   "discipline": "Mathématiques",
+   "id": "probabilites",
+   "kind": "decouverte",
+   "links": [
+    {
+     "evidence": "anteriorite",
+     "id": "DL422",
+     "justification": "Dans son chapitre sur les jeux, Cardan cite l'avis de Pacioli : « Frater Lucas quod hoc est veluti in transmutationibus, et bene dixit ».",
+     "source": "DEC1188",
+     "target": "DEC1054",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL423",
+     "justification": "Forestani présente sa solution comme la vraie, « non quella con che Fra Luca nella proposta che fa del giuoco della palla », puis expose la méthode de Pacioli.",
+     "source": "DEC1189",
+     "target": "DEC1054",
+     "type": "PRECEDES"
+    }
+   ],
+   "question": "Comment en est-on venu à calculer les chances aux jeux de hasard ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
+   "status": "public",
+   "target": "DEC1113",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1657
+   },
+   "title": "Le calcul des probabilités"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
      "label": "Étoiles à neutrons",
      "milestones": [
       "DEC313",
@@ -8163,6 +9100,116 @@
     "year": 1964
    },
    "title": "Quarks"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "L'algèbre des couples de Hamilton",
+     "milestones": [
+      "DEC1216",
+      "DEC1219",
+      "DEC1218"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "La représentation géométrique des imaginaires",
+     "milestones": [
+      "DEC1213",
+      "DEC1215",
+      "DEC1220",
+      "DEC1208"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Algèbre symbolique et rotations dans l'espace",
+     "milestones": [
+      "DEC1221",
+      "DEC1222"
+     ]
+    }
+   ],
+   "discipline": "Mathématiques",
+   "id": "quaternions",
+   "kind": "decouverte",
+   "links": [
+    {
+     "evidence": "dependance",
+     "id": "DL439",
+     "justification": "Hamilton présente les quaternions comme la théorie des triplets qu'il cherchait, analogue à sa théorie des couples : « to possess a Theory of Triplets, analogous to my published Theory of Couplets »",
+     "source": "DEC1217",
+     "target": "DEC1218",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "influence",
+     "id": "DL440",
+     "justification": "Hamilton remercie Warren, « whose work on the Geometrical Representation of the Square Roots of Negative Quantities (printed at Cambridge in 1828) long since attracted my attention and influenced my thoughts »",
+     "source": "DEC1217",
+     "target": "DEC1220",
+     "type": "INFLUENCES"
+    },
+    {
+     "evidence": "influence",
+     "id": "DL441",
+     "justification": "Hamilton dit avoir été conduit à la théorie des couples par Graves : « The author was conducted to this Theory many years ago, in reflecting on the important symbolic results of Mr. Graves respecting Imaginary Logarithms »",
+     "source": "DEC1218",
+     "target": "DEC1219",
+     "type": "INFLUENCES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL442",
+     "justification": "Hamilton se dit d'accord avec Cauchy « in considering every (so-called) Imaginary Equation as a symbolic representation of two separate Real Equations », tout en différant par la méthode",
+     "source": "DEC1218",
+     "target": "DEC1216",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL443",
+     "justification": "Peacock signale qu'en 1806 « a small pamphlet was published at Paris by M. Argand, entitled Essai sur une Manière de représenter les Quantités Imaginaires »",
+     "source": "DEC1221",
+     "target": "DEC1215",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL444",
+     "justification": "Peacock décrit l'ouvrage de Warren : « the year 1828, when Mr. Warren's treatise on the geometrical representation of the square roots of negative quantities was published »",
+     "source": "DEC1221",
+     "target": "DEC1220",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL445",
+     "justification": "Peacock discute le mémoire de Graves : « In a paper in the Philosophical Transactions for 1829, Mr. Graves has given a very elaborate analysis of logarithmic formulae »",
+     "source": "DEC1221",
+     "target": "DEC1219",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL446",
+     "justification": "Peacock rapporte la notion de module à Cauchy : « has been called the modulus of a + b√-1 by Cauchy, in his Cours d'Analyse »",
+     "source": "DEC1221",
+     "target": "DEC1216",
+     "type": "PRECEDES"
+    }
+   ],
+   "question": "Comment est-on passé des nombres imaginaires du plan aux quaternions, une algèbre des rotations dans l'espace ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
+   "status": "public",
+   "target": "DEC1217",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1844
+   },
+   "title": "Quaternions"
   },
   {
    "branches": [
@@ -8815,6 +9862,90 @@
     "year": 1825
    },
    "title": "Le restaurant et le repas servi à la demande"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Le projet d'une société savante",
+     "milestones": [
+      "DEC1233",
+      "DEC1234"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Les premiers journaux savants",
+     "milestones": [
+      "DEC1235",
+      "DEC1236",
+      "DEC1238"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Publier au nom d'un groupe et relire avant de publier",
+     "milestones": [
+      "DEC1237",
+      "DEC1239"
+     ]
+    }
+   ],
+   "discipline": "Communication",
+   "id": "revue_scientifique",
+   "kind": "service",
+   "links": [
+    {
+     "evidence": "anteriorite",
+     "id": "DL466",
+     "justification": "L'avis de 1752 rappelle que l'impression des Transactions avait toujours été l'acte du seul secrétaire : « the printing of them was always, from time to time, the single act of the respective Secretaries, till this present XLVII. volume ».",
+     "source": "DEC1232",
+     "target": "DEC1236",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL467",
+     "justification": "L'avis renvoie aux chartes royales qui ont fondé la Société : « the great ends of their first institution by the royal charters ».",
+     "source": "DEC1232",
+     "target": "DEC1234",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL468",
+     "justification": "La préface des Acta nomme la revue anglaise : « Angli atque Galli […] Illi quidem Transactionum Philosophicarum, Hi Diarii Eruditorum titulo, aggressi sunt componere ».",
+     "source": "DEC1238",
+     "target": "DEC1236",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL469",
+     "justification": "La même préface nomme le journal français (« Diarium Eruditorum ») et son rédacteur : « Hi Diarii Eruditorum titulo […] apud Hos Abbate Roquio ».",
+     "source": "DEC1238",
+     "target": "DEC1235",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL470",
+     "justification": "La préface d'Édimbourg cite les Transactions comme modèle et limite : « The Philosophical Transactions, and Memoires de Mathematique and de Physique, are valuable Treasures ».",
+     "source": "DEC1239",
+     "target": "DEC1236",
+     "type": "PRECEDES"
+    }
+   ],
+   "question": "Comment les savants en sont-ils venus à publier leurs travaux dans des revues dont un comité choisit les articles ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur le service.",
+   "status": "public",
+   "target": "DEC1232",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1752
+   },
+   "title": "La revue scientifique et la sélection des articles"
   },
   {
    "branches": [
@@ -10015,6 +11146,171 @@
    "branches": [
     {
      "id": "f1",
+     "label": "Lire les strates et leurs fossiles",
+     "milestones": [
+      "DEC1228",
+      "DEC070",
+      "DEC1231"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Théories de la Terre et temps long",
+     "milestones": [
+      "DEC1229",
+      "DEC071",
+      "DEC1230"
+     ]
+    }
+   ],
+   "discipline": "Géologie",
+   "id": "temps_geologique",
+   "kind": "decouverte",
+   "links": [
+    {
+     "evidence": "anteriorite",
+     "id": "DL461",
+     "justification": "Lyell présente Sténon dans son histoire de la géologie : « the most remarkable work of that period was published by Steno […] \"De Solido intra Solidum contento naturaliter, (1669,)\" ».",
+     "source": "DEC072",
+     "target": "DEC1228",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL462",
+     "justification": "Lyell résume la théorie de Buffon : « Buffon first made known his theoretical views concerning the former changes of the earth in his Natural History, published in 1749 ».",
+     "source": "DEC072",
+     "target": "DEC1229",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "influence",
+     "id": "DL463",
+     "justification": "Lyell place en épigraphe de l'ouvrage une phrase de Playfair : « the laws which direct those changes […] have remained invariably the same » — PLAYFAIR, Illustrations of the Huttonian Theory, § 374.",
+     "source": "DEC072",
+     "target": "DEC1230",
+     "type": "INFLUENCES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL464",
+     "justification": "Lyell salue la carte de Smith : « The execution of his map was completed in 1815, and remains a lasting monument of original talent and extraordinary perseverance ».",
+     "source": "DEC072",
+     "target": "DEC1231",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL465",
+     "justification": "Buffon discute Sténon : « Stenon, & quelques autres après lui, ont attribué la cause des inégalités de la surface de la Terre à des inondations particulières » (renvoi : « Diss. de Solido intra solidum »).",
+     "source": "DEC1229",
+     "target": "DEC1228",
+     "type": "PRECEDES"
+    }
+   ],
+   "question": "Comment les géologues ont-ils appris à lire une longue histoire de la Terre dans les roches ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
+   "status": "public",
+   "target": "DEC072",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1830
+   },
+   "title": "Temps géologique"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Atomisme et corpuscules",
+     "milestones": [
+      "DEC1162",
+      "DEC111",
+      "DEC023"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Chimie pondérale et proportions",
+     "milestones": [
+      "DEC006",
+      "DEC1163",
+      "DEC1164",
+      "DEC1165",
+      "DEC1166"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Gaz et chaleur à Manchester",
+     "milestones": [
+      "DEC120",
+      "DEC898",
+      "DEC1167"
+     ]
+    }
+   ],
+   "discipline": "Chimie",
+   "id": "theorie_atomique",
+   "kind": "decouverte",
+   "links": [
+    {
+     "evidence": "anteriorite",
+     "id": "DL391",
+     "justification": "Dalton discute et rejette les thèses de Berthollet : « those of Berthollet on the Laws of chemical affinity ; such as that chemical agency is proportional to the mass ».",
+     "source": "DEC246",
+     "target": "DEC1166",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL392",
+     "justification": "Dalton renvoie à son propre mémoire : « The opposite doctrine was first stated in a paper of mine, on the absorption of gases by water. (Manch. Memoirs, new series, Vol. 1.) ».",
+     "source": "DEC246",
+     "target": "DEC1167",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL393",
+     "justification": "Berthollet cite Proust en ses propres termes : « Ces proportions toujours invariables, ces attributs constants » (renvoi : Ann. de Chim. tom. XXXII, p. 31).",
+     "source": "DEC1166",
+     "target": "DEC1165",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL394",
+     "justification": "Berthollet nomme Richter : « Richter paraît être le premier chimiste qui ait fait attention à cette propriété remarquable des combinaisons salines ».",
+     "source": "DEC1166",
+     "target": "DEC1164",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL395",
+     "justification": "Boyle nomme Lucrèce parmi les auteurs épicuriens : « how great a part of Lucretius himself I never yet had the Curiosity to read ».",
+     "source": "DEC111",
+     "target": "DEC1162",
+     "type": "PRECEDES"
+    }
+   ],
+   "question": "Comment est-on arrivé à l'idée que chaque élément chimique est fait d'atomes d'un poids propre ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
+   "status": "public",
+   "target": "DEC246",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1808
+   },
+   "title": "Théorie atomique"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
      "label": "L'instrument",
      "milestones": [
       "DEC966",
@@ -10460,6 +11756,7 @@
      "milestones": [
       "DEC041",
       "DEC162",
+      "DEC1176",
       "DEC163"
      ]
     },
@@ -10491,6 +11788,54 @@
      "source": "DEC009",
      "target": "DEC166",
      "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL406",
+     "justification": "Gödel construit son système P sur la logique des Principia : « P ist im wesentlichen das System, welches man erhält, wenn man die Peanoschen Axiome mit der Logik der PM überbaut ».",
+     "source": "DEC165",
+     "target": "DEC163",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL407",
+     "justification": "Le système P ajoute les axiomes de Peano à la logique des Principia : « wenn man die Peanoschen Axiome mit der Logik der PM überbaut ».",
+     "source": "DEC165",
+     "target": "DEC1176",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL408",
+     "justification": "Gödel adopte la notation de Hilbert et Ackermann : « wird die Hilbertsche Symbolik verwendet. Vgl. Hilbert-Ackermann, Grundzüge der theoretischen Logik, Berlin 1928 ».",
+     "source": "DEC165",
+     "target": "DEC164",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL414",
+     "justification": "Peano attribue ses notations logiques surtout à Boole : « ad multorum opera, inter quae Boole praecipue, referenda sunt », citant An investigation of the laws of thought (1854).",
+     "source": "DEC1176",
+     "target": "DEC041",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL415",
+     "justification": "Turing cite l'article de Gödel : « Gödel, \"Über formal unentscheidbare Sätze der Principia Mathematica und verwandter Systeme, I\", Monatshefte Math. Phys., 38 (1931) ». À RATTACHER À DEC165 (même œuvre) si la cible est fusionnée.",
+     "source": "DEC009",
+     "target": "DEC165",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL416",
+     "justification": "Turing exige que sa formule contienne une partie des axiomes de Peano : « must include the necessary parts of the Peano axioms ».",
+     "source": "DEC009",
+     "target": "DEC1176",
+     "type": "PRECEDES"
     }
    ],
    "selection_note": "Sélection éditoriale explicite de l’équipe scientifique : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
@@ -17021,6 +18366,94 @@
    "status": "public",
    "summary": "Paulesco montre que l'injection intraveineuse d'un extrait pancréatique à un chien diabétique par ablation du pancréas diminue ou supprime passagèrement l'hyperglycémie et la glycosurie, et réduit l'urée et les corps acétoniques."
   },
+  "DEC1156": {
+   "authors": [
+    "Galien"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "approx",
+    "year": 170
+   },
+   "discipline": "Médecine",
+   "id": "DEC1156",
+   "label": "Anastomoses invisibles entre veines et artères du poumon",
+   "reference": {
+    "locator": "livre VI, chap. 10, p. 455-457 (texte grec et latin)",
+    "title": "Galien, Περὶ χρείας μορίων (De usu partium), livre VI, éd. Kühn, Claudii Galeni opera omnia, t. III (Leipzig 1822)",
+    "url": "https://archive.org/details/b29339339_0003"
+   },
+   "short": "Galien",
+   "status": "public",
+   "summary": "Dans De l'utilité des parties, Galien décrit le passage d'une partie du sang de la veine artérieuse vers l'artère veineuse du poumon par de petites ouvertures invisibles, grâce au jeu des valvules.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Galien"
+  },
+  "DEC1157": {
+   "authors": [
+    "André Vésale"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1543
+   },
+   "discipline": "Médecine",
+   "id": "DEC1157",
+   "label": "Le septum du cœur ne laisse rien passer de visible",
+   "reference": {
+    "locator": "livre VI, chap. XI, p. 589-591",
+    "title": "Andreas Vesalius, De humani corporis fabrica libri septem (Bâle, Oporinus, 1543)",
+    "url": "https://archive.org/details/gri_33125008502920"
+   },
+   "short": "Vésale",
+   "status": "public",
+   "summary": "Dans la Fabrica, Vésale observe qu'aucune des fossettes de la cloison du cœur ne traverse, à ce que perçoivent les sens, du ventricule droit au gauche, et corrige plusieurs affirmations de Galien.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/De_humani_corporis_fabrica"
+  },
+  "DEC1158": {
+   "authors": [
+    "Michel Servet"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1553
+   },
+   "discipline": "Médecine",
+   "id": "DEC1158",
+   "label": "Le sang passe du cœur droit au gauche par les poumons",
+   "reference": {
+    "locator": "De Trinitate, livre V, p. 170-171",
+    "title": "Michael Servetus, Christianismi restitutio (1553), réimpression page à page de Nuremberg, 1790 (Wellcome Collection)",
+    "url": "https://archive.org/details/b28039427"
+   },
+   "short": "Michel Servet",
+   "status": "public",
+   "summary": "Dans un livre de théologie, Servet affirme que le sang subtil ne traverse pas la cloison du cœur mais passe du ventricule droit au gauche par un long détour à travers les poumons.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Michel_Servet"
+  },
+  "DEC1159": {
+   "authors": [
+    "Realdo Colombo"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1559
+   },
+   "discipline": "Médecine",
+   "id": "DEC1159",
+   "label": "Le sang va au ventricule gauche par les poumons",
+   "reference": {
+    "locator": "livre VII (De corde et arteriis), p. 177",
+    "title": "Realdus Columbus, De re anatomica libri XV (Venise, N. Bevilacqua, 1559)",
+    "url": "https://archive.org/details/ARes05317"
+   },
+   "short": "Realdo Colombo",
+   "status": "public",
+   "summary": "Le traité d'anatomie de Colombo affirme que le sang ne passe pas par la cloison du cœur mais va par la veine artérieuse au poumon, puis avec l'air au ventricule gauche.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Realdo_Colombo"
+  },
   "DEC116": {
    "authors": [
     "Carl Wilhelm Scheele"
@@ -17041,6 +18474,225 @@
    "status": "public",
    "summary": "Décrit l’air qui entretient la combustion, obtenu indépendamment de Priestley ; son interprétation conserve le phlogistique.",
    "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC1160": {
+   "authors": [
+    "Andrea Cesalpino"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1571
+   },
+   "discipline": "Médecine",
+   "id": "DEC1160",
+   "label": "Circulation du sang à travers les poumons",
+   "reference": {
+    "locator": "livre V, question IV",
+    "title": "Andreas Caesalpinus, Peripateticarum quaestionum libri quinque (Venise, Giunta, 1571)",
+    "url": "https://archive.org/details/andreaecaesalpin00cesa"
+   },
+   "short": "Cesalpino",
+   "status": "public",
+   "summary": "Dans ses Questions péripatéticiennes, Cesalpino décrit le passage du sang du ventricule droit au gauche par les poumons et emploie le mot « circulatio » pour ce trajet.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Andrea_Cesalpino"
+  },
+  "DEC1161": {
+   "authors": [
+    "Hieronymus Fabricius ab Aquapendente"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1603
+   },
+   "discipline": "Médecine",
+   "id": "DEC1161",
+   "label": "Les valvules (« ostioles ») des veines",
+   "reference": {
+    "locator": "De venarum ostiolis, dédicace et début du traité",
+    "title": "Hieronymus Fabricius ab Aquapendente, De venarum ostiolis (Padoue, L. Pasquati, 1603), dans le recueil Wellcome de 1604",
+    "url": "https://archive.org/details/hin-wel-all-00000556-001"
+   },
+   "short": "Fabrice d'Acquapendente",
+   "status": "public",
+   "summary": "Fabrice d'Acquapendente décrit les petites membranes qui garnissent l'intérieur des veines des membres et qui, selon lui, retardent le sang pour qu'il n'afflue pas d'un coup vers les extrémités.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Hieronymus_Fabricius"
+  },
+  "DEC1162": {
+   "authors": [
+    "Lucrèce"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "approx",
+    "year": -55
+   },
+   "discipline": "Chimie",
+   "id": "DEC1162",
+   "label": "Corps premiers solides et indivisibles",
+   "reference": {
+    "locator": "livre I, v. 55-61 et 565-576",
+    "title": "Lucretius, De rerum natura, livre I (The Latin Library)",
+    "url": "https://www.thelatinlibrary.com/lucretius/lucretius1.shtml"
+   },
+   "short": "Lucrèce",
+   "status": "public",
+   "summary": "Le poème De rerum natura expose la doctrine épicurienne : toutes choses sont faites de corps premiers solides, indivisibles, séparés par du vide.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/De_rerum_natura"
+  },
+  "DEC1163": {
+   "authors": [
+    "William Higgins"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1789
+   },
+   "discipline": "Chimie",
+   "id": "DEC1163",
+   "label": "Combinaisons entre particules ultimes en nombres simples",
+   "reference": {
+    "locator": "p. 36-37",
+    "title": "William Higgins, A Comparative View of the Phlogistic and Antiphlogistic Theories (Londres, J. Murray, 1789)",
+    "url": "https://archive.org/details/india.history.resource.72393"
+   },
+   "short": "William Higgins",
+   "status": "public",
+   "summary": "Dans un ouvrage en faveur de la chimie de Lavoisier, Higgins raisonne sur l'union d'une particule ultime de soufre à une ou deux particules d'air déphlogistiqué."
+  },
+  "DEC1164": {
+   "authors": [
+    "Jeremias Benjamin Richter"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1792
+   },
+   "discipline": "Chimie",
+   "id": "DEC1164",
+   "label": "La stœchiométrie, mesure des proportions chimiques",
+   "reference": {
+    "locator": "page de titre et Vorbericht",
+    "title": "Jeremias Benjamin Richter, Anfangsgründe der Stöchyometrie oder Meßkunst chymischer Elemente, Erster Theil (Breslau et Hirschberg, Korn, 1792), Bayerische Staatsbibliothek",
+    "url": "https://archive.org/details/10073607bsb"
+   },
+   "short": "Jeremias B. Richter",
+   "status": "public",
+   "summary": "Richter fonde la « stœchyométrie », l'art de mesurer les rapports de grandeur entre les éléments qui se combinent, notamment dans la neutralisation des acides et des bases.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Jeremias_Benjamin_Richter"
+  },
+  "DEC1165": {
+   "authors": [
+    "Joseph-Louis Proust"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1799
+   },
+   "discipline": "Chimie",
+   "id": "DEC1165",
+   "label": "Proportions toujours invariables des composés",
+   "reference": {
+    "locator": "« On Native Carbonate of Copper »",
+    "title": "Joseph-Louis Proust, « Recherches sur le cuivre », Annales de chimie 32, p. 26-54 (1799), extrait traduit en anglais (Leicester et Klickstein), page de C. Giunta, Le Moyne College",
+    "url": "https://web.lemoyne.edu/GIUNTA/proust.html"
+   },
+   "short": "Joseph-Louis Proust",
+   "status": "public",
+   "summary": "En analysant le carbonate de cuivre naturel et artificiel, Proust conclut que les vrais composés ont des proportions toujours invariables : c'est la loi des proportions définies.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Loi_des_proportions_d%C3%A9finies"
+  },
+  "DEC1166": {
+   "authors": [
+    "Claude-Louis Berthollet"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1803
+   },
+   "discipline": "Chimie",
+   "id": "DEC1166",
+   "label": "Affinité proportionnelle à la masse, proportions variables",
+   "reference": {
+    "locator": "t. II, p. 369-370 (t. I : https://archive.org/details/essaidestatiquec01bert)",
+    "title": "Claude-Louis Berthollet, Essai de statique chimique, 2 vol. (Paris, Firmin Didot, an XI-1803)",
+    "url": "https://archive.org/details/essaidestatiquec02bert"
+   },
+   "short": "Berthollet",
+   "status": "public",
+   "summary": "Dans l'Essai de statique chimique, Berthollet soutient que l'action chimique dépend des masses et que les proportions des combinaisons peuvent varier par degrés, contre Proust.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Claude_Louis_Berthollet"
+  },
+  "DEC1167": {
+   "authors": [
+    "John Dalton"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1805
+   },
+   "discipline": "Chimie",
+   "id": "DEC1167",
+   "label": "Première table des poids des particules ultimes",
+   "reference": {
+    "locator": "p. 271-287, table finale",
+    "title": "John Dalton, « On the Absorption of Gases by Water and other Liquids », Memoirs of the Literary and Philosophical Society of Manchester, 2e série, vol. 1 (1805)",
+    "url": "https://archive.org/details/memoirsliterary05mancgoog"
+   },
+   "short": "John Dalton",
+   "status": "public",
+   "summary": "Dans son mémoire sur l'absorption des gaz par l'eau, Dalton annonce une recherche « entièrement nouvelle » sur les poids relatifs des particules ultimes et en donne une première table."
+  },
+  "DEC1168": {
+   "authors": [
+    "Nikolaï Ivanovitch Lobatchevski"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1840
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC1168",
+   "label": "Géométrie non euclidienne : la théorie des parallèles de Lobatchevski",
+   "reference": {
+    "locator": "Berlin, 1840 ; fac-similé Mayer & Müller, 1887 (date 1840 attestée par la page de titre de la traduction Halsted, 1891) ; avant-propos p. 3-4.",
+    "title": "Geometrische Untersuchungen zur Theorie der Parallellinien",
+    "url": "https://archive.org/details/geometrischeunt00loba"
+   },
+   "short": "Lobatchevski",
+   "status": "public",
+   "summary": "Lobatchevski expose une géométrie où, par un point extérieur à une droite, passent plusieurs parallèles, et en tire une trigonométrie cohérente. Ce petit livre allemand résume ses travaux russes de 1829-1838.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/G%C3%A9om%C3%A9trie%20hyperbolique"
+  },
+  "DEC1169": {
+   "authors": [
+    "Proclus"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "approx",
+    "year": 450
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC1169",
+   "label": "Proclus conteste le statut du cinquième postulat",
+   "reference": {
+    "locator": "Leipzig, Teubner, 1873, p. 191-192 (commentaire du 5e postulat).",
+    "title": "Procli Diadochi in primum Euclidis Elementorum librum commentarii (éd. G. Friedlein)",
+    "url": "https://archive.org/details/inprimumeuclidis00procuoft"
+   },
+   "short": "Proclus",
+   "status": "public",
+   "summary": "Dans son commentaire du livre I des Éléments, Proclus soutient que le postulat des parallèles est un théorème à démontrer et non un postulat. Il ouvre quatorze siècles de tentatives de démonstration.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Proclus"
   },
   "DEC117": {
    "authors": [
@@ -17063,6 +18715,232 @@
    "summary": "Rassemble ses recherches sur les airs et les transformations des substances, étape de son programme de chimie quantitative.",
    "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
   },
+  "DEC1170": {
+   "authors": [
+    "Giovanni Girolamo Saccheri"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1733
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC1170",
+   "label": "Saccheri explore les hypothèses de l'angle aigu et obtus",
+   "reference": {
+    "locator": "Milan, 1733 ; texte latin en fac-similé dans l'édition Halsted (Chicago, 1920) ; proème et Scholion I.",
+    "title": "Euclides ab omni naevo vindicatus",
+    "url": "https://archive.org/details/giroeuclvindicat00saccrich"
+   },
+   "short": "Saccheri",
+   "status": "public",
+   "summary": "Pour « laver Euclide de toute tache », Saccheri raisonne par l'absurde sur un quadrilatère et développe sans le savoir de nombreux théorèmes de géométrie non euclidienne.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Giovanni%20Girolamo%20Saccheri"
+  },
+  "DEC1171": {
+   "authors": [
+    "Jean-Henri Lambert"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1786
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC1171",
+   "label": "Lambert et la théorie des parallèles",
+   "reference": {
+    "locator": "Leipzig, Teubner, 1895, section Lambert, § 1-2 ; original dans le Magazin für die reine und angewandte Mathematik, 1786 ; « Aufgesetzt im Septemb. 1766 ».",
+    "title": "Theorie der Parallellinien (dans Stäckel & Engel, Die Theorie der Parallellinien von Euklid bis auf Gauss)",
+    "url": "https://archive.org/details/dietheoriederpar00stuoft"
+   },
+   "short": "Lambert",
+   "status": "public",
+   "summary": "Lambert examine les trois hypothèses sur les angles d'un quadrilatère et remarque que l'hypothèse de l'angle aigu ne mène à aucune contradiction évidente. Rédigé en 1766, le texte paraît à titre posthume en 1786.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Jean-Henri%20Lambert"
+  },
+  "DEC1172": {
+   "authors": [
+    "Adrien-Marie Legendre"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1794
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC1172",
+   "label": "Les Éléments de géométrie de Legendre et les parallèles",
+   "reference": {
+    "locator": "6e édition, Paris, Firmin Didot, 1806, note II (« la demande d'Euclide ») ; première édition Paris 1794 d'après la bibliographie de Stäckel & Engel (1895).",
+    "title": "Éléments de géométrie, avec des notes",
+    "url": "https://archive.org/details/lmentsdegomtrie05legegoog"
+   },
+   "short": "Legendre",
+   "status": "public",
+   "summary": "Manuel de géométrie très diffusé ; dans ses notes, Legendre tente à plusieurs reprises de démontrer la demande d'Euclide sur les parallèles par la somme des angles du triangle.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Adrien-Marie%20Legendre"
+  },
+  "DEC1173": {
+   "authors": [
+    "Carl Friedrich Gauss"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1824
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC1173",
+   "label": "Gauss à Taurinus : une géométrie non euclidienne cohérente",
+   "reference": {
+    "locator": "Leipzig, Teubner, 1895, p. 249-250 (première publication).",
+    "title": "Lettre de Gauss à Taurinus, 8 novembre 1824 (dans Stäckel & Engel, Die Theorie der Parallellinien von Euklid bis auf Gauss)",
+    "url": "https://archive.org/details/dietheoriederpar00stuoft"
+   },
+   "short": "Gauss",
+   "status": "public",
+   "summary": "Dans une lettre privée du 8 novembre 1824, Gauss affirme qu'une géométrie où la somme des angles du triangle est inférieure à 180° est cohérente. La lettre n'est publiée qu'en 1895.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Carl%20Friedrich%20Gauss"
+  },
+  "DEC1174": {
+   "authors": [
+    "Nikolaï Ivanovitch Lobatchevski"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1829
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC1174",
+   "label": "Lobatchevski : « Sur les principes de la géométrie »",
+   "reference": {
+    "locator": "Kazan, 1883, t. I, premier mémoire ; note de « Воображаемая геометрія » (p. 72) : articles parus dans le Messager de Kazan pour 1829 et 1830.",
+    "title": "О началахъ геометріи (Полное собраніе сочиненій по геометріи, t. I)",
+    "url": "https://archive.org/details/polnoe_sobranie_sochineniyi_po_geometrii"
+   },
+   "short": "Lobatchevski",
+   "status": "public",
+   "summary": "Premier exposé publié de la géométrie « imaginaire » de Lobatchevski, paru en russe dans le Messager de Kazan en 1829-1830.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Nikola%C3%AF%20Ivanovitch%20Lobatchevski"
+  },
+  "DEC1175": {
+   "authors": [
+    "János Bolyai"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1832
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC1175",
+   "label": "Bolyai : la science absolue de l'espace",
+   "reference": {
+    "locator": "Maros-Vásárhely, 1832, appendice de 26 p. après la p. 502 du t. I ; titre et § 15.",
+    "title": "Appendix scientiam spatii absolute veram exhibens (dans W. Bolyai, Tentamen juventutem studiosam…, t. I)",
+    "url": "https://archive.org/details/tentamenjuventut01boly"
+   },
+   "short": "J. Bolyai",
+   "status": "public",
+   "summary": "En appendice au Tentamen de son père, János Bolyai construit une géométrie indépendante de la vérité ou de la fausseté de l'axiome XI d'Euclide.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/J%C3%A1nos%20Bolyai"
+  },
+  "DEC1176": {
+   "authors": [
+    "Giuseppe Peano"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1889
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC1176",
+   "label": "Les axiomes de Peano pour l'arithmétique",
+   "reference": {
+    "locator": "Turin, Bocca, 1889, préface.",
+    "title": "Arithmetices principia, nova methodo exposita",
+    "url": "https://archive.org/details/arithmeticespri00peangoog"
+   },
+   "short": "Peano",
+   "status": "public",
+   "summary": "Peano écrit l'arithmétique entièrement en symboles logiques à partir de neuf axiomes, dont ceux qui définissent les entiers naturels par le successeur.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Axiomes%20de%20Peano"
+  },
+  "DEC1177": {
+   "authors": [
+    "Jules Richard"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1906
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC1177",
+   "label": "Le paradoxe de Richard",
+   "reference": {
+    "locator": "Acta Mathematica 30 (1906), p. 295-296 (métadonnées Crossref et Springer).",
+    "title": "Lettre à Monsieur le rédacteur de la Revue générale des sciences",
+    "url": "https://doi.org/10.1007/BF02418575"
+   },
+   "short": "Richard",
+   "status": "public",
+   "summary": "Jules Richard formule un paradoxe sur les nombres définissables par un nombre fini de mots, construit par un procédé diagonal.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Paradoxe%20de%20Richard"
+  },
+  "DEC1178": {
+   "authors": [
+    "Ernst Zermelo"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1908
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC1178",
+   "label": "Axiomatisation de la théorie des ensembles par Zermelo",
+   "reference": {
+    "locator": "Mathematische Annalen 65 (1908), p. 261-281 (métadonnées Crossref).",
+    "title": "Untersuchungen über die Grundlagen der Mengenlehre. I",
+    "url": "https://doi.org/10.1007/BF01449999"
+   },
+   "short": "Zermelo",
+   "status": "public",
+   "summary": "Zermelo propose le premier système d'axiomes pour la théorie des ensembles, base du futur système de Zermelo-Fraenkel.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Th%C3%A9orie%20des%20ensembles%20de%20Zermelo"
+  },
+  "DEC1179": {
+   "authors": [
+    "David Hilbert"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1926
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC1179",
+   "label": "Hilbert : « Sur l'infini »",
+   "reference": {
+    "locator": "Mathematische Annalen 95 (1926), p. 161-190 (métadonnées Crossref).",
+    "title": "Über das Unendliche",
+    "url": "https://doi.org/10.1007/BF01206605"
+   },
+   "short": "Hilbert",
+   "status": "public",
+   "summary": "Hilbert y défend son programme : fonder les mathématiques classiques par des preuves de cohérence finitistes de systèmes formels.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Programme%20de%20Hilbert"
+  },
   "DEC118": {
    "authors": [
     "Antoine-Laurent de Lavoisier"
@@ -17082,6 +18960,225 @@
    },
    "status": "public",
    "summary": "Propose une explication de la combustion et de la calcination par la combinaison avec une partie de l’air, en concurrence avec le phlogistique."
+  },
+  "DEC1180": {
+   "authors": [
+    "John von Neumann"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1927
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC1180",
+   "label": "Von Neumann et la théorie de la démonstration de Hilbert",
+   "reference": {
+    "locator": "Mathematische Zeitschrift 26 (1927), p. 1-46 (métadonnées Crossref).",
+    "title": "Zur Hilbertschen Beweistheorie",
+    "url": "https://doi.org/10.1007/BF01475439"
+   },
+   "short": "von Neumann",
+   "status": "public",
+   "summary": "Von Neumann contribue au programme de Hilbert en étudiant la cohérence de systèmes formels de l'arithmétique.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/John%20von%20Neumann"
+  },
+  "DEC1181": {
+   "authors": [
+    "David Hilbert"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1930
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC1181",
+   "label": "Hilbert : problèmes de fondement des mathématiques",
+   "reference": {
+    "locator": "Mathematische Annalen 102, p. 1-9 ; reçu le 25 mars 1929, numéro daté de décembre 1930 (Springer, Crossref).",
+    "title": "Probleme der Grundlegung der Mathematik",
+    "url": "https://doi.org/10.1007/BF01782335"
+   },
+   "short": "Hilbert",
+   "status": "public",
+   "summary": "Hilbert pose une liste de problèmes ouverts sur les fondements, dont la complétude des systèmes formels de l'arithmétique.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Programme%20de%20Hilbert"
+  },
+  "DEC1182": {
+   "authors": [
+    "Archimède"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "approx",
+    "year": -216
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC1182",
+   "label": "L'Arénaire : multiplier en comptant les rangs",
+   "reference": {
+    "locator": "Arenarius, p. 210-211 (« εἰ κα ἀριθμῶν ἀπὸ τᾶς μονάδος ἀνάλογον ἐόντων πολλαπλασιάξωντί τινες ἀλλάλους… »)",
+    "title": "Archimedis opera omnia, vol. II, éd. J. L. Heiberg, Leipzig, Teubner (archive.org), Ψαμμίτης / Arenarius",
+    "url": "https://archive.org/details/archimedisoperao02arch"
+   },
+   "short": "Archimède",
+   "status": "public",
+   "summary": "Dans l'Arénaire, adressé au roi Gélon, Archimède énonce que le produit de deux termes d'une progression géométrique partant de l'unité est un terme dont le rang s'obtient en ajoutant leurs rangs.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/L%27Ar%C3%A9naire"
+  },
+  "DEC1183": {
+   "authors": [
+    "Nicolas Chuquet"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1484
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC1183",
+   "label": "Chuquet : les « dénominations » s'ajoutent quand on multiplie",
+   "reference": {
+    "locator": "Introduction de Marre citant la 1re partie, ch. IV, art. 2 (« Pour entendre la cause pour quoy denominacion de nombre se adiouste auec denominacion… ») ; date : « finy a lyon sus le rosne lan de salut 1484 »",
+    "title": "Le Triparty en la science des nombres par maistre Nicolas Chuquet parisien, éd. A. Marre, Rome, 1881 (archive.org)",
+    "url": "https://archive.org/details/TripartyEnLaScienceDesNombres"
+   },
+   "short": "Chuquet",
+   "status": "public",
+   "summary": "Le Triparty, achevé à Lyon en 1484, aligne les nombres 1, 2, 4, 8… et leurs « dénominations » 0, 1, 2, 3… et montre que multiplier deux de ces nombres revient à ajouter leurs dénominations.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Nicolas_Chuquet"
+  },
+  "DEC1184": {
+   "authors": [
+    "Michael Stifel"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1544
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC1184",
+   "label": "Stifel met en regard progressions arithmétique et géométrique",
+   "reference": {
+    "locator": "Liber I, « Sequitur utilis quaedam tractatio, ut progressioni Arithmeticae respondeat Geometrica progressio. 1. Additio in Arithmeticis progressionibus respondet multiplicationi in Geometricis »",
+    "title": "Michael Stifel, Arithmetica integra, Nuremberg, J. Petreius, 1544 (archive.org)",
+    "url": "https://archive.org/details/bub_gb_ywkW9hDd7IIC"
+   },
+   "short": "Stifel",
+   "status": "public",
+   "summary": "L'Arithmetica integra énonce qu'à l'addition dans une progression arithmétique répond la multiplication dans la progression géométrique correspondante, et la soustraction à la division.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Michael_Stifel"
+  },
+  "DEC1185": {
+   "authors": [
+    "Regiomontanus"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1533
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC1185",
+   "label": "Regiomontanus : le traité des triangles",
+   "reference": {
+    "locator": "Page de titre (« Anno Christi M.D.XXXIII ») ; livre IV, proportions des sinus des côtés des triangles sphériques",
+    "title": "Ioannis de Regio Monte De triangulis omnimodis libri quinque, Nuremberg, J. Petreius, 1533 (archive.org)",
+    "url": "https://archive.org/details/ARes352131"
+   },
+   "short": "Regiomontanus",
+   "status": "public",
+   "summary": "Le De triangulis omnimodis, publié à Nuremberg en 1533 bien après la mort de son auteur, expose la trigonométrie plane et sphérique par les sinus, nécessaire à l'astronomie.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Regiomontanus"
+  },
+  "DEC1186": {
+   "authors": [
+    "Bartholomäus Pitiscus"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1600
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC1186",
+   "label": "La Trigonometria de Pitiscus",
+   "reference": {
+    "locator": "Page de titre ; § XIX sur la construction des tables (« Sic Regiomontanus, cum vellet supputare tabulas Sinuum… »)",
+    "title": "Bartholomaei Pitisci Trigonometriae sive de dimensione triangulorum libri quinque, Augsbourg, D. Custos, 1600 (archive.org)",
+    "url": "https://archive.org/details/bub_gb_d0-t9s2ePRwC"
+   },
+   "short": "Pitiscus",
+   "status": "public",
+   "summary": "Pitiscus donne un manuel de « trigonométrie » : construction des tables de sinus, résolution des triangles plans et sphériques et problèmes d'arpentage et d'astronomie."
+  },
+  "DEC1187": {
+   "authors": [
+    "Pseudo-Ovide"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1534
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC1187",
+   "label": "Le De vetula compte les coups de trois dés",
+   "reference": {
+    "locator": "Livre I, « Quinquaginta modis et sex diversificantur / In punctaturis, fundaturaeque ducentis / Atque bis octo cadendi schematibus » et table des fundaturae et cadentiae",
+    "title": "P. Ovidii Nasonis Pelignensis De vetula libri tres, 1534 (archive.org)",
+    "url": "https://archive.org/details/povidiinasonispelignensis"
+   },
+   "short": "Pseudo-Ovide",
+   "status": "public",
+   "summary": "Ce poème latin médiéval attribué à Ovide dénombre les 56 combinaisons et les 216 chutes possibles de trois dés et donne, pour chaque total, le nombre de manières de l'obtenir."
+  },
+  "DEC1188": {
+   "authors": [
+    "Jérôme Cardan"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1539
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC1188",
+   "label": "Cardan et le partage d'une partie interrompue",
+   "reference": {
+    "locator": "Chapitre « De extraordinariis et ludis », § 13-15 (« Duo ludunt ad decem, unus habet 7, alius 9, quaeritur in casu divisionis… »)",
+    "title": "Hieronimi C. Cardani Practica arithmetice et mensurandi singularis, Milan, 1539 (archive.org)",
+    "url": "https://archive.org/details/ARes27510"
+   },
+   "short": "Cardan",
+   "status": "public",
+   "summary": "Dans sa Practica arithmetice, Cardan traite des jeux et propose une règle pour partager l'enjeu quand deux joueurs arrêtent une partie en dix manches avant la fin.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/J%C3%A9r%C3%B4me_Cardan"
+  },
+  "DEC1189": {
+   "authors": [
+    "Lorenzo Forestani"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1603
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC1189",
+   "label": "Forestani corrige Pacioli sur le partage des mises",
+   "reference": {
+    "locator": "p. 219-220 (« Un Gentil'huomo… del giuoco di palla… diuidetegli fra uoi »)",
+    "title": "Lorenzo Forestani, Pratica d'arithmetica e geometria, 1603 (archive.org)",
+    "url": "https://archive.org/details/bub_gb_IHz4bdgIyacC"
+   },
+   "short": "Forestani",
+   "status": "public",
+   "summary": "Le manuel d'arithmétique de Forestani résout plusieurs problèmes de parties de paume ou d'arbalète interrompues et oppose sa solution à celle de Fra Luca (Pacioli)."
   },
   "DEC119": {
    "authors": [
@@ -17104,6 +19201,232 @@
    "summary": "Observe la formation d’eau lors de la combustion d’air inflammable avec une fraction de l’air commun, contribuant à établir sa nature composée.",
    "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
   },
+  "DEC1190": {
+   "authors": [
+    "Blaise Pascal",
+    "Pierre de Fermat"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1654
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC1190",
+   "label": "Pascal et Fermat résolvent le problème des partis",
+   "reference": {
+    "locator": "Lettres LXIX (Fermat à Pascal) et LXX (Pascal à Fermat, mercredi 29 juillet 1654), p. 288-290 (« votre lettre sur les partis, que j'admire si fort »)",
+    "title": "Œuvres de Fermat, t. II, Correspondance, éd. P. Tannery et Ch. Henry, Paris, 1894 (archive.org)",
+    "url": "https://archive.org/details/oeuvresdefermat942ferm"
+   },
+   "short": "Pascal, Fermat",
+   "status": "public",
+   "summary": "Dans leur correspondance de l'été 1654, Pascal et Fermat trouvent par deux méthodes la juste répartition des mises d'une partie interrompue et la valeur des coups de dés, questions posées par le chevalier de Méré.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Probl%C3%A8me_des_partis"
+  },
+  "DEC1191": {
+   "authors": [
+    "Assemblée nationale constituante"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1789
+   },
+   "discipline": "Droit",
+   "id": "DEC1191",
+   "label": "Déclaration des droits de l'homme et du citoyen",
+   "reference": {
+    "locator": "p. 1-8 : préambule ; art. premier, II et XVI",
+    "title": "Déclaration des droits de l'homme en société, extrait des procès-verbaux de l'Assemblée nationale des 20, 21, 22, 23, 24, 26 août et 1er octobre 1789, Paris, 1789",
+    "url": "https://fr.wikisource.org/wiki/D%C3%A9claration_des_Droits_de_l%E2%80%99Homme_et_du_Citoyen_de_1789"
+   },
+   "short": "Assemblée nationale",
+   "status": "public",
+   "summary": "L'Assemblée nationale déclare que les hommes naissent et demeurent libres et égaux en droits, que le but de toute association politique est la conservation des droits naturels (liberté, propriété, sûreté, résistance à l'oppression) et qu'une société sans garantie des droits ni séparation des pouvoirs n'a point de constitution.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/D%C3%A9claration_des_droits_de_l%27homme_et_du_citoyen_de_1789"
+  },
+  "DEC1192": {
+   "authors": [
+    "Jean sans Terre",
+    "barons d'Angleterre"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1215
+   },
+   "discipline": "Droit",
+   "id": "DEC1192",
+   "label": "La Grande Charte : nul homme libre arrêté sans jugement",
+   "reference": {
+    "locator": "art. 39 (« No freemen shall be taken or imprisoned… ») ; clause finale (Runnymede, 15 juin)",
+    "title": "Magna Carta 1215, traduction anglaise, The Avalon Project (Yale Law School)",
+    "url": "https://avalon.law.yale.edu/medieval/magna.asp"
+   },
+   "short": "Jean sans Terre",
+   "status": "public",
+   "summary": "Accordée à Runnymede le 15 juin de la 17e année du règne de Jean, la Grande Charte garantit notamment qu'aucun homme libre ne sera arrêté, emprisonné, dépossédé ou exilé sinon par le jugement légal de ses pairs ou par la loi du pays.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Magna_Carta"
+  },
+  "DEC1193": {
+   "authors": [
+    "Parlement d'Angleterre"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "approx",
+    "year": 1628
+   },
+   "discipline": "Droit",
+   "id": "DEC1193",
+   "label": "La Pétition des droits rappelle au roi les libertés anglaises",
+   "reference": {
+    "locator": "sect. III (rappel de la Grande Charte) ; réponse royale finale",
+    "title": "The Petition of Right [1627], 3 Cha. 1 c. 1, texte tel qu'adopté, legislation.gov.uk",
+    "url": "https://www.legislation.gov.uk/aep/Cha1/3/1/enacted"
+   },
+   "short": "Parlement d'Angleterre",
+   "status": "public",
+   "summary": "Les Lords et les Communes rappellent au roi Charles Ier qu'aucun impôt ne peut être levé sans le consentement du Parlement et qu'aucun homme libre ne peut être emprisonné sans jugement légal ; le roi répond « Soit droit fait come est desire ».",
+   "wikipedia": "https://fr.wikipedia.org/wiki/P%C3%A9tition_des_droits"
+  },
+  "DEC1194": {
+   "authors": [
+    "Parlement d'Angleterre"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "approx",
+    "year": 1689
+   },
+   "discipline": "Droit",
+   "id": "DEC1194",
+   "label": "Le Bill of Rights énumère les droits des sujets anglais",
+   "reference": {
+    "locator": "préambule (déclaration présentée le 13 février « one thousand six hundred eighty eight ») ; articles « Right to petition », « Freedom of Speech », « Excessive Bail »",
+    "title": "Bill of Rights [1688], 1 Will. & Mar. Sess. 2 c. 2, texte tel qu'adopté, legislation.gov.uk",
+    "url": "https://www.legislation.gov.uk/aep/WillandMarSess2/1/2/enacted"
+   },
+   "short": "Parlement d'Angleterre",
+   "status": "public",
+   "summary": "L'acte déclare illégaux l'impôt sans vote du Parlement et l'armée permanente sans son consentement, et affirme le droit de pétition, la liberté des élections et des débats parlementaires, et l'interdiction des cautions excessives et des peines cruelles et inhabituelles.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Charte_des_droits_de_1689"
+  },
+  "DEC1195": {
+   "authors": [
+    "John Locke"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1690
+   },
+   "discipline": "Droit",
+   "id": "DEC1195",
+   "label": "Locke : le gouvernement existe pour protéger vie, liberté et biens",
+   "reference": {
+    "locator": "second traité, chap. IX « Of the Ends of Political Society, and Government », § 123-124",
+    "title": "J. Locke, Two Treatises of Government, Londres, Awnsham Churchill, 1690",
+    "url": "https://archive.org/details/bim_early-english-books-1641-1700_two-treatises-of-governm_locke-john_1690"
+   },
+   "short": "Locke",
+   "status": "public",
+   "summary": "Dans le second des Deux traités du gouvernement, Locke soutient que les hommes s'unissent en société pour la préservation mutuelle de leurs vies, libertés et biens, qu'il appelle du nom général de propriété, et que c'est la fin principale de tout gouvernement.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Trait%C3%A9_du_gouvernement_civil"
+  },
+  "DEC1196": {
+   "authors": [
+    "Montesquieu"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1748
+   },
+   "discipline": "Droit",
+   "id": "DEC1196",
+   "label": "Montesquieu : pas de liberté sans séparation des pouvoirs",
+   "reference": {
+    "locator": "livre XI, chap. VI « De la constitution d'Angleterre » (t. 1, p. 188-229)",
+    "title": "Montesquieu, De l'esprit des lois, rééd. Londres, Nourse, 1772, t. 1 (1re éd. 1748 selon la notice Wikisource de l'œuvre)",
+    "url": "https://fr.wikisource.org/wiki/De_l%E2%80%99esprit_des_lois_(%C3%A9d._Nourse)/Livre_11"
+   },
+   "short": "Montesquieu",
+   "status": "public",
+   "summary": "Étudiant la constitution d'Angleterre, Montesquieu distingue dans chaque État la puissance législative, la puissance exécutrice et la puissance de juger, et affirme qu'il n'y a point de liberté si ces pouvoirs sont réunis dans les mêmes mains.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/De_l%27esprit_des_lois"
+  },
+  "DEC1197": {
+   "authors": [
+    "Jean-Jacques Rousseau"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1762
+   },
+   "discipline": "Droit",
+   "id": "DEC1197",
+   "label": "Rousseau : la loi, expression de la volonté générale",
+   "reference": {
+    "locator": "livre I, chap. VI ; livre III, chap. XV",
+    "title": "J.-J. Rousseau, Du contrat social ou Principes du droit politique, Amsterdam, Marc Michel Rey, 1762",
+    "url": "https://fr.wikisource.org/wiki/Du_contrat_social/%C3%89dition_1762/Texte_entier"
+   },
+   "short": "Rousseau",
+   "status": "public",
+   "summary": "Rousseau fonde la société politique sur un contrat par lequel chacun s'unit à tous, la souveraineté appartenant au peuple et s'exprimant par la volonté générale, qui ne peut être ni aliénée ni représentée.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Du_contrat_social"
+  },
+  "DEC1198": {
+   "authors": [
+    "Convention de Virginie",
+    "George Mason"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1776
+   },
+   "discipline": "Droit",
+   "id": "DEC1198",
+   "label": "Déclaration des droits de Virginie",
+   "reference": {
+    "locator": "sect. I ; sect. V (pouvoirs « separate and distinct ») ; sect. IX",
+    "title": "Virginia Declaration of Rights, 12 juin 1776, The Avalon Project (Yale Law School)",
+    "url": "https://avalon.law.yale.edu/18th_century/virginia.asp"
+   },
+   "short": "Convention de Virginie",
+   "status": "public",
+   "summary": "Adoptée le 12 juin 1776, la déclaration affirme que tous les hommes sont par nature également libres et indépendants et possèdent des droits inhérents (vie, liberté, propriété, recherche du bonheur et de la sûreté), et pose la séparation des pouvoirs.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/D%C3%A9claration_des_droits_de_l%27%C3%89tat_de_Virginie"
+  },
+  "DEC1199": {
+   "authors": [
+    "Congrès continental",
+    "Thomas Jefferson"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1776
+   },
+   "discipline": "Droit",
+   "id": "DEC1199",
+   "label": "Déclaration d'indépendance des États-Unis",
+   "reference": {
+    "locator": "deuxième paragraphe (« We hold these truths to be self-evident… »)",
+    "title": "Declaration of Independence, In Congress, July 4, 1776, The Avalon Project (Yale Law School)",
+    "url": "https://avalon.law.yale.edu/18th_century/declare.asp"
+   },
+   "short": "Congrès continental",
+   "status": "public",
+   "summary": "Le 4 juillet 1776, le Congrès tient pour évident que tous les hommes sont créés égaux, dotés de droits inaliénables (la vie, la liberté, la recherche du bonheur), et que les gouvernements sont institués pour garantir ces droits, tirant leur pouvoir du consentement des gouvernés.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/D%C3%A9claration_d%27ind%C3%A9pendance_des_%C3%89tats-Unis"
+  },
   "DEC120": {
    "authors": [
     "Antoine-Laurent de Lavoisier",
@@ -17124,6 +19447,229 @@
    },
    "status": "public",
    "summary": "Comparent les quantités de chaleur libérées par des phénomènes chimiques et physiologiques à l’aide du calorimètre à glace."
+  },
+  "DEC1200": {
+   "authors": [
+    "Whitfield Diffie",
+    "Martin E. Hellman"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1976
+   },
+   "discipline": "Informatique",
+   "id": "DEC1200",
+   "label": "Cryptographie à clé publique et échange de clés de Diffie-Hellman",
+   "reference": {
+    "locator": "sect. III « Public Key Cryptography », p. 647-649, éq. (7)-(13) ; lu sur la copie https://ee.stanford.edu/~hellman/publications/24.pdf",
+    "title": "W. Diffie, M. E. Hellman, « New Directions in Cryptography », IEEE Transactions on Information Theory, vol. IT-22, no 6, nov. 1976, p. 644-654",
+    "url": "https://doi.org/10.1109/TIT.1976.1055638"
+   },
+   "short": "Diffie et Hellman",
+   "status": "public",
+   "summary": "Diffie et Hellman proposent des cryptosystèmes à clé publique, où la clé de chiffrement peut être publiée sans révéler la clé de déchiffrement, et un système de distribution de clés fondé sur la difficulté de calculer des logarithmes dans un corps fini ; ils introduisent aussi la signature numérique et les fonctions à trappe.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/%C3%89change_de_cl%C3%A9s_Diffie-Hellman"
+  },
+  "DEC1201": {
+   "authors": [
+    "Auguste Kerckhoffs"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1883
+   },
+   "discipline": "Informatique",
+   "id": "DEC1201",
+   "label": "Kerckhoffs : un chiffre ne doit pas exiger le secret du système",
+   "reference": {
+    "locator": "§ II « Desiderata de la cryptographie militaire », conditions 1 à 3",
+    "title": "A. Kerckhoffs, La cryptographie militaire ou Des chiffres usités en temps de guerre, Paris, Librairie militaire L. Baudoin, 1883",
+    "url": "https://archive.org/details/lacryptographie00kercgoog"
+   },
+   "short": "Kerckhoffs",
+   "status": "public",
+   "summary": "Kerckhoffs énonce six conditions d'un bon chiffre militaire, dont la deuxième : le système ne doit pas exiger le secret et doit pouvoir tomber sans inconvénient entre les mains de l'ennemi, seule la clé, communicable et modifiable, devant rester secrète.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Principe_de_Kerckhoffs"
+  },
+  "DEC1202": {
+   "authors": [
+    "Gilbert S. Vernam"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1919
+   },
+   "discipline": "Informatique",
+   "id": "DEC1202",
+   "label": "Le télégraphe secret de Vernam, chiffré par une bande-clé",
+   "reference": {
+    "locator": "p. 1, objet de l'invention ; description du « ciphering transmitter » et de la « control tape » identique",
+    "title": "G. S. Vernam, Secret Signaling System, brevet US 1,310,719 (demandé le 13 sept. 1918, délivré le 22 juillet 1919)",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US1310719.pdf"
+   },
+   "short": "Vernam",
+   "status": "public",
+   "summary": "Vernam combine, impulsion par impulsion, les signaux d'un télégraphe imprimeur avec ceux d'une bande de chiffrement, de sorte que le message est inintelligible sur la ligne ; à l'arrivée, une bande identique défile en synchronisme et restitue le texte clair.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Masque_jetable"
+  },
+  "DEC1203": {
+   "authors": [
+    "Claude E. Shannon"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1949
+   },
+   "discipline": "Informatique",
+   "id": "DEC1203",
+   "label": "Shannon : théorie mathématique des systèmes secrets",
+   "reference": {
+    "locator": "sect. 1 (introduction) ; partie II, secret parfait (« realized by the Vernam system »)",
+    "title": "C. E. Shannon, « Communication Theory of Secrecy Systems », Bell System Technical Journal, 28 (4), oct. 1949, p. 656-715",
+    "url": "https://archive.org/details/bstj28-4-656"
+   },
+   "short": "Shannon",
+   "status": "public",
+   "summary": "Shannon applique la théorie de la communication à la cryptographie : il définit le secret parfait, montre qu'il exige une clé au moins aussi longue que le message, comme dans le système de Vernam, et mesure la sécurité pratique par le travail nécessaire au cryptanalyste."
+  },
+  "DEC1204": {
+   "authors": [
+    "Richard M. Karp"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1972
+   },
+   "discipline": "Informatique",
+   "id": "DEC1204",
+   "label": "Karp : vingt et un problèmes NP-complets",
+   "reference": {
+    "locator": "p. 85-103 (notice Crossref)",
+    "title": "R. M. Karp, « Reducibility among Combinatorial Problems », in R. E. Miller, J. W. Thatcher (dir.), Complexity of Computer Computations, New York, Plenum, 1972, p. 85-103",
+    "url": "https://doi.org/10.1007/978-1-4684-2001-2_9"
+   },
+   "short": "Karp",
+   "status": "public",
+   "summary": "Karp montre par réductions que de nombreux problèmes combinatoires classiques (dont le sac à dos) sont NP-complets : si l'un d'eux se résolvait en temps polynomial, tous les problèmes NP le seraient.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/21_probl%C3%A8mes_NP-complets_de_Karp"
+  },
+  "DEC1205": {
+   "authors": [
+    "Arthur Evans Jr.",
+    "William Kantrowitz",
+    "Edwin Weiss"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1974
+   },
+   "discipline": "Informatique",
+   "id": "DEC1205",
+   "label": "Mots de passe protégés par une fonction non inversible",
+   "reference": {
+    "locator": "résumé (notice Crossref)",
+    "title": "A. Evans, W. Kantrowitz, E. Weiss, « A user authentication scheme not requiring secrecy in the computer », Communications of the ACM, 17 (8), août 1974, p. 437-442",
+    "url": "https://doi.org/10.1145/361082.361087"
+   },
+   "short": "Evans et al.",
+   "status": "public",
+   "summary": "Les auteurs proposent un système d'authentification qui n'exige aucun secret dans l'ordinateur : on ne stocke que l'image du mot de passe par une fonction que l'intrus ne sait pas inverser.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC1206": {
+   "authors": [
+    "George B. Purdy"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1974
+   },
+   "discipline": "Informatique",
+   "id": "DEC1206",
+   "label": "Connexion sécurisée par un chiffre à sens unique polynomial",
+   "reference": {
+    "locator": "résumé (notice Crossref)",
+    "title": "G. B. Purdy, « A high security log-in procedure », Communications of the ACM, 17 (8), août 1974, p. 442-445",
+    "url": "https://doi.org/10.1145/361082.361089"
+   },
+   "short": "Purdy",
+   "status": "public",
+   "summary": "Purdy propose de coder les mots de passe par un chiffre à sens unique et recommande pour cela des polynômes sur un module premier.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC1207": {
+   "authors": [
+    "Ralph C. Merkle"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1975
+   },
+   "discipline": "Informatique",
+   "id": "DEC1207",
+   "label": "Merkle : convenir d'une clé sur un canal non sûr (puzzles)",
+   "reference": {
+    "locator": "p. 1 (date « Dec. 7, 1975 ») ; section sur la méthode en O(N²) et conjecture d'une méthode exponentielle",
+    "title": "R. C. Merkle, « Secure Communications over Insecure Channels », manuscrit daté du 7 déc. 1975 (publié dans Communications of the ACM, 21 (4), 1978, « Received August 1975 »)",
+    "url": "https://www.ralphmerkle.com/1974/Puzzles1975.12.07.pdf"
+   },
+   "short": "Merkle",
+   "status": "public",
+   "summary": "Merkle montre que deux correspondants sans secret préalable peuvent convenir d'une clé sur un canal écouté, au moyen de nombreux « puzzles », l'effort de l'espion croissant comme le carré de celui des usagers ; il conjecture qu'une méthode à écart exponentiel est possible.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Puzzles_de_Merkle"
+  },
+  "DEC1208": {
+   "authors": [
+    "Carl Friedrich Gauss"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1831
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC1208",
+   "label": "Gauss nomme les « nombres complexes » et les représente dans le plan",
+   "reference": {
+    "locator": "Werke II, p. 171-178 (« complexe ganze Zahl », p. 171 ; représentation plane et « laterale Einheit », p. 174-178)",
+    "title": "C. F. Gauss, [Anzeige] « Theoria residuorum biquadraticorum, commentatio secunda », Göttingische gelehrte Anzeigen, 23 avril 1831 ; repris dans Werke, Bd. II, Göttingen, 1876, p. 169-178",
+    "url": "https://archive.org/details/werkecarlf02gausrich"
+   },
+   "short": "Gauss",
+   "status": "public",
+   "summary": "Dans l'annonce de sa seconde mémoire sur les résidus biquadratiques, Gauss étend l'arithmétique aux nombres a + bi, qu'il appelle « complexes », et justifie √−1 par la représentation des nombres comme points d'un plan quadrillé. Il réclame pour les imaginaires le même droit de cité que pour les négatifs.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Nombre_complexe"
+  },
+  "DEC1209": {
+   "authors": [
+    "Jérôme Cardan"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1545
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC1209",
+   "label": "Cardan calcule avec des racines carrées de nombres négatifs",
+   "reference": {
+    "locator": "cap. XXXVII « De regula falsum ponendi », regula II, f. 66",
+    "title": "H. Cardanus, Artis magnae, sive de regulis algebraicis, lib. unus, Nuremberg, J. Petreius, 1545",
+    "url": "https://archive.org/details/hieronymicardan00card"
+   },
+   "short": "Cardan",
+   "status": "public",
+   "summary": "Pour partager 10 en deux parties dont le produit vaut 40, Cardan obtient 5 + √−15 et 5 − √−15 et vérifie que leur produit fait bien 40, tout en jugeant cette quantité « sophistique » et inutile.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/J%C3%A9r%C3%B4me_Cardan"
   },
   "DEC121": {
    "authors": [
@@ -17150,6 +19696,223 @@
    "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
    "wikipedia": "https://fr.wikipedia.org/wiki/M%C3%A9thode_de_nomenclature_chimique"
   },
+  "DEC1210": {
+   "authors": [
+    "Rafael Bombelli"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1572
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC1210",
+   "label": "Bombelli fixe les règles de calcul du « più di meno »",
+   "reference": {
+    "locator": "Libro primo, p. 169 (règles « Più via più di meno… »)",
+    "title": "R. Bombelli, L'Algebra, parte maggiore dell'arimetica, divisa in tre libri, Bologne, G. Rossi, 1572",
+    "url": "https://archive.org/details/sucho-id-l-algebra-parte-maggiore-dellarimetica"
+   },
+   "short": "Bombelli",
+   "status": "public",
+   "summary": "Bombelli nomme « più di meno » et « men di meno » les racines de nombres négatifs qui surgissent dans le cas irréductible du troisième degré et donne leurs règles de multiplication ; il dit les avoir d'abord tenues pour sophistiques avant d'en trouver une démonstration géométrique.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Rapha%C3%ABl_Bombelli"
+  },
+  "DEC1211": {
+   "authors": [
+    "Abraham de Moivre"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1722
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC1211",
+   "label": "De Moivre relie les arcs multiples par une formule en puissances",
+   "reference": {
+    "locator": "p. 228-229 (théorème et corollaires)",
+    "title": "A. de Moivre, « De sectione anguli », Philosophical Transactions 32 (1722), p. 228-230, DOI 10.1098/rstl.1722.0039 (numérisation JSTOR Early Journal Content)",
+    "url": "https://archive.org/details/jstor-103605"
+   },
+   "short": "De Moivre",
+   "status": "public",
+   "summary": "De Moivre énonce un théorème reliant, par deux équations « apparentées » en z de degrés n et 1, le sinus verse d'un arc et celui d'un arc n fois plus petit : c'est la forme d'origine de la formule qui portera son nom.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Formule_de_Moivre"
+  },
+  "DEC1212": {
+   "authors": [
+    "Leonhard Euler"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1748
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC1212",
+   "label": "Euler ramène les exponentielles imaginaires au sinus et cosinus",
+   "reference": {
+    "locator": "t. I, cap. VIII « De quantitatibus transcendentibus ex circulo ortis », § 138",
+    "title": "L. Euler, Introductio in analysin infinitorum, t. I, Lausanne, M.-M. Bousquet, 1748",
+    "url": "https://archive.org/details/bub_gb_jQ1bAAAAQAAJ"
+   },
+   "short": "Euler",
+   "status": "public",
+   "summary": "Dans l'Introductio, Euler montre comment « les quantités exponentielles imaginaires se ramènent aux sinus et cosinus d'arcs réels » et écrit e^{+v√−1} = cos v + √−1 sin v.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Introductio_in_analysin_infinitorum"
+  },
+  "DEC1213": {
+   "authors": [
+    "Caspar Wessel"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1799
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC1213",
+   "label": "Wessel représente les nombres par des segments orientés",
+   "reference": {
+    "locator": "§§ 4-7, p. 474-476 (« Hvoraf sees at ε bliver = √−1 », p. 475)",
+    "title": "C. Wessel, « Om Directionens analytiske Betegning, et Forsøg anvendt fornemmelig til plane og sphæriske Polygoners Opløsning », Nye Samling af det Kongelige Danske Videnskabers Selskabs Skrifter, 5. Deel, Copenhague, 1799, p. 469 sq.",
+    "url": "https://archive.org/details/nyesamlingafdetk5179kong"
+   },
+   "short": "Wessel",
+   "status": "public",
+   "summary": "Le géomètre danois définit somme et produit de segments orientés dans le plan (on ajoute les angles de direction) et en déduit que l'unité perpendiculaire ε vaut √−1.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Caspar_Wessel"
+  },
+  "DEC1214": {
+   "authors": [
+    "Carl Friedrich Gauss"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1799
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC1214",
+   "label": "Gauss démontre que tout polynôme se factorise (thèse de 1799)",
+   "reference": {
+    "locator": "Werke III, art. 2-3 (p. 3-6) et art. 15 (p. 22)",
+    "title": "C. F. Gauss, Demonstratio nova theorematis omnem functionem algebraicam rationalem integram unius variabilis in factores reales primi vel secundi gradus resolvi posse, Helmstedt, 1799 ; repris dans Werke, Bd. III, Göttingen, 1876, p. 1-30",
+    "url": "https://archive.org/details/werkecarlf03gausrich"
+   },
+   "short": "Gauss",
+   "status": "public",
+   "summary": "Dans sa thèse de Helmstedt, Gauss démontre que tout polynôme réel se décompose en facteurs réels du premier ou du second degré, c'est-à-dire que toute équation a ses racines sous la forme a + b√−1, en évitant de s'appuyer sur les imaginaires.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me_de_d%27Alembert-Gauss"
+  },
+  "DEC1215": {
+   "authors": [
+    "Jean-Robert Argand"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1806
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC1215",
+   "label": "Argand : √−1 comme ligne perpendiculaire",
+   "reference": {
+    "locator": "§§ 3-4",
+    "title": "[J.-R. Argand], Essai sur une manière de représenter les quantités imaginaires dans les constructions géométriques, Paris, 1806 ; 2e éd. par J. Hoüel, Paris, Gauthier-Villars, 1874 (fac-similé de l'édition de 1806)",
+    "url": "https://archive.org/details/essaisurunemani00argauoft"
+   },
+   "short": "Argand",
+   "status": "public",
+   "summary": "Argand associe à toute grandeur une direction et montre que la ligne perpendiculaire à l'unité positive est moyenne proportionnelle entre +1 et −1, donc représente √−1 ; il en tire une géométrie des quantités imaginaires.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Jean-Robert_Argand"
+  },
+  "DEC1216": {
+   "authors": [
+    "Augustin-Louis Cauchy"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1821
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC1216",
+   "label": "Cauchy : les expressions imaginaires et leur module",
+   "reference": {
+    "locator": "chap. VII « Des expressions imaginaires et de leurs modules », p. 173-181",
+    "title": "A.-L. Cauchy, Cours d'analyse de l'École royale polytechnique, 1re partie : Analyse algébrique, Paris, Imprimerie royale / Debure, 1821",
+    "url": "https://archive.org/details/TO0E037871_TO0324_PNI-1898_000000"
+   },
+   "short": "Cauchy",
+   "status": "public",
+   "summary": "Le Cours d'analyse traite a + b√−1 comme une « expression symbolique » équivalant à deux équations réelles, définit expressions conjuguées et module, et met tout imaginaire sous la forme ρ(cos θ + √−1 sin θ)."
+  },
+  "DEC1217": {
+   "authors": [
+    "William Rowan Hamilton"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1844
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC1217",
+   "label": "Les quaternions : un nouveau système d'imaginaires",
+   "reference": {
+    "locator": "art. 1-5 (Phil. Mag. juillet 1844, vol. 25, p. 10-13) : définition des quaternions et équations (A)-(C)",
+    "title": "W. R. Hamilton, « On Quaternions; or on a new System of Imaginaries in Algebra », Philosophical Magazine, 3e série (transcription D. R. Wilkins, TCD), vol. 25 (1844), p. 10-13 (juillet 1844, art. 1-5)",
+    "url": "https://www.maths.tcd.ie/pub/HistMath/People/Hamilton/OnQuat/OnQuat.tex"
+   },
+   "short": "Hamilton",
+   "status": "public",
+   "summary": "Hamilton définit les quaternions w + ix + jy + kz, avec i² = j² = k² = -1 et ij = k mais ji = -k : la multiplication n'est plus commutative. Le module du produit est le produit des modules, et le calcul donne une algèbre de la trigonométrie sphérique et des rotations dans l'espace.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Quaternion"
+  },
+  "DEC1218": {
+   "authors": [
+    "William Rowan Hamilton"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1837
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC1218",
+   "label": "Les couples algébriques et l'algèbre du temps pur",
+   "reference": {
+    "locator": "introduction générale, notes de bas de page (Graves, Cauchy) ; lu le 4 nov. 1833 et le 1er juin 1835 à la Royal Irish Academy",
+    "title": "W. R. Hamilton, « Theory of Conjugate Functions, or Algebraic Couples; with a Preliminary and Elementary Essay on Algebra as the Science of Pure Time », Transactions of the Royal Irish Academy, vol. 17 (1837), p. 293-422 (transcription D. R. Wilkins, TCD)",
+    "url": "https://www.maths.tcd.ie/pub/HistMath/People/Hamilton/PureTime/PureTime.tex"
+   },
+   "short": "Hamilton",
+   "status": "public",
+   "summary": "Hamilton fonde les nombres imaginaires sur des couples de nombres réels : √-1 devient le couple (0,1), sans recours à la géométrie. Il annonce une extension future à des « ensembles » plus grands, programme qui aboutira aux quaternions."
+  },
+  "DEC1219": {
+   "authors": [
+    "John Thomas Graves"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1829
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC1219",
+   "label": "Les logarithmes imaginaires de John T. Graves",
+   "reference": {
+    "locator": "p. 171 ; texte lu dans le fac-similé https://archive.org/details/jstor-107776",
+    "title": "J. T. Graves, « An attempt to rectify the inaccuracy of some logarithmic formulae », Philosophical Transactions of the Royal Society, vol. 119 (1829), p. 171-186 (lu le 18 déc. 1828)",
+    "url": "https://doi.org/10.1098/rstl.1829.0019"
+   },
+   "short": "J. T. Graves",
+   "status": "public",
+   "summary": "Graves montre que les formules usuelles des logarithmes sont incomplètes et qu'un logarithme admet une infinité de valeurs imaginaires. Ces résultats symboliques ont conduit Hamilton à sa théorie des couples."
+  },
   "DEC122": {
    "authors": [
     "Charles-Augustin de Coulomb"
@@ -17171,6 +19934,220 @@
    "summary": "Utilise une balance de torsion pour établir quantitativement la force entre charges électriques.",
    "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
    "wikipedia": "https://fr.wikipedia.org/wiki/Loi_de_Coulomb_(%C3%A9lectrostatique)"
+  },
+  "DEC1220": {
+   "authors": [
+    "John Warren"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1828
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC1220",
+   "label": "La racine de -1 représentée géométriquement",
+   "reference": {
+    "locator": "chap. I, art. 1-12 et art. 51",
+    "title": "J. Warren, A Treatise on the Geometrical Representation of the Square Roots of Negative Quantities, Cambridge, J. Smith, 1828",
+    "url": "https://archive.org/details/treatiseongeomet00warrrich"
+   },
+   "short": "Warren",
+   "status": "public",
+   "summary": "Warren représente toute quantité par une ligne du plan, donnée en longueur et en direction, et définit addition, proportion et multiplication de ces lignes : le produit a pour angle la somme des angles des facteurs."
+  },
+  "DEC1221": {
+   "authors": [
+    "George Peacock"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1834
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC1221",
+   "label": "Le rapport de Peacock sur l'algèbre symbolique",
+   "reference": {
+    "locator": "p. 228-229 (représentation géométrique de √-1) ; présenté à la réunion de juin 1833",
+    "title": "G. Peacock, « Report on the Recent Progress and Present State of certain Branches of Analysis », Report of the Third Meeting of the British Association for the Advancement of Science (Cambridge, 1833), Londres, 1834, p. 185-352",
+    "url": "https://archive.org/details/reportofthirdmee34lond"
+   },
+   "short": "Peacock",
+   "status": "public",
+   "summary": "Peacock fait le point sur l'algèbre symbolique et l'interprétation des imaginaires, et retrace l'histoire de leur représentation géométrique, de Buée et Argand jusqu'à Warren. Hamilton dit avoir connu les essais antérieurs par ce rapport.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/George%20Peacock"
+  },
+  "DEC1222": {
+   "authors": [
+    "Olinde Rodrigues"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1840
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC1222",
+   "label": "Les lois géométriques des rotations d'un solide",
+   "reference": {
+    "locator": "p. 380-381 ; texte lu dans https://archive.org/details/s1journaldemat05liou",
+    "title": "O. Rodrigues, « Des lois géométriques qui régissent les déplacements d'un système solide dans l'espace… », Journal de mathématiques pures et appliquées, 1re série, t. 5 (1840), p. 380-440",
+    "url": "https://www.numdam.org/item/JMPA_1840_1_5__380_0/"
+   },
+   "short": "O. Rodrigues",
+   "status": "public",
+   "summary": "Rodrigues étudie les déplacements d'un solide dans l'espace : toute rotation autour d'un axe, toute translation vue comme rotation autour d'un axe infiniment éloigné, et la composition des rotations successives."
+  },
+  "DEC1223": {
+   "authors": [
+    "Émile Clapeyron"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1834
+   },
+   "discipline": "Physique",
+   "id": "DEC1223",
+   "label": "Mise en équations et en diagramme du cycle de Carnot",
+   "reference": {
+    "locator": "p. 446-448 (en-tête de la traduction : « Aus dem Journ. de l'école polytechnique, T. XIV (1834) »)",
+    "title": "E. Clapeyron, « Ueber die bewegende Kraft der Wärme », Annalen der Physik und Chemie, Bd. LIX (1843), S. 446 sq. — traduction allemande du mémoire du Journal de l'École polytechnique, t. XIV (1834)",
+    "url": "https://archive.org/details/sim_annalen-der-physik_1843_59_7"
+   },
+   "short": "Émile Clapeyron",
+   "status": "public",
+   "summary": "Clapeyron reprend la théorie de Carnot sur la puissance motrice de la chaleur et la traduit en langage mathématique, avec une représentation graphique du cycle. Son mémoire paraît dans le Journal de l'École polytechnique (t. XIV, 1834).",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC1224": {
+   "authors": [
+    "William Thomson (Lord Kelvin)"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1849
+   },
+   "discipline": "Physique",
+   "id": "DEC1224",
+   "label": "Exposé de la théorie de Carnot avec les mesures de Regnault",
+   "reference": {
+    "locator": "art. XXXVII, p. 541-548",
+    "title": "W. Thomson, « An Account of Carnot's Theory of the Motive Power of Heat; with Numerical Results deduced from Regnault's Experiments on Steam », Transactions of the Royal Society of Edinburgh, vol. XVI (lu le 2 janvier 1849), p. 541 sq.",
+    "url": "https://archive.org/details/transactionsofro16roy"
+   },
+   "short": "William Thomson",
+   "status": "public",
+   "summary": "Thomson expose la théorie de Carnot et en tire des résultats numériques à partir des mesures de Regnault sur la vapeur. Il signale déjà la difficulté posée par les expériences de Joule sur la production de chaleur."
+  },
+  "DEC1225": {
+   "authors": [
+    "Rudolf Clausius"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1850
+   },
+   "discipline": "Physique",
+   "id": "DEC1225",
+   "label": "Conciliation de Carnot et de l'équivalence chaleur-travail",
+   "reference": {
+    "locator": "p. 368-372 (introduction)",
+    "title": "R. Clausius, « Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen », Annalen der Physik und Chemie, Bd. LXXIX (1850), S. 368-397 (DOI 10.1002/andp.18501550306)",
+    "url": "https://archive.org/details/sim_annalen-der-physik_1850_79_3"
+   },
+   "short": "Rudolf Clausius",
+   "status": "public",
+   "summary": "Clausius montre que le principe de Carnot et l'équivalence entre chaleur et travail peuvent coexister si l'on abandonne l'idée que la chaleur se conserve. Il y introduit la fonction U, plus tard appelée énergie interne."
+  },
+  "DEC1226": {
+   "authors": [
+    "William Thomson (Lord Kelvin)"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1852
+   },
+   "discipline": "Physique",
+   "id": "DEC1226",
+   "label": "Tendance universelle à la dissipation de l'énergie",
+   "reference": {
+    "locator": "art. XLVII, p. 304-306",
+    "title": "W. Thomson, « On a Universal Tendency in Nature to the Dissipation of Mechanical Energy », Philosophical Magazine, 4e série, vol. 4, n° 25 (oct. 1852), p. 304-306 (DOI 10.1080/14786445208647126)",
+    "url": "https://archive.org/details/londonedinburghp04maga"
+   },
+   "short": "William Thomson",
+   "status": "public",
+   "summary": "Thomson tire du principe de Carnot qu'il existe dans le monde matériel une tendance universelle à la dissipation de l'énergie mécanique, irréversible dans les processus inanimés."
+  },
+  "DEC1227": {
+   "authors": [
+    "Rudolf Clausius"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1854
+   },
+   "discipline": "Physique",
+   "id": "DEC1227",
+   "label": "Seconde loi sous forme d'équivalence des transformations",
+   "reference": {
+    "locator": "p. 481-483 (introduction)",
+    "title": "R. Clausius, « Ueber eine veränderte Form des zweiten Hauptsatzes der mechanischen Wärmetheorie », Annalen der Physik und Chemie, Bd. XCIII (1854), S. 481-506 (DOI 10.1002/andp.18541691202)",
+    "url": "https://archive.org/details/sim_annalen-der-physik_1854_93_12"
+   },
+   "short": "Rudolf Clausius",
+   "status": "public",
+   "summary": "Clausius donne au second principe une forme plus générale, fondée sur l'équivalence des transformations, applicable à tout cycle. C'est l'étape qui conduit directement à la grandeur qu'il nommera entropie en 1865."
+  },
+  "DEC1228": {
+   "authors": [
+    "Nicolas Sténon (Niels Steensen)"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1669
+   },
+   "discipline": "Géologie",
+   "id": "DEC1228",
+   "label": "Les strates de la Toscane, couches déposées puis bouleversées",
+   "reference": {
+    "locator": "explication des figures 20 à 25 (coupes de la Toscane)",
+    "title": "N. Steno, De solido intra solidum naturaliter contento dissertationis prodromus, Florence, 1669",
+    "url": "https://archive.org/details/nicolaistenonisd00sten"
+   },
+   "short": "Nicolas Sténon",
+   "status": "public",
+   "summary": "Sténon interprète les fossiles comme des restes d'êtres vivants et les strates comme des dépôts successifs, d'abord horizontaux, puis rompus. Il reconstitue en six figures l'histoire de la Toscane.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Nicolas%20St%C3%A9non"
+  },
+  "DEC1229": {
+   "authors": [
+    "Georges-Louis Leclerc de Buffon"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1749
+   },
+   "discipline": "Géologie",
+   "id": "DEC1229",
+   "label": "Théorie de la Terre : les couches formées par la mer",
+   "reference": {
+    "locator": "Théorie de la Terre, p. 75-77 ; Preuves, art. V, p. 197-198",
+    "title": "Buffon, Histoire naturelle, générale et particulière, tome premier : « Histoire et théorie de la Terre », Paris, Imprimerie royale, 1749",
+    "url": "https://archive.org/details/BIUSante_pharma_006262x01"
+   },
+   "short": "Buffon",
+   "status": "public",
+   "summary": "Dans le premier tome de l'Histoire naturelle, Buffon explique la formation des couches et des coquilles fossiles par l'action lente et prolongée des eaux de la mer.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Histoire%20naturelle%20%28Buffon%29"
   },
   "DEC123": {
    "authors": [
@@ -17194,6 +20171,225 @@
    "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
    "wikipedia": "https://fr.wikipedia.org/wiki/Pile_volta%C3%AFque"
   },
+  "DEC1230": {
+   "authors": [
+    "John Playfair"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1802
+   },
+   "discipline": "Géologie",
+   "id": "DEC1230",
+   "label": "Exposition claire de la théorie de Hutton",
+   "reference": {
+    "locator": "Advertisement, p. iii-iv",
+    "title": "J. Playfair, Illustrations of the Huttonian Theory of the Earth, Édimbourg, Cadell & Davies / W. Creech, 1802",
+    "url": "https://archive.org/details/NHM104643"
+   },
+   "short": "John Playfair",
+   "status": "public",
+   "summary": "Playfair, instruit par Hutton lui-même, expose sa théorie de la Terre de façon plus claire que les écrits jugés obscurs de son ami, avec un discours suivi de notes."
+  },
+  "DEC1231": {
+   "authors": [
+    "William Smith"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1815
+   },
+   "discipline": "Géologie",
+   "id": "DEC1231",
+   "label": "Carte géologique de l'Angleterre et du pays de Galles",
+   "reference": {
+    "locator": "Introduction, p. 2-3",
+    "title": "W. Smith, A Memoir to the Map and Delineation of the Strata of England and Wales, with part of Scotland, Londres, John Cary, 1815",
+    "url": "https://archive.org/details/amemoirtomapand00smitgoog"
+   },
+   "short": "William Smith",
+   "status": "public",
+   "summary": "Smith publie sa carte des strates d'Angleterre et du pays de Galles avec un mémoire. Il y affirme que chaque strate garde son ordre et ses fossiles propres sur toute son étendue."
+  },
+  "DEC1232": {
+   "authors": [
+    "Royal Society (comité des Transactions)"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1752
+   },
+   "discipline": "Communication",
+   "id": "DEC1232",
+   "label": "Le comité de la Royal Society choisit les articles à publier",
+   "reference": {
+    "locator": "Advertisement en tête du volume XLVII (Londres, 1753), 2 pages non numérotées",
+    "title": "Philosophical Transactions, vol. XLVII (1751-1752), « Advertisement »",
+    "url": "https://archive.org/details/bim_eighteenth-century_philosophical-transactio_royal-society-great-bri_1753_47"
+   },
+   "short": "Royal Society",
+   "status": "public",
+   "summary": "À partir du 26 mars 1752, un comité de membres de la Royal Society relit les mémoires lus en séance et choisit ceux qui paraîtront dans les Philosophical Transactions. Jusque-là, la revue était l'affaire du seul secrétaire.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/%C3%89valuation%20par%20les%20pairs"
+  },
+  "DEC1233": {
+   "authors": [
+    "Francis Bacon"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1627
+   },
+   "discipline": "Communication",
+   "id": "DEC1233",
+   "label": "La Maison de Salomon décide de ce qui sera publié",
+   "reference": {
+    "locator": "Description des « offices » de la Maison de Salomon (Merchants of Light… Interpreters of Nature)",
+    "title": "Francis Bacon, New Atlantis (1627), éd. Project Gutenberg n° 2434",
+    "url": "https://www.gutenberg.org/ebooks/2434"
+   },
+   "short": "Francis Bacon",
+   "status": "public",
+   "summary": "Dans La Nouvelle Atlantide, Bacon imagine une société savante qui collecte les livres et les expériences de tous les pays. Ses membres délibèrent ensemble sur ce qui sera publié ou gardé secret.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/La%20Nouvelle%20Atlantide"
+  },
+  "DEC1234": {
+   "authors": [
+    "Charles II"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1663
+   },
+   "discipline": "Communication",
+   "id": "DEC1234",
+   "label": "Seconde charte royale de la Royal Society",
+   "reference": {
+    "locator": "Diplomata : clause « Typographos sive Impressores » et date « vicesimo secundo die Aprilis, Anno Regni nostri decimo quinto »",
+    "title": "The Charters and Statutes of the Royal Society of London (1728), « Diplomata »",
+    "url": "https://archive.org/details/bim_eighteenth-century_the-charters-and-statute_royal-society-of-london_1728"
+   },
+   "short": "Charles II",
+   "status": "public",
+   "summary": "La charte du 22 avril 1663 constitue la Royal Society. Elle l'autorise à nommer ses propres imprimeurs et à leur permettre d'imprimer ce qui la concerne.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Royal%20Society"
+  },
+  "DEC1235": {
+   "authors": [
+    "Denis de Sallo (« sieur de Hédouville »)"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1665
+   },
+   "discipline": "Communication",
+   "id": "DEC1235",
+   "label": "Premier numéro du Journal des sçavans",
+   "reference": {
+    "locator": "« L'imprimeur au lecteur », p. 1-4",
+    "title": "Le Journal des sçavans du lundi V janvier M.DC.LXV",
+    "url": "https://fr.wikisource.org/wiki/Journal_des_savants_du_5_janvier_1665"
+   },
+   "short": "Denis de Sallo",
+   "status": "public",
+   "summary": "Le 5 janvier 1665 paraît à Paris le premier périodique savant. Il recense les livres nouveaux, publie les éloges des savants morts et les expériences nouvelles, et invite les lecteurs à envoyer leurs observations.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Journal%20des%20savants"
+  },
+  "DEC1236": {
+   "authors": [
+    "Henry Oldenburg"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1665
+   },
+   "discipline": "Communication",
+   "id": "DEC1236",
+   "label": "Premier numéro des Philosophical Transactions",
+   "reference": {
+    "locator": "n° 1 (Munday, March 6. 1664/5), p. 1-2",
+    "title": "Philosophical Transactions, vol. 1, n° 1, « The Introduction » (doi:10.1098/rstl.1665.0002)",
+    "url": "https://archive.org/details/paper-doi-10_1098_rstl_1665_0002"
+   },
+   "short": "Henry Oldenburg",
+   "status": "public",
+   "summary": "Le 6 mars 1665, Henry Oldenburg, secrétaire de la Royal Society, lance une revue mensuelle. Elle publie les découvertes et les travaux en cours, pour que les savants se les communiquent.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Philosophical%20Transactions%20of%20the%20Royal%20Society"
+  },
+  "DEC1237": {
+   "authors": [
+    "Lorenzo Magalotti (secrétaire)"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1667
+   },
+   "discipline": "Communication",
+   "id": "DEC1237",
+   "label": "Les Saggi, publication collective de l'Accademia del Cimento",
+   "reference": {
+    "locator": "« Proemio a' lettori » (devise « Provando, e riprovando »)",
+    "title": "Saggi di naturali esperienze fatte nell'Accademia del Cimento (Florence, 1667)",
+    "url": "https://archive.org/details/bub_gb_kwDRNTdg8swC"
+   },
+   "short": "Accademia del Cimento",
+   "status": "public",
+   "summary": "L'Accademia del Cimento de Florence publie sous un nom collectif les expériences de ses membres, rédigées par son secrétaire. Sa devise est « provando e riprovando ».",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Accademia%20del%20Cimento"
+  },
+  "DEC1238": {
+   "authors": [
+    "Acta Eruditorum (Leipzig)"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1682
+   },
+   "discipline": "Communication",
+   "id": "DEC1238",
+   "label": "Les Acta Eruditorum, premier journal savant allemand",
+   "reference": {
+    "locator": "« Lectori benevolo salutem », 1re page (scan n14)",
+    "title": "Acta Eruditorum anno M DC LXXXII publicata (Leipzig, 1682)",
+    "url": "https://archive.org/details/bub_gb_g6MUxiW3dUgC"
+   },
+   "short": "Acta Eruditorum",
+   "status": "public",
+   "summary": "À Leipzig, une revue mensuelle en latin rend compte des livres et des travaux de toute l'Europe. Sa préface la situe dans le sillage des journaux anglais et français lancés dix-sept ans plus tôt.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Acta%20Eruditorum"
+  },
+  "DEC1239": {
+   "authors": [
+    "Société médicale d'Édimbourg"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1733
+   },
+   "discipline": "Communication",
+   "id": "DEC1239",
+   "label": "Medical Essays d'Édimbourg : des articles relus avant publication",
+   "reference": {
+    "locator": "Préface, p. xi-xviii (art. 3 du plan)",
+    "title": "Medical Essays and Observations, revised and published by a Society in Edinburgh, vol. I (1733)",
+    "url": "https://archive.org/details/bim_eighteenth-century_medical-essays-and-obser_philosophical-society-of_1733"
+   },
+   "short": "Société d'Édimbourg",
+   "status": "public",
+   "summary": "Une société médicale d'Édimbourg publie un recueil annuel d'observations. Ses membres relisent chaque article et peuvent en différer la publication, en signalant à l'auteur ce qui manque."
+  },
   "DEC124": {
    "authors": [
     "Hans Christian Ørsted"
@@ -17214,6 +20410,158 @@
    "status": "public",
    "summary": "Met en évidence la déviation d’une aiguille aimantée au voisinage d’un conducteur parcouru par un courant.",
    "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC1240": {
+   "authors": [
+    "Assemblée nationale constituante"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1791
+   },
+   "discipline": "Droit",
+   "id": "DEC1240",
+   "label": "Loi du 7 janvier 1791 : l'invention, propriété de son auteur",
+   "reference": {
+    "locator": "t. 2, décret « 31 décembre 1790 = 7 janvier 1791 », préambule et art. 1-3",
+    "title": "Duvergier, Collection complète des lois, décrets…, t. 2 (1834) : décret du 31 décembre 1790 = 7 janvier 1791 relatif aux auteurs de découvertes utiles",
+    "url": "https://archive.org/details/collectioncompl17duvegoog"
+   },
+   "short": "Assemblée nationale",
+   "status": "public",
+   "summary": "Le décret du 31 décembre 1790, promulgué le 7 janvier 1791, déclare toute découverte ou invention industrielle propriété de son auteur. L'État lui délivre une patente pour 5, 10 ou 15 ans, contre le dépôt d'une description.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Brevet%20d%27invention"
+  },
+  "DEC1241": {
+   "authors": [
+    "République de Venise"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1474
+   },
+   "discipline": "Droit",
+   "id": "DEC1241",
+   "label": "Venise protège dix ans les « artifices » nouveaux",
+   "reference": {
+    "locator": "p. 566, fig. 3 « Venezia, 1474. La prima legge brevettuale nel mondo »",
+    "title": "Texte de 1474 transcrit en fac-similé dans G. Mariani, « Gli archivi tecnici… », Gli archivi per la storia della scienza e della tecnica (1995)",
+    "url": "https://archive.org/details/36a.-gli-archivi-per-la-storia-della-scienza-e-della-tecnica"
+   },
+   "short": "Venise",
+   "status": "public",
+   "summary": "Une loi vénitienne de 1474 oblige l'auteur d'un dispositif nouveau et ingénieux à le déclarer. Elle interdit ensuite à tout autre de l'imiter pendant dix ans sans son accord, sous peine d'amende et de destruction."
+  },
+  "DEC1242": {
+   "authors": [
+    "Parlement d'Angleterre (Jacques Ier)"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "approx",
+    "year": 1624
+   },
+   "discipline": "Droit",
+   "id": "DEC1242",
+   "label": "Le Statut des monopoles réserve les patentes aux vrais inventeurs",
+   "reference": {
+    "locator": "section VI « Proviso for future Patents for 14 Years or less, for new Inventions »",
+    "title": "Statute of Monopolies (21 Jac. 1 c. 3), legislation.gov.uk",
+    "url": "https://www.legislation.gov.uk/aep/Ja1/21/3/section/VI"
+   },
+   "short": "Parlement anglais",
+   "status": "public",
+   "summary": "La loi anglaise abolit les monopoles, sauf les lettres patentes de quatorze ans au plus accordées au « premier et véritable inventeur » d'une fabrication nouvelle."
+  },
+  "DEC1243": {
+   "authors": [
+    "L'Encyclopédie (Boucher d'Argis, Jaucourt et al.)"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "approx",
+    "year": 1765
+   },
+   "discipline": "Droit",
+   "id": "DEC1243",
+   "label": "L'Encyclopédie juge les privilèges exclusifs",
+   "reference": {
+    "locator": "t. 13, p. 389-391, section « Privilege exclusif »",
+    "title": "L'Encyclopédie, 1re éd., t. 13, article PRIVILEGE (« Privilege exclusif »)",
+    "url": "https://fr.wikisource.org/wiki/L%E2%80%99Encyclop%C3%A9die/1re_%C3%A9dition/PRIVILEGE"
+   },
+   "short": "Encyclopédie",
+   "status": "public",
+   "summary": "L'article « Privilège » de l'Encyclopédie explique que les privilèges exclusifs ont d'abord récompensé les premiers inventeurs. Il plaide pour les réduire aux seuls établissements trop coûteux pour des particuliers.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Privil%C3%A8ge%20%28droit%29"
+  },
+  "DEC1244": {
+   "authors": [
+    "Convention fédérale de Philadelphie"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1787
+   },
+   "discipline": "Droit",
+   "id": "DEC1244",
+   "label": "La Constitution américaine prévoit le droit exclusif des inventeurs",
+   "reference": {
+    "locator": "Article I, Section 8 (« To promote the progress of science and useful arts… »)",
+    "title": "Constitution of the United States, Article I (Avalon Project)",
+    "url": "https://avalon.law.yale.edu/18th_century/art1.asp"
+   },
+   "short": "Convention de Philadelphie",
+   "status": "public",
+   "summary": "L'article I, section 8, donne au Congrès le pouvoir de promouvoir le progrès des sciences et des arts utiles. Il le fait en garantissant pour un temps limité aux auteurs et aux inventeurs un droit exclusif sur leurs écrits et leurs découvertes.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Constitution%20des%20%C3%89tats-Unis"
+  },
+  "DEC1245": {
+   "authors": [
+    "Congrès des États-Unis"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1790
+   },
+   "discipline": "Droit",
+   "id": "DEC1245",
+   "label": "Le Patent Act américain du 10 avril 1790",
+   "reference": {
+    "locator": "chap. VII « An Act to promote the progress of useful Arts », April 10, 1790, p. 109-110",
+    "title": "United States Statutes at Large, vol. 1, 1st Congress, 2nd session, chap. VII",
+    "url": "https://archive.org/details/sim_united-states-united-states-statutes-at-large_1789-1799_1"
+   },
+   "short": "Congrès des États-Unis",
+   "status": "public",
+   "summary": "Première loi fédérale sur les brevets : sur pétition adressée au secrétaire d'État, des lettres patentes peuvent être délivrées pour une invention utile et nouvelle.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Patent%20Act%20of%201790"
+  },
+  "DEC1246": {
+   "authors": [
+    "Stanislas de Boufflers"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1790
+   },
+   "discipline": "Droit",
+   "id": "DEC1246",
+   "label": "Le rapport de Boufflers sur la propriété des inventeurs",
+   "reference": {
+    "locator": "t. 21, p. 721-732 (Angleterre p. 727 ; Américains p. 729)",
+    "title": "Archives parlementaires, 1re série, t. 21, séance du 30 décembre 1790 au soir : rapport de M. de Boufflers",
+    "url": "https://archive.org/details/archivesparlemen21pariuoft"
+   },
+   "short": "Boufflers",
+   "status": "public",
+   "summary": "Au nom du comité d'agriculture et de commerce, Boufflers propose à l'Assemblée nationale de reconnaître la propriété des inventeurs. Il prend pour modèles les patentes anglaises et la Constitution américaine, et présente le projet de décret.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Stanislas%20de%20Boufflers"
   },
   "DEC125": {
    "authors": [

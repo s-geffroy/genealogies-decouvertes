@@ -38,13 +38,13 @@ class Frise(unittest.TestCase):
     def test_accueil_catalogue_et_recherche(self):
         p = self.page()
         p.goto(BASE); p.wait_for_selector("#catalog .entries a")
-        self.assertEqual(p.locator("#catalog .entries a").count(), 190)
+        self.assertEqual(p.locator("#catalog .entries a").count(), 204)
         cat = p.locator("#catalog").inner_text()
         for disc in ("Physique", "Biologie", "Médecine", "Économie", "Sciences de la Terre", "Mathématiques"):
             self.assertIn(disc, cat)
         years = [int(re.search(r"-?\d+", y.inner_text()).group()) for y in p.locator("#catalog > .entries .year").all()]
         self.assertEqual(years, sorted(years))                                   # le catalogue est une chronologie
-        self.assertEqual(p.locator("#catalog .sig").count(), 190)                 # une signature par généalogie
+        self.assertEqual(p.locator("#catalog .sig").count(), 204)                 # une signature par généalogie
         p.locator("#catalog li:has-text('Calcul différentiel')").click(position={"x": 30, "y": 20})   # toute la ligne ouvre la frise
         p.wait_for_function("location.hash === '#/g/calcul'")
         p.goto(BASE); p.wait_for_selector("#catalog .entries a")
@@ -166,7 +166,7 @@ class Frise(unittest.TestCase):
         p = self.page()
         p.goto(f"{BASE}apercu/#/g/emc2"); p.wait_for_selector("#svg .target")
         notice = p.locator("#notice").inner_text()                                 # proposition du paquet 2 (essai)
-        self.assertNotIn("non approuvé", notice); self.assertIn("Les références sont identifiées", notice)   # paquet 12 approuvé
+        self.assertNotIn("non approuvé", notice); self.assertIn("Les références sont identifiées", notice)   # paquet 13 approuvé
         self.assertEqual(p.locator("#svg .ms").count(), 16)                        # 16 jalons + la cible
         p.goto(f"{BASE}apercu/#/g/emc2/DEC023"); p.wait_for_selector("#card:not([hidden])")
         self.assertIn("Réserve", p.locator("#c-body .reserve").inner_text())
@@ -175,7 +175,7 @@ class Frise(unittest.TestCase):
         self.assertIn("cite son traité", txt)                                     # réserve sur R01 (v3)
         self.assertNotIn("Faraday", txt)                                           # DL014 retiré
         p.wait_for_timeout(300); p.screenshot(path=str(OUT / "apercu_C05.png"))
-        self.assertEqual(p.locator("#g-select option").count(), 188)               # frises réelles du paquet en cours
+        self.assertEqual(p.locator("#g-select option").count(), 202)               # frises réelles du paquet en cours
         p.goto(f"{BASE}apercu/#/g/adn/DEC057"); p.wait_for_selector("#card:not([hidden])")
         self.assertIn("texte original non relu", p.locator("#c-body .verif").inner_text())
         self.assertEqual(p.errors, [])

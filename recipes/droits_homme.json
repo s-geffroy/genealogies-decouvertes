@@ -1,0 +1,42 @@
+{
+ "id": "droits_homme",
+ "title": "Droits de l'homme",
+ "kind": "service",
+ "discipline": "Droit",
+ "question": "Comment en est-on venu à proclamer des droits naturels et égaux pour tous les citoyens ?",
+ "target": "DEC1191",
+ "source_recipe": "GEN-DROITS_HOMME-184",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Les libertés anglaises",
+   "milestones": [
+    "DEC1192",
+    "DEC1193",
+    "DEC1194"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Droit naturel, séparation des pouvoirs et contrat social",
+   "milestones": [
+    "DEC1195",
+    "DEC1196",
+    "DEC1197"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Les déclarations américaines",
+   "milestones": [
+    "DEC1198",
+    "DEC1199"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur le service."
+ }
+}

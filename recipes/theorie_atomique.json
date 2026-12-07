@@ -1,0 +1,45 @@
+{
+ "id": "theorie_atomique",
+ "title": "Théorie atomique",
+ "kind": "decouverte",
+ "discipline": "Chimie",
+ "question": "Comment est-on arrivé à l'idée que chaque élément chimique est fait d'atomes d'un poids propre ?",
+ "target": "DEC246",
+ "source_recipe": "GEN-THEORIE_ATOMIQUE-179",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Atomisme et corpuscules",
+   "milestones": [
+    "DEC1162",
+    "DEC111",
+    "DEC023"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Chimie pondérale et proportions",
+   "milestones": [
+    "DEC006",
+    "DEC1164",
+    "DEC1163",
+    "DEC1165",
+    "DEC1166"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Gaz et chaleur à Manchester",
+   "milestones": [
+    "DEC120",
+    "DEC898",
+    "DEC1167"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

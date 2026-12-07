@@ -1,0 +1,42 @@
+{
+ "id": "entropie",
+ "title": "Entropie",
+ "kind": "decouverte",
+ "discipline": "Physique",
+ "question": "Comment Clausius en est-il venu à nommer et définir l'entropie ?",
+ "target": "C13",
+ "source_recipe": "GEN-ENTROPIE-188",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "La puissance motrice du feu (Carnot et ses lecteurs)",
+   "milestones": [
+    "C12",
+    "DEC1223",
+    "DEC1224"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "L'équivalence de la chaleur et du travail",
+   "milestones": [
+    "DEC416",
+    "DEC417"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Le second principe de Clausius et Thomson",
+   "milestones": [
+    "DEC1225",
+    "DEC1227",
+    "DEC1226"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

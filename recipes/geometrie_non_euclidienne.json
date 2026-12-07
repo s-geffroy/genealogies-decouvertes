@@ -1,0 +1,42 @@
+{
+ "id": "geometrie_non_euclidienne",
+ "title": "Géométrie non euclidienne",
+ "kind": "decouverte",
+ "discipline": "Mathématiques",
+ "question": "Comment est-on passé des doutes sur le postulat des parallèles à une géométrie non euclidienne cohérente ?",
+ "target": "DEC1168",
+ "source_recipe": "GEN-GEOMETRIE_NON_EUCLIDIENNE-180",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Le postulat et ses commentateurs",
+   "milestones": [
+    "DEC019",
+    "DEC1169",
+    "DEC1172"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Raisonnements par l'absurde",
+   "milestones": [
+    "DEC1170",
+    "DEC1171"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Premières géométries nouvelles",
+   "milestones": [
+    "DEC1173",
+    "DEC1174",
+    "DEC1175"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

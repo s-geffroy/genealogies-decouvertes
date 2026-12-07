@@ -1,0 +1,43 @@
+{
+ "id": "nombres_complexes",
+ "title": "Nombres complexes",
+ "kind": "decouverte",
+ "discipline": "Mathématiques",
+ "question": "Comment les racines de nombres négatifs sont-elles devenues des nombres à part entière ?",
+ "target": "DEC1208",
+ "source_recipe": "GEN-NOMBRES_COMPLEXES-186",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Racines « impossibles » des équations",
+   "milestones": [
+    "DEC1209",
+    "DEC1210",
+    "DEC020",
+    "DEC1214"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Analyse : arcs, exponentielles et module",
+   "milestones": [
+    "DEC1211",
+    "DEC1212",
+    "DEC1216"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Représentation géométrique dans le plan",
+   "milestones": [
+    "DEC1213",
+    "DEC1215"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

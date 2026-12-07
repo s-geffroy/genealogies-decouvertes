@@ -1,0 +1,42 @@
+{
+ "id": "cle_publique",
+ "title": "Cryptographie à clé publique",
+ "kind": "invention",
+ "discipline": "Informatique",
+ "question": "Comment deux inconnus peuvent-ils convenir d'un secret sur un canal public ?",
+ "target": "DEC1200",
+ "source_recipe": "GEN-CLE_PUBLIQUE-185",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Le secret du chiffre : de Kerckhoffs à Shannon",
+   "milestones": [
+    "DEC1201",
+    "DEC1202",
+    "DEC010",
+    "DEC1203"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Fonctions à sens unique et complexité",
+   "milestones": [
+    "DEC1204",
+    "DEC1205",
+    "DEC1206"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Distribution de clés sur canal public",
+   "milestones": [
+    "DEC1207"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

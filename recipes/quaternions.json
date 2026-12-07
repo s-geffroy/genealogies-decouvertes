@@ -1,0 +1,43 @@
+{
+ "id": "quaternions",
+ "title": "Quaternions",
+ "kind": "decouverte",
+ "discipline": "Mathématiques",
+ "question": "Comment est-on passé des nombres imaginaires du plan aux quaternions, une algèbre des rotations dans l'espace ?",
+ "target": "DEC1217",
+ "source_recipe": "GEN-QUATERNIONS-187",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "L'algèbre des couples de Hamilton",
+   "milestones": [
+    "DEC1219",
+    "DEC1216",
+    "DEC1218"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "La représentation géométrique des imaginaires",
+   "milestones": [
+    "DEC1213",
+    "DEC1215",
+    "DEC1220",
+    "DEC1208"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Algèbre symbolique et rotations dans l'espace",
+   "milestones": [
+    "DEC1221",
+    "DEC1222"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}
