@@ -1,0 +1,37 @@
+{
+ "id": "automat",
+ "title": "La restauration rapide : automates et drive-in",
+ "kind": "service",
+ "discipline": "Technique",
+ "question": "Comment en est-on venu à se servir soi-même un repas chaud en quelques secondes ?",
+ "target": "DEC1144",
+ "source_recipe": "GEN-AUTOMAT-175",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "L'Automat : des plats derrière des portes à pièces",
+   "milestones": [
+    "DEC1145",
+    "DEC1146",
+    "DEC1147",
+    "DEC1148",
+    "DEC1149",
+    "DEC1150"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Le libre-service et le drive-in",
+   "milestones": [
+    "DEC798",
+    "DEC1151",
+    "DEC1152"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur le service."
+ }
+}

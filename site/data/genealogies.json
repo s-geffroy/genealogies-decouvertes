@@ -560,6 +560,102 @@
    "branches": [
     {
      "id": "f1",
+     "label": "L'Automat : des plats derrière des portes à pièces",
+     "milestones": [
+      "DEC1145",
+      "DEC1146",
+      "DEC1147",
+      "DEC1148",
+      "DEC1149",
+      "DEC1150"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Le libre-service et le drive-in",
+     "milestones": [
+      "DEC798",
+      "DEC1151",
+      "DEC1152"
+     ]
+    }
+   ],
+   "discipline": "Technique",
+   "id": "automat",
+   "kind": "service",
+   "links": [
+    {
+     "evidence": "anteriorite",
+     "id": "DL340",
+     "justification": "Le brevet cite cette antériorité dans ses « References cited » : « 1,199,066 Fritsche Sept. 26, 1916 ».",
+     "source": "DEC1144",
+     "target": "DEC1147",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL341",
+     "justification": "Le brevet cite cette antériorité dans ses « References cited » : « 1,222,314 Madsen Apr. 10, 1917 ».",
+     "source": "DEC1144",
+     "target": "DEC1146",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL342",
+     "justification": "Le brevet cite cette antériorité dans ses « References cited » : « 1,257,869 Iaeger [sic, OCR] Feb. 26, 1918 ».",
+     "source": "DEC1144",
+     "target": "DEC1148",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL343",
+     "justification": "Le brevet cite cette antériorité dans ses « References cited » : « 1,315,248 Soterakis Sept. 9, 1919 ».",
+     "source": "DEC1144",
+     "target": "DEC1150",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL344",
+     "justification": "Le brevet cite cette antériorité dans ses « References cited » : « 1,345,499 Meyfarth July 6, 1920 ».",
+     "source": "DEC1144",
+     "target": "DEC1149",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL345",
+     "justification": "Fritsche renvoie à son brevet antérieur pour la construction de base de l'appareil : « 1,039,508, to which I have hereinbefore referred, and to which reference is directed for a detailed description of the construction ».",
+     "source": "DEC1147",
+     "target": "DEC1145",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL346",
+     "justification": "Le brevet cite cette antériorité dans ses « References cited » : « 1,819,806 Allen Aug. 18, 1931 ».",
+     "source": "DEC1152",
+     "target": "DEC1151",
+     "type": "PRECEDES"
+    }
+   ],
+   "question": "Comment en est-on venu à se servir soi-même un repas chaud en quelques secondes ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur le service.",
+   "status": "public",
+   "target": "DEC1144",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1955
+   },
+   "title": "La restauration rapide : automates et drive-in"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
      "label": "Vapeur",
      "milestones": [
       "DEC183",
@@ -1382,6 +1478,77 @@
     "year": 2006
    },
    "title": "Cellules souches induites (iPS)"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Le wagon réfrigéré à glace",
+     "milestones": [
+      "DEC1135",
+      "DEC1136"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Le navire frigorifique et la viande congelée",
+     "milestones": [
+      "DEC717",
+      "DEC1137",
+      "DEC1138",
+      "DEC1139",
+      "DEC1140"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Le groupe frigorifique embarqué sur route",
+     "milestones": [
+      "DEC1141",
+      "DEC1142",
+      "DEC1143"
+     ]
+    }
+   ],
+   "discipline": "Technique",
+   "id": "chaine_froid",
+   "kind": "invention",
+   "links": [
+    {
+     "evidence": "anteriorite",
+     "id": "DL337",
+     "justification": "Le brevet cite cette antériorité dans ses « References cited » : « 2,336,735 Jones Dec. 14, 1943 ».",
+     "source": "DEC1134",
+     "target": "DEC1143",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL338",
+     "justification": "Le brevet cite cette antériorité dans ses « References cited » : « 2,263,476 Sunday Nov. 18, 1941 ».",
+     "source": "DEC1134",
+     "target": "DEC1142",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL339",
+     "justification": "Le brevet cite cette antériorité dans ses « References cited » : « 2,115,785 Peo May 3, 1938 ».",
+     "source": "DEC1134",
+     "target": "DEC1141",
+     "type": "PRECEDES"
+    }
+   ],
+   "question": "Comment en est-on venu à transporter les denrées périssables par camion réfrigéré ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention.",
+   "status": "public",
+   "target": "DEC1134",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1944
+   },
+   "title": "La chaîne du froid dans les transports"
   },
   {
    "branches": [
@@ -2520,6 +2687,14 @@
      "source": "DEC292",
      "target": "DEC293",
      "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL364",
+     "justification": "La liste de références de l'article de Johnston (1988) contient l'article de Fletcher « Auditory Patterns » (1940), identifié par son DOI : « DOI: 10.1103/RevModPhys.12.47 »",
+     "source": "DEC289",
+     "target": "DEC288",
+     "type": "PRECEDES"
     }
    ],
    "question": "Comment en est-on venu à écouter la musique en ligne, depuis la France ?",
@@ -3313,6 +3488,22 @@
      "source": "DEC075",
      "target": "DEC007",
      "type": "INFLUENCES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL361",
+     "justification": "Darwin nomme la doctrine de Lamarck (celle de la Philosophie zoologique) à propos des insectes neutres : « I am surprised that no one has advanced this demonstrative case of neuter insects, against the well-known doctrine of Lamarck »",
+     "source": "DEC007",
+     "target": "DEC074",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL362",
+     "justification": "Lamarck reproduit et discute la classification des animaux en six classes de Linné (celle du Systema naturae) : « Linné [...] nous donna, pour les animaux, la distribution suivante. Il distribua les animaux connus en six classes »",
+     "source": "DEC074",
+     "target": "DEC068",
+     "type": "PRECEDES"
     }
    ],
    "selection_note": "Sélection éditoriale explicite de l’équipe scientifique : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
@@ -4016,6 +4207,14 @@
      "source": "DEC227",
      "target": "DEC226",
      "type": "INFLUENCES"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL352",
+     "justification": "Lister fonde explicitement son principe antiseptique sur les recherches de Pasteur sur les organismes en suspension dans l'air (objet du mémoire de 1861) : « it had been shown by the researches of Pasteur that the septic property of the atmosphere depended, not on the oxygen [...] but on minute organisms suspended in it »",
+     "source": "DEC032",
+     "target": "DEC081",
+     "type": "DEPENDS_ON"
     }
    ],
    "question": "Comment a-t-on établi que des microbes causent les maladies ?",
@@ -4250,7 +4449,48 @@
    ],
    "discipline": "Physique",
    "id": "gravitation",
-   "links": [],
+   "links": [
+    {
+     "evidence": "anteriorite",
+     "id": "DL347",
+     "justification": "Dans le scholie qui suit les lois du mouvement, Newton attribue à Galilée la loi de la chute des graves (objet des Discorsi, troisième journée) : « Per leges duas primas & Corollaria duo prima adinvenit Galilæus descensum gravium esse in duplicata ratione temporis »",
+     "source": "DEC023",
+     "target": "DEC149",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL348",
+     "justification": "Newton renvoie nommément à l'Horologium oscillatorium de Huygens au sujet de la force centrifuge : « Hugenius, in eximio suo Tractatu de Horologio oscillatorio, vim gravitatis cum revolventium viribus centrifugis contulit »",
+     "source": "DEC023",
+     "target": "DEC150",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL349",
+     "justification": "Newton attribue à Kepler la loi des périodes (rapport sesquialtère), publiée dans l'Harmonices mundi : « Hæc a Keplero inventa ratio in confesso est apud omnes »",
+     "source": "DEC023",
+     "target": "DEC148",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL350",
+     "justification": "Dans sa préface, Huygens dit devoir consolider et prolonger la doctrine galiléenne de la chute des graves : « necesse fuit novis nonnullis demonstrationibus stabilire & promovere ulterius viri maximi Galilei de descensu gravium doctrinam »",
+     "source": "DEC150",
+     "target": "DEC149",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL351",
+     "justification": "Dans la deuxième journée, Salviati parle expressément du livre de Copernic : « quale studio abbiano fatto nel libro del Copernico, ho trovato pochissimi che appena l'abbiano veduto »",
+     "source": "DEC022",
+     "target": "DEC146",
+     "type": "PRECEDES"
+    }
+   ],
    "selection_note": "Sélection éditoriale explicite de l’équipe scientifique : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
    "status": "public",
    "target": "DEC023",
@@ -4507,7 +4747,72 @@
    ],
    "discipline": "Biologie",
    "id": "heredite",
-   "links": [],
+   "links": [
+    {
+     "evidence": "anteriorite",
+     "id": "DL355",
+     "justification": "Mendel nomme dès son introduction l'ouvrage de Gärtner sur l'hybridation et le compare plus loin à ses résultats (Schluss-Bemerkungen) : « Namentlich hat Gärtner in seinem Werke „die Bastarderzeugung im Pflanzenreiche“ sehr schätzbare Beobachtungen niedergelegt »",
+     "source": "DEC008",
+     "target": "DEC156",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL356",
+     "justification": "Mendel cite Kölreuter parmi les observateurs qui ont étudié les hybrides (sans titre d'ouvrage ; il s'agit bien de ses expériences d'hybridation) : « Dieser Aufgabe haben sorgfältige Beobachter, wie Kölreuter, Gärtner, Herbert, Lecocq, Wichura u. a. einen Theil ihres Lebens [...] geopfert »",
+     "source": "DEC008",
+     "target": "DEC154",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL357",
+     "justification": "Gärtner renvoie explicitement à la Vorläufige Nachricht de Kölreuter pour son premier hybride de tabac : « bis es ihm im Jahr 1760 endlich mit der Nicotiana rustica und dem Pollen der N. paniculata gelang (Vorläuf. Nachr. p. 39) »",
+     "source": "DEC156",
+     "target": "DEC154",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL358",
+     "justification": "Gärtner cite les expériences de Knight sur le pois publiées en 1799 (note : « Philos. Transakt. 1799. P. II. ») : « Th. Andr. Knight stellte im Jahr 1787 Versuche mit Pisum sativum [...] an, welche erst im Jahr 1799 bekannt gemacht wurden »",
+     "source": "DEC156",
+     "target": "DEC155",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL359",
+     "justification": "Darwin, au chapitre sur l'hybridisme, s'appuie sur les travaux de Gärtner (cité plus de 30 fois) : « the several memoirs and works of those two conscientious and admirable observers, Kölreuter and Gärtner, who almost devoted their lives to this subject »",
+     "source": "DEC007",
+     "target": "DEC156",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL360",
+     "justification": "Même passage de Darwin sur les mémoires de Kölreuter consacrés à l'hybridation : « the several memoirs and works of those two conscientious and admirable observers, Kölreuter and Gärtner, who almost devoted their lives to this subject »",
+     "source": "DEC007",
+     "target": "DEC154",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL361",
+     "justification": "Darwin nomme la doctrine de Lamarck (celle de la Philosophie zoologique) à propos des insectes neutres : « I am surprised that no one has advanced this demonstrative case of neuter insects, against the well-known doctrine of Lamarck »",
+     "source": "DEC007",
+     "target": "DEC074",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL362",
+     "justification": "Lamarck reproduit et discute la classification des animaux en six classes de Linné (celle du Systema naturae) : « Linné [...] nous donna, pour les animaux, la distribution suivante. Il distribua les animaux connus en six classes »",
+     "source": "DEC074",
+     "target": "DEC068",
+     "type": "PRECEDES"
+    }
+   ],
    "selection_note": "Sélection éditoriale explicite de l’équipe scientifique : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
    "status": "public",
    "target": "DEC008",
@@ -5662,7 +5967,16 @@
    "discipline": "Astronomie",
    "id": "matiere_noire",
    "kind": "decouverte",
-   "links": [],
+   "links": [
+    {
+     "evidence": "anteriorite",
+     "id": "DL354",
+     "justification": "L'article d'Einasto, Kaasik et Saar (Nature, 1974) cite dans sa liste de références l'étude d'Ostriker et Peebles sur la stabilité des galaxies aplaties : « Ostriker, J. P., and Peebles, P. J. E., Astrophys. J., 186, 467 (1973). »",
+     "source": "DEC575",
+     "target": "DEC574",
+     "type": "PRECEDES"
+    }
+   ],
    "question": "Comment a-t-on compris qu’une masse invisible tient les galaxies ?",
    "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
    "status": "public",
@@ -6708,7 +7022,16 @@
    "discipline": "Médecine",
    "id": "pansement",
    "kind": "invention",
-   "links": [],
+   "links": [
+    {
+     "evidence": "dependance",
+     "id": "DL352",
+     "justification": "Lister fonde explicitement son principe antiseptique sur les recherches de Pasteur sur les organismes en suspension dans l'air (objet du mémoire de 1861) : « it had been shown by the researches of Pasteur that the septic property of the atmosphere depended, not on the oxygen [...] but on minute organisms suspended in it »",
+     "source": "DEC032",
+     "target": "DEC081",
+     "type": "DEPENDS_ON"
+    }
+   ],
    "question": "Comment en est-on venu au pansement adhésif individuel ?",
    "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention.",
    "status": "public",
@@ -6898,7 +7221,16 @@
     }
    ],
    "id": "penicilline",
-   "links": [],
+   "links": [
+    {
+     "evidence": "dependance",
+     "id": "DL352",
+     "justification": "Lister fonde explicitement son principe antiseptique sur les recherches de Pasteur sur les organismes en suspension dans l'air (objet du mémoire de 1861) : « it had been shown by the researches of Pasteur that the septic property of the atmosphere depended, not on the oxygen [...] but on minute organisms suspended in it »",
+     "source": "DEC032",
+     "target": "DEC081",
+     "type": "DEPENDS_ON"
+    }
+   ],
    "selection_note": "Sélection éditoriale explicite de l’équipe scientifique : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
    "status": "public",
    "target": "DEC011",
@@ -8227,6 +8559,14 @@
     },
     {
      "evidence": "anteriorite",
+     "id": "DL347",
+     "justification": "Dans le scholie qui suit les lois du mouvement, Newton attribue à Galilée la loi de la chute des graves (objet des Discorsi, troisième journée) : « Per leges duas primas & Corollaria duo prima adinvenit Galilæus descensum gravium esse in duplicata ratione temporis »",
+     "source": "DEC023",
+     "target": "DEC149",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
      "id": "R02",
      "justification": "Les publications datent respectivement du 26 septembre et du 21 novembre 1905 selon la bibliographie rapportée dans M00.",
      "source": "C02",
@@ -8706,7 +9046,16 @@
    "discipline": "Numérique",
    "id": "spotify",
    "kind": "service",
-   "links": [],
+   "links": [
+    {
+     "evidence": "anteriorite",
+     "id": "DL364",
+     "justification": "La liste de références de l'article de Johnston (1988) contient l'article de Fletcher « Auditory Patterns » (1940), identifié par son DOI : « DOI: 10.1103/RevModPhys.12.47 »",
+     "source": "DEC289",
+     "target": "DEC288",
+     "type": "PRECEDES"
+    }
+   ],
    "question": "Comment en est-on venu à écouter toute la musique en streaming ?",
    "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur le service.",
    "status": "public",
@@ -10234,7 +10583,16 @@
    "discipline": "Biologie",
    "id": "vitamines",
    "kind": "decouverte",
-   "links": [],
+   "links": [
+    {
+     "evidence": "dependance",
+     "id": "DL353",
+     "justification": "Holst et Frølich discutent les théories du scorbut d'après « the work of Lind » et se rangent à la théorie alimentaire qu'il soutient : « the facts by which Lind, Hirsch and many other writers have supported this theory, are in every respect convincing, and they agree with our own experiments »",
+     "source": "DEC395",
+     "target": "DEC391",
+     "type": "DEPENDS_ON"
+    }
+   ],
    "question": "Comment a-t-on compris qu’on peut mourir d’un manque dans l’alimentation ?",
    "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
    "status": "public",
@@ -15937,6 +16295,140 @@
    "summary": "Le restaurateur de la « Grande Taverne de Londres », rue de Richelieu, ancien officier de bouche du comte de Provence, publie en deux volumes son traité de l'art du cuisinier.",
    "wikipedia": "https://fr.wikipedia.org/wiki/Antoine_Beauvilliers"
   },
+  "DEC1134": {
+   "authors": [
+    "Frederick M. Jones"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1944
+   },
+   "discipline": "Technique",
+   "id": "DEC1134",
+   "label": "Groupe frigorifique autonome sur le toit des camions",
+   "reference": {
+    "locator": "Col. 1 (« the discovery and development of the unit and its showing in the drawings herein have to do with its use in connection with trucks ») et « trucks used to transport perishables » ; année = dépôt (15 juin 1944) ; couche texte du fac-similé",
+    "title": "F. M. Jones, « Air conditioning unit », brevet américain US 2,475,841, 12 juillet 1949 (demande du 15 juin 1944), cédé à U. S. Thermo Control Co.",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US2475841.pdf"
+   },
+   "short": "Jones (Thermo King)",
+   "status": "public",
+   "summary": "Jones décrit un groupe compact (moteur à essence, compresseur, condenseur, évaporateur et ventilateurs sur un même axe) posé à travers le toit d'un compartiment, conçu pour les camions de denrées périssables ; il peut aussi chauffer pour éviter le gel en hiver.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Frederick%20McKinley%20Jones"
+  },
+  "DEC1135": {
+   "authors": [
+    "J. B. Sutherland"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1867
+   },
+   "discipline": "Technique",
+   "id": "DEC1135",
+   "label": "Wagon réfrigérant à bacs à glace et circulation d'air",
+   "reference": {
+    "locator": "Spécification (« such an arrangement of the internal fittings of a double-walled, double-roofed, and double-floored car as to insure a constant circulation of the air within the car ») ; année = date du brevet (26 novembre 1867, date de dépôt non lisible) ; couche texte du fac-similé",
+    "title": "J. B. Sutherland, « Improved refrigerator-car », brevet américain US 71,423, 26 novembre 1867",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US71423.pdf"
+   },
+   "short": "Sutherland",
+   "status": "public",
+   "summary": "Sutherland décrit un wagon à doubles parois, double toit et double plancher, avec un bac à glace à chaque extrémité : l'air réchauffé passe par les bacs, s'y refroidit et redescend dans la caisse où pend la viande."
+  },
+  "DEC1136": {
+   "authors": [
+    "William Davis"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1868
+   },
+   "discipline": "Technique",
+   "id": "DEC1136",
+   "label": "Wagon isolé à mélange réfrigérant pour transporter la viande",
+   "reference": {
+    "locator": "Spécification (« a railroad-car, box, chest or room, in which to preserve animal and vegetable substances from decay [...] to allow them to be transported ») ; année = date du brevet (16 juin 1868) ; couche texte du fac-similé",
+    "title": "W. Davis, « Improvement in preserving meat, &c. », brevet américain US 78,932, 16 juin 1868",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US78932.pdf"
+   },
+   "short": "Davis",
+   "status": "public",
+   "summary": "Davis construit une caisse de wagon à trois compartiments emboîtés, isolés par du crin ou des copeaux, autour d'un réservoir de mélange réfrigérant, pour transporter viande, poisson et fruits frais d'un lieu à un autre."
+  },
+  "DEC1137": {
+   "authors": [
+    "Charles Tellier"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1876
+   },
+   "discipline": "Technique",
+   "id": "DEC1137",
+   "label": "Le Frigorifique, premier navire à cales réfrigérées",
+   "reference": {
+    "locator": "p. 27-28 (« Three of Tellier's refrigerating engines were installed at the stern [...] The vessel sailed from Rouen on September 19, 1876 ») ; récit rétrospectif, OCR archive.org",
+    "title": "J. T. Critchell et J. Raymond, A History of the Frozen Meat Trade, Londres, Constable, 1912, chap. « The Work of the Pioneers »",
+    "url": "https://archive.org/details/historyoffrozenm00crituoft"
+   },
+   "short": "Tellier (Frigorifique)",
+   "status": "public",
+   "summary": "Le vapeur Frigorifique, équipé de trois machines frigorifiques de Tellier et d'une cale isolée au liège, quitte Rouen le 19 septembre 1876 pour Buenos Aires et revient en août 1877 avec de la viande refroidie, conservée jusqu'à 110 jours.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Charles%20Tellier"
+  },
+  "DEC1138": {
+   "authors": [
+    "Ferdinand Carré",
+    "Société Jullien"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1877
+   },
+   "discipline": "Technique",
+   "id": "DEC1138",
+   "label": "Le Paraguay rapporte de la viande congelée d'Argentine",
+   "reference": {
+    "locator": "p. 28-29 (« They fitted a Carre ammonia machine in the s.s. Paraguay, 1,120 tons ») ; récit rétrospectif, OCR archive.org",
+    "title": "J. T. Critchell et J. Raymond, A History of the Frozen Meat Trade, Londres, Constable, 1912, section « The Shipment by the Paraguay in 1877 »",
+    "url": "https://archive.org/details/historyoffrozenm00crituoft"
+   },
+   "short": "Paraguay (Carré-Jullien)",
+   "status": "public",
+   "summary": "Les armateurs Jullien installent une machine à ammoniac de Carré sur le vapeur Paraguay, qui charge de la viande congelée à bord en Argentine fin 1877 et la livre en bon état au Havre en 1878 : premier transport de viande congelée pleinement réussi selon Critchell.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC1139": {
+   "authors": [
+    "Henry Bell",
+    "James Bell",
+    "Joseph James Coleman"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1877
+   },
+   "discipline": "Technique",
+   "id": "DEC1139",
+   "label": "La machine frigorifique à air sec de Bell et Coleman",
+   "reference": {
+    "locator": "Chap. « The cold-air system », p. 124-125 (« The improvements introduced into cold-air machines in 1877 by Bell-Coleman added very considerably to their practical value ») ; récit rétrospectif, OCR archive.org",
+    "title": "A. J. Wallis-Tayler, Refrigerating and Ice-Making Machinery, Londres, C. Lockwood, 1897",
+    "url": "https://archive.org/details/refrigeratingice00wall"
+   },
+   "short": "Bell-Coleman",
+   "status": "public",
+   "summary": "Bell et Coleman perfectionnent en 1877 la machine à air froid : l'air comprimé est refroidi par injection d'eau puis séché avant détente, ce qui rend le procédé praticable, notamment à bord des navires.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
   "DEC114": {
    "authors": [
     "Joseph Black"
@@ -15956,6 +16448,219 @@
    },
    "status": "public",
    "summary": "Distingue l’air fixe dégagé des carbonates et met en relation les transformations chimiques avec les mesures de masse."
+  },
+  "DEC1140": {
+   "authors": [
+    "Andrew McIlwraith",
+    "Malcolm McEacharn"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1880
+   },
+   "discipline": "Technique",
+   "id": "DEC1140",
+   "label": "Le Strathleven livre à Londres de la viande congelée d'Australie",
+   "reference": {
+    "locator": "p. 30-31 (« installed the Bell-Coleman machine on board » ; « arrived on February 2, 1880, with 40 tons of beef and mutton. The meat had been frozen on board ») ; récit rétrospectif, OCR archive.org",
+    "title": "J. T. Critchell et J. Raymond, A History of the Frozen Meat Trade, Londres, Constable, 1912, section « The Strathleven »",
+    "url": "https://archive.org/details/historyoffrozenm00crituoft"
+   },
+   "short": "Strathleven",
+   "status": "public",
+   "summary": "Équipé d'une machine Bell-Coleman, le vapeur Strathleven quitte Sydney fin novembre 1879 et arrive à Londres le 2 février 1880 avec 40 tonnes de bœuf et de mouton congelés à bord, trouvés en parfait état.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC1141": {
+   "authors": [
+    "Ralph F. Peo"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1936
+   },
+   "discipline": "Technique",
+   "id": "DEC1141",
+   "label": "Climatiseur sur le toit d'un véhicule, entraîné par le moteur",
+   "reference": {
+    "locator": "Col. 1 (« a compact air cooling mechanism adapted to be carried on the roof of a vehicle such as a closed type automobile, a taxicab or a truck ») ; année = dépôt (29 mai 1936) ; couche texte du fac-similé",
+    "title": "R. F. Peo, « Automobile air conditioning system », brevet américain US 2,115,785, 3 mai 1938 (demande du 29 mai 1936), cédé à Houde Engineering Corp.",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US2115785.pdf"
+   },
+   "short": "Peo",
+   "status": "public",
+   "summary": "Peo loge sur le toit d'un véhicule fermé (automobile, taxi ou camion) un groupe compact de refroidissement de l'air dont le compresseur est entraîné par le moteur du véhicule."
+  },
+  "DEC1142": {
+   "authors": [
+    "James J. Sunday"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1940
+   },
+   "discipline": "Technique",
+   "id": "DEC1142",
+   "label": "Groupe réversible froid/chaud pour remorques de marchandises",
+   "reference": {
+    "locator": "Col. 1 (« apparatus for conditioning the air within vehicles such as cargo carrying trailers of the enclosed type ») ; année = dépôt (24 janvier 1940) ; couche texte du fac-similé",
+    "title": "J. J. Sunday, « Air conditioning apparatus for cargo trailers », brevet américain US 2,263,476, 18 novembre 1941 (demande du 24 janvier 1940)",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US2263476.pdf"
+   },
+   "short": "Sunday",
+   "status": "public",
+   "summary": "Sunday conçoit un appareil à moteur thermique et compresseur pour conditionner l'air des remorques fermées de transport de marchandises, dont le cycle peut être inversé pour chauffer."
+  },
+  "DEC1143": {
+   "authors": [
+    "Frederick M. Jones"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1941
+   },
+   "discipline": "Technique",
+   "id": "DEC1143",
+   "label": "Groupe frigorifique amovible pour camions et wagons",
+   "reference": {
+    "locator": "Col. 1 (« a removable cooling unit for compartments of trucks, railroad cars and the like employed in transporting perishables ») ; année = dépôt (30 juillet 1941) ; couche texte du fac-similé",
+    "title": "F. M. Jones, « Removable cooling unit for compartments », brevet américain US 2,336,735, 14 décembre 1943 (demande du 30 juillet 1941), cédé à U. S. Thermo Control Co.",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US2336735.pdf"
+   },
+   "short": "Jones 1941",
+   "status": "public",
+   "summary": "Jones propose un groupe frigorifique autonome et amovible, placé en haut du compartiment, pour les camions et wagons qui transportent viandes, fruits et légumes, là où la glace et les lourdes installations des wagons réfrigérés ne conviennent pas."
+  },
+  "DEC1144": {
+   "authors": [
+    "John D. Smith"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1955
+   },
+   "discipline": "Technique",
+   "id": "DEC1144",
+   "label": "Le distributeur de plats chauds de l'Automat",
+   "reference": {
+    "locator": "Col. 1 (« primarily designed to vend articles of food ») et fin de la description (« primarily designed for the sale of food in a cooked condition such as a platter luncheon or dinner ») ; année = dépôt (1er février 1955) ; couche texte du fac-similé",
+    "title": "J. D. Smith, « Coin controlled vending machines », brevet américain US 2,865,698, 23 décembre 1958 (demande du 1er février 1955), cédé à Horn & Hardart Company",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US2865698.pdf"
+   },
+   "short": "Smith (Horn & Hardart)",
+   "status": "public",
+   "summary": "Pour Horn & Hardart, Smith décrit un distributeur à pièces où les plats sont exposés dans des cases vitrées ouvertes par le client, puis regarnies par l'arrière par un employé ; il est surtout destiné aux repas cuisinés servis en assiette.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Restauration%20rapide"
+  },
+  "DEC1145": {
+   "authors": [
+    "John Fritsche"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1911
+   },
+   "discipline": "Technique",
+   "id": "DEC1145",
+   "label": "Le mur de cases à pièces pour vendre des plats",
+   "reference": {
+    "locator": "Spécification (« while especially designed for the vending of articles of food ») et en-tête (cession à Joseph V. Horn et Frank Hardart) ; année = dépôt (20 décembre 1911) ; couche texte du fac-similé",
+    "title": "J. Fritsche, « Check or coin controlled vending apparatus », brevet américain US 1,039,508, 24 septembre 1912 (demande du 20 décembre 1911)",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US1039508.pdf"
+   },
+   "short": "Fritsche 1911",
+   "status": "public",
+   "summary": "Fritsche, dont le brevet est cédé pour deux tiers à Joseph V. Horn et Frank Hardart, conçoit un appareil de vente à jeton ou à pièce fait d'unités juxtaposables, surtout destiné à la vente d'aliments."
+  },
+  "DEC1146": {
+   "authors": [
+    "S. Madsen"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1915
+   },
+   "discipline": "Technique",
+   "id": "DEC1146",
+   "label": "Distributeur à portes avant et arrière pour aliments",
+   "reference": {
+    "locator": "Col. 1 (« a vending machine embodying a frame or casing having one or more food containers, preferably stationary, each container being provided with a front door and a rear door ») ; année = dépôt (28 septembre 1915) ; couche texte du fac-similé",
+    "title": "S. Madsen, « Vending-machine for articles of food and the like », brevet américain US 1,222,314, 10 avril 1917 (demande du 28 septembre 1915)",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US1222314.pdf"
+   },
+   "short": "Madsen",
+   "status": "public",
+   "summary": "Madsen décrit un distributeur d'aliments à conteneurs fixes, chacun muni d'une porte avant pour le client et d'une porte arrière pour le regarnissage."
+  },
+  "DEC1147": {
+   "authors": [
+    "John Fritsche"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1916
+   },
+   "discipline": "Technique",
+   "id": "DEC1147",
+   "label": "Case à ouverture avant et regarnissage arrière",
+   "reference": {
+    "locator": "Col. 1 (« especially adapted for the vending of articles of food [...] a container having a front delivery opening and a rear replenishing opening ») ; année = dépôt (6 janvier 1916) ; couche texte du fac-similé",
+    "title": "J. Fritsche, « Vending-machine », brevet américain US 1,199,066, 26 septembre 1916 (demande du 6 janvier 1916)",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US1199066.pdf"
+   },
+   "short": "Fritsche 1916",
+   "status": "public",
+   "summary": "Fritsche, toujours pour Horn et Hardart, perfectionne son distributeur : chaque case a une ouverture de livraison à l'avant et une ouverture de regarnissage à l'arrière, et l'appareil est surtout adapté aux aliments."
+  },
+  "DEC1148": {
+   "authors": [
+    "Otto Jaeger"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1917
+   },
+   "discipline": "Technique",
+   "id": "DEC1148",
+   "label": "Mécanisme à pièces pour vendre des plats au restaurant",
+   "reference": {
+    "locator": "Description (« This form of machine is particularly adapted for vending food in restaurants or lunch rooms ») ; année = dépôt (23 mars 1917) ; couche texte du fac-similé",
+    "title": "O. Jaeger, « Coin controlled mechanism », brevet américain US 1,257,869, 26 février 1918 (demande du 23 mars 1917)",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US1257869.pdf"
+   },
+   "short": "Jaeger",
+   "status": "public",
+   "summary": "Jaeger décrit un mécanisme commandé par pièce qui libère une porte de case, une forme de machine particulièrement adaptée à la vente d'aliments dans les restaurants et salles de déjeuner."
+  },
+  "DEC1149": {
+   "authors": [
+    "John L. Meyfarth"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1918
+   },
+   "discipline": "Technique",
+   "id": "DEC1149",
+   "label": "Distributeur qui expose les plats sans qu'on les touche",
+   "reference": {
+    "locator": "Col. 1 (« a coin controlled vending machine and more particularly to a machine of this kind for vending food ») ; année = dépôt (15 février 1918) ; couche texte du fac-similé",
+    "title": "J. L. Meyfarth, « Coin-controlled vending-machine », brevet américain US 1,345,499, 6 juillet 1920 (demande du 15 février 1918)",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US1345499.pdf"
+   },
+   "short": "Meyfarth",
+   "status": "public",
+   "summary": "Meyfarth conçoit un distributeur à pièces pour aliments qui présente les plats sur des assiettes de façon attrayante, sans possibilité de les manipuler avant l'achat."
   },
   "DEC115": {
    "authors": [
@@ -15977,6 +16682,70 @@
    "status": "public",
    "summary": "Étudie séparément plusieurs gaz, notamment l’air inflammable, par des mesures de densité et de propriétés chimiques.",
    "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC1150": {
+   "authors": [
+    "Salvator J. Soterakis"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1918
+   },
+   "discipline": "Technique",
+   "id": "DEC1150",
+   "label": "Cases à plats verrouillées dans les salles à manger",
+   "reference": {
+    "locator": "Col. 1 (« the delivery of goods in dining and eating rooms where compartments are provided to contain plates or trays of foods ») ; année = dépôt (18 avril 1918) ; couche texte du fac-similé",
+    "title": "S. J. Soterakis, « Coin-controlled apparatus », brevet américain US 1,315,248, 9 septembre 1919 (demande du 18 avril 1918)",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US1315248.pdf"
+   },
+   "short": "Soterakis",
+   "status": "public",
+   "summary": "Soterakis décrit un dispositif à pièce pour les salles à manger où des cases contiennent assiettes ou plateaux d'aliments derrière une porte verrouillée, avec un indicateur montrant si le plat est déjà vendu."
+  },
+  "DEC1151": {
+   "authors": [
+    "Benjamin H. Allen"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1929
+   },
+   "discipline": "Technique",
+   "id": "DEC1151",
+   "label": "Servir les clients assis dans leur voiture",
+   "reference": {
+    "locator": "Col. 1 (« an apparatus whereby foods or drinks may be served to customers from a service stand while said customers are seated in their automobiles ») ; année = dépôt (25 mai 1929) ; couche texte du fac-similé",
+    "title": "B. H. Allen, « Service stand and serving apparatus », brevet américain US 1,819,806, 18 août 1931 (demande du 25 mai 1929)",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US1819806.pdf"
+   },
+   "short": "Allen",
+   "status": "public",
+   "summary": "Allen conçoit un poste de service d'où l'on sert repas et boissons aux clients restés assis dans leur automobile, en organisant le stationnement autour du comptoir."
+  },
+  "DEC1152": {
+   "authors": [
+    "Elmer L. Fisher",
+    "Robert R. Paradise"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1953
+   },
+   "discipline": "Technique",
+   "id": "DEC1152",
+   "label": "Borne de commande sur le parking du drive-in",
+   "reference": {
+    "locator": "Col. 1 (« many restaurants in which parking space is available cater to patrons who desire to be served in their own cars ») ; année = dépôt (2 janvier 1953) ; couche texte du fac-similé",
+    "title": "E. L. Fisher et R. R. Paradise, « Fixture for use in the parking space of drive-in restaurants », brevet américain US 2,739,857, 27 mars 1956 (demande du 2 janvier 1953)",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US2739857.pdf"
+   },
+   "short": "Fisher et Paradise",
+   "status": "public",
+   "summary": "Pour accélérer le service des drive-in, où des serveuses prennent la commande à la voiture, Fisher et Paradise proposent une borne installée à chaque place de stationnement, reliée au comptoir."
   },
   "DEC116": {
    "authors": [

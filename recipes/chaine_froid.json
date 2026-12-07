@@ -1,0 +1,44 @@
+{
+ "id": "chaine_froid",
+ "title": "La chaîne du froid dans les transports",
+ "kind": "invention",
+ "discipline": "Technique",
+ "question": "Comment en est-on venu à transporter les denrées périssables par camion réfrigéré ?",
+ "target": "DEC1134",
+ "source_recipe": "GEN-CHAINE_FROID-174",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Le wagon réfrigéré à glace",
+   "milestones": [
+    "DEC1135",
+    "DEC1136"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Le navire frigorifique et la viande congelée",
+   "milestones": [
+    "DEC717",
+    "DEC1137",
+    "DEC1138",
+    "DEC1139",
+    "DEC1140"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Le groupe frigorifique embarqué sur route",
+   "milestones": [
+    "DEC1141",
+    "DEC1142",
+    "DEC1143"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}
