@@ -2826,6 +2826,14 @@
      "source": "DEC607",
      "target": "DEC606",
      "type": "ANALOGOUS_TO"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL369",
+     "justification": "La note de C. W. Siemens (1867) commence en nommant la découverte de l'induction par Faraday : « Since the great discovery of magnetic electricity by Faraday in 1830, electricians have had recourse to mechanical force » (date de 1830 donnée par Siemens ; c'est bien la découverte publiée dans la 1re série des Experimental Researches).",
+     "source": "DEC606",
+     "target": "DEC025",
+     "type": "PRECEDES"
     }
    ],
    "question": "Comment en est-on venu à produire l’électricité avec une machine ?",
@@ -2957,6 +2965,22 @@
      "source": "DEC109",
      "target": "DEC108",
      "type": "INFLUENCES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL371",
+     "justification": "Dans le chapitre « On Foreign Trade », Ricardo renvoie à la Richesse des nations : « See Adam Smith, book i, chap. 9. »",
+     "source": "DEC030",
+     "target": "DEC029",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL372",
+     "justification": "Dans sa préface, Ricardo pose la doctrine de la rente de Malthus comme fondement : « In 1815, Mr. Malthus, in his “Inquiry into the Nature and Progress of Rent,” […] presented to the world […] the true doctrine of rent ».",
+     "source": "DEC030",
+     "target": "DEC109",
+     "type": "DEPENDS_ON"
     }
    ],
    "selection_note": "Sélection éditoriale explicite de l’équipe scientifique : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
@@ -3164,6 +3188,30 @@
    "discipline": "Physique",
    "id": "emc2",
    "links": [
+    {
+     "evidence": "dependance",
+     "id": "DL373",
+     "justification": "Maxwell fonde l'induction sur les expériences de Faraday, avec renvoi à la première série des Experimental Researches : « rest on the experiments of Faraday, Felici, &c. » (note : « Experimental Researches, Series I., IX »).",
+     "source": "C04",
+     "target": "DEC025",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL376",
+     "justification": "Maxwell compare sa vitesse théorique à la mesure de Fizeau : « The velocity of light in air, by M. Fizeau's experiments, is V = 314,858,000 » (note : « Comptes Rendus, vol. xxix. (1849), p. 90 »).",
+     "source": "C04",
+     "target": "DEC024",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL377",
+     "justification": "Maxwell cite le mémoire de Helmholtz de 1847 : « The phenomenon of the induction of currents has been deduced from their mechanical action by Helmoltz and Thomson » (note : « \"Conservation of Forces\", Physical Society of Berlin, 1847 »).",
+     "source": "C04",
+     "target": "C06",
+     "type": "PRECEDES"
+    },
     {
      "evidence": "influence",
      "id": "R01",
@@ -5105,7 +5153,16 @@
    "discipline": "Biologie",
    "id": "influx_nerveux",
    "kind": "decouverte",
-   "links": [],
+   "links": [
+    {
+     "evidence": "anteriorite",
+     "id": "DL365",
+     "justification": "Hodgkin et Huxley 1952 citent Cole & Curtis 1939 (même article : J. gen. Physiol. 22, 649-670) et comparent leurs calculs à l'enregistrement d'impédance de ce travail : « Cole and Curtis, [3], showed that the impedance of the membrane fell during a spike ». (Pourrait être relevé en DEPENDS_ON : le modèle est testé sur les données de Cole et Curtis, « the main features of Cole and Curtis's record, [3], are reproduced in the calculated ».) Lu dans une transcription recomposée de 2023 (archive.org), pas dans le fac-similé : PMC, Wiley et Europe PMC bloquent ou renvoient vers une page de vérification.",
+     "source": "DEC542",
+     "target": "DEC544",
+     "type": "PRECEDES"
+    }
+   ],
    "question": "Comment a-t-on compris le signal électrique des nerfs ?",
    "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
    "status": "public",
@@ -6044,6 +6101,46 @@
      "source": "DEC025",
      "target": "DEC127",
      "type": "INFLUENCES"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL373",
+     "justification": "Maxwell fonde l'induction sur les expériences de Faraday, avec renvoi à la première série des Experimental Researches : « rest on the experiments of Faraday, Felici, &c. » (note : « Experimental Researches, Series I., IX »).",
+     "source": "C04",
+     "target": "DEC025",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL374",
+     "justification": "Maxwell nomme les lois d'Ampère sur l'attraction des courants : « the laws of Ampère relating to the attraction of conductors carrying currents […] might be deduced by mechanical reasoning ».",
+     "source": "C04",
+     "target": "DEC125",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL375",
+     "justification": "Maxwell renvoie à son mémoire antérieur : « I have on a former occasion attempted to describe a particular kind of motion and a particular kind of strain » (note : « On Physical Lines of Force, Philosophical Magazine, 1861-62 »).",
+     "source": "C04",
+     "target": "DEC152",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL376",
+     "justification": "Maxwell compare sa vitesse théorique à la mesure de Fizeau : « The velocity of light in air, by M. Fizeau's experiments, is V = 314,858,000 » (note : « Comptes Rendus, vol. xxix. (1849), p. 90 »).",
+     "source": "C04",
+     "target": "DEC024",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL377",
+     "justification": "Maxwell cite le mémoire de Helmholtz de 1847 : « The phenomenon of the induction of currents has been deduced from their mechanical action by Helmoltz and Thomson » (note : « \"Conservation of Forces\", Physical Society of Berlin, 1847 »).",
+     "source": "C04",
+     "target": "C06",
+     "type": "PRECEDES"
     }
    ],
    "selection_note": "Sélection éditoriale explicite de l’équipe scientifique : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
@@ -7794,6 +7891,30 @@
      "type": "DEPENDS_ON"
     },
     {
+     "evidence": "dependance",
+     "id": "DL373",
+     "justification": "Maxwell fonde l'induction sur les expériences de Faraday, avec renvoi à la première série des Experimental Researches : « rest on the experiments of Faraday, Felici, &c. » (note : « Experimental Researches, Series I., IX »).",
+     "source": "C04",
+     "target": "DEC025",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL374",
+     "justification": "Maxwell nomme les lois d'Ampère sur l'attraction des courants : « the laws of Ampère relating to the attraction of conductors carrying currents […] might be deduced by mechanical reasoning ».",
+     "source": "C04",
+     "target": "DEC125",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL377",
+     "justification": "Maxwell cite le mémoire de Helmholtz de 1847 : « The phenomenon of the induction of currents has been deduced from their mechanical action by Helmoltz and Thomson » (note : « \"Conservation of Forces\", Physical Society of Berlin, 1847 »).",
+     "source": "C04",
+     "target": "C06",
+     "type": "PRECEDES"
+    },
+    {
      "evidence": "influence",
      "id": "R01",
      "justification": "Poynting présente explicitement sa loi comme dérivée de la théorie de Maxwell.",
@@ -8145,6 +8266,14 @@
      "source": "DEC258",
      "target": "DEC259",
      "type": "INFLUENCES"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL373",
+     "justification": "Maxwell fonde l'induction sur les expériences de Faraday, avec renvoi à la première série des Experimental Researches : « rest on the experiments of Faraday, Felici, &c. » (note : « Experimental Researches, Series I., IX »).",
+     "source": "C04",
+     "target": "DEC025",
+     "type": "DEPENDS_ON"
     }
    ],
    "question": "Comment en est-on venu à transmettre des signaux sans fil ?",
@@ -8219,6 +8348,22 @@
      "source": "DEC306",
      "target": "DEC139",
      "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL366",
+     "justification": "Rutherford et Soddy nomment la découverte de Becquerel sur l'uranium (sans référence bibliographique au mémoire de 1896, la seule référence explicite est Compt. rend. 1901, 133, 977) : « M. Becquerel, the original discoverer of the property for uranium ».",
+     "source": "DEC305",
+     "target": "DEC139",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL367",
+     "justification": "Rutherford et Soddy nomment l'hypothèse de J. J. Thomson sur la nature corpusculaire des rayons cathodiques (sans référence bibliographique) : « These, according to the hypothesis of Sir William Crookes and Professor J. J. Thomson, are material particles of mass one-thousandth that of the hydrogen atom ».",
+     "source": "DEC305",
+     "target": "DEC240",
+     "type": "PRECEDES"
     }
    ],
    "question": "Comment a-t-on compris que des atomes se transforment d’eux-mêmes ?",
@@ -8263,6 +8408,14 @@
      "source": "DEC215",
      "target": "DEC214",
      "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL370",
+     "justification": "La liste de références de l'article de Jansky (republié en 1998 dans Proceedings of the IEEE, « classic paper ») déposée chez Crossref comporte en référence 1 le DOI 10.1109/JRPROC.1932.227477, c'est-à-dire « Directional Studies of Atmospherics at High Frequencies » (Proc. IRE 20, 1932). La notice de l'article original de 1933 n'a pas de références chez Crossref ; lu dans la notice Crossref de la réédition.",
+     "source": "DEC608",
+     "target": "DEC610",
+     "type": "PRECEDES"
     }
    ],
    "question": "Comment a-t-on commencé à écouter le ciel ?",
@@ -8843,6 +8996,14 @@
      "source": "DEC908",
      "target": "DEC906",
      "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL378",
+     "justification": "Le traité de Hobbs (référence du jalon Hobbs) nomme le brevet de Barron : « Mr. Barron, by his invention, patented 31st October, 1778, rendered it absolutely necessary that a limit should be put to the height ».",
+     "source": "DEC908",
+     "target": "DEC905",
+     "type": "PRECEDES"
     }
    ],
    "question": "Comment en est-on venu à la serrure à cylindre et goupilles de Yale ?",
@@ -8966,6 +9127,14 @@
      "id": "DL315",
      "justification": "Nooth conçoit son appareil pour corriger celui de Priestley : « The ingenious Dr. Priestley, however, is the only one that has published any description of an apparatus, calculated intirely for this purpose ».",
      "source": "DEC1039",
+     "target": "DEC1038",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL368",
+     "justification": "Bergman dit avoir amélioré sa préparation de l'eau aérée après avoir appris de Priestley l'usage de l'agitation : « sed postquam quassationis usum ex scriptis Domini PRIESTLEY cognouerim, duplici via faci[lius]... » (OCR). « ex scriptis » ne désigne pas un titre précis : renvoi aux écrits de Priestley sur ce sujet.",
+     "source": "DEC1040",
      "target": "DEC1038",
      "type": "DEPENDS_ON"
     }
@@ -10590,6 +10759,14 @@
      "justification": "Holst et Frølich discutent les théories du scorbut d'après « the work of Lind » et se rangent à la théorie alimentaire qu'il soutient : « the facts by which Lind, Hirsch and many other writers have supported this theory, are in every respect convincing, and they agree with our own experiments »",
      "source": "DEC395",
      "target": "DEC391",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL379",
+     "justification": "Hopkins présente ses expériences de 1912 comme la mise en forme quantitative de résultats « which I obtained as far back as 1906-1907 », avec renvoi en note : « See also Analyst, XXXI. p. 395. 1906. »",
+     "source": "DEC390",
+     "target": "DEC394",
      "type": "DEPENDS_ON"
     }
    ],
