@@ -1,0 +1,33 @@
+{
+ "id": "pression_atmospherique",
+ "title": "Pression atmosphérique",
+ "kind": "decouverte",
+ "discipline": "Physique",
+ "question": "Comment a-t-on compris que l'air pèse et que le vide existe ?",
+ "target": "DEC1259",
+ "source_recipe": "GEN-PRESSION_ATMOSPHERIQUE-194",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Le débat sur le vide",
+   "milestones": [
+    "DEC1260",
+    "DEC1262"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Pompes et colonnes de liquide",
+   "milestones": [
+    "DEC1261",
+    "DEC110",
+    "DEC1263"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

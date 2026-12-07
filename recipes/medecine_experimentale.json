@@ -1,0 +1,41 @@
+{
+ "id": "medecine_experimentale",
+ "title": "Médecine expérimentale",
+ "kind": "decouverte",
+ "discipline": "Médecine",
+ "question": "Comment la médecine est-elle devenue une science expérimentale ?",
+ "target": "DEC1279",
+ "source_recipe": "GEN-MEDECINE_EXPERIMENTALE-199",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "La méthode",
+   "milestones": [
+    "DEC1280",
+    "DEC348"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "La physiologie expérimentale",
+   "milestones": [
+    "DEC120",
+    "DEC1281",
+    "DEC1282"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Le sucre du foie",
+   "milestones": [
+    "DEC350",
+    "DEC1283"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

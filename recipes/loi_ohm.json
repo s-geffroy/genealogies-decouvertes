@@ -1,0 +1,42 @@
+{
+ "id": "loi_ohm",
+ "title": "Loi d'Ohm",
+ "kind": "decouverte",
+ "discipline": "Physique",
+ "question": "Comment a-t-on trouvé la loi qui relie tension, courant et résistance ?",
+ "target": "DEC126",
+ "source_recipe": "GEN-LOI_OHM-195",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Sources et effets du courant",
+   "milestones": [
+    "DEC123",
+    "DEC124",
+    "DEC125"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Mesurer la conduction",
+   "milestones": [
+    "DEC122",
+    "DEC1264",
+    "DEC1266",
+    "DEC1267"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Le modèle de la chaleur",
+   "milestones": [
+    "DEC1265"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

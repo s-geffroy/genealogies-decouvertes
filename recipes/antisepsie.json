@@ -1,0 +1,34 @@
+{
+ "id": "antisepsie",
+ "title": "Antisepsie chirurgicale",
+ "kind": "invention",
+ "discipline": "Médecine",
+ "question": "Comment en est-on venu à détruire les germes dans les plaies opératoires ?",
+ "target": "DEC032",
+ "source_recipe": "GEN-ANTISEPSIE-197",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Les germes de la putréfaction",
+   "milestones": [
+    "DEC1035",
+    "DEC081",
+    "DEC1272"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Soigner la plaie",
+   "milestones": [
+    "DEC1273",
+    "DEC084",
+    "DEC1274"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

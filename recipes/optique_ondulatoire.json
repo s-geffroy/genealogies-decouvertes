@@ -1,0 +1,41 @@
+{
+ "id": "optique_ondulatoire",
+ "title": "Optique ondulatoire et diffraction",
+ "kind": "decouverte",
+ "discipline": "Physique",
+ "question": "Comment a-t-on compris que la lumière est une onde qui se diffracte ?",
+ "target": "DEC1252",
+ "source_recipe": "GEN-OPTIQUE_ONDULATOIRE-193",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Observer la diffraction",
+   "milestones": [
+    "DEC1253",
+    "DEC1255"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Ondes et interférences",
+   "milestones": [
+    "DEC1254",
+    "DEC153",
+    "DEC1256",
+    "DEC1258"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Polarisation",
+   "milestones": [
+    "DEC1257"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "id": "synthese_uree",
+ "title": "Synthèse de l'urée",
+ "kind": "decouverte",
+ "discipline": "Chimie",
+ "question": "Comment en est-on venu à fabriquer au laboratoire une substance animale, l'urée, à partir de corps minéraux ?",
+ "target": "DEC1284",
+ "source_recipe": "GEN-SYNTHESE_UREE-200",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Isoler et analyser l'urée de l'urine",
+   "milestones": [
+    "DEC1285",
+    "DEC1286",
+    "DEC1287"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Chimie des cyanates et des corps de même composition",
+   "milestones": [
+    "DEC1288",
+    "DEC1289",
+    "DEC1290"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Poids atomiques",
+   "milestones": [
+    "DEC1291"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "id": "spectroscopie",
+ "title": "Analyse spectrale",
+ "kind": "decouverte",
+ "discipline": "Chimie",
+ "question": "Comment en est-on venu à reconnaître les éléments chimiques aux raies de leur spectre ?",
+ "target": "DEC1292",
+ "source_recipe": "GEN-SPECTROSCOPIE-201",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Le spectre solaire et ses raies",
+   "milestones": [
+    "DEC1293",
+    "DEC1294",
+    "DEC1295"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Les flammes colorées révèlent les corps",
+   "milestones": [
+    "DEC1296",
+    "DEC1298",
+    "DEC951"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Émission et absorption de la même raie",
+   "milestones": [
+    "DEC1297",
+    "DEC1299"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

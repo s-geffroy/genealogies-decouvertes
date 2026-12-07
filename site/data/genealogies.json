@@ -239,6 +239,14 @@
      "source": "DEC266",
      "target": "DEC267",
      "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL489",
+     "justification": "Ohm applique sa loi à la pile de Volta : « An der voltaischen Säule wiederholt sich die Summe der Spannungen und die reduzirte Länge der einfachen Kette ».",
+     "source": "DEC126",
+     "target": "DEC123",
+     "type": "PRECEDES"
     }
    ],
    "question": "Comment en est-on venu à éclairer à l’électricité ?",
@@ -295,6 +303,67 @@
     "year": 1846
    },
    "title": "Anesthésie"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Les germes de la putréfaction",
+     "milestones": [
+      "DEC1035",
+      "DEC081",
+      "DEC1272"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Soigner la plaie",
+     "milestones": [
+      "DEC1273",
+      "DEC084",
+      "DEC1274"
+     ]
+    }
+   ],
+   "discipline": "Médecine",
+   "id": "antisepsie",
+   "kind": "invention",
+   "links": [
+    {
+     "evidence": "dependance",
+     "id": "DL352",
+     "justification": "Lister fonde explicitement son principe antiseptique sur les recherches de Pasteur sur les organismes en suspension dans l'air (objet du mémoire de 1861) : « it had been shown by the researches of Pasteur that the septic property of the atmosphere depended, not on the oxygen [...] but on minute organisms suspended in it »",
+     "source": "DEC032",
+     "target": "DEC081",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL496",
+     "justification": "Lister retient de Pasteur que ces germes sont la cause même de la putréfaction (« now shown by Pasteur to be its essential cause, resolving the complex organic compounds into substances of simpler chemical constitution »).",
+     "source": "DEC032",
+     "target": "DEC1272",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL497",
+     "justification": "Lister renvoie à la pratique de Hunter pour les fractures ouvertes à petite plaie (« deviating from the excellent Hunterian practice », note : « See Works of J. Hunter, edited by Palmer, vol. i, p. 429 »).",
+     "source": "DEC032",
+     "target": "DEC1273",
+     "type": "PRECEDES"
+    }
+   ],
+   "question": "Comment en est-on venu à détruire les germes dans les plaies opératoires ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention.",
+   "status": "public",
+   "target": "DEC032",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1867
+   },
+   "title": "Antisepsie chirurgicale"
   },
   {
    "branches": [
@@ -853,6 +922,73 @@
     "year": 1985
    },
    "title": "Batterie lithium-ion"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Le corps benzène",
+     "milestones": [
+      "DEC1301",
+      "DEC1302"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Types, valence et chaînes de carbone",
+     "milestones": [
+      "DEC920",
+      "DEC1303",
+      "DEC1304"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Formules de structure",
+     "milestones": [
+      "DEC1305"
+     ]
+    }
+   ],
+   "discipline": "Chimie",
+   "id": "benzene",
+   "kind": "decouverte",
+   "links": [
+    {
+     "evidence": "dependance",
+     "id": "DL530",
+     "justification": "Kekulé rappelle qu'en publiant « il y a sept ans, la théorie de la tétratomicité du carbone », il avait déjà une idée de la constitution aromatique (note : Annalen, t. CVI, p. 156)",
+     "source": "DEC1300",
+     "target": "DEC1303",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL531",
+     "justification": "Kekulé garde sa forme de formules graphiques : « Elle me paraît préférable aux modifications proposées par MM. Loschmidt et Crum-Brown »",
+     "source": "DEC1300",
+     "target": "DEC1305",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL532",
+     "justification": "« Vergleicht man die Zusammensetzung und die Eigenschaften des Benzins mit dem Bicarburet of Hydrogen von Faraday ..., so wird man finden, dass beide Substanzen identisch sind »",
+     "source": "DEC1302",
+     "target": "DEC1301",
+     "type": "PRECEDES"
+    }
+   ],
+   "question": "Comment en est-on venu à se représenter le benzène comme un anneau de six atomes de carbone ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
+   "status": "public",
+   "target": "DEC1300",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1865
+   },
+   "title": "Structure du benzène"
   },
   {
    "branches": [
@@ -1973,6 +2109,7 @@
      "id": "f2",
      "label": "Le passage par les poumons",
      "milestones": [
+      "DEC1313",
       "DEC1158",
       "DEC1159",
       "DEC1160"
@@ -3403,6 +3540,132 @@
    "branches": [
     {
      "id": "f1",
+     "label": "La pile décompose l'eau et les sels",
+     "milestones": [
+      "DEC123",
+      "DEC1307",
+      "DEC1308",
+      "DEC1309"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Électrochimie de Davy",
+     "milestones": [
+      "DEC1310",
+      "DEC1311",
+      "DEC792"
+     ]
+    }
+   ],
+   "discipline": "Chimie",
+   "id": "electrolyse",
+   "kind": "decouverte",
+   "links": [
+    {
+     "evidence": "anteriorite",
+     "id": "DL533",
+     "justification": "Faraday évoque « the beautiful theory put forth by Sir Humphry Davy ... that ordinary chemical affinity is a mere result of the electrical attractions » (note : Phil. Trans. 1807, p. 32, 39)",
+     "source": "DEC1306",
+     "target": "DEC1310",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL534",
+     "justification": "« In the year 1800, Davy considered the sulphur from sulphuric acid as the result of the action of the nascent hydrogen » (note : Nicholson's Journal, vol. iv, p. 280, 281)",
+     "source": "DEC1306",
+     "target": "DEC1309",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL535",
+     "justification": "« it is very possible that in Sir Humphry Davy's decomposition of the hydrates of potassa and soda, a part of the potassium produced was the result of a secondary action »",
+     "source": "DEC1306",
+     "target": "DEC1311",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL536",
+     "justification": "Davy prolonge sa leçon précédente : « In the Bakerian Lecture which I had the honour of presenting to the Royal Society last year, I described a number of decompositions »",
+     "source": "DEC1311",
+     "target": "DEC1310",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL537",
+     "justification": "Sur l'acide et l'alcali formés dans l'eau : « Mr. Cruickshank supposed that the acid was the nitrous acid and the alkali ammonia »",
+     "source": "DEC1310",
+     "target": "DEC1308",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL538",
+     "justification": "Ces phénomènes ont été « observed in the first chemical experiments made with the column of Volta »",
+     "source": "DEC1310",
+     "target": "DEC123",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL539",
+     "justification": "« Struck with the curious phenomena noticed by Messrs. Nicholson and Carlisle, namely, the apparent separate production of oxygen and hydrogen from different wires »",
+     "source": "DEC1309",
+     "target": "DEC1307",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL540",
+     "justification": "Cruickshank voit le gaz monter du fil relié à l'argent, « as observed by Messrs. Nicholson and Carlisle »",
+     "source": "DEC1308",
+     "target": "DEC1307",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL541",
+     "justification": "Carlisle, ayant lu les premières pages du mémoire de Volta, « constructed an instrument according to Sig. Volta's directions »",
+     "source": "DEC1307",
+     "target": "DEC123",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL542",
+     "justification": "Davy décrit sa batterie, utilisée pour « the numerous experiments on the decomposition of bodies by electricity, detailed in the Bakerian Lectures for 1806 and 1807 »",
+     "source": "DEC792",
+     "target": "DEC1310",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL543",
+     "justification": "Même note : expériences « detailed in the Bakerian Lectures for 1806 and 1807 » (la leçon de 1807 est celle du potassium, publiée en 1808)",
+     "source": "DEC792",
+     "target": "DEC1311",
+     "type": "PRECEDES"
+    }
+   ],
+   "question": "Comment en est-on venu à mesurer l'action chimique du courant électrique ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
+   "status": "public",
+   "target": "DEC1306",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1834
+   },
+   "title": "Lois de l'électrolyse"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
      "label": "Tubes à vide",
      "milestones": [
       "DEC236",
@@ -3985,6 +4248,74 @@
     "year": 1865
    },
    "title": "Entropie"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "La statistique des décès",
+     "milestones": [
+      "DEC769",
+      "DEC1271"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "L'eau mise en cause",
+     "milestones": [
+      "DEC1268",
+      "DEC1269",
+      "DEC1270"
+     ]
+    }
+   ],
+   "discipline": "Médecine",
+   "id": "epidemiologie",
+   "kind": "decouverte",
+   "links": [
+    {
+     "evidence": "dependance",
+     "id": "DL492",
+     "justification": "Préface de la seconde édition : Snow la présente comme l'extension de la première (« The first edition of this work, which was published in August 1849, was only a slender pamphlet »), dont elle reprend la substance.",
+     "source": "DEC085",
+     "target": "DEC1268",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL493",
+     "justification": "Snow tire ses chiffres de décès du rapport de Farr (« The deaths from cholera [...] are taken from the Report on the Cholera of 1849, by Dr. Farr ») et discute sa corrélation avec l'altitude (« Dr. Farr discovered a remarkable coincidence »).",
+     "source": "DEC085",
+     "target": "DEC1271",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL494",
+     "justification": "Snow cite l'examen de l'eau des compagnies par Hassall (« Dr. Hassall says : — It will be observed, that the water of the companies on the Surrey side of London [...] is by far the worst »), avec renvoi à A Microscopic Examination of the Water supplied to London.",
+     "source": "DEC085",
+     "target": "DEC1270",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL495",
+     "justification": "Budd reconnaît la priorité de l'opuscule de Snow (« Dr. Snow, whose ingenious pamphlet on Cholera fell into my hands [...] Of being the first to develope and to publish this very important conclusion he must [...] have the whole merit »).",
+     "source": "DEC1269",
+     "target": "DEC1268",
+     "type": "PRECEDES"
+    }
+   ],
+   "question": "Comment a-t-on prouvé que le choléra se transmet par l'eau de boisson ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
+   "status": "public",
+   "target": "DEC085",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1855
+   },
+   "title": "Épidémiologie"
   },
   {
    "branches": [
@@ -6612,6 +6943,115 @@
    "branches": [
     {
      "id": "f1",
+     "label": "Sources et effets du courant",
+     "milestones": [
+      "DEC123",
+      "DEC124",
+      "DEC125"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Mesurer la conduction",
+     "milestones": [
+      "DEC122",
+      "DEC1264",
+      "DEC1266",
+      "DEC1267"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Le modèle de la chaleur",
+     "milestones": [
+      "DEC1265"
+     ]
+    }
+   ],
+   "discipline": "Physique",
+   "id": "loi_ohm",
+   "kind": "decouverte",
+   "links": [
+    {
+     "evidence": "anteriorite",
+     "id": "DL484",
+     "justification": "Ohm compare ses équations à celles de la chaleur : « so ähnlich » à celles « für die Wärmebewegung durch Fourier und Poisson uns gegebenen ».",
+     "source": "DEC126",
+     "target": "DEC1265",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL485",
+     "justification": "Sa loi est « wesentlich verschieden von dem, welches schon früher Davy und in neuern Zeiten Becquerel durch Versuche aufgefunden haben ».",
+     "source": "DEC126",
+     "target": "DEC1264",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL486",
+     "justification": "Ohm : « auch weicht es von dem, welches Barlow aufgestellt hat […] noch beträchtlich ab ».",
+     "source": "DEC126",
+     "target": "DEC1266",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL487",
+     "justification": "Ohm s'écarte aussi de la loi « welches ich vordem aus anderen Versuchen abgeleitet hatte », tout en jugeant qu'elle approchait du but.",
+     "source": "DEC126",
+     "target": "DEC1267",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL488",
+     "justification": "Ohm annonce un travail sur « die von Ampere entdeckten Aeusserungen der Theile einer galvanischen Kette auf einander ».",
+     "source": "DEC126",
+     "target": "DEC125",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL489",
+     "justification": "Ohm applique sa loi à la pile de Volta : « An der voltaischen Säule wiederholt sich die Summe der Spannungen und die reduzirte Länge der einfachen Kette ».",
+     "source": "DEC126",
+     "target": "DEC123",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL490",
+     "justification": "Davy rappelle « my letter to Dr. Wollaston on the new facts discovered by M. Oersted ».",
+     "source": "DEC1264",
+     "target": "DEC124",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL491",
+     "justification": "Ohm mesure avec l'instrument de Coulomb : « hing eine Magnetnadel in einer Coulombschen Drehwage von besonderer Einrichtung ».",
+     "source": "DEC1267",
+     "target": "DEC122",
+     "type": "PRECEDES"
+    }
+   ],
+   "question": "Comment a-t-on trouvé la loi qui relie tension, courant et résistance ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
+   "status": "public",
+   "target": "DEC126",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1827
+   },
+   "title": "Loi d'Ohm"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
      "label": "Loteries publiques et leur encadrement",
      "milestones": [
       "DEC1110",
@@ -6967,6 +7407,22 @@
      "source": "C04",
      "target": "C06",
      "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL488",
+     "justification": "Ohm annonce un travail sur « die von Ampere entdeckten Aeusserungen der Theile einer galvanischen Kette auf einander ».",
+     "source": "DEC126",
+     "target": "DEC125",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL489",
+     "justification": "Ohm applique sa loi à la pile de Volta : « An der voltaischen Säule wiederholt sich die Summe der Spannungen und die reduzirte Länge der einfachen Kette ».",
+     "source": "DEC126",
+     "target": "DEC123",
+     "type": "PRECEDES"
     }
    ],
    "selection_note": "Sélection éditoriale explicite de l’équipe scientifique : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
@@ -7037,6 +7493,106 @@
     "year": 1926
    },
    "title": "Mécanique quantique"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "La méthode",
+     "milestones": [
+      "DEC1280",
+      "DEC348"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "La physiologie expérimentale",
+     "milestones": [
+      "DEC120",
+      "DEC1281",
+      "DEC1282"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Le sucre du foie",
+     "milestones": [
+      "DEC350",
+      "DEC1283"
+     ]
+    }
+   ],
+   "discipline": "Médecine",
+   "id": "medecine_experimentale",
+   "kind": "decouverte",
+   "links": [
+    {
+     "evidence": "anteriorite",
+     "id": "DL508",
+     "justification": "Bernard discute Bacon et son livre, tout en lui refusant l'invention de la méthode (« on est séduit et entraîné malgré soi par la lecture du Novum Organum »).",
+     "source": "DEC1279",
+     "target": "DEC1280",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL509",
+     "justification": "Bernard cite Harvey comme vivisecteur et rappelle sa découverte (« les valvules des veines ont des usages mécaniques qui mirent Harvey sur les traces de la découverte de la circulation du sang »).",
+     "source": "DEC1279",
+     "target": "DEC348",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL510",
+     "justification": "Bernard situe là l'ouverture de la physiologie physico-chimique (« les travaux de Lavoisier et Laplace sur la respiration ouvrirent une voie féconde d'expérimentation physico-chimique »).",
+     "source": "DEC1279",
+     "target": "DEC120",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL511",
+     "justification": "Bernard analyse les expériences de Magendie sur les racines rachidiennes et renvoie aux Comptes rendus (« Comptes rendus de l'Académie des sciences, t. VIII, p. 787 »), après avoir assisté « en 1839 aux expériences de Magendie ».",
+     "source": "DEC1279",
+     "target": "DEC1281",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL512",
+     "justification": "Bernard prend ses recherches sur le curare comme exemple d'expérience « pour voir » (« En 1845, M. Pelouze me remit une substance toxique appelée curare »).",
+     "source": "DEC1279",
+     "target": "DEC1282",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL513",
+     "justification": "Bernard illustre sa méthode par sa découverte du sucre formé par le foie (« Cette glycogénie animale que j'ai découverte [...] est aujourd'hui un résultat acquis à la science »).",
+     "source": "DEC1279",
+     "target": "DEC350",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL514",
+     "justification": "Suite du même exemple : la matière glycogène isolée (« le sucre se produit dans le foie à l'aide d'une matière diastasique réagissant sur une substance amylacée que j'ai isolée et que j'ai appelée matière glycogène »).",
+     "source": "DEC1279",
+     "target": "DEC1283",
+     "type": "DEPENDS_ON"
+    }
+   ],
+   "question": "Comment la médecine est-elle devenue une science expérimentale ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
+   "status": "public",
+   "target": "DEC1279",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1865
+   },
+   "title": "Médecine expérimentale"
   },
   {
    "branches": [
@@ -7907,6 +8463,114 @@
    "branches": [
     {
      "id": "f1",
+     "label": "Observer la diffraction",
+     "milestones": [
+      "DEC1253",
+      "DEC1255"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Ondes et interférences",
+     "milestones": [
+      "DEC1254",
+      "DEC153",
+      "DEC1256",
+      "DEC1258"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Polarisation",
+     "milestones": [
+      "DEC1257"
+     ]
+    }
+   ],
+   "discipline": "Physique",
+   "id": "optique_ondulatoire",
+   "kind": "decouverte",
+   "links": [
+    {
+     "evidence": "anteriorite",
+     "id": "DL474",
+     "justification": "Fresnel : « Grimaldi a reconnu le premier l'action que les rayons lumineux exercent les uns sur les autres ».",
+     "source": "DEC1252",
+     "target": "DEC1253",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL475",
+     "justification": "Fresnel s'appuie sur l'expérience de Young : « le célèbre docteur Thomas Young a prouvé, par une expérience simple et ingénieuse, que les franges intérieures résultent de la rencontre des rayons infléchis ».",
+     "source": "DEC1252",
+     "target": "DEC1256",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL476",
+     "justification": "Fresnel fonde sa théorie « en s'appuyant seulement sur le principe d'Huygens et sur celui des interférences ».",
+     "source": "DEC1252",
+     "target": "DEC1254",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL477",
+     "justification": "Fresnel reprend une expérience de Newton : « Ce sont les deux couteaux de Newton. Je suppose que, comme dans son expérience, les bords de l'ouverture soient tranchans ».",
+     "source": "DEC1252",
+     "target": "DEC1255",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL478",
+     "justification": "Young calcule à partir des mesures de Newton : « In the eighth and ninth observations of the third book of Newton's Optics, some experiments are related, which… will furnish us with the data ».",
+     "source": "DEC1256",
+     "target": "DEC1255",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL479",
+     "justification": "Young explique par l'interférence « the crested fringes of Grimaldi, already described ».",
+     "source": "DEC1256",
+     "target": "DEC1253",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL480",
+     "justification": "Newton discute l'hypothèse de Grimaldi d'un rayon « split and spread into many diverging Rays, as Grimaldo supposes ».",
+     "source": "DEC1255",
+     "target": "DEC1253",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL481",
+     "justification": "Fresnel : « cette expérience avait déjà été faite depuis long-temps par le célèbre docteur Thomas Young, qui en avait conclu l'influence des rayons lumineux les uns sur les autres ».",
+     "source": "DEC1258",
+     "target": "DEC1256",
+     "type": "PRECEDES"
+    }
+   ],
+   "question": "Comment a-t-on compris que la lumière est une onde qui se diffracte ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
+   "status": "public",
+   "target": "DEC1252",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1819
+   },
+   "title": "Optique ondulatoire et diffraction"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
      "label": "Calcul et logique",
      "milestones": [
       "DEC160",
@@ -8104,6 +8768,145 @@
     "year": 1884
    },
    "title": "Papier"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Les tissus",
+     "milestones": [
+      "DEC1276"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "La théorie cellulaire",
+     "milestones": [
+      "DEC373",
+      "DEC374",
+      "DEC057"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Noyau et division",
+     "milestones": [
+      "DEC1277",
+      "DEC1278"
+     ]
+    }
+   ],
+   "discipline": "Médecine",
+   "id": "pathologie_cellulaire",
+   "kind": "decouverte",
+   "links": [
+    {
+     "evidence": "influence",
+     "id": "DL103",
+     "justification": "Schwann écrit : « Schleiden communicated the results of his investigations to me, previous to their publication » et part de sa description du cytoblaste pour comparer cellules animales et végétales.",
+     "source": "DEC374",
+     "target": "DEC057",
+     "type": "INFLUENCES"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL104",
+     "justification": "Schwann reprend le noyau, structure « named by R. Brown, Areola or cell-nucleus », au centre de sa comparaison.",
+     "source": "DEC057",
+     "target": "DEC373",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL498",
+     "justification": "Virchow range Bichat parmi les grandes étapes de la médecine (« so endlich, als Bichat die Grundsätze der allgemeinen Anatomie entwickelte ») et discute ses tissus (« Die Gewebe von Bichat »).",
+     "source": "DEC1275",
+     "target": "DEC1276",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL499",
+     "justification": "Virchow veut faire pour la pathologie ce que Schwann a fait pour l'histologie (« Dasjenige, was Schwann gethan hat für die Gewebelehre, das ist für die Pathologie bis jetzt sehr wenig ausgebaut »).",
+     "source": "DEC1275",
+     "target": "DEC057",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL500",
+     "justification": "Virchow rappelle que Schwann s'appuyait sur Schleiden (« Schwann, zunächst auf den Schultern von Schleiden stehend, seine Beobachtungen nach botanischen Mustern deutete »).",
+     "source": "DEC1275",
+     "target": "DEC374",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL501",
+     "justification": "Virchow cite la découverte du noyau par Brown (« es war eine der folgenreichsten Entdeckungen, als Rob. Brown den Kern (Nucleus) innerhalb der Zelle entdeckte »).",
+     "source": "DEC1275",
+     "target": "DEC373",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "influence",
+     "id": "DL502",
+     "justification": "Virchow reprend l'idée de Goodsir sur le rôle central du noyau (« wie schon vor langer Zeit John Goodsir gezeigt hat, die Kerne als die Centralorgane der Zellen betrachtet werden müssen »).",
+     "source": "DEC1275",
+     "target": "DEC1277",
+     "type": "INFLUENCES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL503",
+     "justification": "Virchow cite Remak sur la segmentation de l'œuf comme division de cellules (« was am schärfsten von Remak versucht worden ist, dass die Dotterfurchung eben auch auf einer sichtbaren Theilung von Zellen [...] beruht »).",
+     "source": "DEC1275",
+     "target": "DEC1278",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL504",
+     "justification": "Remak cite et conteste les Mikroskopische Untersuchungen de Schwann (« In die Physiologie der Thiere wurde die extracellulare Entstehung von Zellen, zugleich mit der Schöpfung der Zellen-Theorie für das Thierreich, von Schwann eingeführt »).",
+     "source": "DEC1278",
+     "target": "DEC057",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL505",
+     "justification": "Remak rappelle Schleiden contre la formation extracellulaire chez les plantes (« Sie wurde schon von Schleiden (Müll. Arch. 1838. S. 162. 163) gegen Mirbel's Angaben bestritten »).",
+     "source": "DEC1278",
+     "target": "DEC374",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL506",
+     "justification": "Goodsir s'appuie sur la théorie cellulaire (« Not only are these bodies the germs of all the tissues, as determined by the labours of Schleiden and Schwann »).",
+     "source": "DEC1277",
+     "target": "DEC057",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL507",
+     "justification": "Même passage (« as determined by the labours of Schleiden and Schwann »).",
+     "source": "DEC1277",
+     "target": "DEC374",
+     "type": "PRECEDES"
+    }
+   ],
+   "question": "Comment en est-on venu à situer la maladie dans les cellules ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
+   "status": "public",
+   "target": "DEC1275",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1858
+   },
+   "title": "Pathologie cellulaire"
   },
   {
    "branches": [
@@ -8819,6 +9622,22 @@
      "type": "PRECEDES"
     },
     {
+     "evidence": "anteriorite",
+     "id": "DL488",
+     "justification": "Ohm annonce un travail sur « die von Ampere entdeckten Aeusserungen der Theile einer galvanischen Kette auf einander ».",
+     "source": "DEC126",
+     "target": "DEC125",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL489",
+     "justification": "Ohm applique sa loi à la pile de Volta : « An der voltaischen Säule wiederholt sich die Summe der Spannungen und die reduzirte Länge der einfachen Kette ».",
+     "source": "DEC126",
+     "target": "DEC123",
+     "type": "PRECEDES"
+    },
+    {
      "evidence": "influence",
      "id": "R01",
      "justification": "Poynting présente explicitement sa loi comme dérivée de la théorie de Maxwell.",
@@ -8931,10 +9750,63 @@
    "branches": [
     {
      "id": "f1",
+     "label": "Le débat sur le vide",
+     "milestones": [
+      "DEC1260",
+      "DEC1262"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Pompes et colonnes de liquide",
+     "milestones": [
+      "DEC1261",
+      "DEC110",
+      "DEC1263"
+     ]
+    }
+   ],
+   "discipline": "Physique",
+   "id": "pression_atmospherique",
+   "kind": "decouverte",
+   "links": [
+    {
+     "evidence": "dependance",
+     "id": "DL482",
+     "justification": "Le Récit est « projectée par le sieur B. P. pour l'accomplissement du traicté qu'il a promis dans son abbregé » : « Experiences nouvelles touchant le Vuide ».",
+     "source": "DEC1259",
+     "target": "DEC1263",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL483",
+     "justification": "Pascal part de l'expérience d'Italie : « Il y a environ quatre ans qu'en Italie on esprouva qu'un tuyau de verre de quatre pieds… estant remply de vif argent » (sans nommer Torricelli).",
+     "source": "DEC1263",
+     "target": "DEC110",
+     "type": "PRECEDES"
+    }
+   ],
+   "question": "Comment a-t-on compris que l'air pèse et que le vide existe ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
+   "status": "public",
+   "target": "DEC1259",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1648
+   },
+   "title": "Pression atmosphérique"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
      "label": "Le problème des partis",
      "milestones": [
       "DEC1054",
       "DEC1188",
+      "DEC1312",
       "DEC1189",
       "DEC1190"
      ]
@@ -8966,6 +9838,14 @@
      "source": "DEC1189",
      "target": "DEC1054",
      "type": "PRECEDES"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL544",
+     "justification": "Forestani place « Giovanfrancesco Peverone da Cuneo » dans la liste des « Nomi delli scrittori de quali s'è servito l'Auttore in quest'opera » (auteurs dont il s'est servi).",
+     "source": "DEC1189",
+     "target": "DEC1312",
+     "type": "DEPENDS_ON"
     }
    ],
    "question": "Comment en est-on venu à calculer les chances aux jeux de hasard ?",
@@ -10304,6 +11184,107 @@
    "branches": [
     {
      "id": "f1",
+     "label": "Le spectre solaire et ses raies",
+     "milestones": [
+      "DEC1293",
+      "DEC1294",
+      "DEC1295"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Les flammes colorées révèlent les corps",
+     "milestones": [
+      "DEC1296",
+      "DEC1298",
+      "DEC951"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Émission et absorption de la même raie",
+     "milestones": [
+      "DEC1297",
+      "DEC1299"
+     ]
+    }
+   ],
+   "discipline": "Chimie",
+   "id": "spectroscopie",
+   "kind": "decouverte",
+   "links": [
+    {
+     "evidence": "dependance",
+     "id": "DL523",
+     "justification": "La méthode utilise la flamme du brûleur de Bunsen : « Die von Einem von uns angegebene Gaslampe liefert eine Flamme von sehr hoher Temperatur und sehr kleiner Leuchtkraft » (note : Annalen, vol. 100, p. 85)",
+     "source": "DEC1292",
+     "target": "DEC951",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL524",
+     "justification": "« Schon Swan hat auf die Kleinheit der Kochsalzmengen aufmerksam gemacht, welche die Natriumlinie noch deutlich hervorbringen können » (note : Annalen, vol. 100, p. 311)",
+     "source": "DEC1292",
+     "target": "DEC1298",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL525",
+     "justification": "Note : Stokes rappelle « dass Foucault schon im Jahre 1849 eine Beobachtung gemacht hat, die der oben erwähnten ähnlich ist » (Institut 1849, p. 45)",
+     "source": "DEC1292",
+     "target": "DEC1297",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL526",
+     "justification": "La raie du potassium « fällt mit einer der deutlichsten, aber von Fraunhofer nicht bezeichneten, dunkeln Linie des Sonnenspectrums zusammen »",
+     "source": "DEC1292",
+     "target": "DEC1295",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL527",
+     "justification": "« Fraunhofer hat bemerkt, dass in dem Spektrum einer Kerzenflamme zwei helle Linien auftreten, die mit den beiden dunkeln Linien D des Sonnenspektrums zusammenfallen »",
+     "source": "DEC1299",
+     "target": "DEC1295",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL528",
+     "justification": "Kirchhoff opère avec la lampe de Bunsen : « Bringt man in die Flamme der Bunsen'schen Gaslampe Chlorlithium, so zeigt das Spektrum derselben eine sehr helle scharf begrenzte Linie »",
+     "source": "DEC1299",
+     "target": "DEC951",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL529",
+     "justification": "Swan identifie la raie la plus brillante de la bougie à « die gelbe Linie R von Fraunhofer » (note : Schumacher's Astronomische Abhandlungen, 1823) — traduction allemande lue",
+     "source": "DEC1298",
+     "target": "DEC1295",
+     "type": "PRECEDES"
+    }
+   ],
+   "question": "Comment en est-on venu à reconnaître les éléments chimiques aux raies de leur spectre ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
+   "status": "public",
+   "target": "DEC1292",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1860
+   },
+   "title": "Analyse spectrale"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
      "label": "Jeux de balle populaires et pédagogues",
      "milestones": [
       "DEC1066",
@@ -10736,6 +11717,114 @@
     "year": 1927
    },
    "title": "Surgelés"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Isoler et analyser l'urée de l'urine",
+     "milestones": [
+      "DEC1285",
+      "DEC1286",
+      "DEC1287"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Chimie des cyanates et des corps de même composition",
+     "milestones": [
+      "DEC1288",
+      "DEC1289",
+      "DEC1290"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Poids atomiques",
+     "milestones": [
+      "DEC1291"
+     ]
+    }
+   ],
+   "discipline": "Chimie",
+   "id": "synthese_uree",
+   "kind": "decouverte",
+   "links": [
+    {
+     "evidence": "dependance",
+     "id": "DL515",
+     "justification": "Wöhler part de sa note antérieure sur le cyanogène et l'ammoniac : « beim Einwirken von Cyan auf flüssiges Ammoniak, außer mehreren anderen Producten, auch Oxalsäure und eine krystallisirbare weiße Substanz entstehe »",
+     "source": "DEC1284",
+     "target": "DEC1290",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL516",
+     "justification": "Le calcul de la composition repose sur sa formule des cyanates : « nach der von mir für die cyansauren Salze angegebenen Zusammensetzungsformel »",
+     "source": "DEC1284",
+     "target": "DEC1288",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL517",
+     "justification": "Wöhler compare son produit à l'analyse de Prout : « wenn man ... Prout's Analyse vom Harnstoff als die richtigste betrachtet »",
+     "source": "DEC1284",
+     "target": "DEC1287",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL518",
+     "justification": "Les calculs utilisent les poids atomiques de Berzelius : « Es sind hiebei die neuen Atomengewichte von Berzelius zum Grunde gelegt; also ist N=88,518 »",
+     "source": "DEC1284",
+     "target": "DEC1291",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL519",
+     "justification": "Wöhler rapproche son résultat du cas déjà admis de l'acide fulminique et de l'acide cyanique : « wie es unter anderen von der Knallsäure und Cyansäure ... angenommen wird »",
+     "source": "DEC1284",
+     "target": "DEC1289",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL520",
+     "justification": "Prout rappelle : « The urea was obtained in a separate, although in a very impure state, by Rouelle, in 1773, and styled the saponaceous extract of urine »",
+     "source": "DEC1287",
+     "target": "DEC1285",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL521",
+     "justification": "Prout cite « Fourcroy and Vauquelin, who first gave it the name of urée » tout en notant qu'ils ne l'avaient pas obtenue pure",
+     "source": "DEC1287",
+     "target": "DEC1286",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL522",
+     "justification": "La matière urinaire « has been improperly considered by Rouelle the younger as a saponaceous extract » (traduction anglaise lue)",
+     "source": "DEC1286",
+     "target": "DEC1285",
+     "type": "PRECEDES"
+    }
+   ],
+   "question": "Comment en est-on venu à fabriquer au laboratoire une substance animale, l'urée, à partir de corps minéraux ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
+   "status": "public",
+   "target": "DEC1284",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1828
+   },
+   "title": "Synthèse de l'urée"
   },
   {
    "branches": [
@@ -12159,6 +13248,64 @@
     "year": 1912
    },
    "title": "Vitamines"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "La lumière met-elle du temps ?",
+     "milestones": [
+      "DEC1247"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Mesures astronomiques",
+     "milestones": [
+      "DEC1248",
+      "DEC1249"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Mesurer des instants très brefs au laboratoire",
+     "milestones": [
+      "DEC1250",
+      "DEC1251"
+     ]
+    }
+   ],
+   "discipline": "Physique",
+   "id": "vitesse_lumiere",
+   "kind": "decouverte",
+   "links": [
+    {
+     "evidence": "anteriorite",
+     "id": "DL472",
+     "justification": "Bradley rappelle l'hypothèse de Rømer : « It is well known, that Mr. Romer, who first attempted to account for an apparent Inequality in the Times of the Eclipses of Jupiter's Satellites, by the Hypothesis of the progressive Motion of Light ».",
+     "source": "DEC1249",
+     "target": "DEC1248",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL473",
+     "justification": "Arago part de l'instrument de Wheatstone : « je croyais, moi, que le nouvel instrument, convenablement modifié, conduirait à des résultats dont M. Wheatstone ne s'était pas avisé ».",
+     "source": "DEC1251",
+     "target": "DEC1250",
+     "type": "DEPENDS_ON"
+    }
+   ],
+   "question": "Comment a-t-on fini par mesurer sur Terre la vitesse de la lumière ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
+   "status": "public",
+   "target": "DEC024",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1849
+   },
+   "title": "Vitesse de la lumière"
   },
   {
    "branches": [
@@ -18597,13 +19744,13 @@
    "id": "DEC1165",
    "label": "Proportions toujours invariables des composés",
    "reference": {
-    "locator": "« On Native Carbonate of Copper »",
-    "title": "Joseph-Louis Proust, « Recherches sur le cuivre », Annales de chimie 32, p. 26-54 (1799), extrait traduit en anglais (Leicester et Klickstein), page de C. Giunta, Le Moyne College",
-    "url": "https://web.lemoyne.edu/GIUNTA/proust.html"
+    "locator": "p. 241 (début de l'article, § I)",
+    "title": "Proust, « Recherches sur le bleu de Prusse », Journal de physique, de chimie et d'histoire naturelle, t. 49 (vendémiaire an VIII = 1799), archive.org",
+    "url": "https://archive.org/details/journaldephysiqu49pari"
    },
    "short": "Joseph-Louis Proust",
    "status": "public",
-   "summary": "En analysant le carbonate de cuivre naturel et artificiel, Proust conclut que les vrais composés ont des proportions toujours invariables : c'est la loi des proportions définies.",
+   "summary": "Étudiant le bleu de Prusse et les oxydes de fer, Proust affirme que le fer ne s'unit pas à l'oxygène en toutes proportions : une loi de la nature assujettit toutes les combinaisons des corps à des proportions constantes et invariables.",
    "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
    "wikipedia": "https://fr.wikipedia.org/wiki/Loi_des_proportions_d%C3%A9finies"
   },
@@ -18879,19 +20026,19 @@
    "date": {
     "kind": "publication",
     "precision": "year",
-    "year": 1906
+    "year": 1905
    },
    "discipline": "Mathématiques",
    "id": "DEC1177",
    "label": "Le paradoxe de Richard",
    "reference": {
-    "locator": "Acta Mathematica 30 (1906), p. 295-296 (métadonnées Crossref et Springer).",
-    "title": "Lettre à Monsieur le rédacteur de la Revue générale des sciences",
-    "url": "https://doi.org/10.1007/BF02418575"
+    "locator": "Chronique et correspondance, § 1 Mathématiques, p. 541 (première page du numéro du 30 juin 1905, qui suit la p. 540)",
+    "title": "J. Richard, lettre publiée sous le titre « Les principes des mathématiques et le problème des ensembles », Revue générale des sciences pures et appliquées, t. 16, n° du 30 juin 1905 (archive.org, MBLWHOI Library)",
+    "url": "https://archive.org/details/revuegnraled16pari"
    },
    "short": "Richard",
    "status": "public",
-   "summary": "Jules Richard formule un paradoxe sur les nombres définissables par un nombre fini de mots, construit par un procédé diagonal.",
+   "summary": "Dans une lettre à la Revue générale des sciences (30 juin 1905), Jules Richard construit par un procédé diagonal un nombre défini en un nombre fini de mots qui n'appartient pas à l'ensemble de tous ces nombres, puis montre que la contradiction n'est qu'apparente.",
    "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
    "wikipedia": "https://fr.wikipedia.org/wiki/Paradoxe%20de%20Richard"
   },
@@ -19349,9 +20496,9 @@
    "id": "DEC1196",
    "label": "Montesquieu : pas de liberté sans séparation des pouvoirs",
    "reference": {
-    "locator": "livre XI, chap. VI « De la constitution d'Angleterre » (t. 1, p. 188-229)",
-    "title": "Montesquieu, De l'esprit des lois, rééd. Londres, Nourse, 1772, t. 1 (1re éd. 1748 selon la notice Wikisource de l'œuvre)",
-    "url": "https://fr.wikisource.org/wiki/De_l%E2%80%99esprit_des_lois_(%C3%A9d._Nourse)/Livre_11"
+    "locator": "Livre XI, chap. VI « De la Constitution d'Angleterre », p. 153-154",
+    "title": "Montesquieu, De l'esprit des loix, nouvelle édition corrigée par l'auteur, Genève, Barrillot & Fils, 1749, première partie (archive.org, exemplaire d'Oxford numérisé par Google)",
+    "url": "https://archive.org/details/delespritdesloi11montgoog"
    },
    "short": "Montesquieu",
    "status": "public",
@@ -20563,6 +21710,73 @@
    "summary": "Au nom du comité d'agriculture et de commerce, Boufflers propose à l'Assemblée nationale de reconnaître la propriété des inventeurs. Il prend pour modèles les patentes anglaises et la Constitution américaine, et présente le projet de décret.",
    "wikipedia": "https://fr.wikipedia.org/wiki/Stanislas%20de%20Boufflers"
   },
+  "DEC1247": {
+   "authors": [
+    "Galileo Galilei"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1638
+   },
+   "discipline": "Physique",
+   "id": "DEC1247",
+   "label": "Galilée propose de mesurer la vitesse de la lumière aux lanternes",
+   "reference": {
+    "locator": "Giornata prima, p. 43-44 de l'édition transcrite (« Voglio che due piglino un lume per uno… »)",
+    "title": "Discorsi e dimostrazioni matematiche intorno a due nuove scienze, Giornata prima (1638)",
+    "url": "https://it.wikisource.org/wiki/Discorsi_e_dimostrazioni_matematiche_intorno_a_due_nuove_scienze/Scienzia_nuova_prima,_intorno_alla_resistenza_de_i_corpi_solidi_all%27essere_spezzati._Giornata_prima"
+   },
+   "short": "Galilée",
+   "status": "public",
+   "summary": "Dans les Discorsi, Galilée imagine deux observateurs munis de lanternes masquées, à quelques milles l'un de l'autre, pour savoir si la propagation de la lumière est instantanée ou demande du temps.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Discours%20concernant%20deux%20sciences%20nouvelles"
+  },
+  "DEC1248": {
+   "authors": [
+    "Ole Rømer"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1677
+   },
+   "discipline": "Physique",
+   "id": "DEC1248",
+   "label": "Rømer : la lumière met du temps (satellites de Jupiter)",
+   "reference": {
+    "locator": "p. 893-894",
+    "title": "A Demonstration Concerning the Motion of Light, Communicated from Paris, in the Journal des Scavans, and here Made English (Philosophical Transactions 12, n° 136, 1677, p. 893-894 ; doi:10.1098/rstl.1677.0024)",
+    "url": "https://archive.org/details/paper-doi-10_1098_rstl_1677_0024"
+   },
+   "short": "Ole Rømer",
+   "status": "public",
+   "summary": "Les retards des émersions du premier satellite de Jupiter selon la distance de la Terre montrent que la lumière ne se propage pas instantanément. Démonstration parue d'abord en français dans le Journal des sçavans, lue ici dans sa traduction anglaise de 1677.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Ole%20Christensen%20R%C3%B8mer"
+  },
+  "DEC1249": {
+   "authors": [
+    "James Bradley"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1728
+   },
+   "discipline": "Physique",
+   "id": "DEC1249",
+   "label": "Bradley découvre l'aberration de la lumière des étoiles",
+   "reference": {
+    "locator": "p. 653-654 (vitesse de la lumière, mention de Rømer)",
+    "title": "A Letter from the Reverend Mr. James Bradley … to Dr. Edmond Halley … Giving an Account of a New Discovered Motion of the Fix'd Stars (Philosophical Transactions 35, n° 406, p. 637-661 ; doi:10.1098/rstl.1727.0064)",
+    "url": "https://archive.org/details/paper-doi-10_1098_rstl_1727_0064"
+   },
+   "short": "James Bradley",
+   "status": "public",
+   "summary": "En cherchant la parallaxe de γ du Dragon, Bradley découvre un déplacement annuel des étoiles qu'il explique par la propagation successive de la lumière combinée au mouvement de la Terre ; il en déduit que la lumière va du Soleil à la Terre en 8 min 12 s.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Aberration%20de%20la%20lumi%C3%A8re"
+  },
   "DEC125": {
    "authors": [
     "André-Marie Ampère"
@@ -20582,6 +21796,224 @@
    },
    "status": "public",
    "summary": "Étudie les actions mutuelles entre courants et leur rapport avec les phénomènes magnétiques."
+  },
+  "DEC1250": {
+   "authors": [
+    "Charles Wheatstone"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1834
+   },
+   "discipline": "Physique",
+   "id": "DEC1250",
+   "label": "Wheatstone mesure des durées infimes au miroir tournant",
+   "reference": {
+    "locator": "p. 583-591 (miroir tournant, fig. 4)",
+    "title": "An Account of Some Experiments to Measure the Velocity of Electricity and the Duration of Electric Light (Philosophical Transactions 124, 1834, p. 583-591 ; doi:10.1098/rstl.1834.0031)",
+    "url": "https://archive.org/details/philtrans03224663"
+   },
+   "short": "Charles Wheatstone",
+   "status": "public",
+   "summary": "Wheatstone emploie un miroir tournant rapidement pour étaler dans le temps l'image d'étincelles électriques et estimer la vitesse de l'électricité dans un fil et la durée de la lumière électrique.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Charles%20Wheatstone"
+  },
+  "DEC1251": {
+   "authors": [
+    "François Arago"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1838
+   },
+   "discipline": "Physique",
+   "id": "DEC1251",
+   "label": "Arago propose le miroir tournant pour comparer air et eau",
+   "reference": {
+    "locator": "t. 7 (1838), p. 954-955 et suivantes",
+    "title": "Sur un système d'expériences à l'aide duquel la théorie de l'émission et celle des ondes seront soumises à des épreuves décisives (Comptes rendus hebdomadaires de l'Académie des sciences, t. 7, décembre 1838)",
+    "url": "https://archive.org/details/comptesrendusheb07acad"
+   },
+   "short": "François Arago",
+   "status": "public",
+   "summary": "Arago propose d'adapter le miroir tournant de Wheatstone pour comparer la vitesse de la lumière dans l'air et dans un liquide, expérience qui doit trancher entre la théorie de l'émission et celle des ondes."
+  },
+  "DEC1252": {
+   "authors": [
+    "Augustin Fresnel"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1819
+   },
+   "discipline": "Physique",
+   "id": "DEC1252",
+   "label": "Fresnel explique la diffraction par les ondes",
+   "reference": {
+    "locator": "t. V, p. 339 et suivantes (note p. 339 : « couronné par l'Académie en 1819 »)",
+    "title": "Mémoire sur la diffraction de la lumière (Mémoires de l'Académie royale des sciences de l'Institut de France, t. V, années 1821-1822, publié en 1826)",
+    "url": "https://archive.org/details/mmoiresdelacad05memo"
+   },
+   "short": "Augustin Fresnel",
+   "status": "public",
+   "summary": "Fresnel combine le principe de Huygens et celui des interférences pour calculer toutes les franges de diffraction, en accord avec ses mesures. Mémoire déposé le 29 juillet 1818, couronné par l'Académie en 1819, publié en 1826.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Augustin%20Fresnel"
+  },
+  "DEC1253": {
+   "authors": [
+    "Francesco Maria Grimaldi"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1665
+   },
+   "discipline": "Physique",
+   "id": "DEC1253",
+   "label": "Grimaldi découvre la diffraction de la lumière",
+   "reference": {
+    "locator": "Livre I, Propositio I (« Lumen propagatur… Quarto modo, Diffracte »)",
+    "title": "Physicomathesis de lumine, coloribus, et iride (Bologne, 1665)",
+    "url": "https://archive.org/details/bub_gb_D4FRs-dKmxAC"
+   },
+   "short": "F. M. Grimaldi",
+   "status": "public",
+   "summary": "Grimaldi montre que la lumière se propage non seulement en ligne droite, par réfraction et par réflexion, mais d'une quatrième manière, qu'il nomme diffraction.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Francesco%20Maria%20Grimaldi"
+  },
+  "DEC1254": {
+   "authors": [
+    "Christiaan Huygens"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1690
+   },
+   "discipline": "Physique",
+   "id": "DEC1254",
+   "label": "Huygens : la lumière est une onde, chaque point émet une ondelette",
+   "reference": {
+    "locator": "ch. I (« chaque particule de la matiere, dans laquelle une onde s'estend… »)",
+    "title": "Traité de la lumière (Leyde, 1690)",
+    "url": "https://archive.org/details/bub_gb_kVxsaYdZaaoC"
+   },
+   "short": "Christiaan Huygens",
+   "status": "public",
+   "summary": "Huygens décrit la lumière comme un mouvement transmis par l'éther et pose que chaque particule atteinte par une onde devient le centre d'une onde secondaire, ce qui explique réflexion et réfraction.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Principe%20de%20Huygens-Fresnel"
+  },
+  "DEC1255": {
+   "authors": [
+    "Isaac Newton"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1704
+   },
+   "discipline": "Physique",
+   "id": "DEC1255",
+   "label": "Newton, Opticks : couleurs, anneaux et inflexion de la lumière",
+   "reference": {
+    "locator": "Livre I, partie I, exp. 4 (Grimaldi) ; livre III (inflexions)",
+    "title": "Opticks: or, a treatise of the reflexions, refractions, inflexions and colours of light (Londres, 1704, 1re éd.)",
+    "url": "https://archive.org/details/1704-newton-opticks-1ed"
+   },
+   "short": "Isaac Newton",
+   "status": "public",
+   "summary": "Newton expose ses expériences sur la décomposition de la lumière, les anneaux colorés et, au livre III, l'inflexion de la lumière au bord des corps (cheveu, deux couteaux), dans une optique corpusculaire.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Opticks"
+  },
+  "DEC1256": {
+   "authors": [
+    "Thomas Young"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1804
+   },
+   "discipline": "Physique",
+   "id": "DEC1256",
+   "label": "Young prouve que les franges naissent de l'interférence",
+   "reference": {
+    "locator": "section I, p. 1-3",
+    "title": "The Bakerian Lecture. Experiments and Calculations relative to physical Optics (Philosophical Transactions 94, 1804, p. 1-16 ; doi:10.1098/rstl.1804.0001)",
+    "url": "https://archive.org/details/philtrans04836382"
+   },
+   "short": "Thomas Young",
+   "status": "public",
+   "summary": "En masquant d'un écran la lumière passant d'un côté d'une bande de carte, Young fait disparaître les franges intérieures de l'ombre et démontre la « loi générale de l'interférence » de deux portions de lumière.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Fentes%20de%20Young"
+  },
+  "DEC1257": {
+   "authors": [
+    "Étienne Louis Malus"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1809
+   },
+   "discipline": "Physique",
+   "id": "DEC1257",
+   "label": "Malus découvre la polarisation de la lumière par réflexion",
+   "reference": {
+    "locator": "t. II, mémoire « Sur une propriété de la lumière réfléchie » (pages vers 155-156 de l'OCR)",
+    "title": "Sur une propriété de la lumière réfléchie (Mémoires de physique et de chimie de la Société d'Arcueil, t. II, 1809)",
+    "url": "https://archive.org/details/bub_gb_Nl87AAAAcAAJ_2"
+   },
+   "short": "Étienne Louis Malus",
+   "status": "public",
+   "summary": "Malus constate que la lumière réfléchie par une surface transparente acquiert des propriétés nouvelles, jusque-là observées seulement dans le spath d'Islande : c'est la polarisation par réflexion.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/%C3%89tienne%20Louis%20Malus"
+  },
+  "DEC1258": {
+   "authors": [
+    "Augustin Fresnel"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1816
+   },
+   "discipline": "Physique",
+   "id": "DEC1258",
+   "label": "Premier mémoire de Fresnel sur les franges de diffraction",
+   "reference": {
+    "locator": "t. 1 (1816), mémoire de Fresnel ; note (2) p. 244-245",
+    "title": "Mémoire sur la diffraction de la lumière, où l'on examine particulièrement le phénomène des franges colorées que présentent les ombres des corps éclairés par un point lumineux (Annales de chimie et de physique, t. 1, 1816)",
+    "url": "https://archive.org/details/s3id11852300"
+   },
+   "short": "Augustin Fresnel",
+   "status": "public",
+   "summary": "Fresnel mesure les franges qui bordent les ombres de corps éclairés par un point lumineux et les attribue à la rencontre des ondes ; Arago lui apprend que Young avait déjà fait l'expérience de l'écran."
+  },
+  "DEC1259": {
+   "authors": [
+    "Blaise Pascal",
+    "Florin Périer"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1648
+   },
+   "discipline": "Physique",
+   "id": "DEC1259",
+   "label": "Pascal : le baromètre baisse en montagne (puy de Dôme)",
+   "reference": {
+    "locator": "t. II, p. 363-373 (avec la lettre à Périer du 15 novembre 1647)",
+    "title": "Récit de la grande expérience de l'équilibre des liqueurs (Paris, Savreux, 1648), éd. Brunschvicg-Boutroux, Œuvres, t. II",
+    "url": "https://fr.wikisource.org/wiki/%C5%92uvres_de_Blaise_Pascal/R%C3%A9cit_de_la_grande_exp%C3%A9rience_de_l%E2%80%99%C3%A9quilibre_des_liqueurs"
+   },
+   "short": "Blaise Pascal",
+   "status": "public",
+   "summary": "Faite par Florin Périer au puy de Dôme sur le projet de Pascal, l'expérience montre que le mercure du tube descend avec l'altitude : la pesanteur de l'air, et non l'horreur du vide, le soutient."
   },
   "DEC126": {
    "authors": [
@@ -20605,6 +22037,222 @@
    "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
    "wikipedia": "https://fr.wikipedia.org/wiki/Loi_d%27Ohm"
   },
+  "DEC1260": {
+   "authors": [
+    "Aristote"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "approx",
+    "year": -350
+   },
+   "discipline": "Physique",
+   "id": "DEC1260",
+   "label": "Aristote nie l'existence du vide",
+   "reference": {
+    "locator": "livre IV, ch. 8, 214b (« Ὅτι δ' οὐκ ἔστιν κενὸν οὕτω κεχωρισμένον, ὡς ἔνιοί φασι »)",
+    "title": "Φυσικὴ ἀκρόασις (Physique), livre IV",
+    "url": "https://el.wikisource.org/wiki/%CE%A6%CF%85%CF%83%CE%B9%CE%BA%CE%AE%CF%82_%CE%91%CE%BA%CF%81%CE%BF%CE%AC%CF%83%CE%B5%CF%89%CF%82/4"
+   },
+   "short": "Aristote",
+   "status": "public",
+   "summary": "Au livre IV de la Physique, Aristote réfute ceux qui admettent un vide séparé des corps ; cette position nourrira la maxime scolastique de l'« horreur du vide ».",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Physique%20%28Aristote%29"
+  },
+  "DEC1261": {
+   "authors": [
+    "Galileo Galilei"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1638
+   },
+   "discipline": "Physique",
+   "id": "DEC1261",
+   "label": "Galilée : une pompe aspirante ne monte pas l'eau au-delà de 18 brasses",
+   "reference": {
+    "locator": "Giornata prima, p. 17-18 de l'édition transcrite (« più di diciotto braccia »)",
+    "title": "Discorsi e dimostrazioni matematiche intorno a due nuove scienze, Giornata prima (1638)",
+    "url": "https://it.wikisource.org/wiki/Discorsi_e_dimostrazioni_matematiche_intorno_a_due_nuove_scienze/Scienzia_nuova_prima,_intorno_alla_resistenza_de_i_corpi_solidi_all%27essere_spezzati._Giornata_prima"
+   },
+   "short": "Galilée",
+   "status": "public",
+   "summary": "Galilée rapporte qu'aucune pompe aspirante ne fait monter l'eau de plus de dix-huit brasses et compare la colonne d'eau à une corde qui se rompt sous son propre poids.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Discours%20concernant%20deux%20sciences%20nouvelles"
+  },
+  "DEC1262": {
+   "authors": [
+    "René Descartes"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1644
+   },
+   "discipline": "Physique",
+   "id": "DEC1262",
+   "label": "Descartes : l'espace vide est impossible",
+   "reference": {
+    "locator": "partie II, art. 16 (« Repugnare ut detur vacuum »)",
+    "title": "Principia philosophiae (Amsterdam, 1644)",
+    "url": "https://la.wikisource.org/wiki/Principia_philosophiae"
+   },
+   "short": "René Descartes",
+   "status": "public",
+   "summary": "Dans les Principia philosophiae, Descartes identifie l'étendue à la matière et en conclut qu'un vide, espace sans aucune substance, ne peut exister.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Les%20Principes%20de%20la%20philosophie"
+  },
+  "DEC1263": {
+   "authors": [
+    "Blaise Pascal"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1647
+   },
+   "discipline": "Physique",
+   "id": "DEC1263",
+   "label": "Pascal : expériences nouvelles touchant le vide",
+   "reference": {
+    "locator": "« Au lecteur » et récit des expériences",
+    "title": "Expériences nouvelles touchant le vide (Paris, 1647), éd. Brunschvicg-Boutroux, Œuvres, t. II",
+    "url": "https://fr.wikisource.org/wiki/%C5%92uvres_de_Blaise_Pascal/Exp%C3%A9riences_nouvelles_touchant_le_vide"
+   },
+   "short": "Blaise Pascal",
+   "status": "public",
+   "summary": "Reprenant l'expérience d'Italie du tube de mercure, Pascal multiplie à Rouen les essais (tubes, seringues, siphons) et montre qu'un espace peut être vide de toute matière sensible, tout en gardant la maxime de l'horreur du vide.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Exp%C3%A9riences%20nouvelles%20touchant%20le%20vide"
+  },
+  "DEC1264": {
+   "authors": [
+    "Humphry Davy"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1821
+   },
+   "discipline": "Physique",
+   "id": "DEC1264",
+   "label": "Davy mesure les pouvoirs conducteurs des métaux",
+   "reference": {
+    "locator": "sections I et V, p. 425-439",
+    "title": "Farther Researches on the Magnetic Phaenomena Produced by Electricity; With Some New Experiments on the Properties of Electrified Bodies in Their Relations to Conducting Powers and Temperature (Phil. Trans. 111, 1821, p. 425-439 ; doi:10.1098/rstl.1821.0030)",
+    "url": "https://archive.org/details/philtrans02227102"
+   },
+   "short": "Humphry Davy",
+   "status": "public",
+   "summary": "Davy compare les pouvoirs conducteurs de fils de métaux différents, étudie leur relation à la température, à la masse, à la surface et à la longueur du conducteur, et trouve qu'ils baissent quand la température s'élève.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Humphry%20Davy"
+  },
+  "DEC1265": {
+   "authors": [
+    "Joseph Fourier"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1822
+   },
+   "discipline": "Physique",
+   "id": "DEC1265",
+   "label": "Fourier met en équations la propagation de la chaleur",
+   "reference": {
+    "locator": "Discours préliminaire",
+    "title": "Théorie analytique de la chaleur (Paris, Didot, 1822)",
+    "url": "https://archive.org/details/thorieanalytiq00four"
+   },
+   "short": "Joseph Fourier",
+   "status": "public",
+   "summary": "Fourier établit les équations différentielles de la conduction de la chaleur à partir de la capacité calorifique et des conductibilités intérieure et extérieure des corps."
+  },
+  "DEC1266": {
+   "authors": [
+    "Peter Barlow"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1825
+   },
+   "discipline": "Physique",
+   "id": "DEC1266",
+   "label": "Barlow mesure l'effet de la longueur du fil sur le courant",
+   "reference": {
+    "locator": "vol. 12, art. XIV, p. 105-110",
+    "title": "On the Laws of Electro-Magnetic Action, as depending on the Length and Dimensions of the conducting Wire (Edinburgh Philosophical Journal 12, 1825, p. 105 et suiv.)",
+    "url": "https://archive.org/details/sim_edinburgh-philosophical-journal_january-01-april-01-1825_12"
+   },
+   "short": "Peter Barlow",
+   "status": "public",
+   "summary": "Avec des boussoles placées le long d'un fil de 838 pieds, Barlow montre que l'action électromagnétique est la même partout dans le fil mais diminue quand on l'allonge."
+  },
+  "DEC1267": {
+   "authors": [
+    "Georg Simon Ohm"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1825
+   },
+   "discipline": "Physique",
+   "id": "DEC1267",
+   "label": "Ohm annonce une première loi de conduction",
+   "reference": {
+    "locator": "Annalen der Physik 1825, vol. 4 (80), p. 79-88",
+    "title": "Vorläufige Anzeige des Gesetzes, nach welchem Metalle die Contaktelektricität leiten (Annalen der Physik 80, 1825, p. 79-88 ; doi:10.1002/andp.18250800506)",
+    "url": "https://archive.org/details/sim_annalen-der-physik_1825_4"
+   },
+   "short": "Georg Simon Ohm",
+   "status": "public",
+   "summary": "Ohm mesure à la balance de torsion la perte de force d'un courant selon la longueur des fils qui ferment la pile et en tire une première loi, qu'il corrigera ensuite."
+  },
+  "DEC1268": {
+   "authors": [
+    "John Snow"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1849
+   },
+   "discipline": "Médecine",
+   "id": "DEC1268",
+   "label": "Snow : le choléra transmis par l'eau souillée (1re éd.)",
+   "reference": {
+    "locator": "p. 5 et suiv. ; « by the emptying of sewers into the drinking water of the community »",
+    "title": "J. Snow, On the mode of communication of cholera, Londres, Churchill, 1849",
+    "url": "https://archive.org/details/b30383158"
+   },
+   "short": "Snow",
+   "status": "public",
+   "summary": "Dans un premier opuscule, Snow soutient que le choléra se propage par une matière avalée venue des déjections des malades, notamment par le déversement des égouts dans l'eau de boisson.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/John_Snow"
+  },
+  "DEC1269": {
+   "authors": [
+    "William Budd"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1849
+   },
+   "discipline": "Médecine",
+   "id": "DEC1269",
+   "label": "Budd : le choléra se propage par l'eau de boisson",
+   "reference": {
+    "locator": "Texte entier ; note sur Snow ; date « September 25, 1849 »",
+    "title": "W. Budd, Malignant cholera: its mode of propagation, and its prevention, Londres, Churchill, 1849 (daté du 25 septembre 1849)",
+    "url": "https://archive.org/details/b21363948"
+   },
+   "short": "Budd",
+   "status": "public",
+   "summary": "Médecin à Bristol, Budd attribue le choléra à un organisme vivant présent dans les déjections et répandu par l'eau de boisson ; il reconnaît la priorité de Snow sur cette conclusion."
+  },
   "DEC127": {
    "authors": [
     "James Clerk Maxwell"
@@ -20624,6 +22272,224 @@
    },
    "status": "public",
    "summary": "Développe une représentation mathématique des phénomènes étudiés par Faraday, sans assimiler son analogie à une théorie mécanique définitive."
+  },
+  "DEC1270": {
+   "authors": [
+    "Arthur Hill Hassall"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1850
+   },
+   "discipline": "Médecine",
+   "id": "DEC1270",
+   "label": "Hassall : examen microscopique de l'eau de Londres",
+   "reference": {
+    "locator": "Conclusions (« it was in the districts supplied by the Southwark and Lambeth Companies that the cholera [...] was most prevalent and fatal »)",
+    "title": "A. H. Hassall, A microscopic examination of the water supplied to the inhabitants of London and the suburban districts, Londres, 1850",
+    "url": "https://archive.org/details/microscopicexami00hass"
+   },
+   "short": "Hassall",
+   "status": "public",
+   "summary": "Hassall examine au microscope l'eau des compagnies de Londres, y décrit animalcules et débris, et note que le choléra a le plus frappé les districts servis par les compagnies Southwark et Lambeth."
+  },
+  "DEC1271": {
+   "authors": [
+    "William Farr"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1852
+   },
+   "discipline": "Médecine",
+   "id": "DEC1271",
+   "label": "Farr : mortalité du choléra et altitude à Londres",
+   "reference": {
+    "locator": "Partie I, « London. — Elevation » (« The mortality from cholera is in the inverse ratio of the elevation ») ; p. lviii-lxi (eau)",
+    "title": "[W. Farr], Report on the mortality of cholera in England, 1848-49, Londres, HMSO, 1852",
+    "url": "https://archive.org/details/b24751297"
+   },
+   "short": "Farr",
+   "status": "public",
+   "summary": "Rapport du General Register Office qui dépouille les décès du choléra de 1848-1849 district par district, selon la compagnie des eaux, la richesse et l'altitude ; la mortalité y apparaît inversement proportionnelle à l'altitude.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/William_Farr"
+  },
+  "DEC1272": {
+   "authors": [
+    "Louis Pasteur"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1863
+   },
+   "discipline": "Médecine",
+   "id": "DEC1272",
+   "label": "Pasteur : la putréfaction est due à des vibrions",
+   "reference": {
+    "locator": "« la putréfaction est déterminée par des ferments organisés du genre Vibrion »",
+    "title": "L. Pasteur, « Recherches sur la putréfaction », Comptes rendus de l'Académie des sciences, t. 56, séance du 29 juin 1863, p. 1189 et suiv.",
+    "url": "https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1863-06-29_56_26"
+   },
+   "short": "Pasteur",
+   "status": "public",
+   "summary": "Pasteur conclut que la putréfaction est une fermentation causée par des ferments organisés du genre Vibrion, qui vivent sans oxygène libre.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Louis_Pasteur"
+  },
+  "DEC1273": {
+   "authors": [
+    "John Hunter"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1835
+   },
+   "discipline": "Médecine",
+   "id": "DEC1273",
+   "label": "Hunter : laisser la plaie guérir sous sa croûte",
+   "reference": {
+    "locator": "p. 429 (« even compound fractures with a small opening, if suffered to proceed in this manner, will often give but little trouble »)",
+    "title": "J. Hunter, Lectures on the principles of surgery, dans The works of John Hunter, éd. J. F. Palmer, vol. 1, Londres, 1835",
+    "url": "https://archive.org/details/b22012102_0001"
+   },
+   "short": "Hunter",
+   "status": "public",
+   "summary": "Dans ses leçons sur les principes de la chirurgie, Hunter observe que les petites plaies, et même les fractures ouvertes à petite ouverture, guérissent mieux sous la croûte de sang séché, sans pansement.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/John_Hunter_%28chirurgien%29"
+  },
+  "DEC1274": {
+   "authors": [
+    "Jules Lemaire"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1861
+   },
+   "discipline": "Médecine",
+   "id": "DEC1274",
+   "label": "Lemaire : panser les plaies au coaltar saponiné",
+   "reference": {
+    "locator": "p. 3-4 et observations (« Le coaltar arrête et prévient les fermentations » ; « un mémoire sur les applications de l'acide phénique »)",
+    "title": "J. Lemaire, Nouvelles observations sur les applications du coaltar saponiné à la thérapeutique, Paris, Germer-Baillière, 1861 (extrait du Moniteur des sciences médicales)",
+    "url": "https://archive.org/details/b21945147"
+   },
+   "short": "Lemaire",
+   "status": "public",
+   "summary": "Lemaire rapporte des observations de plaies et d'ulcères lavés et pansés avec une émulsion de goudron de houille à la saponine, qui selon lui arrête et prévient les fermentations ; il annonce un mémoire sur l'acide phénique."
+  },
+  "DEC1275": {
+   "authors": [
+    "Rudolf Virchow"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1858
+   },
+   "discipline": "Médecine",
+   "id": "DEC1275",
+   "label": "Virchow : la pathologie cellulaire",
+   "reference": {
+    "locator": "Erste Vorlesung, p. 1-25 (« Wo eine Zelle entsteht, da muss eine Zelle vorausgegangen sein »)",
+    "title": "R. Virchow, Die Cellularpathologie in ihrer Begründung auf physiologische und pathologische Gewebelehre, Berlin, Hirschwald, 1858",
+    "url": "https://archive.org/details/diecellularpatho1858virc"
+   },
+   "short": "Virchow",
+   "status": "public",
+   "summary": "Dans vingt leçons données à Berlin en 1858, Virchow fait de la cellule l'unité vitale du corps sain et malade ; toute cellule naît d'une cellule préexistante, et la maladie se lit dans les altérations des cellules et des tissus.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Rudolf_Virchow"
+  },
+  "DEC1276": {
+   "authors": [
+    "Xavier Bichat"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1801
+   },
+   "discipline": "Médecine",
+   "id": "DEC1276",
+   "label": "Bichat : l'anatomie générale des tissus",
+   "reference": {
+    "locator": "Considérations générales, p. lxxxiii-xcix (« la plupart des organes étant composés de tissus simples très-différens »)",
+    "title": "X. Bichat, Anatomie générale, appliquée à la physiologie et à la médecine, t. 1, Paris, Brosson et Gabon, an X (1801)",
+    "url": "https://archive.org/details/b24923746_0001"
+   },
+   "short": "Bichat",
+   "status": "public",
+   "summary": "Bichat décompose les organes en tissus simples, dotés chacun de propriétés vitales propres, et propose de classer les lésions de l'anatomie pathologique par tissu plutôt que par organe.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Xavier_Bichat"
+  },
+  "DEC1277": {
+   "authors": [
+    "John Goodsir",
+    "Harry D. S. Goodsir"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1845
+   },
+   "discipline": "Médecine",
+   "id": "DEC1277",
+   "label": "Goodsir : les noyaux, centres de nutrition",
+   "reference": {
+    "locator": "Chap. I, Centres of nutrition, p. 1-3 (« By centres of nutrition, I understand certain minute cellular parts existing in the textures and organs »)",
+    "title": "J. Goodsir et H. D. S. Goodsir, Anatomical and pathological observations, Édimbourg, Macphail, 1845",
+    "url": "https://archive.org/details/anatomicalpathol00goodrich"
+   },
+   "short": "Goodsir",
+   "status": "public",
+   "summary": "John Goodsir voit dans les petites parties cellulaires des tissus, à commencer par leurs noyaux, des « centres de nutrition » d'où dérivent tous les autres par développement successif."
+  },
+  "DEC1278": {
+   "authors": [
+    "Robert Remak"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1852
+   },
+   "discipline": "Médecine",
+   "id": "DEC1278",
+   "label": "Remak : les cellules animales naissent par division",
+   "reference": {
+    "locator": "Début de l'article (critique de l'« extracellulare Entstehung » de Schwann ; « fortschreitenden Theilung des Dotters »)",
+    "title": "R. Remak, « Ueber extracellulare Entstehung thierischer Zellen und über Vermehrung derselben durch Theilung », Archiv für Anatomie, Physiologie und wissenschaftliche Medicin, 1852, p. 47 et suiv.",
+    "url": "https://archive.org/details/archivfuranatomi52berl"
+   },
+   "short": "Remak",
+   "status": "public",
+   "summary": "Remak rejette la formation de cellules animales à partir d'un blastème amorphe, admise par Schwann, et montre que les cellules embryonnaires se multiplient par division.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Robert_Remak"
+  },
+  "DEC1279": {
+   "authors": [
+    "Claude Bernard"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1865
+   },
+   "discipline": "Médecine",
+   "id": "DEC1279",
+   "label": "Bernard : la méthode de la médecine expérimentale",
+   "reference": {
+    "locator": "Texte entier ; éd. 1865 lue sur archive.org (OCR)",
+    "title": "C. Bernard, Introduction à l'étude de la médecine expérimentale, Paris, J.-B. Baillière, 1865 (texte Wikisource ; éd. 1865 : archive.org introductionlt00bern)",
+    "url": "https://fr.wikisource.org/wiki/Introduction_%C3%A0_l%E2%80%99%C3%A9tude_de_la_m%C3%A9decine_exp%C3%A9rimentale"
+   },
+   "short": "Claude Bernard",
+   "status": "public",
+   "summary": "Bernard expose la méthode expérimentale appliquée aux êtres vivants : hypothèse, expérience comparative, contre-épreuve et déterminisme des phénomènes, en l'illustrant par ses propres recherches sur le sucre du foie et le curare.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Claude_Bernard"
   },
   "DEC128": {
    "authors": [
@@ -20646,6 +22512,233 @@
    "summary": "Introduit une conception locale de la métrique et de la courbure qui permet de dépasser la géométrie euclidienne.",
    "wikipedia": "https://fr.wikipedia.org/wiki/G%C3%A9om%C3%A9trie_riemannienne"
   },
+  "DEC1280": {
+   "authors": [
+    "Francis Bacon"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1620
+   },
+   "discipline": "Médecine",
+   "id": "DEC1280",
+   "label": "Bacon : le Novum Organum",
+   "reference": {
+    "locator": "« Pars secunda operis, quae dicitur Novum Organum » ; Liber primus aphorismorum, aphorisme I (OCR imparfait)",
+    "title": "F. Bacon, Instauratio magna (Pars secunda operis, quae dicitur Novum Organum), Londres, J. Bill, 1620",
+    "url": "https://archive.org/details/instauratiomagna00baco"
+   },
+   "short": "Bacon",
+   "status": "public",
+   "summary": "Seconde partie de l'Instauratio magna, le Novum Organum propose une nouvelle méthode d'interprétation de la nature fondée sur l'observation et l'induction, présentée en aphorismes.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Novum_organum"
+  },
+  "DEC1281": {
+   "authors": [
+    "François Magendie"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1839
+   },
+   "discipline": "Médecine",
+   "id": "DEC1281",
+   "label": "Magendie : la sensibilité des racines rachidiennes",
+   "reference": {
+    "locator": "p. 787 (« Si l'on coupe les nerfs sensitifs, les nerfs moteurs perdent immédiatement leur sensibilité »)",
+    "title": "F. Magendie, [expériences sur le système nerveux], Comptes rendus de l'Académie des sciences, t. 8, 1839, p. 787-788",
+    "url": "https://archive.org/details/comptesrendusheb08acad"
+   },
+   "short": "Magendie",
+   "status": "public",
+   "summary": "Magendie communique à l'Académie que les racines motrices sont sensibles tant que les racines sensitives sont intactes, et que cette sensibilité vient de la périphérie ; Bernard en fera un exemple de critique expérimentale.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Magendie"
+  },
+  "DEC1282": {
+   "authors": [
+    "Pelouze",
+    "Claude Bernard"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1850
+   },
+   "discipline": "Médecine",
+   "id": "DEC1282",
+   "label": "Pelouze et Bernard : l'action du curare",
+   "reference": {
+    "locator": "p. 533-535 (« Après la mort par le curare, aucune de ces propriétés ne persiste »)",
+    "title": "Pelouze et C. Bernard, « Recherches sur le curare », Comptes rendus de l'Académie des sciences, t. 31, séance du 14 octobre 1850, p. 533 et suiv.",
+    "url": "https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1850-10-14_31_16"
+   },
+   "short": "Pelouze, Bernard",
+   "status": "public",
+   "summary": "Pelouze et Bernard décrivent la mort rapide et sans convulsions des animaux empoisonnés par le curare, l'inertie des nerfs juste après la mort et l'innocuité du poison avalé.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Curare"
+  },
+  "DEC1283": {
+   "authors": [
+    "Claude Bernard"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1857
+   },
+   "discipline": "Médecine",
+   "id": "DEC1283",
+   "label": "Bernard isole la matière glycogène du foie",
+   "reference": {
+    "locator": "p. 578 (« annoncer l'existence positive et l'isolement de la matière glycogène »)",
+    "title": "C. Bernard, « Sur le mécanisme physiologique de la formation du sucre dans le foie », Comptes rendus de l'Académie des sciences, t. 44, séance du 23 mars 1857, p. 578 et suiv.",
+    "url": "https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1857-03-23_44_12"
+   },
+   "short": "Claude Bernard",
+   "status": "public",
+   "summary": "Bernard annonce l'isolement de la matière glycogène, substance du foie qui précède le sucre et s'y transforme par une sorte de fermentation.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Glycog%C3%A8ne"
+  },
+  "DEC1284": {
+   "authors": [
+    "Friedrich Wöhler"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1828
+   },
+   "discipline": "Chimie",
+   "id": "DEC1284",
+   "label": "Synthèse de l'urée à partir de cyanate d'ammonium",
+   "reference": {
+    "locator": "p. 253-256 (« künstlichen Erzeugung eines organischen, und zwar sogenannten animalischen, Stoffes aus unorganischen Stoffen »)",
+    "title": "F. Wöhler, « Ueber künstliche Bildung des Harnstoffs », Annalen der Physik und Chemie, vol. 88 (12), 1828, p. 253-256, doi:10.1002/andp.18280880206",
+    "url": "https://archive.org/details/sim_annalen-der-physik_1828_12"
+   },
+   "short": "Wöhler",
+   "status": "public",
+   "summary": "Wöhler montre que l'union de l'acide cyanique et de l'ammoniac donne de l'urée, identique à celle extraite de l'urine : un corps organique, et même animal, est produit à partir de substances minérales.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Synth%C3%A8se_de_W%C3%B6hler"
+  },
+  "DEC1285": {
+   "authors": [
+    "Hilaire-Marin Rouelle"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1773
+   },
+   "discipline": "Chimie",
+   "id": "DEC1285",
+   "label": "L'« extrait savonneux » de l'urine humaine",
+   "reference": {
+    "locator": "p. 451-454 (§ II : « l'une savonneuse & l'autre extractive » ; « je la nomme savonneuse »)",
+    "title": "H.-M. Rouelle, « Observations sur l'urine humaine, & sur celles de vache & de cheval, comparées ensemble », Journal de médecine, chirurgie, pharmacie, vol. 40, 1773, p. 451 sqq.",
+    "url": "https://archive.org/details/s3id13654910"
+   },
+   "short": "Rouelle",
+   "status": "public",
+   "summary": "Rouelle le cadet sépare de l'urine humaine évaporée une substance soluble dans l'esprit-de-vin, qu'il nomme « partie savonneuse » : c'est l'urée, encore très impure.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Hilaire-Marin_Rouelle"
+  },
+  "DEC1286": {
+   "authors": [
+    "Antoine-François Fourcroy",
+    "Nicolas-Louis Vauquelin"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1799
+   },
+   "discipline": "Chimie",
+   "id": "DEC1286",
+   "label": "La « matière urinaire » propre à l'urine",
+   "reference": {
+    "locator": "p. 43-44 et p. 53 (§ K, « special urinary matter »)",
+    "title": "Fourcroy et Vauquelin, « Extract of a first memoir to serve as a natural, chemical, and medical history of human urine », The Philosophical Magazine, vol. 5, 1799, p. 43-55 (traduit des Annales de chimie, n° 91), doi:10.1080/14786449908677115",
+    "url": "https://archive.org/details/s2id13415760"
+   },
+   "short": "Fourcroy, Vauquelin",
+   "status": "public",
+   "summary": "Fourcroy et Vauquelin isolent par l'alcool la matière particulière de l'urine, qui en fait l'odeur, la couleur et la cristallisation avec l'acide nitrique, et corrigent l'« extrait savonneux » de Rouelle.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Nicolas-Louis_Vauquelin"
+  },
+  "DEC1287": {
+   "authors": [
+    "William Prout"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1818
+   },
+   "discipline": "Chimie",
+   "id": "DEC1287",
+   "label": "Analyse élémentaire de l'urée pure",
+   "reference": {
+    "locator": "p. 352-354 (préparation, propriétés et composition atomique de l'urée)",
+    "title": "W. Prout, « Observations on the nature of some of the proximate principles of the urine », Annals of Philosophy, vol. 11, mai 1818, p. 352-354 (abrégé des Medico-Chirurgical Transactions, vol. 8, 1817, doi:10.1177/095952871700800123)",
+    "url": "https://archive.org/details/annalsofphilosop11lond"
+   },
+   "short": "Prout",
+   "status": "public",
+   "summary": "Prout purifie l'urée par l'acide nitrique, le charbon animal et l'alcool, puis la brûle sur l'oxyde de cuivre : il en donne la composition en hydrogène, carbone, oxygène et azote.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/William_Prout"
+  },
+  "DEC1288": {
+   "authors": [
+    "Friedrich Wöhler"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1824
+   },
+   "discipline": "Chimie",
+   "id": "DEC1288",
+   "label": "Composition de l'acide cyanique et de ses sels",
+   "reference": {
+    "locator": "p. 117 (« In einer früheren Arbeit über die Cyansäure ») et p. 124 (formule d'un cyanate)",
+    "title": "F. Wöhler, « Analytische Versuche über die Cyansäure », Annalen der Physik und Chemie, vol. 77 (1), 1824, p. 117-124, doi:10.1002/andp.18240770506",
+    "url": "https://archive.org/details/sim_annalen-der-physik_1824_1"
+   },
+   "short": "Wöhler",
+   "status": "public",
+   "summary": "Wöhler analyse le cyanate de potasse et le cyanate d'argent et établit la formule des cyanates, qu'il avait d'abord surtout calculée.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Acide_cyanique"
+  },
+  "DEC1289": {
+   "authors": [
+    "Justus Liebig",
+    "Joseph Louis Gay-Lussac"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1824
+   },
+   "discipline": "Chimie",
+   "id": "DEC1289",
+   "label": "Analyse de l'argent fulminant",
+   "reference": {
+    "locator": "p. 87 et conclusion (« aus einem Atome Cyanogen und einem Atome Sauerstoff besteht »)",
+    "title": "J. Liebig et J. L. Gay-Lussac, « Zerlegung des knallsauren Silberoxydes », Annalen der Physik und Chemie, vol. 77 (1), 1824, p. 87-116 (lu à l'Académie des sciences le 22 mars 1824), doi:10.1002/andp.18240770505",
+    "url": "https://archive.org/details/sim_annalen-der-physik_1824_1"
+   },
+   "short": "Liebig, Gay-Lussac",
+   "status": "public",
+   "summary": "Liebig et Gay-Lussac analysent le fulminate d'argent et trouvent que son acide contient un atome de cyanogène et un d'oxygène, comme l'acide cyanique : premier cas célèbre de corps de même composition aux propriétés différentes.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Fulminate_d%27argent"
+  },
   "DEC129": {
    "authors": [
     "Christian Doppler"
@@ -20666,6 +22759,230 @@
    "status": "public",
    "summary": "Propose le changement apparent de fréquence dû au mouvement relatif ; l’application historique aux couleurs des étoiles est à distinguer du décalage spectral moderne.",
    "wikipedia": "https://fr.wikipedia.org/wiki/Effet_Doppler"
+  },
+  "DEC1290": {
+   "authors": [
+    "Friedrich Wöhler"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1825
+   },
+   "discipline": "Chimie",
+   "id": "DEC1290",
+   "label": "Cyanogène et ammoniac donnent un corps cristallisé inconnu",
+   "reference": {
+    "locator": "p. 177-178 (§ 1, « Verhalten des Cyans zu Ammoniak »)",
+    "title": "F. Wöhler, « Ueber Cyan-Verbindungen », Annalen der Physik und Chemie, vol. 79 (3), 1825, p. 177-182 (d'après les Mémoires de l'Académie de Stockholm, 1824), doi:10.1002/andp.18250790208",
+    "url": "https://archive.org/details/sim_annalen-der-physik_1825_3"
+   },
+   "short": "Wöhler",
+   "status": "public",
+   "summary": "En faisant agir le cyanogène sur l'ammoniac liquide, ou le cyanate de plomb sur l'ammoniac, Wöhler obtient une matière blanche cristallisée qui n'a pas les réactions d'un cyanate d'ammonium : c'est l'urée, encore non reconnue.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Cyanate_d%27ammonium"
+  },
+  "DEC1291": {
+   "authors": [
+    "Jöns Jacob Berzelius"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1826
+   },
+   "discipline": "Chimie",
+   "id": "DEC1291",
+   "label": "Nouvelle table des poids atomiques",
+   "reference": {
+    "locator": "p. 1-24 (§ 3 Stickstoff « = 88,518 » ; § 9 Kohlenstoff « 76,436 »)",
+    "title": "J. J. Berzelius, « Ueber die Bestimmung der relativen Anzahl von einfachen Atomen in chemischen Verbindungen » (suite), Annalen der Physik und Chemie, vol. 84 (8), 1826, p. 1-24, doi:10.1002/andp.18260840902",
+    "url": "https://archive.org/details/sim_annalen-der-physik_1826_8"
+   },
+   "short": "Berzelius",
+   "status": "public",
+   "summary": "Berzelius expose comment déterminer le nombre relatif d'atomes dans les composés et fixe de nouveaux poids atomiques, dont ceux de l'azote (88,518) et du carbone (76,436) pour oxygène = 100.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/J%C3%B6ns_Jacob_Berzelius"
+  },
+  "DEC1292": {
+   "authors": [
+    "Gustav Kirchhoff",
+    "Robert Bunsen"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1860
+   },
+   "discipline": "Chimie",
+   "id": "DEC1292",
+   "label": "Analyse chimique par l'observation des spectres",
+   "reference": {
+    "locator": "p. 161 (« eine Methode der qualitativen Analyse ») et p. 187-189 (application à l'atmosphère solaire)",
+    "title": "G. Kirchhoff et R. Bunsen, « Chemische Analyse durch Spectralbeobachtungen », Annalen der Physik und Chemie, vol. 110 (186), n° 6, 1860, p. 161-189, doi:10.1002/andp.18601860602",
+    "url": "https://archive.org/details/sim_annalen-der-physik_1860_110_6"
+   },
+   "short": "Kirchhoff, Bunsen",
+   "status": "public",
+   "summary": "Kirchhoff et Bunsen fondent une méthode d'analyse qualitative sur les raies brillantes que chaque métal alcalin ou alcalino-terreux donne dans une flamme peu lumineuse, et l'étendent à l'atmosphère du Soleil par l'inversion des raies.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Analyse_spectrale"
+  },
+  "DEC1293": {
+   "authors": [
+    "Isaac Newton"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1672
+   },
+   "discipline": "Chimie",
+   "id": "DEC1293",
+   "label": "La lumière blanche décomposée par le prisme",
+   "reference": {
+    "locator": "p. 3079 (« Light consists of Rays differently refrangible »)",
+    "title": "I. Newton, « A letter ... containing his new theory about light and colors », Philosophical Transactions, vol. 6, n° 80, 19 février 1671/72, p. 3075-3087, doi:10.1098/rstl.1671.0072",
+    "url": "https://archive.org/details/philtrans05118099"
+   },
+   "short": "Newton",
+   "status": "public",
+   "summary": "Newton montre, avec deux prismes, que la lumière du Soleil est faite de rayons inégalement réfrangibles, à chacun desquels correspond une couleur.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Dispersion_%28m%C3%A9canique_ondulatoire%29"
+  },
+  "DEC1294": {
+   "authors": [
+    "William Hyde Wollaston"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1802
+   },
+   "discipline": "Chimie",
+   "id": "DEC1294",
+   "label": "Lignes sombres dans le spectre solaire",
+   "reference": {
+    "locator": "p. 378-380 (« other distinct dark lines » ; « By candle-light »)",
+    "title": "W. H. Wollaston, « A method of examining refractive and dispersive powers, by prismatic reflection », Philosophical Transactions, vol. 92, 1802, p. 365-380, doi:10.1098/rstl.1802.0014",
+    "url": "https://archive.org/details/philtrans07618851"
+   },
+   "short": "Wollaston",
+   "status": "public",
+   "summary": "En regardant par un prisme une fente étroite éclairée par le jour, Wollaston voit des lignes sombres nettes dans le spectre solaire, et un spectre en images séparées pour le bas bleu d'une flamme de bougie.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/William_Hyde_Wollaston"
+  },
+  "DEC1295": {
+   "authors": [
+    "Joseph von Fraunhofer"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1817
+   },
+   "discipline": "Chimie",
+   "id": "DEC1295",
+   "label": "Les raies sombres du spectre solaire cartographiées",
+   "reference": {
+    "locator": "section « Versuche mit Sonnenlicht, und neue Entdeckung im prismatischen Farbenbilde »",
+    "title": "J. Fraunhofer, « Bestimmung des Brechungs- und des Farbenzerstreuungs-Vermögens verschiedener Glasarten », Annalen der Physik, vol. 56, 1817, p. 264-313 (extrait par Gilbert des Denkschriften de l'Académie de Munich pour 1814-1815), doi:10.1002/andp.18170560706",
+    "url": "https://archive.org/details/sim_annalen-der-physik_1817_56"
+   },
+   "short": "Fraunhofer",
+   "status": "public",
+   "summary": "Avec un prisme et une lunette de théodolite, Fraunhofer découvre dans le spectre solaire d'innombrables raies sombres fixes, les repère par des lettres et note une raie brillante dans la lumière des lampes.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Raies_de_Fraunhofer"
+  },
+  "DEC1296": {
+   "authors": [
+    "William Henry Fox Talbot"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1826
+   },
+   "discipline": "Chimie",
+   "id": "DEC1296",
+   "label": "Chaque raie colorée d'une flamme signale un composé",
+   "reference": {
+    "locator": "p. 81 (« this ray indicates the formation or the presence of a definite chemical compound »)",
+    "title": "H. F. Talbot, « Some experiments on coloured flames », The Edinburgh Journal of Science, vol. 5, 1826, p. 77-81",
+    "url": "https://archive.org/details/edinburghjournal05jour"
+   },
+   "short": "Talbot",
+   "status": "public",
+   "summary": "Talbot observe au prisme que les sels de soude donnent une raie jaune et ceux de potasse une raie rouge, et propose qu'une raie homogène dans une flamme indique la présence d'un composé chimique défini.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/William_Henry_Fox_Talbot"
+  },
+  "DEC1297": {
+   "authors": [
+    "Léon Foucault"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1849
+   },
+   "discipline": "Chimie",
+   "id": "DEC1297",
+   "label": "L'arc électrique émet et absorbe la raie D",
+   "reference": {
+    "locator": "p. 170-171 (« un milieu qui émet, pour son propre compte, les rayons D, et qui, en même temps, les absorbe »)",
+    "title": "L. Foucault, « Note sur la lumière de l'arc voltaïque » (Société philomathique, 20 janvier 1849 ; L'Institut, n° 788), reproduite dans Recueil des travaux scientifiques de Léon Foucault, Paris, 1878",
+    "url": "https://archive.org/details/recueildestrava00lissgoog"
+   },
+   "short": "Foucault",
+   "status": "public",
+   "summary": "Foucault constate que la double raie brillante de l'arc électrique coïncide avec la raie sombre D du Soleil, et que l'arc renforce cette raie sombre quand la lumière solaire le traverse.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/L%C3%A9on_Foucault"
+  },
+  "DEC1298": {
+   "authors": [
+    "William Swan"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1857
+   },
+   "discipline": "Chimie",
+   "id": "DEC1298",
+   "label": "Une trace infime de sodium suffit à donner la raie jaune",
+   "reference": {
+    "locator": "Annalen vol. 100, p. 310-311 (« weniger als ein Milliontel-Gran »)",
+    "title": "W. Swan, « On the prismatic spectra of the flames of compounds of carbon and hydrogen », Transactions of the Royal Society of Edinburgh, vol. 21, 1857, p. 411 sqq. ; lu dans la traduction « Ueber die prismatischen Spectra der Flammen von Kohlenwasserstoffverbindungen », Annalen der Physik und Chemie, vol. 100, 1857",
+    "url": "https://archive.org/details/sim_annalen-der-physik_1857_100_2"
+   },
+   "short": "Swan",
+   "status": "public",
+   "summary": "Swan mesure les raies des flammes d'hydrocarbures et montre qu'une quantité de sel marin inférieure au millionième de grain colore encore la flamme : la raie jaune trahit le sodium.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC1299": {
+   "authors": [
+    "Gustav Kirchhoff"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1859
+   },
+   "discipline": "Chimie",
+   "id": "DEC1299",
+   "label": "Origine des raies de Fraunhofer : l'inversion de la raie D",
+   "reference": {
+    "locator": "p. 662-665",
+    "title": "G. Kirchhoff, « Über die Fraunhofer'schen Linien », Monatsberichte der Königlich Preussischen Akademie der Wissenschaften zu Berlin, séance du 27 octobre 1859, p. 662-665",
+    "url": "https://archive.org/details/monatsberichted02unkngoog"
+   },
+   "short": "Kirchhoff",
+   "status": "public",
+   "summary": "Kirchhoff fait passer la lumière solaire à travers une flamme salée : les raies D sombres deviennent plus marquées, et il les produit artificiellement dans la lumière de Drummond ; il en conclut à la présence de sodium dans l'atmosphère du Soleil.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Gustav_Kirchhoff"
   },
   "DEC130": {
    "authors": [
@@ -20688,6 +23005,228 @@
    "summary": "Recherche le déplacement des raies spectrales comme indicateur de mouvement radial des astres.",
    "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
   },
+  "DEC1300": {
+   "authors": [
+    "August Kekulé"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1865
+   },
+   "discipline": "Chimie",
+   "id": "DEC1300",
+   "label": "Le benzène, chaîne fermée de six carbones",
+   "reference": {
+    "locator": "p. 98-100 (« un groupe commun, une espèce de noyau formé de six atomes de carbone » ; « une chaîne fermée »)",
+    "title": "A. Kekulé, « Sur la constitution des substances aromatiques », Bulletin de la Société chimique de Paris, 1865, p. 98-110",
+    "url": "https://archive.org/details/1865-kekule"
+   },
+   "short": "Kekulé",
+   "status": "public",
+   "summary": "Kekulé propose que toutes les substances aromatiques contiennent un noyau de six atomes de carbone, unis alternativement par une et deux affinités et refermés en chaîne, ce qui laisse six affinités libres.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Benz%C3%A8ne"
+  },
+  "DEC1301": {
+   "authors": [
+    "Michael Faraday"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1825
+   },
+   "discipline": "Chimie",
+   "id": "DEC1301",
+   "label": "Découverte du « bicarbure d'hydrogène » (benzène)",
+   "reference": {
+    "locator": "p. 442-449 (« a new compound of carbon and hydrogen, which I may by anticipation distinguish as bi-carburet of hydrogen »)",
+    "title": "M. Faraday, « On new compounds of carbon and hydrogen, and on certain other products obtained during the decomposition of oil by heat », Philosophical Transactions, vol. 115, 1825, p. 440-466, doi:10.1098/rstl.1825.0022",
+    "url": "https://archive.org/details/philtrans05315228"
+   },
+   "short": "Faraday",
+   "status": "public",
+   "summary": "En fractionnant les liquides condensés du gaz d'huile comprimé, Faraday isole un composé défini de carbone et d'hydrogène, le « bi-carburet of hydrogen », et en établit la composition.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Michael_Faraday"
+  },
+  "DEC1302": {
+   "authors": [
+    "Eilhard Mitscherlich"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1833
+   },
+   "discipline": "Chimie",
+   "id": "DEC1302",
+   "label": "Le benzène obtenu de l'acide benzoïque",
+   "reference": {
+    "locator": "p. 231-233 (préparation, nom « Benzin ») et suite (comparaison avec Faraday)",
+    "title": "E. Mitscherlich, « Ueber das Benzin und die Säuren der Oel- und Talgarten », Annalen der Physik und Chemie, vol. 29 (105), 1833, p. 231-237, doi:10.1002/andp.18331051003",
+    "url": "https://archive.org/details/sim_annalen-der-physik_1833_29"
+   },
+   "short": "Mitscherlich",
+   "status": "public",
+   "summary": "Mitscherlich distille l'acide benzoïque avec de la chaux, obtient un liquide sans oxygène qu'il nomme « Benzin », en mesure la densité de vapeur et le reconnaît identique au corps de Faraday.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Eilhard_Mitscherlich"
+  },
+  "DEC1303": {
+   "authors": [
+    "August Kekulé"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1858
+   },
+   "discipline": "Chimie",
+   "id": "DEC1303",
+   "label": "Le carbone tétratomique et les chaînes de carbone",
+   "reference": {
+    "locator": "pagination originale [153]-[157] (« daß der Kohlenstoff vieratomig ist » ; « Das Benzol z. B. »)",
+    "title": "A. Kekulé, « Ueber die Constitution und die Metamorphosen der chemischen Verbindungen und über die chemische Natur des Kohlenstoffs », Annalen der Chemie und Pharmacie, vol. 106, 1858, p. 129-159, doi:10.1002/jlac.18581060202 ; lu dans la réédition Ostwalds Klassiker, Leipzig, 1904",
+    "url": "https://archive.org/details/berdiekonstitut00kekugoog"
+   },
+   "short": "Kekulé",
+   "status": "public",
+   "summary": "Kekulé établit que le carbone est tétratomique et que ses atomes s'enchaînent les uns aux autres ; il note que le benzène et ses dérivés exigent un arrangement plus dense du carbone.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/T%C3%A9travalence"
+  },
+  "DEC1304": {
+   "authors": [
+    "Archibald Scott Couper"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1858
+   },
+   "discipline": "Chimie",
+   "id": "DEC1304",
+   "label": "Le carbone se combine avec lui-même",
+   "reference": {
+    "locator": "p. 1157-1158 (« 2°. Il entre en combinaison avec lui-même »)",
+    "title": "A. S. Couper, « Sur une nouvelle théorie chimique », Comptes rendus hebdomadaires des séances de l'Académie des sciences, vol. 46, 1858, p. 1157 sqq.",
+    "url": "https://archive.org/details/comptesrendusheb46acad"
+   },
+   "short": "Couper",
+   "status": "public",
+   "summary": "Couper fonde une théorie des composés organiques sur deux propriétés du carbone : il se combine à des nombres égaux d'équivalents d'autres éléments et il entre en combinaison avec lui-même.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Archibald_Scott_Couper"
+  },
+  "DEC1305": {
+   "authors": [
+    "Alexander Crum Brown"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1864
+   },
+   "discipline": "Chimie",
+   "id": "DEC1305",
+   "label": "Formules graphiques des liaisons entre atomes",
+   "reference": {
+    "locator": "p. 708, note (« the graphic notation which I employ to express constitutional formulæ »)",
+    "title": "A. Crum Brown, « On the theory of isomeric compounds », Transactions of the Royal Society of Edinburgh, vol. 23, 1864, p. 707-719 (lu le 2 mai 1864), doi:10.1017/s0080456800020007",
+    "url": "https://archive.org/details/transactionsofro23royal"
+   },
+   "short": "Crum Brown",
+   "status": "public",
+   "summary": "Crum Brown représente chaque atome entouré d'un cercle d'où partent autant de traits que d'équivalents, les traits se rejoignant quand deux équivalents se saturent : ses formules graphiques servent à discuter l'isomérie.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Alexander_Crum_Brown"
+  },
+  "DEC1306": {
+   "authors": [
+    "Michael Faraday"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1834
+   },
+   "discipline": "Chimie",
+   "id": "DEC1306",
+   "label": "Lois de l'électrolyse et équivalents électrochimiques",
+   "reference": {
+    "locator": "§ 783 et § 821, p. 102-103 et suiv. (« the chemical power of a current of electricity is in direct proportion to the absolute quantity of electricity which passes »)",
+    "title": "M. Faraday, « Experimental researches in electricity. Seventh series », Philosophical Transactions, vol. 124, 1834, p. 77-122 (reçu le 9 janvier, lu les 23 janvier, 6 et 13 février 1834), doi:10.1098/rstl.1834.0008",
+    "url": "https://archive.org/details/philtrans08694360"
+   },
+   "short": "Faraday",
+   "status": "public",
+   "summary": "Faraday établit que la quantité de matière décomposée par un courant est proportionnelle à la quantité d'électricité qui passe, construit le voltamètre pour la mesurer et définit les équivalents électrochimiques des ions.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/%C3%89lectrolyse"
+  },
+  "DEC1307": {
+   "authors": [
+    "William Nicholson",
+    "Anthony Carlisle"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1800
+   },
+   "discipline": "Chimie",
+   "id": "DEC1307",
+   "label": "Décomposition de l'eau par la pile",
+   "reference": {
+    "locator": "p. 179 et p. 183 (« the hydrogen extricated at the contact with one wire, while the oxigen fixed itself in combination with the other wire »)",
+    "title": "W. Nicholson, « Account of the new electrical or galvanic apparatus of Sig. Alex. Volta, and experiments performed with the same », A Journal of Natural Philosophy, Chemistry, and the Arts (in-4°), vol. 4, juillet 1800, p. 179-187",
+    "url": "https://archive.org/details/ajournalnatural10nichgoog"
+   },
+   "short": "Nicholson, Carlisle",
+   "status": "public",
+   "summary": "Reproduisant la pile de Volta, Carlisle et Nicholson voient de l'hydrogène se dégager à un fil plongé dans l'eau tandis que l'oxygène se fixe sur l'autre, à près de deux pouces de distance.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/%C3%89lectrolyse_de_l%27eau"
+  },
+  "DEC1308": {
+   "authors": [
+    "William Cruickshank"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1800
+   },
+   "discipline": "Chimie",
+   "id": "DEC1308",
+   "label": "Acide et alcali aux deux pôles, métaux déposés au fil négatif",
+   "reference": {
+    "locator": "p. 187-190 (« an acid, probably the nitrous, is produced at the wire proceeding from the zinc, and an alkali ... at that in contact with the silver »)",
+    "title": "W. Cruickshank, « Some experiments and observations on galvanic electricity », A Journal of Natural Philosophy, Chemistry, and the Arts (in-4°), vol. 4, 1800, p. 187 sqq.",
+    "url": "https://archive.org/details/ajournalnatural10nichgoog"
+   },
+   "short": "Cruickshank",
+   "status": "public",
+   "summary": "Cruickshank fait passer le courant de la pile dans diverses solutions : il trouve un acide au fil côté zinc, un alcali côté argent, et précipite à l'état métallique le plomb, le cuivre et l'argent de leurs solutions.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/William_Cruikshank"
+  },
+  "DEC1309": {
+   "authors": [
+    "Humphry Davy"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1800
+   },
+   "discipline": "Chimie",
+   "id": "DEC1309",
+   "label": "Oxygène et hydrogène dégagés dans des vases séparés",
+   "reference": {
+    "locator": "p. 275-276 et p. 280-281 (acide sulfurique et « nascent hydrogen »)",
+    "title": "H. Davy, « An account of some experiments made with the galvanic apparatus of Signor Volta », A Journal of Natural Philosophy, Chemistry, and the Arts (in-4°), vol. 4, 1800, p. 275-281",
+    "url": "https://archive.org/details/ajournalnatural10nichgoog"
+   },
+   "short": "Davy",
+   "status": "public",
+   "summary": "Davy obtient l'oxygène et l'hydrogène dans deux verres d'eau séparés reliés par des fibres humides ou par son corps, et électrolyse les acides sulfurique, chlorhydrique et nitrique.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Humphry_Davy"
+  },
   "DEC131": {
    "authors": [
     "John Goodricke"
@@ -20708,6 +23247,93 @@
    "status": "public",
    "summary": "Détermine la période des variations de luminosité de cette étoile, prototype des céphéides.",
    "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC1310": {
+   "authors": [
+    "Humphry Davy"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1807
+   },
+   "discipline": "Chimie",
+   "id": "DEC1310",
+   "label": "Les actions chimiques de l'électricité",
+   "reference": {
+    "locator": "p. 2 (antécédents), p. 13 et p. 32, 39 (pages citées par Faraday)",
+    "title": "H. Davy, « The Bakerian lecture, on some chemical agencies of electricity », Philosophical Transactions, vol. 97, 1807, p. 1-56, doi:10.1098/rstl.1807.0001",
+    "url": "https://archive.org/details/philtrans04827404"
+   },
+   "short": "Davy",
+   "status": "public",
+   "summary": "Dans sa leçon bakérienne de 1806, Davy montre que les acides se portent au pôle positif et les alcalis au négatif, explique l'acide et l'alcali apparus dans l'eau, et relie affinité chimique et électricité.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Humphry_Davy"
+  },
+  "DEC1311": {
+   "authors": [
+    "Humphry Davy"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1808
+   },
+   "discipline": "Chimie",
+   "id": "DEC1311",
+   "label": "Isolement du potassium et du sodium par la pile",
+   "reference": {
+    "locator": "p. 1, p. 5 (« small globules having a high metallic lustre ») et p. 32 (« Potasium and Sodium »)",
+    "title": "H. Davy, « The Bakerian lecture, on some new phenomena of chemical changes produced by electricity, particularly the decomposition of the fixed alkalies ... », Philosophical Transactions, vol. 98, 1808, p. 1-44 (lu le 19 novembre 1807), doi:10.1098/rstl.1808.0001",
+    "url": "https://archive.org/details/philtrans08984806"
+   },
+   "short": "Davy",
+   "status": "public",
+   "summary": "Davy électrolyse la potasse et la soude fondues avec une forte pile et obtient au pôle négatif des globules métalliques, qu'il nomme potasium et sodium.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Potassium"
+  },
+  "DEC1312": {
+   "authors": [
+    "Giovanni Francesco Peverone"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1558
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC1312",
+   "label": "Peverone et le partage de l'enjeu d'une partie interrompue",
+   "reference": {
+    "locator": "Arithmétique, livre III, « De giuochi », p. 40-41 (« due giuocano a 10 partite… il primo ne ha guadagnate 7, il secondo 9 »)",
+    "title": "Gio. Francesco Peverone, Due brevi e facili trattati, il primo d'Arithmetica, l'altro di Geometria, Lyon, Jean de Tournes, 1558 (archive.org, Biblioteca de la Universidad de Sevilla)",
+    "url": "https://archive.org/details/ARes44531"
+   },
+   "short": "Peverone",
+   "status": "public",
+   "summary": "Dans un manuel d'arithmétique pratique, Peverone pose le problème de deux joueurs qui doivent s'arrêter avant la fin d'une partie en dix jeux, et indique comment partager l'enjeu selon les jeux qui manquent à chacun."
+  },
+  "DEC1313": {
+   "authors": [
+    "Ibn al-Nafis"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "approx",
+    "year": 1242
+   },
+   "discipline": "Médecine",
+   "id": "DEC1313",
+   "label": "Ibn al-Nafis : le sang passe du cœur droit au gauche par le poumon",
+   "reference": {
+    "locator": "section « كلام خاص بهذا الشريان » (p. 97 de la numérotation automatique Shamela, non conforme à l'imprimé)",
+    "title": "Ibn al-Nafīs, Šarḥ tašrīḥ al-Qānūn li-Ibn Sīnā (شرح تشريح القانون لابن سينا), éd. Salmān Qaṭāya, transcription numérique al-Maktaba al-Shāmila (archive.org, fichier 802.zip)",
+    "url": "https://archive.org/details/tahirkhan576-802"
+   },
+   "short": "Ibn al-Nafis",
+   "status": "public",
+   "summary": "Dans son commentaire de l'anatomie du Canon d'Avicenne, Ibn al-Nafis nie tout passage, visible ou invisible, à travers la cloison du cœur : le sang affiné va par la veine artérieuse au poumon, s'y mêle à l'air et revient par l'artère veineuse au ventricule gauche.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Ibn_al-Nafis"
   },
   "DEC132": {
    "authors": [

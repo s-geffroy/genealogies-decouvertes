@@ -1,0 +1,40 @@
+{
+ "id": "pathologie_cellulaire",
+ "title": "Pathologie cellulaire",
+ "kind": "decouverte",
+ "discipline": "Médecine",
+ "question": "Comment en est-on venu à situer la maladie dans les cellules ?",
+ "target": "DEC1275",
+ "source_recipe": "GEN-PATHOLOGIE_CELLULAIRE-198",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Les tissus",
+   "milestones": [
+    "DEC1276"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "La théorie cellulaire",
+   "milestones": [
+    "DEC373",
+    "DEC374",
+    "DEC057"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Noyau et division",
+   "milestones": [
+    "DEC1277",
+    "DEC1278"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

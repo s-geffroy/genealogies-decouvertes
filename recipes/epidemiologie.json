@@ -1,0 +1,33 @@
+{
+ "id": "epidemiologie",
+ "title": "Épidémiologie",
+ "kind": "decouverte",
+ "discipline": "Médecine",
+ "question": "Comment a-t-on prouvé que le choléra se transmet par l'eau de boisson ?",
+ "target": "DEC085",
+ "source_recipe": "GEN-EPIDEMIOLOGIE-196",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "La statistique des décès",
+   "milestones": [
+    "DEC769",
+    "DEC1271"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "L'eau mise en cause",
+   "milestones": [
+    "DEC1268",
+    "DEC1269",
+    "DEC1270"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

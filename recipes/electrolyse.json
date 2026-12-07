@@ -1,0 +1,35 @@
+{
+ "id": "electrolyse",
+ "title": "Lois de l'électrolyse",
+ "kind": "decouverte",
+ "discipline": "Chimie",
+ "question": "Comment en est-on venu à mesurer l'action chimique du courant électrique ?",
+ "target": "DEC1306",
+ "source_recipe": "GEN-ELECTROLYSE-203",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "La pile décompose l'eau et les sels",
+   "milestones": [
+    "DEC123",
+    "DEC1307",
+    "DEC1308",
+    "DEC1309"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Électrochimie de Davy",
+   "milestones": [
+    "DEC1310",
+    "DEC1311",
+    "DEC792"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

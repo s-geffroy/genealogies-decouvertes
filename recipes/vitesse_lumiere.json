@@ -1,0 +1,39 @@
+{
+ "id": "vitesse_lumiere",
+ "title": "Vitesse de la lumière",
+ "kind": "decouverte",
+ "discipline": "Physique",
+ "question": "Comment a-t-on fini par mesurer sur Terre la vitesse de la lumière ?",
+ "target": "DEC024",
+ "source_recipe": "GEN-VITESSE_LUMIERE-192",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "La lumière met-elle du temps ?",
+   "milestones": [
+    "DEC1247"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Mesures astronomiques",
+   "milestones": [
+    "DEC1248",
+    "DEC1249"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Mesurer des instants très brefs au laboratoire",
+   "milestones": [
+    "DEC1250",
+    "DEC1251"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

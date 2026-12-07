@@ -1,0 +1,40 @@
+{
+ "id": "benzene",
+ "title": "Structure du benzène",
+ "kind": "decouverte",
+ "discipline": "Chimie",
+ "question": "Comment en est-on venu à se représenter le benzène comme un anneau de six atomes de carbone ?",
+ "target": "DEC1300",
+ "source_recipe": "GEN-BENZENE-202",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Le corps benzène",
+   "milestones": [
+    "DEC1301",
+    "DEC1302"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Types, valence et chaînes de carbone",
+   "milestones": [
+    "DEC920",
+    "DEC1303",
+    "DEC1304"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Formules de structure",
+   "milestones": [
+    "DEC1305"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}
