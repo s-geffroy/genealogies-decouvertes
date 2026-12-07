@@ -13,6 +13,7 @@
 <a class="skip" href="#main">Aller au contenu</a>
 <header class="top">
   <a class="brand" href="#/">Généalogies des découvertes et des inventions</a>
+  <a class="to-tree" href="#/arbre">Le grand arbre</a>
   <p id="trail" class="trail" hidden></p>
 </header>
 <p id="notice" class="notice" hidden></p>
@@ -23,11 +24,37 @@
     <div class="home-top">
       <h1 class="home-title">D’où viennent les grandes découvertes&nbsp;?</h1>
       <p class="lead">Chaque frise remonte le temps à partir d’une découverte ou d’une invention et montre, famille par famille, les travaux qui l’ont précédée. Les lignes convergent vers elle ; plus un point est à gauche, plus le travail est ancien.</p>
+      <p class="tree-cta"><a href="#/arbre">Voir toutes les frises réunies en un seul arbre</a></p>
       <label class="search">Chercher une découverte
         <input id="q" type="search" placeholder="E = mc², ADN, Transformer…" autocomplete="off">
       </label>
     </div>
     <div id="catalog"></div>
+  </section>
+
+  <!-- toutes les frises réunies : une découverte qui a sa propre frise et figure dans une autre relie les deux -->
+  <section id="arbre" hidden>
+    <header class="tree-head">
+      <h1>Le grand arbre</h1>
+      <p class="lead">Chaque point est une frise, placé à la date de sa découverte. Un trait relie deux frises quand la première découverte figure parmi les travaux qui précèdent la seconde. Survolez un point pour suivre sa lignée ; cliquez pour ouvrir sa frise.</p>
+      <p id="t-stats" class="t-stats"></p>
+      <label class="search">Trouver une frise dans l’arbre
+        <input id="tq" type="search" placeholder="Pile électrique, Internet, Vaccination…" autocomplete="off">
+      </label>
+      <p id="t-found" class="t-found" aria-live="polite"></p>
+    </header>
+    <div class="plate tree-plate" id="tplate">
+      <svg id="tree" class="tree" role="group" aria-label="Le grand arbre des frises"></svg>
+    </div>
+    <ul class="legend tree-legend" aria-label="Légende">
+      <li><span class="tk k-decouverte"></span>découverte</li>
+      <li><span class="tk k-invention"></span>invention</li>
+      <li><span class="tk k-service"></span>service</li>
+      <li><span class="tk big"></span>plus le point est gros, plus la découverte figure dans d’autres frises</li>
+    </ul>
+    <section id="t-alone" class="t-alone"></section>
+    <p class="caveat">Un trait ne prouve pas une influence : il dit seulement qu’une découverte, qui a sa propre frise, a été retenue parmi les travaux antérieurs d’une autre. Les frises qui partagent seulement des travaux plus anciens ne sont pas reliées ici.</p>
+    <details class="as-list"><summary>L’arbre en liste</summary><ol id="t-list"></ol></details>
   </section>
 
   <!-- une frise -->

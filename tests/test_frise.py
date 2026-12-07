@@ -166,7 +166,7 @@ class Frise(unittest.TestCase):
         p = self.page()
         p.goto(f"{BASE}apercu/#/g/emc2"); p.wait_for_selector("#svg .target")
         notice = p.locator("#notice").inner_text()                                 # proposition du paquet 2 (essai)
-        self.assertNotIn("non approuvé", notice); self.assertIn("Les références sont identifiées", notice)   # paquet 14 approuvé
+        self.assertNotIn("non approuvé", notice); self.assertIn("Les références sont identifiées", notice)   # paquet 15 approuvé
         self.assertEqual(p.locator("#svg .ms").count(), 16)                        # 16 jalons + la cible
         p.goto(f"{BASE}apercu/#/g/emc2/DEC023"); p.wait_for_selector("#card:not([hidden])")
         self.assertIn("Réserve", p.locator("#c-body .reserve").inner_text())
@@ -247,6 +247,42 @@ class Frise(unittest.TestCase):
         self.assertEqual(p.locator("#c-body").inner_text().count("influence attestée"), 2)
         p.screenshot(path=str(OUT / "frise_information.png"), full_page=True)
         self.assertEqual(p.errors, [])
+
+    def test_grand_arbre(self):
+        """Toutes les frises réelles une fois : reliées dans le dessin, ou seules dans la liste ; un trait = une
+        cible qui figure dans une autre frise ; survoler allume la lignée ; cliquer ouvre la frise."""
+        p = self.page()
+        p.goto(BASE); p.wait_for_selector("#catalog .entries a")
+        p.click(".tree-cta a"); p.wait_for_selector("#tree .node")
+        drawn = p.eval_on_selector_all("#tree .node", "els => els.map(e => e.dataset.id)")
+        alone = p.eval_on_selector_all("#t-alone li", "els => els.map(e => e.dataset.id)")
+        reel = p.evaluate("""async () => { const d = await (await fetch('data/genealogies.json')).json();
+            const g = d.genealogies.filter(x => x.status !== 'fictif'), of = {};
+            for (const x of g) of[x.target] = x.id;
+            const e = new Set();
+            for (const x of g) for (const b of x.branches) for (const m of b.milestones) if (of[m] && of[m] !== x.id) e.add(of[m] + '>' + x.id);
+            return { ids: g.map(x => x.id), edges: [...e] }; }""")
+        self.assertEqual(sorted(drawn + alone), sorted(reel["ids"]))             # chaque frise réelle une fois, aucune fictive
+        self.assertFalse(set(drawn) & set(alone))
+        edges = p.eval_on_selector_all("#tree .edge", "els => els.map(e => e.dataset.a + '>' + e.dataset.b)")
+        self.assertEqual(sorted(edges), sorted(reel["edges"]))                    # aucun trait déduit
+        linked = {x for e in edges for x in e.split(">")}
+        self.assertEqual(linked, set(drawn))                                      # dessinée = reliée
+        p.hover('#tree .node[data-id="pile"]')
+        self.assertIn("lit", p.get_attribute("#tree", "class"))
+        on = set(p.eval_on_selector_all("#tree .node.on", "els => els.map(e => e.dataset.id)"))
+        self.assertIn("pile", on); self.assertIn("telegraphe", on)
+        self.assertNotIn("adn", on)
+        p.fill("#tq", "zzzz")
+        self.assertIn("Aucune frise", p.inner_text("#t-found"))
+        p.fill("#tq", "")
+        p.click('#tree .node[data-id="pile"]')
+        p.wait_for_function("location.hash === '#/g/pile'"); p.wait_for_selector("#svg .target")
+        self.assertTrue(p.locator("#arbre").is_hidden())
+        p.click(".top .to-tree"); p.wait_for_selector("#tree .node")
+        self.assertEqual(p.title(), "Le grand arbre des frises")
+        self.assertEqual(p.errors, [])
+        p.screenshot(path=str(OUT / "arbre.png"), full_page=True)
 
     def test_aucun_innerHTML_ni_eval(self):
         src = Path("/g/site/app.js").read_text()

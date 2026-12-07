@@ -449,8 +449,199 @@
     $("g-rel").replaceChildren(...parts);
   }
 
+  // ---------- le grand arbre ----------
+  // Un trait A -> B quand la cible de la frise A figure parmi les travaux de la frise B (donnée éditoriale
+  // fournie, jamais déduite). Le temps va de gauche à droite, en échelle logarithmique depuis aujourd'hui.
+  function treeModel() {
+    if (S.tree) return S.tree;
+    const gs = S.data.genealogies.filter((g) => g.status !== "fictif");
+    const up = new Map(gs.map((g) => [g.id, new Set()])), down = new Map(gs.map((g) => [g.id, new Set()]));
+    for (const g of gs) for (const b of g.branches) for (const id of b.milestones) {
+      const o = S.gOf[id];
+      if (o && o !== g && o.status !== "fictif") { up.get(g.id).add(o.id); down.get(o.id).add(g.id); }
+    }
+    // lignées : composantes reliées par ces traits ; la plus grande en haut, les frises seules à part
+    const comp = new Map(), comps = [];
+    for (const g of gs) {
+      if (comp.has(g.id)) continue;
+      const c = [], st = [g.id];
+      while (st.length) {
+        const n = st.pop(); if (comp.has(n)) continue;
+        comp.set(n, comps.length); c.push(n); st.push(...up.get(n), ...down.get(n));
+      }
+      comps.push(c);
+    }
+    const byId = new Map(gs.map((g) => [g.id, g]));
+    const yr = (id) => dec(byId.get(id).target_date);
+    const lines = comps.filter((c) => c.length > 1).sort((a, b) => b.length - a.length || Math.min(...a.map(yr)) - Math.min(...b.map(yr)));
+    const alone = comps.filter((c) => c.length === 1).map((c) => c[0]).sort((a, b) => yr(a) - yr(b));
+    S.tree = { gs, byId, up, down, lines, alone, yr };
+    return S.tree;
+  }
+  const NOW = 2025, TC = 30;         // décalage de l'échelle log : les années récentes restent lisibles
+  function treeLayout() {
+    const T = treeModel(), drawn = T.lines.flat();
+    const W = Math.max(960, ($("tplate").clientWidth || 1240) - 2), L = 30, R = 190, ROW = 21, TOP = 44;
+    const tmax = NOW - Math.min(...drawn.map(T.yr));
+    const lo = Math.log(TC), hi = Math.log(tmax + TC);
+    const x = (y) => L + ((hi - Math.log(Math.max(0, NOW - y) + TC)) / (hi - lo)) * (W - L - R);
+    const P = new Map();               // id -> { x, row, w, label }
+    const label = (g) => shortLabel(g.title, 30);
+    const extent = (id) => { const p = P.get(id); return [p.x - 8, p.x + 10 + p.w]; };
+    let base = 0;
+    const band = (ids, near) => {     // rangées occupées : intervalles par rangée
+      const occ = [];
+      const free = (r, a, z) => !(occ[r] ||= []).some(([u, v]) => a < v && u < z);
+      for (const id of [...ids].sort((a, b) => T.yr(a) - T.yr(b))) {
+        const g = T.byId.get(id), lab = label(g), w = lab.length * 6.6;
+        P.set(id, { x: x(T.yr(id)), w, label: lab });
+        const [a, z] = extent(id);
+        const ps = near ? [...T.up.get(id)].filter((u) => P.has(u)).map((u) => P.get(u).row - base) : [];
+        const want = ps.length ? Math.round(ps.reduce((s, v) => s + v, 0) / ps.length) : 0;
+        let r = null;
+        for (let k = 0; k < 400 && r === null; k++) {
+          const c = want + (k % 2 ? Math.ceil(k / 2) : -Math.ceil(k / 2));
+          if (c >= 0 && free(c, a, z)) r = c;
+        }
+        occ[r].push([a, z]); P.get(id).row = base + r;
+      }
+      base += occ.length;
+    };
+    // grandes lignées : une bande chacune ; les petites partagent une même bande, leurs traits restent courts
+    const big = T.lines.filter((c) => c.length > 6), small = T.lines.filter((c) => c.length <= 6);
+    for (const c of big) { band(c, true); base += 1; }
+    if (small.length) band(small.flat(), true);
+    for (const p of P.values()) p.y = TOP + p.row * ROW;
+    const H = TOP + base * ROW + 40;
+    return { W, H, x, P, tmax };
+  }
+
+  function lineage(id) {             // ancêtres et descendants, par les traits seulement
+    const T = treeModel(), seen = new Set([id]);
+    for (const dir of [T.up, T.down]) {
+      const st = [id];
+      while (st.length) for (const n of dir.get(st.pop())) if (!seen.has(n)) { seen.add(n); st.push(n); }
+    }
+    return seen;
+  }
+
+  function renderTree() {
+    const T = treeModel(), Ly = treeLayout(), svg = $("tree");
+    S.treeLy = Ly;
+    svg.setAttribute("viewBox", `0 0 ${Ly.W} ${Ly.H}`);
+    svg.setAttribute("width", Ly.W); svg.setAttribute("height", Ly.H);
+    const root = s("g", {});
+    // graduations : années
+    const ticks = [-300, 0, 500, 1000, 1500, 1600, 1700, 1800, 1850, 1900, 1950, 1975, 2000];
+    let lastX = -1e9;
+    for (const t of ticks) {
+      if (NOW - t > Ly.tmax + 1) continue;
+      const tx = Ly.x(t); if (tx - lastX < 46) continue; lastX = tx;
+      root.append(s("line", { class: "tick", x1: tx, x2: tx, y1: 30, y2: Ly.H - 30 }));
+      root.append(s("text", { class: "tick-b", x: tx, y: 20, "text-anchor": "middle" }, t < 0 ? `${-t} av. J.-C.` : t));
+      root.append(s("text", { class: "tick-b", x: tx, y: Ly.H - 12, "text-anchor": "middle" }, t < 0 ? `${-t} av. J.-C.` : t));
+    }
+    // traits, puis points : chaque trait part de la découverte la plus ancienne et arrive à la frise qui la contient
+    const edges = s("g", { class: "edges" }), nodes = s("g", { class: "nodes" });
+    for (const [b, ups] of T.up) for (const a of ups) {
+      const p = Ly.P.get(a), q = Ly.P.get(b), dx = Math.max(24, (q.x - p.x) * 0.55);
+      edges.append(s("path", { class: "edge", "data-a": a, "data-b": b,
+        d: `M${p.x},${p.y} C${p.x + dx},${p.y} ${q.x - dx},${q.y} ${q.x},${q.y}` }));
+    }
+    for (const id of T.lines.flat()) {
+      const g = T.byId.get(id), p = Ly.P.get(g.id), n = T.down.get(g.id).size, k = KIND[g.kind] ? g.kind : "decouverte";
+      const up = T.up.get(g.id).size;
+      const el = s("a", { class: `node k-${k}`, href: `#/g/${g.id}`, "data-id": g.id,
+        "aria-label": `${g.title}, ${yearTxt(M(g.target).date)}. ${n ? `Figure dans ${n} autre${n > 1 ? "s" : ""} frise${n > 1 ? "s" : ""}. ` : ""}${up ? `Remonte à ${up} frise${up > 1 ? "s" : ""}.` : ""}` });
+      el.append(s("circle", { cx: p.x, cy: p.y, r: 3.6 + 1.5 * Math.sqrt(n) }));
+      el.append(s("text", { x: p.x + 7 + 1.5 * Math.sqrt(n), y: p.y + 4 }, p.label));
+      el.addEventListener("mouseenter", () => lightTree(lineage(g.id), g.id));
+      el.addEventListener("focus", () => lightTree(lineage(g.id), g.id));
+      el.addEventListener("mouseleave", () => lightTree(S.treeQuery));
+      el.addEventListener("blur", () => lightTree(S.treeQuery));
+      nodes.append(el);
+    }
+    root.append(edges, nodes);
+    svg.replaceChildren(root);
+    const nl = T.lines.reduce((a, c) => a + c.length, 0);
+    $("t-stats").textContent = `${T.gs.length} frises. ${nl} sont reliées en ${T.lines.length} lignée${T.lines.length > 1 ? "s" : ""}, la plus grande en compte ${T.lines[0] ? T.lines[0].length : 0} ; ${T.alone.length} restent seules pour l’instant.`;
+    renderAlone();
+    renderTreeList();
+    searchTree();
+  }
+
+  // frises seules : aucune ne figure dans une autre ; listées par époque sous le dessin
+  function renderAlone() {
+    const T = treeModel(), eras = [["Avant 1800", -1e9, 1800], ["De 1800 à 1899", 1800, 1900], ["De 1900 à 1949", 1900, 1950], ["Depuis 1950", 1950, 1e9]];
+    $("t-alone").replaceChildren(
+      h("h2", {}, `Frises encore seules (${T.alone.length})`),
+      h("p", { class: "caveat" }, "Leur découverte ne figure dans aucune autre frise, et aucun de leurs travaux n’a sa propre frise. Elles se relieront à l’arbre quand de nouvelles frises les rejoindront."),
+      h("div", { class: "eras" }, eras.map(([lab, a, z]) => {
+        const ids = T.alone.filter((id) => T.yr(id) >= a && T.yr(id) < z);
+        return ids.length ? h("section", {}, h("h3", {}, lab), h("ul", {}, ids.map((id) => {
+          const g = T.byId.get(id);
+          return h("li", { class: `k-${KIND[g.kind] ? g.kind : "decouverte"}`, "data-id": id },
+            h("span", { class: "yr" }, yearTxt(M(g.target).date)), h("a", { href: `#/g/${id}` }, g.title));
+        }))) : null;
+      })));
+  }
+
+  // allume une lignée (ou les résultats d'une recherche) et éteint le reste ; null rallume tout
+  function lightTree(set, hot) {
+    const svg = $("tree");
+    svg.classList.toggle("lit", !!set);
+    for (const el of svg.querySelectorAll(".node")) {
+      el.classList.toggle("on", !!set && set.has(el.dataset.id));
+      el.classList.toggle("hot", el.dataset.id === hot);
+    }
+    for (const el of svg.querySelectorAll(".edge")) el.classList.toggle("on", !!set && set.has(el.dataset.a) && set.has(el.dataset.b));
+    for (const el of $("t-alone").querySelectorAll("li")) el.classList.toggle("on", !!set && set.has(el.dataset.id));
+    $("t-alone").classList.toggle("lit", !!set);
+  }
+
+  function searchTree() {
+    const q = norm($("tq").value.trim()), T = treeModel();
+    if (!q) { S.treeQuery = null; $("t-found").textContent = ""; lightTree(null); return; }
+    const hits = T.gs.filter((g) => norm([g.title, g.discipline, M(g.target).label, M(g.target).authors.join(" ")].join(" ")).includes(q));
+    const set = new Set();
+    for (const g of hits) for (const i of lineage(g.id)) set.add(i);
+    S.treeQuery = hits.length ? set : null;
+    lightTree(S.treeQuery, hits.length === 1 ? hits[0].id : null);
+    $("t-found").textContent = !hits.length ? "Aucune frise ne correspond. Essayez un nom, une discipline ou un auteur."
+      : `${hits.length} frise${hits.length > 1 ? "s" : ""} trouvée${hits.length > 1 ? "s" : ""}, avec ${hits.length > 1 ? "leurs lignées" : "sa lignée"} : ${hits.slice(0, 4).map((g) => g.title).join(", ")}${hits.length > 4 ? "…" : ""}.`;
+    const p = hits.map((g) => S.treeLy.P.get(g.id)).find(Boolean);
+    if (!p && hits.length) $("t-alone").querySelector(`li[data-id="${hits[0].id}"]`).scrollIntoView({ block: "center" });
+    if (p) {                          // amène le premier résultat dessiné dans la vue
+      const pl = $("tplate");
+      pl.scrollTo({ left: Math.max(0, p.x - pl.clientWidth / 2), behavior: "auto" });
+      const top = pl.getBoundingClientRect().top + window.scrollY + p.y - window.innerHeight / 2;
+      if (Math.abs(window.scrollY - top) > window.innerHeight / 3) window.scrollTo({ top: Math.max(0, top) });
+    }
+  }
+
+  function renderTreeList() {
+    const T = treeModel(), item = (id) => {
+      const g = T.byId.get(id), ups = [...T.up.get(id)].map((u) => T.byId.get(u));
+      return h("li", {}, h("a", { href: `#/g/${id}` }, g.title), ` (${yearTxt(M(g.target).date)})`,
+        ups.length ? h("span", { class: "meta" }, ` remonte à ${ups.map((u) => u.title).join(", ")}`) : null);
+    };
+    $("t-list").replaceChildren(
+      ...T.lines.map((c, i) => h("li", {}, `Lignée ${i + 1}, ${c.length} frises`,
+        h("ol", {}, [...c].sort((a, b) => T.yr(a) - T.yr(b)).map(item)))),
+      h("li", {}, `Frises seules, ${T.alone.length}`, h("ol", {}, T.alone.map(item))));
+  }
+
   // ---------- navigation ----------
   function route() {
+    if (location.hash === "#/arbre") {
+      S.g = null; S.sel = null; S.trail = [];
+      for (const k of ["home", "frise", "card", "trail"]) $(k).hidden = true;
+      $("arbre").hidden = false;
+      document.title = "Le grand arbre des frises";
+      renderTree();
+      return;
+    }
+    $("arbre").hidden = true;
     const m = location.hash.match(/^#\/g\/([\w-]+)(?:\/([\w-]+))?$/);
     const g = m && S.data.genealogies.find((x) => x.id === m[1]);
     if (!g) {
@@ -509,7 +700,8 @@
     $("c-close").addEventListener("click", () => { location.hash = `#/g/${S.g.id}`; });
     document.addEventListener("keydown", (e) => { if (e.key === "Escape" && S.sel) $("c-close").click(); });
     bindView();
-    let t; window.addEventListener("resize", () => { clearTimeout(t); t = setTimeout(() => S.g && renderFrise(), 150); });
+    $("tq").addEventListener("input", searchTree);
+    let t; window.addEventListener("resize", () => { clearTimeout(t); t = setTimeout(() => { if (S.g) renderFrise(); else if (!$("arbre").hidden) renderTree(); }, 150); });
     window.addEventListener("hashchange", route);
     route();
   }

@@ -175,3 +175,49 @@ main { padding: 0 clamp(1rem, 3vw, 2.4rem) 2rem; }
 .kinds button:hover b, .kinds button[aria-pressed="true"] b { text-decoration: underline; text-underline-offset: .2em; }
 .kinds button:focus-visible { outline: 2px solid var(--k); outline-offset: 3px; }
 .kinds li.off { opacity: .45; }
+
+/* le grand arbre : toutes les frises sur un même axe du temps ; la lignée survolée s'allume, le reste s'efface */
+.top .to-tree { font: 15px var(--sans); color: var(--ink); text-decoration: none; border-bottom: 1.5px solid var(--rule); padding-bottom: 1px; }
+.top .to-tree:hover { border-color: var(--ink); }
+.tree-cta { margin: -.6rem 0 1.4rem; font: 16px var(--sans); }
+.tree-cta a { color: var(--ink); text-decoration-color: var(--rule); text-decoration-thickness: 1.5px; }
+.tree-cta a:hover { text-decoration-color: var(--ink); }
+.tree-head h1 { font-weight: 400; font-size: clamp(2rem, 5vw, 3.6rem); line-height: 1.06; letter-spacing: -.015em; margin: 1.6rem 0 .6rem; }
+.tree-head .lead { max-width: 62ch; margin-bottom: .7rem; }
+.t-stats { font: 14px/1.45 var(--sans); color: var(--muted); margin: 0 0 1.2rem; max-width: 72ch; }
+.t-found { font: 14px/1.45 var(--sans); color: var(--ink); margin: .45rem 0 .9rem; min-height: 1.45em; max-width: 80ch; }
+.tree-plate { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.tree { display: block; font-family: var(--sans); }
+.tree .edge { fill: none; stroke: var(--ink); stroke-width: 1.1; opacity: .26; }
+.tree .node { cursor: pointer; }
+.tree .node circle { fill: var(--k, var(--ink)); stroke: var(--sheet); stroke-width: 1.5; }
+.tree .node text { font-size: 12px; fill: var(--ink); paint-order: stroke; stroke: var(--sheet); stroke-width: 3.5px; stroke-linejoin: round; }
+.tree .node:hover text, .tree .node:focus-visible text, .tree .node.hot text { text-decoration: underline; text-decoration-thickness: 1.5px; }
+.tree .node:focus { outline: none; }
+.tree .node:focus-visible circle { stroke: var(--accent); stroke-width: 3; }
+.tree.lit .edge { opacity: .07; }
+.tree.lit .edge.on { opacity: .95; stroke-width: 1.8; }
+.tree.lit .node { opacity: .22; }
+.tree.lit .node.on { opacity: 1; }
+.tree.lit .node.on text { font-weight: 600; }
+.tree.lit .node.hot circle { stroke: var(--ink); stroke-width: 2.5; }
+@media (prefers-reduced-motion: no-preference) {
+  .tree .edge, .tree .node { transition: opacity .16s ease-out; }
+}
+.tree-legend .tk { display: inline-block; width: 11px; height: 11px; border-radius: 50%; margin-right: .45rem; vertical-align: -1px; background: var(--k, var(--ink)); }
+.tree-legend .tk.big { width: 17px; height: 17px; vertical-align: -4px; background: none; border: 1.5px solid var(--muted); }
+#t-list > li { margin: .6rem 0; }
+#t-list ol { margin: .2rem 0 0; }
+#t-list .meta { color: var(--muted); }
+.t-alone { margin: 2.2rem 0 1rem; }
+.t-alone h2 { font-weight: 400; font-size: 1.6rem; line-height: 1.2; margin: 0 0 .2rem; }
+.t-alone .caveat { margin: 0 0 1rem; }
+.eras { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 1rem 2.4rem; }
+.eras h3 { font: 600 14px var(--sans); color: var(--muted); margin: 0 0 .4rem; padding-bottom: .3rem; border-bottom: 1px solid var(--rule); }
+.eras ul { list-style: none; margin: 0; padding: 0; font: 14px/1.35 var(--sans); }
+.eras li { display: grid; grid-template-columns: 3.6rem 1fr; gap: .5rem; padding: .18rem 0 .18rem .55rem; box-shadow: inset 3px 0 0 var(--k, var(--rule)); }
+.eras .yr { color: var(--muted); font-variant-numeric: tabular-nums; text-align: right; }
+.eras a { color: var(--ink); text-decoration: none; }
+.eras a:hover { text-decoration: underline; }
+.t-alone.lit li { opacity: .3; }
+.t-alone.lit li.on { opacity: 1; font-weight: 600; }
