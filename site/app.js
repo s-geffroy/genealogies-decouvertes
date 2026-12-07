@@ -13,7 +13,7 @@
   };
   const STRENGTH = { dependance: 3, influence: 3, rapprochement: 2, contradiction: 2, anteriorite: 1 };
   const C = 0.25;                       // décalage de l'échelle log : 3 mois
-  const S = { data: null, gOf: {}, inG: {}, g: null, sel: null, view: { k: 1, x: 0, y: 0 }, W: 0, H: 0, trail: [] };
+  const S = { kind: null, data: null, gOf: {}, inG: {}, g: null, sel: null, view: { k: 1, x: 0, y: 0 }, W: 0, H: 0, trail: [] };
 
   // ---------- utilitaires ----------
   function h(tag, attrs, ...kids) {
@@ -134,9 +134,12 @@
       const t = M(g.target);
       return !q || norm([g.title, g.question, g.discipline, t.label, t.authors.join(" "), t.date.year].join(" ")).includes(q);
     };
-    const real = S.data.genealogies.filter((g) => g.status !== "fictif" && match(g)).sort(byDate);
+    const kindOf = (g) => (KIND[g.kind] ? g.kind : "decouverte");
+    const found = S.data.genealogies.filter((g) => g.status !== "fictif" && match(g)).sort(byDate);
+    const kind = found.some((g) => kindOf(g) === S.kind) ? S.kind : null;   // filtre sans résultat dans la recherche : ignoré
+    const real = found.filter((g) => !kind || kindOf(g) === kind);
     const shared = Math.max(...S.data.genealogies.filter((g) => g.status !== "fictif").map(spanOf));   // profondeurs comparables
-    const demo = S.data.genealogies.filter((g) => g.status === "fictif" && match(g)).sort(byDate);
+    const demo = kind ? [] : S.data.genealogies.filter((g) => g.status === "fictif" && match(g)).sort(byDate);
     const entry = (g) => {
       const t = M(g.target);
       return h("li", { class: g.status === "fictif" ? "fictive" : `k-${KIND[g.kind] ? g.kind : "decouverte"}` },
@@ -148,12 +151,17 @@
         signature(g, 720, 44, g.status === "fictif" ? 0 : shared));
     };
     const parts = [];
-    if (real.length) {
-      const n = (k) => real.filter((g) => (KIND[g.kind] ? g.kind : "decouverte") === k).length;
-      parts.push(h("ul", { class: "kinds", "aria-label": "Catégories" }, Object.keys(KIND).filter(n).map((k) =>
-        h("li", { class: `k-${k}` }, h("span", { class: "sw", "aria-hidden": "true" }), h("b", {}, `${KIND[k]}s`), ` ${n(k)}`))));
-      parts.push(h("ul", { class: "entries" }, real.map(entry)));
+    if (found.length) {                       // légende : filtre par catégorie (un clic de plus le retire)
+      const n = (k) => found.filter((g) => kindOf(g) === k).length;
+      parts.push(h("ul", { class: "kinds", "aria-label": "Filtrer par catégorie" }, Object.keys(KIND).filter(n).map((k) => {
+        const b = h("button", { type: "button", "aria-pressed": String(kind === k),
+                               title: kind === k ? "Afficher toutes les catégories" : `N'afficher que les ${KIND[k].toLowerCase()}s` },
+          h("span", { class: "sw", "aria-hidden": "true" }), h("b", {}, `${KIND[k]}s`), ` ${n(k)}`);
+        b.addEventListener("click", () => { S.kind = S.kind === k ? null : k; renderHome(); });
+        return h("li", { class: `k-${k}${kind && kind !== k ? " off" : ""}` }, b);
+      })));
     }
+    if (real.length) parts.push(h("ul", { class: "entries" }, real.map(entry)));
     if (demo.length) parts.push(h("section", { class: "group" }, h("h2", {}, "Démonstrations du moteur (données fictives)"), h("ul", { class: "entries" }, demo.map(entry))));
     $("catalog").replaceChildren(...(parts.length ? parts
       : [h("p", { class: "empty" }, "Aucune frise ne correspond à cette recherche. Essayez un nom, une discipline ou une année.")]));

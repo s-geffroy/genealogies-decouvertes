@@ -166,7 +166,7 @@ class Frise(unittest.TestCase):
         p = self.page()
         p.goto(f"{BASE}apercu/#/g/emc2"); p.wait_for_selector("#svg .target")
         notice = p.locator("#notice").inner_text()                                 # proposition du paquet 2 (essai)
-        self.assertNotIn("non approuvé", notice); self.assertIn("Les références sont identifiées", notice)   # paquet 11 approuvé
+        self.assertNotIn("non approuvé", notice); self.assertIn("Les références sont identifiées", notice)   # paquet 12 approuvé
         self.assertEqual(p.locator("#svg .ms").count(), 16)                        # 16 jalons + la cible
         p.goto(f"{BASE}apercu/#/g/emc2/DEC023"); p.wait_for_selector("#card:not([hidden])")
         self.assertIn("Réserve", p.locator("#c-body .reserve").inner_text())

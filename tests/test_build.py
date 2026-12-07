@@ -24,10 +24,11 @@ DEC8 = "/curation/lots/lot08_telephone"
 DEC9 = "/curation/lots/lot09_transistor"
 DEC10 = "/curation/lots/lot10_television"
 DEC11_13 = ["/curation/lots/lot11_telephone_portable", "/curation/lots/lot12_stylo_bille", "/curation/lots/lot13_briquet",
-            "/curation/lots/lot14_theorie_germes", "/curation/lots/lot15_gps", "/curation/lots/lot16_rayons_x", "/curation/lots/lot17_structure_atome", "/curation/lots/lot18_tableau_periodique", "/curation/lots/lot19_laser", "/curation/lots/lot20_radio", "/curation/lots/lot21_photographie", "/curation/lots/lot22_ampoule", "/curation/lots/lot23_web", "/curation/lots/lot24_moteur_recherche", "/curation/lots/lot25_wikipedia", "/curation/lots/lot26_netflix", "/curation/lots/lot27_spotify", "/curation/lots/lot28_deezer", "/curation/lots/lot29_ordinateur", "/curation/lots/lot30_circuit_integre", "/curation/lots/lot31_internet", "/curation/lots/lot32_radioactivite", "/curation/lots/lot33_mecanique_quantique", "/curation/lots/lot34_fission", "/curation/lots/lot35_cinema", "/curation/lots/lot36_enregistrement_sonore", "/curation/lots/lot37_avion", "/curation/lots/lot38_satellite", "/curation/lots/lot39_irm", "/curation/lots/lot40_groupes_sanguins", "/curation/lots/lot41_insuline", "/curation/lots/lot42_courriel", "/curation/lots/lot43_youtube", "/curation/lots/lot44_smartphone", "/curation/lots/lot45_pile", "/curation/lots/lot46_telegraphe", "/curation/lots/lot47_cellule", "/curation/lots/lot48_photosynthese", "/curation/lots/lot49_anesthesie", "/curation/lots/lot50_automobile", "/curation/lots/lot51_vitamines", "/curation/lots/lot52_tectonique", "/curation/lots/lot53_heliocentrisme", "/curation/lots/lot54_telescope", "/curation/lots/lot55_energie", "/curation/lots/lot56_electron", "/curation/lots/lot57_supraconductivite", "/curation/lots/lot58_radar", "/curation/lots/lot59_trous_noirs", "/curation/lots/lot60_ondes_gravitationnelles", "/curation/lots/lot61_neutron", "/curation/lots/lot62_positon", "/curation/lots/lot63_pcr", "/curation/lots/lot64_crispr", "/curation/lots/lot65_fibre_optique", "/curation/lots/lot66_pulsar", "/curation/lots/lot67_quarks", "/curation/lots/lot68_plastique", "/curation/lots/lot69_fond_cosmologique", "/curation/lots/lot70_exoplanete", "/curation/lots/lot71_higgs", "/curation/lots/lot72_code_genetique", "/curation/lots/lot73_clonage", "/curation/lots/lot74_cellules_ips", "/curation/lots/lot75_trou_ozone", "/curation/lots/lot76_effet_de_serre", "/curation/lots/lot77_helice_alpha", "/curation/lots/lot78_influx_nerveux", "/curation/lots/lot79_vaccin_arn", "/curation/lots/lot80_batterie_lithium", "/curation/lots/lot81_led_bleue", "/curation/lots/lot82_energie_noire", "/curation/lots/lot83_matiere_noire", "/curation/lots/lot84_neutrino", "/curation/lots/lot85_microscope_electronique", "/curation/lots/lot86_holographie", "/curation/lots/lot87_streptomycine", "/curation/lots/lot88_vaccin_polio", "/curation/lots/lot89_genome_humain", "/curation/lots/lot90_dynamo", "/curation/lots/lot91_radioastronomie", "/curation/lots/lot92_greffe_rein", "/curation/lots/lot93_verre", "/curation/lots/lot94_beton", "/curation/lots/lot95_acier", "/curation/lots/lot96_ascenseur", "/curation/lots/lot97_eau_potable", "/curation/lots/lot98_tout_a_legout", "/curation/lots/lot99_chasse_eau", "/curation/lots/lot100_savon", "/curation/lots/lot101_machine_a_coudre", "/curation/lots/lot102_lave_linge", "/curation/lots/lot103_nylon", "/curation/lots/lot104_fermeture_eclair", "/curation/lots/lot105_conserve", "/curation/lots/lot106_engrais_azotes", "/curation/lots/lot107_refrigerateur", "/curation/lots/lot108_lessive", "/curation/lots/lot109_horloge", "/curation/lots/lot110_fuseaux_horaires", "/curation/lots/lot111_calendrier", "/curation/lots/lot112_courant_alternatif", "/curation/lots/lot113_systeme_metrique", "/curation/lots/lot114_billet_de_banque", "/curation/lots/lot115_assurance", "/curation/lots/lot116_securite_sociale", "/curation/lots/lot117_surgeles", "/curation/lots/lot118_micro_ondes", "/curation/lots/lot119_aluminium", "/curation/lots/lot120_code_barres", "/curation/lots/lot121_sucre", "/curation/lots/lot122_rasoir", "/curation/lots/lot123_papier", "/curation/lots/lot124_dentifrice", "/curation/lots/lot125_metro", "/curation/lots/lot126_feux_signalisation", "/curation/lots/lot127_machine_a_ecrire", "/curation/lots/lot128_carte_a_puce", "/curation/lots/lot129_pneumatique", "/curation/lots/lot130_bicyclette", "/curation/lots/lot131_raffinage_petrole", "/curation/lots/lot132_moteur_electrique", "/curation/lots/lot133_jeu_video", "/curation/lots/lot134_photo_numerique", "/curation/lots/lot135_panneau_solaire", "/curation/lots/lot136_climatisation", "/curation/lots/lot137_serrure", "/curation/lots/lot138_aspirateur", "/curation/lots/lot139_aspirine", "/curation/lots/lot140_lunettes", "/curation/lots/lot141_lave_vaisselle", "/curation/lots/lot142_cafe", "/curation/lots/lot143_cuisiniere", "/curation/lots/lot144_chauffe_eau", "/curation/lots/lot145_stethoscope", "/curation/lots/lot146_thermometre", "/curation/lots/lot147_contraception", "/curation/lots/lot148_pansement", "/curation/lots/lot149_preservatif", "/curation/lots/lot150_javel", "/curation/lots/lot151_fer_a_repasser", "/curation/lots/lot152_tissage", "/curation/lots/lot153_crayon", "/curation/lots/lot154_poste", "/curation/lots/lot155_presse_quotidienne", "/curation/lots/lot156_photocopieur", "/curation/lots/lot157_chauffage_central", "/curation/lots/lot158_biere", "/curation/lots/lot159_sodas", "/curation/lots/lot160_couches", "/curation/lots/lot161_monnaie", "/curation/lots/lot162_banque_cheque", "/curation/lots/lot163_code_route", "/curation/lots/lot164_sport", "/curation/lots/lot165_cigarette", "/curation/lots/lot166_cosmetiques", "/curation/lots/lot167_jouets", "/curation/lots/lot168_meuble_kit", "/curation/lots/lot169_tourisme", "/curation/lots/lot170_loterie", "/curation/lots/lot171_gaz_naturel", "/curation/lots/lot172_recyclage", "/curation/lots/lot173_restaurant", "/curation/lots/lot174_chaine_froid", "/curation/lots/lot175_automat", "/curation/lots/lot176_liens"]
+            "/curation/lots/lot14_theorie_germes", "/curation/lots/lot15_gps", "/curation/lots/lot16_rayons_x", "/curation/lots/lot17_structure_atome", "/curation/lots/lot18_tableau_periodique", "/curation/lots/lot19_laser", "/curation/lots/lot20_radio", "/curation/lots/lot21_photographie", "/curation/lots/lot22_ampoule", "/curation/lots/lot23_web", "/curation/lots/lot24_moteur_recherche", "/curation/lots/lot25_wikipedia", "/curation/lots/lot26_netflix", "/curation/lots/lot27_spotify", "/curation/lots/lot28_deezer", "/curation/lots/lot29_ordinateur", "/curation/lots/lot30_circuit_integre", "/curation/lots/lot31_internet", "/curation/lots/lot32_radioactivite", "/curation/lots/lot33_mecanique_quantique", "/curation/lots/lot34_fission", "/curation/lots/lot35_cinema", "/curation/lots/lot36_enregistrement_sonore", "/curation/lots/lot37_avion", "/curation/lots/lot38_satellite", "/curation/lots/lot39_irm", "/curation/lots/lot40_groupes_sanguins", "/curation/lots/lot41_insuline", "/curation/lots/lot42_courriel", "/curation/lots/lot43_youtube", "/curation/lots/lot44_smartphone", "/curation/lots/lot45_pile", "/curation/lots/lot46_telegraphe", "/curation/lots/lot47_cellule", "/curation/lots/lot48_photosynthese", "/curation/lots/lot49_anesthesie", "/curation/lots/lot50_automobile", "/curation/lots/lot51_vitamines", "/curation/lots/lot52_tectonique", "/curation/lots/lot53_heliocentrisme", "/curation/lots/lot54_telescope", "/curation/lots/lot55_energie", "/curation/lots/lot56_electron", "/curation/lots/lot57_supraconductivite", "/curation/lots/lot58_radar", "/curation/lots/lot59_trous_noirs", "/curation/lots/lot60_ondes_gravitationnelles", "/curation/lots/lot61_neutron", "/curation/lots/lot62_positon", "/curation/lots/lot63_pcr", "/curation/lots/lot64_crispr", "/curation/lots/lot65_fibre_optique", "/curation/lots/lot66_pulsar", "/curation/lots/lot67_quarks", "/curation/lots/lot68_plastique", "/curation/lots/lot69_fond_cosmologique", "/curation/lots/lot70_exoplanete", "/curation/lots/lot71_higgs", "/curation/lots/lot72_code_genetique", "/curation/lots/lot73_clonage", "/curation/lots/lot74_cellules_ips", "/curation/lots/lot75_trou_ozone", "/curation/lots/lot76_effet_de_serre", "/curation/lots/lot77_helice_alpha", "/curation/lots/lot78_influx_nerveux", "/curation/lots/lot79_vaccin_arn", "/curation/lots/lot80_batterie_lithium", "/curation/lots/lot81_led_bleue", "/curation/lots/lot82_energie_noire", "/curation/lots/lot83_matiere_noire", "/curation/lots/lot84_neutrino", "/curation/lots/lot85_microscope_electronique", "/curation/lots/lot86_holographie", "/curation/lots/lot87_streptomycine", "/curation/lots/lot88_vaccin_polio", "/curation/lots/lot89_genome_humain", "/curation/lots/lot90_dynamo", "/curation/lots/lot91_radioastronomie", "/curation/lots/lot92_greffe_rein", "/curation/lots/lot93_verre", "/curation/lots/lot94_beton", "/curation/lots/lot95_acier", "/curation/lots/lot96_ascenseur", "/curation/lots/lot97_eau_potable", "/curation/lots/lot98_tout_a_legout", "/curation/lots/lot99_chasse_eau", "/curation/lots/lot100_savon", "/curation/lots/lot101_machine_a_coudre", "/curation/lots/lot102_lave_linge", "/curation/lots/lot103_nylon", "/curation/lots/lot104_fermeture_eclair", "/curation/lots/lot105_conserve", "/curation/lots/lot106_engrais_azotes", "/curation/lots/lot107_refrigerateur", "/curation/lots/lot108_lessive", "/curation/lots/lot109_horloge", "/curation/lots/lot110_fuseaux_horaires", "/curation/lots/lot111_calendrier", "/curation/lots/lot112_courant_alternatif", "/curation/lots/lot113_systeme_metrique", "/curation/lots/lot114_billet_de_banque", "/curation/lots/lot115_assurance", "/curation/lots/lot116_securite_sociale", "/curation/lots/lot117_surgeles", "/curation/lots/lot118_micro_ondes", "/curation/lots/lot119_aluminium", "/curation/lots/lot120_code_barres", "/curation/lots/lot121_sucre", "/curation/lots/lot122_rasoir", "/curation/lots/lot123_papier", "/curation/lots/lot124_dentifrice", "/curation/lots/lot125_metro", "/curation/lots/lot126_feux_signalisation", "/curation/lots/lot127_machine_a_ecrire", "/curation/lots/lot128_carte_a_puce", "/curation/lots/lot129_pneumatique", "/curation/lots/lot130_bicyclette", "/curation/lots/lot131_raffinage_petrole", "/curation/lots/lot132_moteur_electrique", "/curation/lots/lot133_jeu_video", "/curation/lots/lot134_photo_numerique", "/curation/lots/lot135_panneau_solaire", "/curation/lots/lot136_climatisation", "/curation/lots/lot137_serrure", "/curation/lots/lot138_aspirateur", "/curation/lots/lot139_aspirine", "/curation/lots/lot140_lunettes", "/curation/lots/lot141_lave_vaisselle", "/curation/lots/lot142_cafe", "/curation/lots/lot143_cuisiniere", "/curation/lots/lot144_chauffe_eau", "/curation/lots/lot145_stethoscope", "/curation/lots/lot146_thermometre", "/curation/lots/lot147_contraception", "/curation/lots/lot148_pansement", "/curation/lots/lot149_preservatif", "/curation/lots/lot150_javel", "/curation/lots/lot151_fer_a_repasser", "/curation/lots/lot152_tissage", "/curation/lots/lot153_crayon", "/curation/lots/lot154_poste", "/curation/lots/lot155_presse_quotidienne", "/curation/lots/lot156_photocopieur", "/curation/lots/lot157_chauffage_central", "/curation/lots/lot158_biere", "/curation/lots/lot159_sodas", "/curation/lots/lot160_couches", "/curation/lots/lot161_monnaie", "/curation/lots/lot162_banque_cheque", "/curation/lots/lot163_code_route", "/curation/lots/lot164_sport", "/curation/lots/lot165_cigarette", "/curation/lots/lot166_cosmetiques", "/curation/lots/lot167_jouets", "/curation/lots/lot168_meuble_kit", "/curation/lots/lot169_tourisme", "/curation/lots/lot170_loterie", "/curation/lots/lot171_gaz_naturel", "/curation/lots/lot172_recyclage", "/curation/lots/lot173_restaurant", "/curation/lots/lot174_chaine_froid", "/curation/lots/lot175_automat", "/curation/lots/lot176_liens", "/curation/lots/lot177_predecesseurs"]
 EMC2_V3 = "/curation/decision_publication_emc2_PROPOSITION_v3.json"
 EMC2_OK = "/curation/decision_publication_emc2_APPROVED.json"
-TOUTES = "/curation/decision_publication_paquet11_PROPOSITION.json"
+TOUTES = "/curation/decision_publication_paquet12_PROPOSITION.json"
+PAQUET11 = "/curation/decision_publication_paquet11_PROPOSITION.json"
 PAQUET10 = "/curation/decision_publication_paquet10_PROPOSITION.json"
 PAQUET9 = "/curation/decision_publication_paquet9_PROPOSITION.json"
 PAQUET8 = "/curation/decision_publication_paquet8_PROPOSITION.json"
@@ -50,6 +51,7 @@ PAQUET8_OK = "/curation/decision_publication_paquet8_APPROVED.json"
 PAQUET9_OK = "/curation/decision_publication_paquet9_APPROVED.json"
 PAQUET10_OK = "/curation/decision_publication_paquet10_APPROVED.json"
 PAQUET11_OK = "/curation/decision_publication_paquet11_APPROVED.json"
+PAQUET12_OK = "/curation/decision_publication_paquet12_APPROVED.json"
 DATES = "/specs/archives/dates_20261204_proposition.json"
 
 
@@ -65,13 +67,30 @@ def run(*extra, fixtures=True, mode="preview", recipes=None):
 
 
 
-AJOUTS_VALIDES = {"DL118"} | {f"DL{n}" for n in range(347, 380)}
+AJOUTS_VALIDES = {"DL118"} | {f"DL{n}" for n in range(347, 383)}
+JALONS_AJOUTES = {"DEC1153", "DEC1154", "DEC1155"}
 
 
 def sans_ajouts_valides(g):
     """Ajouts au contenu publié décidés par l'utilisateur après approbation : lien DL118 (Helmholtz -> Carnot, 2026-12-06) ;
-    liens DL347-DL379 attestés dans des frises publiées (autorisation de l'utilisateur du 2026-12-07)."""
-    return {**g, "links": [l for l in g["links"] if l["id"] not in AJOUTS_VALIDES]}
+    liens DL347-DL379 attestés dans des frises publiées (autorisation de l'utilisateur du 2026-12-07) ;
+    prédécesseurs DEC1153-DEC1155 cités par la cible de leur frise et leurs liens DL380-DL382 (accord du 2026-12-07)."""
+    branches = [{**b, "milestones": [m for m in b["milestones"] if m not in JALONS_AJOUTES]} for b in g["branches"]]
+    return {**g, "links": [l for l in g["links"] if l["id"] not in AJOUTS_VALIDES],
+            "branches": [b for b in branches if b["milestones"]]}
+
+
+def recettes_avant_ajouts():
+    """Recettes telles qu'approuvées avant l'ajout des prédécesseurs JALONS_AJOUTES : un paquet déjà approuvé
+    ne les nomme pas, et une frise trouée est refusée ; on le reconstruit donc avec ses recettes d'origine."""
+    d = Path(tempfile.mkdtemp())
+    for f in (G / "recipes").glob("*.json"):
+        r = json.loads(f.read_text())
+        if r.get("branches"):
+            bs = [{**b, "milestones": [m for m in b["milestones"] if m not in JALONS_AJOUTES]} for b in r["branches"]]
+            r["branches"] = [b for b in bs if b["milestones"]]
+        (d / f.name).write_text(json.dumps(r, ensure_ascii=False))
+    return d
 
 class Build(unittest.TestCase):
     @classmethod
@@ -367,7 +386,7 @@ class Lot04EtApercu(unittest.TestCase):
         self.assertEqual(ok["status"], "APPROVED")
         for k in ("genealogies", "objects", "wikipedia", "reserves", "verification", "scope_notice", "credit", "license"):
             self.assertEqual(ok[k], p[k], k)
-        code, d, _ = run("--decision", PAQUET1_OK, mode="publish", fixtures=False)
+        code, d, _ = run("--decision", PAQUET1_OK, mode="publish", fixtures=False, recipes=recettes_avant_ajouts())
         self.assertEqual((code, len(d["genealogies"])), (0, 21))
         _, d2, _ = run("--decision", TOUTES, "--trial", mode="publish", fixtures=False)
         g2 = {g["id"]: g for g in d2["genealogies"]}
@@ -384,7 +403,7 @@ class Lot04EtApercu(unittest.TestCase):
         fusion["objects"] = list(dict.fromkeys(fusion["objects"]))
         with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as f:
             json.dump(fusion, f)
-        code, d, _ = run("--decision", f.name, mode="publish", fixtures=False)
+        code, d, _ = run("--decision", f.name, mode="publish", fixtures=False, recipes=recettes_avant_ajouts())
         self.assertEqual((code, len(d["genealogies"])), (0, 41))
         _, d2, _ = run("--decision", TOUTES, "--trial", mode="publish", fixtures=False)
         g2 = {g["id"]: g for g in d2["genealogies"]}
@@ -395,7 +414,7 @@ class Lot04EtApercu(unittest.TestCase):
         self.assertEqual(ok["status"], "APPROVED")
         for k in ("genealogies", "objects", "wikipedia", "reserves", "verification", "scope_notice", "credit", "license"):
             self.assertEqual(ok[k], p[k], k)
-        code, d, _ = run("--decision", PAQUET3_OK, mode="publish", fixtures=False)
+        code, d, _ = run("--decision", PAQUET3_OK, mode="publish", fixtures=False, recipes=recettes_avant_ajouts())
         self.assertEqual((code, len(d["genealogies"])), (0, 97))
         _, d2, _ = run("--decision", TOUTES, "--trial", mode="publish", fixtures=False)
         g2 = {g["id"]: g for g in d2["genealogies"]}
@@ -406,7 +425,7 @@ class Lot04EtApercu(unittest.TestCase):
         self.assertEqual(ok["status"], "APPROVED")
         for k in ("genealogies", "objects", "wikipedia", "reserves", "verification", "scope_notice", "credit", "license"):
             self.assertEqual(ok[k], p[k], k)
-        code, d, _ = run("--decision", PAQUET4_OK, mode="publish", fixtures=False)
+        code, d, _ = run("--decision", PAQUET4_OK, mode="publish", fixtures=False, recipes=recettes_avant_ajouts())
         self.assertEqual((code, len(d["genealogies"])), (0, 153))
         _, d2, _ = run("--decision", TOUTES, "--trial", mode="publish", fixtures=False)
         g2 = {g["id"]: g for g in d2["genealogies"]}
@@ -417,7 +436,7 @@ class Lot04EtApercu(unittest.TestCase):
         self.assertEqual(ok["status"], "APPROVED")
         for k in ("genealogies", "objects", "wikipedia", "reserves", "verification", "scope_notice", "credit", "license"):
             self.assertEqual(ok[k], p[k], k)
-        code, d, _ = run("--decision", PAQUET5_OK, mode="publish", fixtures=False)
+        code, d, _ = run("--decision", PAQUET5_OK, mode="publish", fixtures=False, recipes=recettes_avant_ajouts())
         self.assertEqual((code, len(d["genealogies"])), (0, 161))
         _, d2, _ = run("--decision", TOUTES, "--trial", mode="publish", fixtures=False)
         g2 = {g["id"]: g for g in d2["genealogies"]}
@@ -428,7 +447,7 @@ class Lot04EtApercu(unittest.TestCase):
         self.assertEqual(ok["status"], "APPROVED")
         for k in ("genealogies", "objects", "wikipedia", "reserves", "verification", "scope_notice", "credit", "license"):
             self.assertEqual(ok[k], p[k], k)
-        code, d, _ = run("--decision", PAQUET6_OK, mode="publish", fixtures=False)
+        code, d, _ = run("--decision", PAQUET6_OK, mode="publish", fixtures=False, recipes=recettes_avant_ajouts())
         self.assertEqual((code, len(d["genealogies"])), (0, 169))
         _, d2, _ = run("--decision", TOUTES, "--trial", mode="publish", fixtures=False)
         g2 = {g["id"]: g for g in d2["genealogies"]}
@@ -439,7 +458,7 @@ class Lot04EtApercu(unittest.TestCase):
         self.assertEqual(ok["status"], "APPROVED")
         for k in ("genealogies", "objects", "wikipedia", "reserves", "verification", "scope_notice", "credit", "license"):
             self.assertEqual(ok[k], p[k], k)
-        code, d, _ = run("--decision", PAQUET7_OK, mode="publish", fixtures=False)
+        code, d, _ = run("--decision", PAQUET7_OK, mode="publish", fixtures=False, recipes=recettes_avant_ajouts())
         self.assertEqual((code, len(d["genealogies"])), (0, 177))
         _, d2, _ = run("--decision", TOUTES, "--trial", mode="publish", fixtures=False)
         g2 = {g["id"]: g for g in d2["genealogies"]}
@@ -450,7 +469,7 @@ class Lot04EtApercu(unittest.TestCase):
         self.assertEqual(ok["status"], "APPROVED")
         for k in ("genealogies", "objects", "wikipedia", "reserves", "verification", "scope_notice", "credit", "license"):
             self.assertEqual(ok[k], p[k], k)
-        code, d, _ = run("--decision", PAQUET8_OK, mode="publish", fixtures=False)
+        code, d, _ = run("--decision", PAQUET8_OK, mode="publish", fixtures=False, recipes=recettes_avant_ajouts())
         self.assertEqual((code, len(d["genealogies"])), (0, 186))
         _, d2, _ = run("--decision", TOUTES, "--trial", mode="publish", fixtures=False)
         g2 = {g["id"]: g for g in d2["genealogies"]}
@@ -461,7 +480,7 @@ class Lot04EtApercu(unittest.TestCase):
         self.assertEqual(ok["status"], "APPROVED")
         for k in ("genealogies", "objects", "wikipedia", "reserves", "verification", "scope_notice", "credit", "license"):
             self.assertEqual(ok[k], p[k], k)
-        code, d, _ = run("--decision", PAQUET9_OK, mode="publish", fixtures=False)
+        code, d, _ = run("--decision", PAQUET9_OK, mode="publish", fixtures=False, recipes=recettes_avant_ajouts())
         self.assertEqual((code, len(d["genealogies"])), (0, 188))
         _, d2, _ = run("--decision", TOUTES, "--trial", mode="publish", fixtures=False)
         g2 = {g["id"]: g for g in d2["genealogies"]}
@@ -472,18 +491,29 @@ class Lot04EtApercu(unittest.TestCase):
         self.assertEqual(ok["status"], "APPROVED")
         for k in ("genealogies", "objects", "wikipedia", "reserves", "verification", "scope_notice", "credit", "license"):
             self.assertEqual(ok[k], p[k], k)
-        code, d, _ = run("--decision", PAQUET10_OK, mode="publish", fixtures=False)
+        code, d, _ = run("--decision", PAQUET10_OK, mode="publish", fixtures=False, recipes=recettes_avant_ajouts())
         self.assertEqual((code, len(d["genealogies"])), (0, 188))
         _, d2, _ = run("--decision", TOUTES, "--trial", mode="publish", fixtures=False)
         g2 = {g["id"]: g for g in d2["genealogies"]}
         self.assertEqual([sans_ajouts_valides(g) for g in d["genealogies"]], [sans_ajouts_valides(g2[g["id"]]) for g in d["genealogies"]])   # paquet 11 n'altère pas le paquet 10
 
     def test_paquet11_approuve_identique_a_la_proposition(self):
-        p, ok = json.loads(Path(TOUTES).read_text()), json.loads(Path(PAQUET11_OK).read_text())
+        p, ok = json.loads(Path(PAQUET11).read_text()), json.loads(Path(PAQUET11_OK).read_text())
         self.assertEqual(ok["status"], "APPROVED")
         for k in ("genealogies", "objects", "wikipedia", "reserves", "verification", "scope_notice", "credit", "license"):
             self.assertEqual(ok[k], p[k], k)
-        code, d, _ = run("--decision", PAQUET11_OK, mode="publish", fixtures=False)
+        code, d, _ = run("--decision", PAQUET11_OK, mode="publish", fixtures=False, recipes=recettes_avant_ajouts())
+        self.assertEqual((code, len(d["genealogies"])), (0, 188))
+        _, d2, _ = run("--decision", TOUTES, "--trial", mode="publish", fixtures=False)
+        g2 = {g["id"]: g for g in d2["genealogies"]}
+        self.assertEqual([sans_ajouts_valides(g) for g in d["genealogies"]], [sans_ajouts_valides(g2[g["id"]]) for g in d["genealogies"]])   # paquet 12 n'altère pas le paquet 11
+
+    def test_paquet12_approuve_identique_a_la_proposition(self):
+        p, ok = json.loads(Path(TOUTES).read_text()), json.loads(Path(PAQUET12_OK).read_text())
+        self.assertEqual(ok["status"], "APPROVED")
+        for k in ("genealogies", "objects", "wikipedia", "reserves", "verification", "scope_notice", "credit", "license"):
+            self.assertEqual(ok[k], p[k], k)
+        code, d, _ = run("--decision", PAQUET12_OK, mode="publish", fixtures=False)
         self.assertEqual((code, len(d["genealogies"])), (0, 188))
         _, d2, _ = run("--decision", TOUTES, "--trial", mode="publish", fixtures=False)
         self.assertEqual(d["genealogies"], d2["genealogies"])

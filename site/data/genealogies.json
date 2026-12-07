@@ -2464,7 +2464,8 @@
      "milestones": [
       "DEC357",
       "DEC358",
-      "DEC359"
+      "DEC359",
+      "DEC1153"
      ]
     }
    ],
@@ -2487,6 +2488,14 @@
      "source": "DEC357",
      "target": "DEC302",
      "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL380",
+     "justification": "L'en-tête de la RFC 821 déclare qu'elle remplace la RFC 788 : « Replaces: RFC 788, 780, 772 ».",
+     "source": "DEC356",
+     "target": "DEC1153",
+     "type": "PRECEDES"
     }
    ],
    "question": "Comment en est-on venu à s’écrire par le réseau ?",
@@ -5266,14 +5275,24 @@
      "milestones": [
       "DEC353",
       "DEC354",
-      "DEC355"
+      "DEC355",
+      "DEC1155"
      ]
     }
    ],
    "discipline": "Médecine",
    "id": "insuline",
    "kind": "decouverte",
-   "links": [],
+   "links": [
+    {
+     "evidence": "anteriorite",
+     "id": "DL382",
+     "justification": "L'article de Banting, Best, Collip, Macleod et Noble cite Paulesco parmi les travaux sur les extraits pancréatiques : « Paulesco (23) also briefly reports favorable results » ; bibliographie : « (23) Paulesco: Compt. rend. Soc. de Biol., 1921, July ».",
+     "source": "DEC349",
+     "target": "DEC1155",
+     "type": "PRECEDES"
+    }
+   ],
    "question": "Comment a-t-on trouvé l’hormone qui soigne le diabète ?",
    "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
    "status": "public",
@@ -9420,6 +9439,13 @@
       "DEC806",
       "DEC807"
      ]
+    },
+    {
+     "id": "f3",
+     "label": "L’évaporation des jus",
+     "milestones": [
+      "DEC1154"
+     ]
     }
    ],
    "discipline": "Alimentation",
@@ -9449,6 +9475,14 @@
      "source": "DEC807",
      "target": "DEC804",
      "type": "PRECEDES"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL381",
+     "justification": "Le brevet de 1846 renvoie à celui de 1843 pour l'appareil d'évaporation : « the evaporating apparatus represented in this connection is similar to the one patented by me on the 26th of August, 1843 ».",
+     "source": "DEC801",
+     "target": "DEC1154",
+     "type": "DEPENDS_ON"
     }
    ],
    "question": "Comment le sucre, d'abord rare et tiré de la canne, est-il devenu un produit courant ?",
@@ -11748,7 +11782,7 @@
    "reference": {
     "locator": "Première publication 1817 ; texte accessible de la 3e édition (1821), chapitre VII, On Foreign Trade.",
     "title": "On the Principles of Political Economy and Taxation",
-    "url": "https://www.econlib.org/library/Ricardo/ricP.html?chapter_num=11"
+    "url": "https://www.econlib.org/library/Ricardo/ricP.html?chapter_num=8"
    },
    "status": "public",
    "summary": "Ricardo illustre comment deux pays peuvent avoir intérêt à échanger même si l’un produit les deux biens avec moins de travail, lorsque leurs coûts relatifs diffèrent.",
@@ -16923,6 +16957,69 @@
    "short": "Fisher et Paradise",
    "status": "public",
    "summary": "Pour accélérer le service des drive-in, où des serveuses prennent la commande à la voiture, Fisher et Paradise proposent une borne installée à chaque place de stationnement, reliée au comptoir."
+  },
+  "DEC1153": {
+   "authors": [
+    "Jon Postel"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1981
+   },
+   "discipline": "Numérique",
+   "id": "DEC1153",
+   "label": "Premier protocole SMTP (RFC 788)",
+   "reference": {
+    "locator": "page de titre (« November 1981 ») et 1. Introduction (« The objective of Simple Mail Transfer Protocol (SMTP) is to transfer mail reliably and efficiently »)",
+    "title": "RFC 788, Simple Mail Transfer Protocol (J. Postel, novembre 1981)",
+    "url": "https://www.rfc-editor.org/rfc/rfc788"
+   },
+   "short": "RFC 788",
+   "status": "public",
+   "summary": "Première spécification du Simple Mail Transfer Protocol, publiée en novembre 1981 ; elle définit déjà le modèle SMTP, ses commandes et le relais du courrier entre environnements de transport. La RFC 821 la remplace."
+  },
+  "DEC1154": {
+   "authors": [
+    "Norbert Rillieux"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1843
+   },
+   "discipline": "Alimentation",
+   "id": "DEC1154",
+   "label": "Évaporation sous vide chauffée par la vapeur des jus (Rillieux, 1843)",
+   "reference": {
+    "locator": "spécification, p. 1 (« My invention consists of four leading improvements on the methods known » ; deuxième amélioration) ; date lue « August 25, 1843 » (OCR douteux) dans l'en-tête, « 26th of August, 1843 » dans US 4,879",
+    "title": "N. Rillieux, « Improvement in Sugar-Works », brevet américain US 3,237, août 1843",
+    "url": "https://patentimages.storage.googleapis.com/pdfs/US3237.pdf"
+   },
+   "short": "Rillieux 1843",
+   "status": "public",
+   "summary": "Premier brevet de Rillieux sur la fabrication du sucre : il combine le vacuum-pan (« Howard saccharine evaporator ») avec une chaudière où les jus sucrés, en se concentrant, produisent la vapeur qui fait bouillir le vacuum-pan."
+  },
+  "DEC1155": {
+   "authors": [
+    "Nicolas Paulesco"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1921
+   },
+   "discipline": "Médecine",
+   "id": "DEC1155",
+   "label": "Extrait pancréatique injecté dans le sang d'un animal diabétique (Paulesco)",
+   "reference": {
+    "locator": "t. 85, p. 555-556 (« on constate une diminution, ou même une suppression passagère, de l'hyperglycémie, qui peut être remplacée par l'hypoglycémie »)",
+    "title": "Paulesco, « Action de l'extrait pancréatique injecté dans le sang, chez un animal diabétique », Comptes rendus des séances de la Société de biologie, t. 85, 1921 (Réunion roumaine de biologie), p. 555-556 (archive.org)",
+    "url": "https://archive.org/details/comptesrendusdes85soci"
+   },
+   "short": "Paulesco 1921",
+   "status": "public",
+   "summary": "Paulesco montre que l'injection intraveineuse d'un extrait pancréatique à un chien diabétique par ablation du pancréas diminue ou supprime passagèrement l'hyperglycémie et la glycosurie, et réduit l'urée et les corps acétoniques."
   },
   "DEC116": {
    "authors": [

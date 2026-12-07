@@ -24,6 +24,13 @@
     "DEC806",
     "DEC807"
    ]
+  },
+  {
+   "id": "f3",
+   "label": "L’évaporation des jus",
+   "milestones": [
+    "DEC1154"
+   ]
   }
  ],
  "status": "candidat",

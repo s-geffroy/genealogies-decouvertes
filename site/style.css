@@ -171,3 +171,7 @@ main { padding: 0 clamp(1rem, 3vw, 2.4rem) 2rem; }
 .kinds { display: flex; flex-wrap: wrap; gap: .3rem 1.6rem; margin: 0 0 .9rem; padding: 0; list-style: none; font: 14px var(--sans); color: var(--muted); }
 .kinds .sw { display: inline-block; width: 4px; height: 1.05em; margin-right: .5rem; vertical-align: -.15em; background: var(--k); }
 .kinds b { color: var(--k); font-weight: 600; }
+.kinds button { font: inherit; color: inherit; background: none; border: 0; padding: .15rem 0; cursor: pointer; }
+.kinds button:hover b, .kinds button[aria-pressed="true"] b { text-decoration: underline; text-underline-offset: .2em; }
+.kinds button:focus-visible { outline: 2px solid var(--k); outline-offset: 3px; }
+.kinds li.off { opacity: .45; }
