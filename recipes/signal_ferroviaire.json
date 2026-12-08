@@ -1,0 +1,43 @@
+{
+ "id": "signal_ferroviaire",
+ "title": "Le signal ferroviaire commandé par le train à travers les rails",
+ "kind": "invention",
+ "discipline": "Chemins de fer et électricité",
+ "question": "Comment Robinson en est-il venu à faire commander un signal par le train lui-même, à travers les rails ?",
+ "target": "DEC838",
+ "source_recipe": "GEN-SIGNAL_FERROVIAIRE-277",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Courant et électro-aimant",
+   "milestones": [
+    "DEC123",
+    "DEC874"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Télégraphe électrique",
+   "milestones": [
+    "DEC369",
+    "DEC043"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Voie ferrée et signaux",
+   "milestones": [
+    "DEC1105",
+    "DEC837",
+    "DEC1602",
+    "DEC1603",
+    "DEC1604"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

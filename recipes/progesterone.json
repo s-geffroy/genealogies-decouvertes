@@ -1,0 +1,34 @@
+{
+ "id": "progesterone",
+ "title": "Le corps jaune bloque l'ovulation : vers la stérilisation hormonale",
+ "kind": "decouverte",
+ "discipline": "Physiologie de la reproduction",
+ "question": "Comment Haberlandt en est-il venu à rendre des femelles temporairement stériles par l'hormone du corps jaune ?",
+ "target": "DEC972",
+ "source_recipe": "GEN-PROGESTERONE-248",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Le corps jaune, frein de l'ovulation",
+   "milestones": [
+    "DEC1489",
+    "DEC1490",
+    "DEC1492",
+    "DEC1494"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Greffes et sécrétion interne de l'ovaire",
+   "milestones": [
+    "DEC1491",
+    "DEC1493"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

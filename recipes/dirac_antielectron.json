@@ -1,0 +1,42 @@
+{
+ "id": "dirac_antielectron",
+ "title": "Dirac et la prédiction de l'anti-électron",
+ "kind": "decouverte",
+ "discipline": "Physique théorique (mécanique quantique relativiste)",
+ "question": "Comment Dirac en est-il venu en 1931 à prédire une particule de même masse que l'électron mais de charge opposée ?",
+ "target": "DEC453",
+ "source_recipe": "GEN-DIRAC_ANTIELECTRON-239",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "L'équation de Dirac et la mer d'électrons",
+   "milestones": [
+    "DEC1450",
+    "DEC450",
+    "DEC452"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Les objections à l'identification trou = proton",
+   "milestones": [
+    "DEC1453",
+    "DEC1451",
+    "DEC1452"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "La mécanique quantique",
+   "milestones": [
+    "DEC310",
+    "DEC308"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

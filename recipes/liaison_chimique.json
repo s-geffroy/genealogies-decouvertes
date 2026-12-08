@@ -1,0 +1,40 @@
+{
+ "id": "liaison_chimique",
+ "title": "La liaison chimique selon Pauling (1931)",
+ "kind": "decouverte",
+ "discipline": "Chimie",
+ "question": "Comment Pauling a-t-il fondé la liaison chimique sur la mécanique quantique ?",
+ "target": "DEC537",
+ "source_recipe": "GEN-LIAISON_CHIMIQUE-244",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "La paire d'électrons des chimistes",
+   "milestones": [
+    "DEC1469",
+    "DEC1474"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "La molécule d'hydrogène en mécanique quantique",
+   "milestones": [
+    "DEC1470",
+    "DEC1471",
+    "DEC1472"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Interactions entre atomes à couches pleines",
+   "milestones": [
+    "DEC1473"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

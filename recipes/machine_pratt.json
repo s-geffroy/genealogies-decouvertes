@@ -1,0 +1,33 @@
+{
+ "id": "machine_pratt",
+ "title": "La machine à écrire de Pratt",
+ "kind": "invention",
+ "discipline": "Technique",
+ "question": "Comment les machines à imprimer et à écrire du milieu du XIXe siècle ont-elles préparé la machine à écrire de Pratt ?",
+ "target": "DEC847",
+ "source_recipe": "GEN-MACHINE_PRATT-270",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Machines à imprimer à la main",
+   "milestones": [
+    "DEC843",
+    "DEC844",
+    "DEC845",
+    "DEC1576"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Télégraphe imprimant",
+   "milestones": [
+    "DEC846"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

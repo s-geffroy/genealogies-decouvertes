@@ -1,0 +1,40 @@
+{
+ "id": "tyndall_gaz",
+ "title": "Tyndall et l'absorption de la chaleur par les gaz",
+ "kind": "decouverte",
+ "discipline": "Physique (chaleur rayonnante)",
+ "question": "Comment John Tyndall en est-il venu en 1861 à mesurer l'absorption de la chaleur rayonnante par les gaz et la vapeur d'eau ?",
+ "target": "DEC534",
+ "source_recipe": "GEN-TYNDALL_GAZ-241",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "La chaleur et l'atmosphère terrestre",
+   "milestones": [
+    "DEC531",
+    "DEC532"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Mesurer la transmission de la chaleur rayonnante",
+   "milestones": [
+    "DEC1458",
+    "DEC1459"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Émission et absorption : l'analyse spectrale",
+   "milestones": [
+    "DEC1299",
+    "DEC1292"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

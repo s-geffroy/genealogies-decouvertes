@@ -1,0 +1,33 @@
+{
+ "id": "nicotiane",
+ "title": "La nicotiane, du petun américain à l'herbe de Nicot",
+ "kind": "invention",
+ "discipline": "Botanique et usages du tabac",
+ "question": "Comment le tabac fumé par les peuples d'Amérique est-il devenu la « nicotiane » des Européens ?",
+ "target": "DEC1075",
+ "source_recipe": "GEN-NICOTIANE-267",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Premiers témoins espagnols et italiens",
+   "milestones": [
+    "DEC1073",
+    "DEC1567",
+    "DEC1568"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Voyageurs français",
+   "milestones": [
+    "DEC1404",
+    "DEC1074"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "id": "computus",
+ "title": "Le Computus de Sacrobosco",
+ "kind": "decouverte",
+ "discipline": "Astronomie, chronologie",
+ "question": "Comment Sacrobosco mesura-t-il, vers 1232, la dérive du calendrier ecclésiastique par rapport au Soleil et à la Lune ?",
+ "target": "DEC743",
+ "source_recipe": "GEN-COMPUTUS-261",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "La mesure astronomique de l'année",
+   "milestones": [
+    "DEC739",
+    "DEC406",
+    "DEC1540"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Le comput pascal de l'Église",
+   "milestones": [
+    "DEC740",
+    "DEC741",
+    "DEC742"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

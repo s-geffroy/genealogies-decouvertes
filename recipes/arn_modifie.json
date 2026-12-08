@@ -1,0 +1,43 @@
+{
+ "id": "arn_modifie",
+ "title": "L'ARN modifié échappe à l'immunité innée",
+ "kind": "decouverte",
+ "discipline": "Immunologie / Biologie moléculaire",
+ "question": "Comment a-t-on découvert que des nucléosides modifiés rendent l'ARN invisible aux récepteurs de l'immunité innée ?",
+ "target": "DEC551",
+ "source_recipe": "GEN-ARN_MODIFIE-250",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Introduire l'ARN messager dans les cellules",
+   "milestones": [
+    "DEC548",
+    "DEC1500",
+    "DEC1502"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Les récepteurs Toll et les acides nucléiques",
+   "milestones": [
+    "DEC1501",
+    "DEC1503",
+    "DEC1504",
+    "DEC1505"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "ARN naturel, ARN modifié",
+   "milestones": [
+    "DEC1499",
+    "DEC1506"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

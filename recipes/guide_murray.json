@@ -1,0 +1,34 @@
+{
+ "id": "guide_murray",
+ "title": "Le guide de voyage moderne : Murray en Suisse",
+ "kind": "service",
+ "discipline": "Tourisme",
+ "question": "Comment le Handbook de Murray pour la Suisse a-t-il pris la suite des guides et récits alpins antérieurs ?",
+ "target": "DEC1106",
+ "source_recipe": "GEN-GUIDE_MURRAY-265",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Guides de voyage",
+   "milestones": [
+    "DEC1104",
+    "DEC1559",
+    "DEC1562"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Récits et images des Alpes",
+   "milestones": [
+    "DEC1558",
+    "DEC1560",
+    "DEC1561"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur le service."
+ }
+}

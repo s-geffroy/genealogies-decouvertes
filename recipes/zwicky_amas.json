@@ -1,0 +1,43 @@
+{
+ "id": "zwicky_amas",
+ "title": "Zwicky et la masse des amas de galaxies",
+ "kind": "decouverte",
+ "discipline": "Astrophysique extragalactique",
+ "question": "Comment Fritz Zwicky en est-il venu à conclure que les amas de galaxies contiennent bien plus de masse que la matière lumineuse ?",
+ "target": "DEC571",
+ "source_recipe": "GEN-ZWICKY_AMAS-240",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Mesurer les vitesses des nébuleuses",
+   "milestones": [
+    "DEC1454",
+    "DEC133",
+    "DEC137",
+    "DEC1455"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Les modèles cosmologiques relativistes",
+   "milestones": [
+    "DEC135",
+    "DEC136",
+    "DEC015"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Peser les amas par la dispersion des vitesses",
+   "milestones": [
+    "DEC1456",
+    "DEC1457"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

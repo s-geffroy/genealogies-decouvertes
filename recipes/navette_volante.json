@@ -1,0 +1,34 @@
+{
+ "id": "navette_volante",
+ "title": "La navette volante de John Kay",
+ "kind": "invention",
+ "discipline": "Techniques textiles",
+ "question": "Comment en est-on venu à lancer la navette d'un bord à l'autre du métier par une simple corde ?",
+ "target": "DEC997",
+ "source_recipe": "GEN-NAVETTE_VOLANTE-275",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Lancer la navette",
+   "milestones": [
+    "DEC1591",
+    "DEC1592",
+    "DEC1596"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Brevets anglais de tissage avant Kay",
+   "milestones": [
+    "DEC1593",
+    "DEC1594",
+    "DEC1595"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "id": "couture_mecanique",
+ "title": "La machine à coudre de Howe",
+ "kind": "invention",
+ "discipline": "Technique",
+ "question": "Comment les essais de couture mécanique et la navette du tisserand ont-ils conduit au point noué de Howe ?",
+ "target": "DEC677",
+ "source_recipe": "GEN-COUTURE_MECANIQUE-271",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Aiguilles et premières machines",
+   "milestones": [
+    "DEC673",
+    "DEC674",
+    "DEC675"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Brevets américains avant Howe",
+   "milestones": [
+    "DEC676",
+    "DEC1577",
+    "DEC1578"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Navette du tissage",
+   "milestones": [
+    "DEC997"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

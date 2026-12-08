@@ -1,0 +1,40 @@
+{
+ "id": "resonance_magnetique",
+ "title": "Rabi et la résonance magnétique sur jets moléculaires",
+ "kind": "decouverte",
+ "discipline": "Physique atomique et nucléaire",
+ "question": "Comment Rabi et son équipe en sont-ils venus en 1938 à mesurer les moments magnétiques nucléaires par résonance ?",
+ "target": "DEC338",
+ "source_recipe": "GEN-RESONANCE_MAGNETIQUE-243",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Jets moléculaires et moments magnétiques",
+   "milestones": [
+    "DEC1464",
+    "DEC1465",
+    "DEC1467"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Théorie des moments et transitions",
+   "milestones": [
+    "DEC450",
+    "DEC1468"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Champs oscillants et résonance",
+   "milestones": [
+    "DEC1466"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

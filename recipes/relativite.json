@@ -49,6 +49,14 @@
     "DEC173",
     "DEC174"
    ]
+  },
+  {
+   "id": "f6",
+   "label": "Autres travaux cités",
+   "milestones": [
+    "DEC1447",
+    "DEC1449"
+   ]
   }
  ],
  "selection": {

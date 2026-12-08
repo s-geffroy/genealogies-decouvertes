@@ -1,0 +1,34 @@
+{
+ "id": "saccheri_paralleles",
+ "title": "Saccheri et la démonstration du postulat des parallèles",
+ "kind": "decouverte",
+ "discipline": "Mathématiques",
+ "question": "Comment Saccheri en vint-il, en 1733, à explorer les hypothèses de l'angle aigu et de l'angle obtus pour « laver » Euclide ?",
+ "target": "DEC1170",
+ "source_recipe": "GEN-SACCHERI_PARALLELES-258",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Euclide et ses commentateurs anciens",
+   "milestones": [
+    "DEC019",
+    "DEC1169"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Les démonstrations modernes du postulat",
+   "milestones": [
+    "DEC1531",
+    "DEC1532",
+    "DEC1533",
+    "DEC1534"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

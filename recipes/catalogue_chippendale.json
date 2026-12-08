@@ -1,0 +1,33 @@
+{
+ "id": "catalogue_chippendale",
+ "title": "Le catalogue de modèles de Chippendale",
+ "kind": "invention",
+ "discipline": "Technique",
+ "question": "Comment les traités des ordres et les recueils de modèles d'architecture ont-ils conduit au catalogue de meubles de Chippendale ?",
+ "target": "DEC1093",
+ "source_recipe": "GEN-CATALOGUE_CHIPPENDALE-273",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Les cinq ordres",
+   "milestones": [
+    "DEC1583",
+    "DEC1584"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Recueils de modèles",
+   "milestones": [
+    "DEC1585",
+    "DEC1586",
+    "DEC1587"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

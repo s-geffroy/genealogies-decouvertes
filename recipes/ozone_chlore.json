@@ -1,0 +1,35 @@
+{
+ "id": "ozone_chlore",
+ "title": "Les CFC et le chlore contre l'ozone",
+ "kind": "decouverte",
+ "discipline": "Chimie de l'atmosphère",
+ "question": "Comment a-t-on compris que les chlorofluorocarbures pouvaient détruire l'ozone stratosphérique ?",
+ "target": "DEC527",
+ "source_recipe": "GEN-OZONE_CHLORE-253",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Les CFC, de l'invention à leur mesure dans l'air",
+   "milestones": [
+    "DEC712",
+    "DEC1518",
+    "DEC1520"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Chimie catalytique de l'ozone",
+   "milestones": [
+    "DEC525",
+    "DEC1519",
+    "DEC526",
+    "DEC1521"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "id": "education_frobel",
+ "title": "L'éducation selon Locke",
+ "kind": "invention",
+ "discipline": "Pédagogie",
+ "question": "Sur quelles lectures Locke a-t-il bâti son programme d'éducation de 1693 ?",
+ "target": "DEC1086",
+ "source_recipe": "GEN-EDUCATION_FROBEL-268",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Morale et droit naturel",
+   "milestones": [
+    "DEC1569",
+    "DEC1571",
+    "DEC1572"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Humanisme et sciences",
+   "milestones": [
+    "DEC1570",
+    "DEC023"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

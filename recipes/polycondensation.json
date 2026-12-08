@@ -1,0 +1,41 @@
+{
+ "id": "polycondensation",
+ "title": "La polycondensation : la théorie de Carothers",
+ "kind": "decouverte",
+ "discipline": "Chimie des polymères",
+ "question": "Comment Carothers en est-il venu à définir les polymères de condensation ?",
+ "target": "DEC691",
+ "source_recipe": "GEN-POLYCONDENSATION-245",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Le concept de polymère",
+   "milestones": [
+    "DEC1475",
+    "DEC689"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Tension et géométrie des cycles",
+   "milestones": [
+    "DEC1476",
+    "DEC1477",
+    "DEC1478"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Grands cycles ou chaînes : les réactions bifonctionnelles",
+   "milestones": [
+    "DEC1479",
+    "DEC1480"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

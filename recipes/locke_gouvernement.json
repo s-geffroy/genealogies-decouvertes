@@ -1,0 +1,40 @@
+{
+ "id": "locke_gouvernement",
+ "title": "Le gouvernement civil selon Locke",
+ "kind": "decouverte",
+ "discipline": "Philosophie politique",
+ "question": "Comment Locke a-t-il fondé le gouvernement sur la protection de la vie, de la liberté et des biens ?",
+ "target": "DEC1195",
+ "source_recipe": "GEN-LOCKE_GOUVERNEMENT-263",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Loi naturelle et théologie anglaise",
+   "milestones": [
+    "DEC1546",
+    "DEC1547"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Le débat sur le pouvoir des rois",
+   "milestones": [
+    "DEC1549",
+    "DEC1551"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Récits du Nouveau Monde",
+   "milestones": [
+    "DEC1548",
+    "DEC1550"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

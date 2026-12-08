@@ -1,0 +1,34 @@
+{
+ "id": "bodin_monnaie",
+ "title": "Bodin et la cherté : l'abondance d'or et d'argent",
+ "kind": "decouverte",
+ "discipline": "Économie",
+ "question": "Comment Bodin, répondant à Malestroit en 1568, attribua-t-il la hausse des prix à l'abondance d'or et d'argent ?",
+ "target": "DEC1051",
+ "source_recipe": "GEN-BODIN_MONNAIE-262",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "La monnaie des Anciens",
+   "milestones": [
+    "DEC1541",
+    "DEC1542",
+    "DEC1543",
+    "DEC1544"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Le débat sur la valeur de la monnaie",
+   "milestones": [
+    "DEC1050",
+    "DEC1545"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

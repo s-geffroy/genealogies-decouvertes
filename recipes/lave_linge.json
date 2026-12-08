@@ -29,6 +29,13 @@
    "milestones": [
     "DEC685"
    ]
+  },
+  {
+   "id": "f4",
+   "label": "Le papier de Schäffer",
+   "milestones": [
+    "DEC815"
+   ]
   }
  ],
  "status": "candidat",

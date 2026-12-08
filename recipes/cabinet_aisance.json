@@ -1,0 +1,33 @@
+{
+ "id": "cabinet_aisance",
+ "title": "Le cabinet d'aisance d'Harington",
+ "kind": "invention",
+ "discipline": "Technique",
+ "question": "Comment les lois d'hygiène, les égouts antiques et la satire ont-ils nourri le cabinet à chasse d'eau d'Harington ?",
+ "target": "DEC661",
+ "source_recipe": "GEN-CABINET_AISANCE-274",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Égouts antiques",
+   "milestones": [
+    "DEC655",
+    "DEC656",
+    "DEC1589"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Lois et satire des latrines",
+   "milestones": [
+    "DEC1588",
+    "DEC1590"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

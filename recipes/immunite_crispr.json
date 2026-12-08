@@ -1,0 +1,42 @@
+{
+ "id": "immunite_crispr",
+ "title": "L'immunité CRISPR : jusqu'à l'ARN tracr",
+ "kind": "decouverte",
+ "discipline": "Microbiologie",
+ "question": "Comment est-on passé des répétitions CRISPR à un système immunitaire guidé par l'ARN, dont l'ARN tracr assure la maturation ?",
+ "target": "DEC467",
+ "source_recipe": "GEN-IMMUNITE_CRISPR-249",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Des répétitions aux espaceurs viraux",
+   "milestones": [
+    "DEC463",
+    "DEC464",
+    "DEC1495",
+    "DEC1496"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Un système immunitaire guidé par l'ARN",
+   "milestones": [
+    "DEC1497",
+    "DEC465"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "La maturation des ARN CRISPR",
+   "milestones": [
+    "DEC466",
+    "DEC1498"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

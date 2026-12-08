@@ -1,0 +1,35 @@
+{
+ "id": "rapport_metre",
+ "title": "Le rapport de 1791 : choisir l'unité de longueur",
+ "kind": "decouverte",
+ "discipline": "Métrologie, géodésie",
+ "question": "Comment l'Académie des sciences choisit-elle, en 1791, le quart du méridien plutôt que le pendule comme unité naturelle de longueur ?",
+ "target": "DEC756",
+ "source_recipe": "GEN-RAPPORT_METRE-259",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Un étalon tiré du pendule",
+   "milestones": [
+    "DEC752",
+    "DEC150",
+    "DEC023",
+    "DEC755"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Mesurer le méridien",
+   "milestones": [
+    "DEC753",
+    "DEC754",
+    "DEC1535"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

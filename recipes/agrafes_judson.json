@@ -1,0 +1,34 @@
+{
+ "id": "agrafes_judson",
+ "title": "Le curseur de Judson qui ferme une rangée d'agrafes",
+ "kind": "invention",
+ "discipline": "Techniques du vêtement",
+ "question": "Comment Judson en est-il venu à fermer toute une rangée d'agrafes d'un seul mouvement de curseur ?",
+ "target": "DEC698",
+ "source_recipe": "GEN-AGRAFES_JUDSON-276",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Fermer d'un seul geste",
+   "milestones": [
+    "DEC697",
+    "DEC1597",
+    "DEC1598"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Agrafes de chaussures",
+   "milestones": [
+    "DEC1599",
+    "DEC1600",
+    "DEC1601"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

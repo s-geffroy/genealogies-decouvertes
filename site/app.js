@@ -510,7 +510,21 @@
     // grandes lignées : une bande chacune ; les petites partagent une même bande, leurs traits restent courts
     const big = T.lines.filter((c) => c.length > 6), small = T.lines.filter((c) => c.length <= 6);
     for (const c of big) { band(c, true); base += 1; }
-    if (small.length) band(small.flat(), true);
+    if (small.length) {               // chaque petite lignée forme un bloc compact ; les blocs se rangent côte à côte
+      const occ = [];
+      const free = (r, a, z) => !(occ[r] ||= []).some(([u, v]) => a < v + 24 && u < z + 24);
+      const first = (c) => Math.min(...c.map(T.yr));
+      for (const c of [...small].sort((a, b) => first(a) - first(b))) {
+        const b0 = base; base = 0;
+        band(c, true);                // disposition interne de la lignée, rangées 0..n
+        const items = c.map((id) => ({ id, r: P.get(id).row, ext: extent(id) }));
+        base = b0;
+        let o = 0;
+        while (!items.every(({ r, ext }) => free(o + r, ext[0], ext[1]))) o++;
+        for (const { id, r, ext } of items) { occ[o + r].push(ext); P.get(id).row = base + o + r; }
+      }
+      base += occ.length;
+    }
     for (const p of P.values()) p.y = TOP + p.row * ROW;
     const H = TOP + base * ROW + 40;
     return { W, H, x, P, tmax };

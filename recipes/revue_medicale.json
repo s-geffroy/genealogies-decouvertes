@@ -1,0 +1,40 @@
+{
+ "id": "revue_medicale",
+ "title": "La première revue médicale relue par une société savante",
+ "kind": "service",
+ "discipline": "Médecine, édition scientifique",
+ "question": "Comment la Société médicale d'Édimbourg conçut-elle en 1733 un recueil d'observations médicales relues avant publication ?",
+ "target": "DEC1239",
+ "source_recipe": "GEN-REVUE_MEDICALE-260",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Les premiers journaux savants",
+   "milestones": [
+    "DEC1235",
+    "DEC1236"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Les recueils des académies",
+   "milestones": [
+    "DEC1536",
+    "DEC1537",
+    "DEC1539"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Les recueils de médecins",
+   "milestones": [
+    "DEC1538"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur le service."
+ }
+}

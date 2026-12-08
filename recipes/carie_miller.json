@@ -1,0 +1,41 @@
+{
+ "id": "carie_miller",
+ "title": "La carie dentaire, œuvre des microbes de la bouche",
+ "kind": "decouverte",
+ "discipline": "Médecine dentaire / Microbiologie",
+ "question": "Comment a-t-on compris que la carie dentaire est produite par les acides des bactéries de la bouche ?",
+ "target": "DEC821",
+ "source_recipe": "GEN-CARIE_MILLER-251",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Observer la bouche et la carie",
+   "milestones": [
+    "DEC1507",
+    "DEC820"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Théorie chimique : fermentation et acides",
+   "milestones": [
+    "DEC1035",
+    "DEC1508"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Théorie parasitaire et méthodes bactériologiques",
+   "milestones": [
+    "DEC1509",
+    "DEC1510",
+    "DEC1511"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

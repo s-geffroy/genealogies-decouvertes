@@ -1,0 +1,41 @@
+{
+ "id": "brisure_symetrie",
+ "title": "Nambu : de la supraconductivité à la brisure de symétrie",
+ "kind": "decouverte",
+ "discipline": "Physique des particules",
+ "question": "Comment Yoichiro Nambu en est-il venu en 1960 à transposer la théorie de la supraconductivité aux particules élémentaires ?",
+ "target": "DEC503",
+ "source_recipe": "GEN-BRISURE_SYMETRIE-242",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "La supraconductivité",
+   "milestones": [
+    "DEC422",
+    "DEC1460",
+    "DEC1461"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "L'interaction faible et la désintégration bêta",
+   "milestones": [
+    "DEC578",
+    "DEC1462",
+    "DEC1463"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Les mésons comme états liés",
+   "milestones": [
+    "DEC480"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "id": "traite_cafe",
+ "title": "Le café décrit par les voyageurs et les médecins",
+ "kind": "decouverte",
+ "discipline": "Histoire de l'alimentation / Botanique médicale",
+ "question": "Comment l'Europe a-t-elle appris à connaître le café avant le traité de Dufour ?",
+ "target": "DEC940",
+ "source_recipe": "GEN-TRAITE_CAFE-254",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Médecins et botanistes du Levant",
+   "milestones": [
+    "DEC939",
+    "DEC1522",
+    "DEC1524"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Voyageurs et lettrés",
+   "milestones": [
+    "DEC1398",
+    "DEC1523"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

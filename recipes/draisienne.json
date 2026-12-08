@@ -1,0 +1,33 @@
+{
+ "id": "draisienne",
+ "title": "La machine à courir de Drais",
+ "kind": "invention",
+ "discipline": "Technique",
+ "question": "Comment les voitures mues sans chevaux et l'art du patin ont-ils préparé la machine à courir de Drais ?",
+ "target": "DEC860",
+ "source_recipe": "GEN-DRAISIENNE-272",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Voitures sans chevaux",
+   "milestones": [
+    "DEC1579",
+    "DEC1580",
+    "DEC384"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Propulsion par les pieds",
+   "milestones": [
+    "DEC1581",
+    "DEC1582"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

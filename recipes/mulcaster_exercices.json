@@ -1,0 +1,40 @@
+{
+ "id": "mulcaster_exercices",
+ "title": "Les exercices du corps chez Mulcaster",
+ "kind": "service",
+ "discipline": "Éducation physique et sport",
+ "question": "Comment Mulcaster a-t-il pensé l'exercice physique des écoliers, jusqu'au football arbitré ?",
+ "target": "DEC1068",
+ "source_recipe": "GEN-MULCASTER_EXERCICES-264",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Philosophes grecs de l'éducation",
+   "milestones": [
+    "DEC1552",
+    "DEC1553"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Médecins de l'exercice",
+   "milestones": [
+    "DEC1554",
+    "DEC1555",
+    "DEC1557"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Entraînement militaire",
+   "milestones": [
+    "DEC1556"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur le service."
+ }
+}

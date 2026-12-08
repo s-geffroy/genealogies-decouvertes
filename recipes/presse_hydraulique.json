@@ -1,0 +1,40 @@
+{
+ "id": "presse_hydraulique",
+ "title": "La presse hydraulique de Pascal",
+ "kind": "decouverte",
+ "discipline": "Physique, hydrostatique",
+ "question": "Comment Pascal est-il arrivé à la machine à multiplier les forces ?",
+ "target": "DEC643",
+ "source_recipe": "GEN-PRESSE_HYDRAULIQUE-256",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "L'hydrostatique",
+   "milestones": [
+    "DEC1528"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Les pompes et l'élévation des eaux",
+   "milestones": [
+    "DEC184",
+    "DEC1261"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Le vide et la pesanteur de l'air",
+   "milestones": [
+    "DEC110",
+    "DEC1263",
+    "DEC1259"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

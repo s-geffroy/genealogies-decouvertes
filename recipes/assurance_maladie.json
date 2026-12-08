@@ -1,0 +1,34 @@
+{
+ "id": "assurance_maladie",
+ "title": "L'assurance maladie obligatoire des ouvriers (Allemagne, 1883)",
+ "kind": "service",
+ "discipline": "Protection sociale",
+ "question": "Comment l'Allemagne en est-elle venue à rendre l'assurance maladie obligatoire pour les ouvriers ?",
+ "target": "DEC774",
+ "source_recipe": "GEN-ASSURANCE_MALADIE-280",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Mutualiser le risque de maladie",
+   "milestones": [
+    "DEC1611",
+    "DEC765",
+    "DEC1612"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Les caisses de maladie dans le droit allemand",
+   "milestones": [
+    "DEC1613",
+    "DEC1614",
+    "DEC1615"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur le service."
+ }
+}

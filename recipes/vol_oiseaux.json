@@ -1,0 +1,34 @@
+{
+ "id": "vol_oiseaux",
+ "title": "Le vol des oiseaux, base de l'aviation",
+ "kind": "invention",
+ "discipline": "Technique",
+ "question": "Comment l'étude du vol des oiseaux a-t-elle conduit Lilienthal à fonder l'aviation sur l'aile cambrée ?",
+ "target": "DEC330",
+ "source_recipe": "GEN-VOL_OISEAUX-269",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Physiologie du vol",
+   "milestones": [
+    "DEC1573",
+    "DEC1574",
+    "DEC1575",
+    "DEC320"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Surfaces portantes",
+   "milestones": [
+    "DEC328",
+    "DEC329"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "id": "nitrure_gallium",
+ "title": "Le nitrure de gallium, matériau de la lumière bleue",
+ "kind": "invention",
+ "discipline": "Physique des semi-conducteurs / Optoélectronique",
+ "question": "Comment le nitrure de gallium est-il devenu un matériau capable d'émettre de la lumière bleue ?",
+ "target": "DEC562",
+ "source_recipe": "GEN-NITRURE_GALLIUM-252",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Fabriquer le nitrure de gallium",
+   "milestones": [
+    "DEC1512",
+    "DEC1513",
+    "DEC561"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Luminescence et dopage du GaN",
+   "milestones": [
+    "DEC1514",
+    "DEC1516",
+    "DEC1517"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Jonctions et diodes",
+   "milestones": [
+    "DEC297",
+    "DEC1515"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

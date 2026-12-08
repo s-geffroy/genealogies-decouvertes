@@ -1,0 +1,35 @@
+{
+ "id": "schwarzschild_1916",
+ "title": "Schwarzschild et le champ d'une masse ponctuelle",
+ "kind": "decouverte",
+ "discipline": "Physique théorique (relativité générale)",
+ "question": "Comment Karl Schwarzschild a-t-il obtenu en 1916 la première solution exacte des équations d'Einstein ?",
+ "target": "DEC437",
+ "source_recipe": "GEN-SCHWARZSCHILD_1916-238",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "La relativité générale d'Einstein",
+   "milestones": [
+    "DEC173",
+    "DEC1448",
+    "DEC1447",
+    "DEC174"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "La mécanique céleste classique et l'anomalie de Mercure",
+   "milestones": [
+    "DEC148",
+    "DEC023",
+    "DEC1449"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

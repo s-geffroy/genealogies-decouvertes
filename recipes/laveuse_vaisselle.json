@@ -1,0 +1,34 @@
+{
+ "id": "laveuse_vaisselle",
+ "title": "La première machine à laver la vaisselle (Houghton, 1850)",
+ "kind": "invention",
+ "discipline": "Techniques domestiques",
+ "question": "Comment est-on passé des machines à laver le linge à une machine qui lave la vaisselle à la manivelle ?",
+ "target": "DEC932",
+ "source_recipe": "GEN-LAVEUSE_VAISSELLE-278",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Machines à laver le linge",
+   "milestones": [
+    "DEC682",
+    "DEC1605",
+    "DEC1606",
+    "DEC683",
+    "DEC1608"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Nettoyer les objets de table à la manivelle",
+   "milestones": [
+    "DEC1607"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

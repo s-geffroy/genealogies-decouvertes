@@ -1,0 +1,40 @@
+{
+ "id": "encyclopedie_sucre",
+ "title": "Le sucre dans l'Encyclopédie",
+ "kind": "decouverte",
+ "discipline": "Histoire naturelle et technique",
+ "question": "Comment l'Encyclopédie a-t-elle rassemblé les savoirs anciens et modernes sur le sucre ?",
+ "target": "DEC805",
+ "source_recipe": "GEN-ENCYCLOPEDIE_SUCRE-266",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Sucre des Anciens et des Arabes",
+   "milestones": [
+    "DEC802",
+    "DEC1563",
+    "DEC1564"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Fabrication et commerce",
+   "milestones": [
+    "DEC1565",
+    "DEC1566"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Sucre de racines européennes",
+   "milestones": [
+    "DEC804"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

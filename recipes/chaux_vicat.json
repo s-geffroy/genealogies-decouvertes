@@ -1,0 +1,33 @@
+{
+ "id": "chaux_vicat",
+ "title": "La chaux hydraulique artificielle de Vicat",
+ "kind": "invention",
+ "discipline": "Génie civil, chimie des matériaux",
+ "question": "Comment Vicat a-t-il appris à fabriquer une chaux qui durcit sous l'eau ?",
+ "target": "DEC629",
+ "source_recipe": "GEN-CHAUX_VICAT-255",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Le mortier des Anciens",
+   "milestones": [
+    "DEC627",
+    "DEC1526"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Les essais de chaux et de ciments au XVIIIe siècle",
+   "milestones": [
+    "DEC628",
+    "DEC1525",
+    "DEC1527"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

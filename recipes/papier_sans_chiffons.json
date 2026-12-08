@@ -1,0 +1,39 @@
+{
+ "id": "papier_sans_chiffons",
+ "title": "Le papier sans chiffons de Schäffer",
+ "kind": "invention",
+ "discipline": "Techniques, papeterie",
+ "question": "Comment Schäffer en est-il venu à faire du papier sans chiffons ?",
+ "target": "DEC815",
+ "source_recipe": "GEN-PAPIER_SANS_CHIFFONS-257",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Papiers d'Orient tirés des écorces",
+   "milestones": [
+    "DEC176",
+    "DEC760",
+    "DEC1530"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Le papyrus antique",
+   "milestones": [
+    "DEC1529"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Le bois des guêpes",
+   "milestones": [
+    "DEC814"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}
