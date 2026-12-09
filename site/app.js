@@ -5,7 +5,8 @@
 (() => {
   const NS = "http://www.w3.org/2000/svg";
   const $ = (id) => document.getElementById(id);
-  const PALETTE = ["#2563a8", "#b3366b", "#a87608", "#17805e", "#c2551a", "#6b4ea0", "#1f7f8c", "#7a5a3a"];
+  // familles : six couleurs distinctes aussi en deutéranopie et protanopie (ΔE ≥ 24), contraste ≥ 4,5:1 sur le papier
+  const PALETTE = ["#394b73", "#8c660e", "#397362", "#7300bf", "#59471b", "#7c60bf", "#1f7f8c", "#7a5a3a"];
   const MONTHS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
   const EVID = {
     dependance: "dépendance documentée", influence: "influence attestée", anteriorite: "antériorité seule, aucune influence affirmée",
@@ -161,6 +162,7 @@
         return h("li", { class: `k-${k}${kind && kind !== k ? " off" : ""}` }, b);
       })));
     }
+    $("q-found").textContent = q ? (real.length ? `${real.length} frise${real.length > 1 ? "s" : ""} trouvée${real.length > 1 ? "s" : ""}.` : "") : "";
     if (real.length) parts.push(h("ul", { class: "entries" }, real.map(entry)));
     if (demo.length) parts.push(h("section", { class: "group" }, h("h2", {}, "Démonstrations du moteur (données fictives)"), h("ul", { class: "entries" }, demo.map(entry))));
     $("catalog").replaceChildren(...(parts.length ? parts
@@ -198,7 +200,7 @@
       const free = (lv, a, z) => !(occ[lv] ||= []).some(([u, v]) => a < v && u < z);
       for (const p of pts) {
         const m = M(p.id);
-        p.head = `${who(m)} ${yearTxt(m.date)}`;
+        p.head = who(m).includes(String(Math.abs(m.date.year))) ? who(m) : `${who(m)} ${yearTxt(m.date)}`;
         [p.text, p.text2] = splitLabel(p.head, m.label);   // libellé complet, sur deux lignes au besoin
         const w = Math.max(p.head.length + p.text.length + 1, p.text2.length) * 6.4 + 14;
         p.left = p.x + w > xEnd;                        // près de la cible : libellé à gauche du point
@@ -287,12 +289,14 @@
         });
         gEl.append(s("line", { class: "leader", x1: p.x, x2: p.x, y1: band.lineY, y2: ly + (p.lv < 0 ? 3 : -11), stroke: band.color }));
         if (S.gOf[p.id] && S.gOf[p.id] !== S.g) gEl.append(s("circle", { class: "has", cx: p.x, cy: band.lineY, r: 9, stroke: band.color }));
+        gEl.append(s("circle", { class: "hit", cx: p.x, cy: band.lineY, r: 12 }));
         gEl.append(s("circle", { class: "dot", cx: p.x, cy: band.lineY, r: 5.5, stroke: band.color, fill: cls === "doc" ? band.color : "#fbfaf7" }));
         const lx = p.left ? p.x - 4 : p.x + 4;
         const t = s("text", { class: "lbl", x: lx, y: y1, "text-anchor": p.left ? "end" : "start" });
         t.append(s("tspan", { class: "lbl-h" }, p.head));
         t.append(s("tspan", { class: "lbl-t", dx: 5 }, p.text));
         if (p.text2) t.append(s("tspan", { class: "lbl-t", x: lx, dy: Ly.LV }, p.text2));
+        if (cls === "near") gEl.append(s("circle", { class: "core", cx: p.x, cy: band.lineY, r: 1.9, fill: band.color }));
         gEl.append(t);
         gEl.addEventListener("click", (e) => { if (!S.dragged) open(p.id); e.stopPropagation(); });
         gEl.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(p.id); } });
@@ -339,6 +343,10 @@
   function renderCard() {
     const m = S.sel && M(S.sel);
     $("card").hidden = !m;
+    // écran large : la fiche a sa colonne, rien n'est caché dessous ; mobile : elle recouvre la page, qui devient inerte
+    const modal = !!m && matchMedia("(max-width: 760px)").matches;
+    for (const el of document.querySelectorAll("body > header, main, body > footer, .skip")) el.inert = modal;
+    $("card").setAttribute("aria-modal", String(modal));
     if (!m) return;
     const g = S.g, isTarget = S.sel === g.target;
     const branch = g.branches.find((b) => b.milestones.includes(S.sel));
@@ -346,7 +354,7 @@
       const other = l.source === S.sel ? l.target : l.source;
       const om = M(other);
       return h("li", {}, h("span", { class: "ev" }, EVID[l.evidence]), " avec ",
-        h("a", { href: `#/g/${g.id}/${other}` }, other === g.target ? `${cible(g)} (${g.title})` : `${who(om)}, ${om.date.year}`),
+        h("a", { href: `#/g/${g.id}/${other}` }, other === g.target ? `${cible(g)} (${g.title})` : `${who(om)}, ${yearTxt(om.date)}`),
         h("p", { class: "just" }, l.justification),
         l.reserve ? h("p", { class: "reserve" }, h("strong", {}, "Réserve : "), l.reserve) : null);
     });
@@ -388,6 +396,15 @@
     v.x = cx - ((cx - v.x) * k) / v.k; v.y = cy - ((cy - v.y) * k) / v.k; v.k = k; applyView();
   }
   const fit = () => { S.view = { k: 1, x: 0, y: 0 }; applyView(); };
+  const pan = (dx, dy) => { S.view.x += dx * S.W * 0.15; S.view.y += dy * S.H * 0.15; applyView(); };
+  function reveal(id) {               // vue agrandie : amène le jalon qui reçoit le focus dans le cadre
+    const q = S.layout && pos(S.layout, id), v = S.view;
+    if (!q || v.k === 1) return;
+    const x = v.x + q.x * v.k, y = v.y + q.y * v.k, m = 60;
+    if (x < m) v.x += m - x; else if (x > S.W - m) v.x -= x - (S.W - m);
+    if (y < m) v.y += m - y; else if (y > S.H - m) v.y -= y - (S.H - m);
+    applyView();
+  }
   function pt(e) {
     const r = $("svg").getBoundingClientRect();
     return [((e.clientX - r.left) / r.width) * S.W, ((e.clientY - r.top) / r.height) * S.H];
@@ -410,9 +427,13 @@
     $("zin").addEventListener("click", () => zoom(1.25));
     $("zout").addEventListener("click", () => zoom(0.8));
     $("zfit").addEventListener("click", fit);
+    for (const [id, dx, dy] of [["pl", 1, 0], ["pr", -1, 0], ["pu", 0, 1], ["pd", 0, -1]]) $(id).addEventListener("click", () => pan(dx, dy));
+    svg.addEventListener("focusin", (e) => { const el = e.target.closest("[data-id]"); if (el) reveal(el.dataset.id); });
+    const ARROWS = { ArrowLeft: [1, 0], ArrowRight: [-1, 0], ArrowUp: [0, 1], ArrowDown: [0, -1] };
     $("frise").addEventListener("keydown", (e) => {
-      if (e.target.closest("input")) return;
+      if (e.target.closest("input, select")) return;
       if (e.key === "+" || e.key === "=") zoom(1.25); else if (e.key === "-") zoom(0.8); else if (e.key === "0") fit();
+      else if (ARROWS[e.key] && e.target.closest("#plate") && S.view.k !== 1) { e.preventDefault(); pan(...ARROWS[e.key]); }
     });
   }
 
@@ -546,14 +567,15 @@
     svg.setAttribute("width", Ly.W); svg.setAttribute("height", Ly.H);
     const root = s("g", {});
     // graduations : années
-    const ticks = [-300, 0, 500, 1000, 1500, 1600, 1700, 1800, 1850, 1900, 1950, 1975, 2000];
+    const ticks = [-300, 1, 500, 1000, 1500, 1600, 1700, 1800, 1850, 1900, 1950, 1975, 2000];
     let lastX = -1e9;
     for (const t of ticks) {
       if (NOW - t > Ly.tmax + 1) continue;
       const tx = Ly.x(t); if (tx - lastX < 46) continue; lastX = tx;
       root.append(s("line", { class: "tick", x1: tx, x2: tx, y1: 30, y2: Ly.H - 30 }));
-      root.append(s("text", { class: "tick-b", x: tx, y: 20, "text-anchor": "middle" }, t < 0 ? `${-t} av. J.-C.` : t));
-      root.append(s("text", { class: "tick-b", x: tx, y: Ly.H - 12, "text-anchor": "middle" }, t < 0 ? `${-t} av. J.-C.` : t));
+      const lab = t < 0 ? `${-t} av. J.-C.` : t === 1 ? "an 1" : t;
+      for (let y = 20; y < Ly.H - 300; y += 25 * 21) root.append(s("text", { class: "tick-b", x: tx, y, "text-anchor": "middle" }, lab));   // années répétées au fil du dessin
+      root.append(s("text", { class: "tick-b", x: tx, y: Ly.H - 12, "text-anchor": "middle" }, lab));
     }
     // traits, puis points : chaque trait part de la découverte la plus ancienne et arrive à la frise qui la contient
     const edges = s("g", { class: "edges" }), nodes = s("g", { class: "nodes" });
@@ -562,12 +584,19 @@
       edges.append(s("path", { class: "edge", "data-a": a, "data-b": b,
         d: `M${p.x},${p.y} C${p.x + dx},${p.y} ${q.x - dx},${q.y} ${q.x},${q.y}` }));
     }
-    for (const id of T.lines.flat()) {
+    // un seul point dans l'ordre de tabulation ; les flèches parcourent les autres dans l'ordre du temps
+    const order = T.lines.flat().sort((a, b) => T.yr(a) - T.yr(b) || Ly.P.get(a).row - Ly.P.get(b).row);
+    for (const id of order) {
       const g = T.byId.get(id), p = Ly.P.get(g.id), n = T.down.get(g.id).size, k = KIND[g.kind] ? g.kind : "decouverte";
-      const up = T.up.get(g.id).size;
-      const el = s("a", { class: `node k-${k}`, href: `#/g/${g.id}`, "data-id": g.id,
-        "aria-label": `${g.title}, ${yearTxt(M(g.target).date)}. ${n ? `Figure dans ${n} autre${n > 1 ? "s" : ""} frise${n > 1 ? "s" : ""}. ` : ""}${up ? `Remonte à ${up} frise${up > 1 ? "s" : ""}.` : ""}` });
-      el.append(s("circle", { cx: p.x, cy: p.y, r: 3.6 + 1.5 * Math.sqrt(n) }));
+      const up = T.up.get(g.id).size, r = 3.6 + 1.5 * Math.sqrt(n);
+      const el = s("a", { class: `node k-${k}`, href: `#/g/${g.id}`, "data-id": g.id, tabindex: id === order[0] ? 0 : -1,
+        "aria-label": `${g.title}, ${(KIND[k]).toLowerCase()}, ${yearTxt(M(g.target).date)}. ${n ? `Figure dans ${n} autre${n > 1 ? "s" : ""} frise${n > 1 ? "s" : ""}. ` : ""}${up ? `Remonte à ${up} frise${up > 1 ? "s" : ""}.` : ""}` });
+      el.append(s("title", {}, g.title));
+      el.append(s("circle", { class: "hit", cx: p.x, cy: p.y, r: 10 }));
+      // forme selon la catégorie, en plus de la couleur : rond, carré, losange
+      el.append(k === "invention" ? s("rect", { class: "mark", x: p.x - r * 0.9, y: p.y - r * 0.9, width: r * 1.8, height: r * 1.8 })
+        : k === "service" ? s("path", { class: "mark", d: `M${p.x},${p.y - r * 1.25} L${p.x + r * 1.25},${p.y} L${p.x},${p.y + r * 1.25} L${p.x - r * 1.25},${p.y} Z` })
+        : s("circle", { class: "mark", cx: p.x, cy: p.y, r }));
       el.append(s("text", { x: p.x + 7 + 1.5 * Math.sqrt(n), y: p.y + 4 }, p.label));
       el.addEventListener("mouseenter", () => lightTree(lineage(g.id), g.id));
       el.addEventListener("focus", () => lightTree(lineage(g.id), g.id));
@@ -577,6 +606,15 @@
     }
     root.append(edges, nodes);
     svg.replaceChildren(root);
+    nodes.addEventListener("keydown", (e) => {
+      const i = order.indexOf(e.target.closest(".node")?.dataset.id);
+      const j = { ArrowRight: i + 1, ArrowDown: i + 1, ArrowLeft: i - 1, ArrowUp: i - 1, Home: 0, End: order.length - 1 }[e.key];
+      if (i < 0 || j === undefined) return;
+      e.preventDefault();
+      const to = nodes.querySelector(`[data-id="${order[Math.max(0, Math.min(order.length - 1, j))]}"]`);
+      for (const n of nodes.children) n.setAttribute("tabindex", n === to ? 0 : -1);
+      to.focus();
+    });
     const nl = T.lines.reduce((a, c) => a + c.length, 0);
     $("t-stats").textContent = `${T.gs.length} frises. ${nl} sont reliées en ${T.lines.length} lignée${T.lines.length > 1 ? "s" : ""}, la plus grande en compte ${T.lines[0] ? T.lines[0].length : 0} ; ${T.alone.length} restent seules pour l’instant.`;
     renderAlone();
@@ -646,32 +684,49 @@
   }
 
   // ---------- navigation ----------
+  // focus : sur le titre de la vue quand la vue change, sur la fiche quand elle s'ouvre, sur le jalon quand elle se ferme
+  function focusView(id) { const e = $(id); e.setAttribute("tabindex", "-1"); e.focus({ preventScroll: false }); }
+  let first = true;
   function route() {
+    const was = { g: S.g, sel: S.sel, view: S.viewName }, initial = first; first = false;
+    document.body.classList.remove("card-open");
     if (location.hash === "#/arbre") {
-      S.g = null; S.sel = null; S.trail = [];
+      S.g = null; S.sel = null; S.trail = []; S.viewName = "arbre";
       for (const k of ["home", "frise", "card", "trail"]) $(k).hidden = true;
       $("arbre").hidden = false;
       document.title = "Le grand arbre des frises";
       renderTree();
+      if (!initial && was.view !== "arbre") focusView("t-title");
       return;
     }
     $("arbre").hidden = true;
     const m = location.hash.match(/^#\/g\/([\w-]+)(?:\/([\w-]+))?$/);
     const g = m && S.data.genealogies.find((x) => x.id === m[1]);
     if (!g) {
-      S.g = null; S.sel = null; S.trail = [];
+      S.g = null; S.sel = null; S.trail = []; S.viewName = "home";
       $("home").hidden = false; $("frise").hidden = true; $("card").hidden = true; $("trail").hidden = true;
       document.title = "Généalogies des découvertes et des inventions";
       renderHome();
+      if (!initial && was.view !== "home") focusView("h-title");
       return;
     }
+    S.viewName = "frise";
     if (S.g !== g) {
       if (S.g && !S.trail.includes(S.g.id)) S.trail.push(S.g.id);
       const i = S.trail.indexOf(g.id); if (i >= 0) S.trail.length = i;
       S.g = g; S.view = { k: 1, x: 0, y: 0 };
     }
-    S.sel = m[2] && S.data.milestones[m[2]] ? m[2] : null;
+    // un jalon de l'URL doit appartenir à la frise (cible, familles ou contributions associées)
+    const own = new Set([g.target, ...g.branches.flatMap((b) => b.milestones), ...(g.associated || [])]);
+    S.sel = m[2] && own.has(m[2]) ? m[2] : null;
+    document.body.classList.toggle("card-open", !!S.sel);
     $("home").hidden = true; $("frise").hidden = false;
+    if (was.g === g && was.view === "frise") {   // même frise : seule la sélection change
+      renderFrise(); renderCard();
+      if (S.sel) $("card").focus({ preventScroll: true });
+      else if (was.sel) { const el = $("svg").querySelector(`[data-id="${was.sel}"]`); if (el) el.focus({ preventScroll: true }); }
+      return;
+    }
     document.title = `${g.title} : généalogie`;
     $("g-kind").textContent = g.status === "fictif" ? "Démonstration" : KIND[g.kind] || KIND.decouverte;
     $("frise").className = g.status === "fictif" ? "" : `k-${KIND[g.kind] ? g.kind : "decouverte"}`;
@@ -687,7 +742,10 @@
     if (prev) $("trail").replaceChildren(h("a", { href: `#/g/${prev.id}` }, `← Revenir à ${prev.title}`));
     renderNav(g); renderRelated(g);
     renderFrise(); renderList(); renderCard();
+    const pl = $("plate");   // cadre plus étroit que la frise (mobile) : ouvrir sur le point d'arrivée, ses derniers jalons à gauche
+    pl.scrollLeft = Math.max(0, (S.layout.tx * pl.scrollWidth) / S.W - pl.clientWidth * 0.6);
     if (S.sel) $("card").focus({ preventScroll: true });
+    else if (!initial) focusView("g-title");
   }
 
   async function main() {
@@ -715,6 +773,9 @@
     document.addEventListener("keydown", (e) => { if (e.key === "Escape" && S.sel) $("c-close").click(); });
     bindView();
     $("tq").addEventListener("input", searchTree);
+    // liens d'évitement : le routage par « # » ne doit pas les prendre pour une page
+    document.querySelector(".skip").addEventListener("click", (e) => { e.preventDefault(); focusView("main"); });
+    $("to-list").addEventListener("click", (e) => { e.preventDefault(); $("t-aslist").open = true; $("t-aslist").querySelector("summary").focus(); });
     let t; window.addEventListener("resize", () => { clearTimeout(t); t = setTimeout(() => { if (S.g) renderFrise(); else if (!$("arbre").hidden) renderTree(); }, 150); });
     window.addEventListener("hashchange", route);
     route();

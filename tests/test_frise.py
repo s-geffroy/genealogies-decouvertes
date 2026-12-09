@@ -1,18 +1,36 @@
 """Frises dans un vrai navigateur (Chromium headless), sur l'aperçu servi par `app`."""
+import json
 import os
 import re
 import unittest
+import urllib.request
 from pathlib import Path
 
 from playwright.sync_api import sync_playwright
 
 BASE = os.environ.get("SITE_URL", "http://app:8080/")
 OUT = Path(os.environ.get("EVIDENCE_DIR", "/tmp/evidence"))
+SITE = Path("/g/site")
+
+
+def served(path):
+    with urllib.request.urlopen(BASE + path, timeout=30) as r:
+        return r.read()
+
+
+def data(prefix=""):
+    """Données servies (aperçu ou version publique) : les comptes attendus en dérivent, rien n'est codé en dur."""
+    return json.loads(served(f"{prefix}data/genealogies.json")), json.loads(served(f"{prefix}data/manifest.json"))
 
 
 class Frise(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
+        # le navigateur teste l'image servie par « app » : elle doit être celle du disque (sinon : sudo appctl rebuild)
+        stale = [f for f in ("app.js", "style.css", "data/manifest.json", "apercu/data/manifest.json")
+                 if (SITE / f).exists() and served(f) != (SITE / f).read_bytes()]
+        if stale:
+            raise unittest.SkipTest(f"image app périmée pour {stale} : lancer sudo appctl rebuild avant les tests")
         cls.pw = sync_playwright().start()
         cls.browser = cls.pw.chromium.launch()
         OUT.mkdir(parents=True, exist_ok=True)
@@ -21,8 +39,26 @@ class Frise(unittest.TestCase):
     def tearDownClass(cls):
         cls.browser.close(); cls.pw.stop()
 
+    def setUp(self):
+        self.ctxs = []
+
+    def tearDown(self):
+        # en cas d'échec : trace Playwright et capture de chaque page, pour diagnostiquer sans rejouer
+        res = self._outcome.result
+        failed = any(t is self for t, _ in res.errors + res.failures)
+        for i, ctx in enumerate(self.ctxs):
+            if failed:
+                for j, pg in enumerate(ctx.pages):
+                    pg.screenshot(path=str(OUT / f"echec_{self._testMethodName}_{i}_{j}.png"), full_page=True)
+                ctx.tracing.stop(path=str(OUT / f"echec_{self._testMethodName}_{i}.zip"))
+            else:
+                ctx.tracing.stop()
+            ctx.close()
+
     def page(self, **kw):
         ctx = self.browser.new_context(**({"viewport": {"width": 1440, "height": 1000}} | kw))
+        ctx.tracing.start(screenshots=True, snapshots=True)
+        self.ctxs.append(ctx)
         p = ctx.new_page()
         p.requests, p.errors = [], []
         p.on("request", lambda r: p.requests.append(r.url))
@@ -35,28 +71,40 @@ class Frise(unittest.TestCase):
         p.goto(f"{BASE}#/g/{gid}"); p.wait_for_selector("#svg .target")
         return p
 
-    def test_accueil_catalogue_et_recherche(self):
+    def test_accueil_catalogue(self):
+        d, _ = data()
         p = self.page()
         p.goto(BASE); p.wait_for_selector("#catalog .entries a")
-        self.assertEqual(p.locator("#catalog .entries a").count(), 312)
+        self.assertEqual(p.locator("#catalog .entries a").count(), len(d["genealogies"]))
         cat = p.locator("#catalog").inner_text()
         for disc in ("Physique", "Biologie", "Médecine", "Économie", "Sciences de la Terre", "Mathématiques"):
             self.assertIn(disc, cat)
         years = [int(re.search(r"-?\d+", y.inner_text()).group()) for y in p.locator("#catalog > .entries .year").all()]
         self.assertEqual(years, sorted(years))                                   # le catalogue est une chronologie
-        self.assertEqual(p.locator("#catalog .sig").count(), 312)                 # une signature par généalogie
-        p.locator("#catalog li:has-text('Calcul différentiel')").click(position={"x": 30, "y": 20})   # toute la ligne ouvre la frise
-        p.wait_for_function("location.hash === '#/g/calcul'")
-        p.goto(BASE); p.wait_for_selector("#catalog .entries a")
+        self.assertEqual(p.locator("#catalog .sig").count(), len(d["genealogies"]))   # une signature par généalogie
         self.assertIn("données fictives", p.locator("#catalog").inner_text())
+        self.assertEqual(p.errors, [])
+        p.screenshot(path=str(OUT / "accueil.png"), full_page=True)
+
+    def test_accueil_recherche_annoncee(self):
+        p = self.page()
+        p.goto(BASE); p.wait_for_selector("#catalog .entries a")
         p.fill("#q", "transformer")
         self.assertEqual([a.inner_text() for a in p.locator("#catalog .entries a").all()], ["Préentraînement génératif (GPT)"])
+        self.assertEqual(p.get_attribute("#q-found", "role"), "status")          # résultat annoncé aux lecteurs d'écran
+        self.assertEqual(p.inner_text("#q-found"), "1 frise trouvée.")
         p.fill("#q", "")
         p.click("#catalog a:has-text('E = mc²')")
         p.wait_for_selector("#svg .target")
+        self.assertEqual(p.evaluate("document.activeElement.id"), "g-title")      # le focus suit le changement de vue
         self.assertEqual(p.errors, [])
+
+    def test_accueil_toute_la_ligne_ouvre_la_frise(self):
+        p = self.page()
         p.goto(BASE); p.wait_for_selector("#catalog .entries a")
-        p.screenshot(path=str(OUT / "accueil.png"), full_page=True)
+        p.locator("#catalog li:has-text('Calcul différentiel')").click(position={"x": 30, "y": 20})
+        p.wait_for_function("location.hash === '#/g/calcul'")
+        self.assertEqual(p.errors, [])
 
     def test_emc2_composition_familles_convergence(self):
         p = self.frise("emc2")
@@ -90,9 +138,10 @@ class Frise(unittest.TestCase):
         p.screenshot(path=str(OUT / "frise_emc2.png"), full_page=True)
 
     def test_gpt_et_information_au_niveau_emc2(self):
-        for gid, n, fams in (("gpt", 16, 5), ("information", 13, 4), ("adn", 14, 5), ("evolution", 12, 5),
-                             ("penicilline", 13, 4), ("calcul", 12, 4), ("economie", 12, 4),
-                             ("chimie", 14, 5), ("poynting", 13, 4), ("expansion", 13, 4), ("ocean", 12, 5)):
+        d, _ = data()
+        G = {g["id"]: g for g in d["genealogies"]}
+        for gid in ("gpt", "information", "adn", "evolution", "penicilline", "calcul", "economie", "chimie", "poynting", "expansion", "ocean"):
+            n, fams = sum(len(b["milestones"]) for b in G[gid]["branches"]), len(G[gid]["branches"])
             p = self.frise(gid)
             self.assertEqual(p.locator("#svg .ms").count(), n)
             self.assertEqual(p.locator("#svg .fam-line").count(), fams)
@@ -165,8 +214,13 @@ class Frise(unittest.TestCase):
     def test_apercu_prive_de_la_version_publique(self):
         p = self.page()
         p.goto(f"{BASE}apercu/#/g/emc2"); p.wait_for_selector("#svg .target")
-        notice = p.locator("#notice").inner_text()                                 # proposition du paquet 2 (essai)
-        self.assertNotIn("non approuvé", notice); self.assertIn("Les références sont identifiées", notice)   # paquet 18 approuvé
+        notice = p.locator("#notice").inner_text()
+        ad, am = data("apercu/")
+        if am.get("trial"):                                                        # paquet ouvert : proposition en essai
+            self.assertIn("non approuvé", notice)
+        else:                                                                      # paquet approuvé
+            self.assertNotIn("non approuvé", notice)
+        self.assertIn("Les références sont identifiées", notice)
         self.assertEqual(p.locator("#svg .ms").count(), 16)                        # 16 jalons + la cible
         p.goto(f"{BASE}apercu/#/g/emc2/DEC023"); p.wait_for_selector("#card:not([hidden])")
         self.assertIn("Réserve", p.locator("#c-body .reserve").inner_text())
@@ -175,7 +229,7 @@ class Frise(unittest.TestCase):
         self.assertIn("cite son traité", txt)                                     # réserve sur R01 (v3)
         self.assertNotIn("Faraday", txt)                                           # DL014 retiré
         p.wait_for_timeout(300); p.screenshot(path=str(OUT / "apercu_C05.png"))
-        self.assertEqual(p.locator("#g-select option").count(), 310)               # frises réelles du paquet en cours
+        self.assertEqual(p.locator("#g-select option").count(), len(ad["genealogies"]))   # frises réelles du paquet en cours
         p.goto(f"{BASE}apercu/#/g/adn/DEC057"); p.wait_for_selector("#card:not([hidden])")
         self.assertIn("texte original non relu", p.locator("#c-body .verif").inner_text())
         self.assertEqual(p.errors, [])
@@ -283,6 +337,52 @@ class Frise(unittest.TestCase):
         self.assertEqual(p.title(), "Le grand arbre des frises")
         self.assertEqual(p.errors, [])
         p.screenshot(path=str(OUT / "arbre.png"), full_page=True)
+
+    def test_focus_fiche_et_colonne(self):
+        p = self.frise("emc2")
+        p.locator('#svg .ms[data-id="C09"]').focus(); p.keyboard.press("Enter")
+        p.wait_for_selector("#card:not([hidden])")
+        self.assertEqual(p.evaluate("document.activeElement.id"), "card")
+        card, main = p.locator("#card").bounding_box(), p.locator("main").bounding_box()
+        self.assertLessEqual(main["x"] + main["width"], card["x"] + 1)             # rien n'est caché sous la fiche
+        p.keyboard.press("Escape"); p.wait_for_selector("#card", state="hidden")
+        self.assertEqual(p.evaluate("document.activeElement.dataset.id"), "C09")  # le focus revient au jalon
+        p.click("#zin")
+        before = p.locator("#root").get_attribute("transform")
+        p.click("#pl"); self.assertNotEqual(p.locator("#root").get_attribute("transform"), before)   # déplacement sans glisser
+        p.goto(f"{BASE}#/g/emc2/DEC183"); p.wait_for_selector("#svg .target")
+        self.assertTrue(p.locator("#card").is_hidden())                            # jalon étranger à la frise : ignoré
+        p.focus(".skip"); p.keyboard.press("Enter"); self.assertEqual(p.evaluate("location.hash"), "#/g/emc2/DEC183")
+        self.assertEqual(p.evaluate("document.activeElement.id"), "main")
+        self.assertEqual(p.errors, [])
+
+    def test_arbre_clavier_et_mobile(self):
+        p = self.page()
+        p.goto(f"{BASE}#/arbre"); p.wait_for_selector("#tree .node")
+        self.assertEqual(p.locator('#tree .node[tabindex="0"]').count(), 1)       # un seul arrêt de tabulation
+        first = p.locator('#tree .node[tabindex="0"]').get_attribute("data-id")
+        p.locator('#tree .node[tabindex="0"]').focus(); p.keyboard.press("ArrowRight")
+        now = p.evaluate("document.activeElement.dataset.id")
+        self.assertNotEqual(now, first)
+        self.assertEqual(p.locator('#tree .node[tabindex="0"]').get_attribute("data-id"), now)
+        self.assertIn(", invention,", p.locator("#tree .node.k-invention").first.get_attribute("aria-label"))   # catégorie dite
+        self.assertEqual(p.locator("#tree .node.k-invention rect.mark").count(), p.locator("#tree .node.k-invention").count())
+        p.focus("#to-list"); p.keyboard.press("Enter")
+        self.assertTrue(p.evaluate("document.getElementById('t-aslist').open"))
+        self.assertEqual(p.evaluate("location.hash"), "#/arbre")
+        m = self.page(viewport={"width": 390, "height": 844}, is_mobile=True, has_touch=True)
+        m.goto(f"{BASE}#/arbre"); m.wait_for_selector("#tree .node")
+        self.assertLessEqual(m.evaluate("document.documentElement.scrollWidth"), 390)   # seul le dessin défile
+        m.locator('#tree .node[data-id="pile"]').tap()
+        m.wait_for_function("location.hash === '#/g/pile'")
+        self.assertEqual(p.errors + m.errors, [])
+
+    def test_frise_mobile_ouverte_sur_la_cible(self):
+        m = self.frise("emc2", viewport={"width": 390, "height": 844}, is_mobile=True, has_touch=True)
+        pl, tg = m.locator("#plate").bounding_box(), m.locator("#svg .target circle").bounding_box()
+        self.assertTrue(pl["x"] <= tg["x"] <= pl["x"] + pl["width"])                # le point d'arrivée est dans le cadre
+        self.assertLess(m.locator("#plate").bounding_box()["y"], m.locator("#g-rel").bounding_box()["y"])   # la frise avant les frises reliées
+        self.assertEqual(m.errors, [])
 
     def test_aucun_innerHTML_ni_eval(self):
         src = Path("/g/site/app.js").read_text()

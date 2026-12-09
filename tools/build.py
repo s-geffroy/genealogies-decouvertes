@@ -48,17 +48,27 @@ def read_lot(path):
     path = Path(path)
     if path.suffix == ".zip":
         with zipfile.ZipFile(path) as z:
-            files = {n.rsplit("/", 1)[-1]: z.read(n) for n in z.namelist() if not n.endswith("/")}
+            names = [n for n in z.namelist() if not n.endswith("/")]
+            files = {n.rsplit("/", 1)[-1]: z.read(n) for n in names}
+            if len(files) != len(names):
+                raise BuildError(f"{path.name} : deux fichiers de même nom dans l'archive")
     else:
         files = {p.name: p.read_bytes() for p in path.iterdir() if p.is_file()}
+    if "manifest.json" not in files:
+        raise BuildError(f"{path.name} : manifest.json manquant")
     man = json.loads(files["manifest.json"])
+    shas = {}
     for name, sha in (man.get("sha256") or man.get("files") or {}).items():
-        if isinstance(sha, dict):
-            sha = sha.get("sha256")
-        if name in files and sha and hashlib.sha256(files[name]).hexdigest() != sha:
+        shas[name] = sha.get("sha256") if isinstance(sha, dict) else sha
+    for name, sha in shas.items():           # chaque fichier du manifeste : présent et conforme
+        if name not in files:
+            raise BuildError(f"{path.name} : {name} listé au manifeste mais absent")
+        if not sha or hashlib.sha256(files[name]).hexdigest() != sha:
             raise BuildError(f"{path.name} : empreinte non conforme pour {name}")
 
     def coll(name):
+        if name not in shas:                 # un fichier lu doit être couvert par le manifeste
+            raise BuildError(f"{path.name} : {name} absent du manifeste")
         d = json.loads(files[name])
         return d if isinstance(d, list) else [x for v in d.values() if isinstance(v, list) for x in v]
     return files, coll
@@ -134,6 +144,8 @@ class Corpus:
             if mapped:                       # même travail : identifiant stable du corpus v2, visible ou non
                 self.alias[d["id"]] = mapped     # selon son propre statut, quel que soit celui de la fiche
                 continue
+            if d.get("visibility") == "public":
+                raise BuildError(f"{origin} : {d['id']} marqué public ; un lot ne rend rien public, la décision le fait")
             if not self.ok(d):
                 continue
             ref = {k: v for k, v in d["reference"].items() if k in ("title", "url", "locator")}
@@ -262,8 +274,13 @@ def load_decision(path, trial=False):
     """Décision de publication. En essai (--trial), une proposition non approuvée est lue pour
     construire un aperçu privé de la version publique, marqué comme tel dans le manifeste."""
     d = json.loads(Path(path).read_text())
-    if d.get("schema") != "genealogy-publication-decision/1":
+    if not isinstance(d, dict) or d.get("schema") != "genealogy-publication-decision/1":
         raise BuildError("décision : schéma inattendu")
+    for k in ("objects", "genealogies"):
+        if not isinstance(d.get(k), list) or not all(isinstance(x, str) for x in d[k]):
+            raise BuildError(f"décision : {k} doit être une liste d'identifiants")
+    if d.get("wikipedia") is not None and not isinstance(d["wikipedia"], dict):
+        raise BuildError("décision : wikipedia doit être un objet")
     if not trial and (d.get("status") != "APPROVED" or d.get("apply_allowed") is not True
                       or not d.get("approved_by") or not d.get("approved_at")):
         raise BuildError("décision de publication non approuvée : rien n'est publié")
@@ -326,20 +343,32 @@ def build(a):
         raise BuildError("--trial ne s'emploie qu'en mode publish")
     corpus = Corpus(a.mode, (decision or {}).get("objects", []))
     corpus.add_v2(a.v2)
-    for lot in a.discoveries or []:
+    lot_dirs = lots_in(a.lots_dir) if a.lots_dir else []
+    for lot in (a.discoveries or []) + [str(d) for d in lot_dirs]:
         corpus.add_discoveries(lot)
     for f in a.dates or []:
         apply_dates(corpus, json.loads(Path(f).read_text()))
     wiki = {}
-    for w in a.wikipedia or []:               # dans l'ordre : un lot ultérieur complète, null n'efface pas
+    wikis = (a.wikipedia or []) + [str(d / "wikipedia.json") for d in lot_dirs if (d / "wikipedia.json").exists()]
+    for w in wikis:                           # dans l'ordre : un lot ultérieur complète, null n'efface pas
         raw = read_lot(w)[0]["wikipedia.json"] if w.endswith(".zip") else Path(w).read_bytes()
+        if not w.endswith(".zip") and Path(w).parent.joinpath("manifest.json").exists():
+            read_lot(Path(w).parent)[1]("wikipedia.json")   # wikipedia.json d'un lot : couvert par son manifeste
         wiki |= {i: u for i, u in json.loads(raw).items() if u is not None or i not in wiki}
     wiki = {i: u for i, u in wiki.items() if u is not None}      # null : pas d'article
     for i, url in wiki.items():
         if not WIKI.match(url):
             raise BuildError(f"{i} : lien Wikipédia refusé {url!r}")
     recipes = [json.loads(p.read_text()) for p in sorted(Path(a.recipes).glob("*.json"))]
+    for k in ("id", "target"):                # une frise par identifiant et par cible
+        seen = [r.get(k) for r in recipes]
+        dup = sorted({x for x in seen if seen.count(x) > 1})
+        if dup:
+            raise BuildError(f"recettes : {k} en double {dup}")
     if decision:
+        missing = sorted(set(decision["genealogies"]) - {r["id"] for r in recipes})
+        if missing:
+            raise BuildError(f"décision : frises sans recette {missing}")
         recipes = [r for r in recipes if r["id"] in set(decision["genealogies"])]
         # n'est publié qu'un lien Wikipédia approuvé tel quel dans la décision
         wiki = {i: u for i, u in wiki.items() if (decision.get("wikipedia") or {}).get(i) == u}
@@ -390,11 +419,19 @@ def build(a):
     return manifest, gaps
 
 
+def lots_in(root):
+    """Lots d'un dossier (lotNNN_nom/), dans l'ordre numérique : un lot ultérieur complète ou remplace."""
+    dirs = [d for d in Path(root).iterdir() if d.is_dir() and re.fullmatch(r"lot\d+_[a-z0-9_]+", d.name)]
+    return sorted(dirs, key=lambda d: int(re.match(r"lot(\d+)", d.name).group(1)))
+
+
 def main(argv=None):
     p = argparse.ArgumentParser()
     p.add_argument("--recipes", required=True)
     p.add_argument("--v2", required=True)
     p.add_argument("--discoveries", action="append", help="lot de découvertes ; répéter, base d'abord")
+    p.add_argument("--lots-dir", help="dossier de lots lotNNN_nom/ : chacun est lu après les --discoveries, "
+                   "dans l'ordre numérique, avec son wikipedia.json s'il existe")
     p.add_argument("--wikipedia", action="append",
                    help="correspondance {jalon: URL Wikipédia} (JSON, ou lot .zip contenant wikipedia.json) ; répéter")
     p.add_argument("--dates", action="append", help="qualification de dates (date-qualification-proposal/1) ; répéter")
@@ -407,7 +444,7 @@ def main(argv=None):
     a = p.parse_args(argv)
     try:
         manifest, gaps = build(a)
-    except (BuildError, KeyError, ValueError) as e:
+    except (BuildError, KeyError, ValueError, TypeError, OSError, zipfile.BadZipFile) as e:
         print(f"refus : {e}", file=sys.stderr)
         return 2
     if a.gaps:

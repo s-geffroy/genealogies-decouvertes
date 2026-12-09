@@ -17,17 +17,11 @@ DEC3B = "/specs/archives/genealogies_lot03b_20261204.zip"
 DEC3C = "/specs/archives/genealogies_lot03c_20261204.zip"
 DEC3D = "/specs/archives/genealogies_lot03d_20261204.zip"
 DEC4 = "/specs/archives/genealogies_lot04_20261204.zip"
-DEC5 = "/curation/lots/lot05_imprimerie"
-DEC6 = "/curation/lots/lot06_vapeur"
-DEC7 = "/curation/lots/lot07_vaccination"
-DEC8 = "/curation/lots/lot08_telephone"
-DEC9 = "/curation/lots/lot09_transistor"
-DEC10 = "/curation/lots/lot10_television"
-DEC11_13 = ["/curation/lots/lot11_telephone_portable", "/curation/lots/lot12_stylo_bille", "/curation/lots/lot13_briquet",
-            "/curation/lots/lot14_theorie_germes", "/curation/lots/lot15_gps", "/curation/lots/lot16_rayons_x", "/curation/lots/lot17_structure_atome", "/curation/lots/lot18_tableau_periodique", "/curation/lots/lot19_laser", "/curation/lots/lot20_radio", "/curation/lots/lot21_photographie", "/curation/lots/lot22_ampoule", "/curation/lots/lot23_web", "/curation/lots/lot24_moteur_recherche", "/curation/lots/lot25_wikipedia", "/curation/lots/lot26_netflix", "/curation/lots/lot27_spotify", "/curation/lots/lot28_deezer", "/curation/lots/lot29_ordinateur", "/curation/lots/lot30_circuit_integre", "/curation/lots/lot31_internet", "/curation/lots/lot32_radioactivite", "/curation/lots/lot33_mecanique_quantique", "/curation/lots/lot34_fission", "/curation/lots/lot35_cinema", "/curation/lots/lot36_enregistrement_sonore", "/curation/lots/lot37_avion", "/curation/lots/lot38_satellite", "/curation/lots/lot39_irm", "/curation/lots/lot40_groupes_sanguins", "/curation/lots/lot41_insuline", "/curation/lots/lot42_courriel", "/curation/lots/lot43_youtube", "/curation/lots/lot44_smartphone", "/curation/lots/lot45_pile", "/curation/lots/lot46_telegraphe", "/curation/lots/lot47_cellule", "/curation/lots/lot48_photosynthese", "/curation/lots/lot49_anesthesie", "/curation/lots/lot50_automobile", "/curation/lots/lot51_vitamines", "/curation/lots/lot52_tectonique", "/curation/lots/lot53_heliocentrisme", "/curation/lots/lot54_telescope", "/curation/lots/lot55_energie", "/curation/lots/lot56_electron", "/curation/lots/lot57_supraconductivite", "/curation/lots/lot58_radar", "/curation/lots/lot59_trous_noirs", "/curation/lots/lot60_ondes_gravitationnelles", "/curation/lots/lot61_neutron", "/curation/lots/lot62_positon", "/curation/lots/lot63_pcr", "/curation/lots/lot64_crispr", "/curation/lots/lot65_fibre_optique", "/curation/lots/lot66_pulsar", "/curation/lots/lot67_quarks", "/curation/lots/lot68_plastique", "/curation/lots/lot69_fond_cosmologique", "/curation/lots/lot70_exoplanete", "/curation/lots/lot71_higgs", "/curation/lots/lot72_code_genetique", "/curation/lots/lot73_clonage", "/curation/lots/lot74_cellules_ips", "/curation/lots/lot75_trou_ozone", "/curation/lots/lot76_effet_de_serre", "/curation/lots/lot77_helice_alpha", "/curation/lots/lot78_influx_nerveux", "/curation/lots/lot79_vaccin_arn", "/curation/lots/lot80_batterie_lithium", "/curation/lots/lot81_led_bleue", "/curation/lots/lot82_energie_noire", "/curation/lots/lot83_matiere_noire", "/curation/lots/lot84_neutrino", "/curation/lots/lot85_microscope_electronique", "/curation/lots/lot86_holographie", "/curation/lots/lot87_streptomycine", "/curation/lots/lot88_vaccin_polio", "/curation/lots/lot89_genome_humain", "/curation/lots/lot90_dynamo", "/curation/lots/lot91_radioastronomie", "/curation/lots/lot92_greffe_rein", "/curation/lots/lot93_verre", "/curation/lots/lot94_beton", "/curation/lots/lot95_acier", "/curation/lots/lot96_ascenseur", "/curation/lots/lot97_eau_potable", "/curation/lots/lot98_tout_a_legout", "/curation/lots/lot99_chasse_eau", "/curation/lots/lot100_savon", "/curation/lots/lot101_machine_a_coudre", "/curation/lots/lot102_lave_linge", "/curation/lots/lot103_nylon", "/curation/lots/lot104_fermeture_eclair", "/curation/lots/lot105_conserve", "/curation/lots/lot106_engrais_azotes", "/curation/lots/lot107_refrigerateur", "/curation/lots/lot108_lessive", "/curation/lots/lot109_horloge", "/curation/lots/lot110_fuseaux_horaires", "/curation/lots/lot111_calendrier", "/curation/lots/lot112_courant_alternatif", "/curation/lots/lot113_systeme_metrique", "/curation/lots/lot114_billet_de_banque", "/curation/lots/lot115_assurance", "/curation/lots/lot116_securite_sociale", "/curation/lots/lot117_surgeles", "/curation/lots/lot118_micro_ondes", "/curation/lots/lot119_aluminium", "/curation/lots/lot120_code_barres", "/curation/lots/lot121_sucre", "/curation/lots/lot122_rasoir", "/curation/lots/lot123_papier", "/curation/lots/lot124_dentifrice", "/curation/lots/lot125_metro", "/curation/lots/lot126_feux_signalisation", "/curation/lots/lot127_machine_a_ecrire", "/curation/lots/lot128_carte_a_puce", "/curation/lots/lot129_pneumatique", "/curation/lots/lot130_bicyclette", "/curation/lots/lot131_raffinage_petrole", "/curation/lots/lot132_moteur_electrique", "/curation/lots/lot133_jeu_video", "/curation/lots/lot134_photo_numerique", "/curation/lots/lot135_panneau_solaire", "/curation/lots/lot136_climatisation", "/curation/lots/lot137_serrure", "/curation/lots/lot138_aspirateur", "/curation/lots/lot139_aspirine", "/curation/lots/lot140_lunettes", "/curation/lots/lot141_lave_vaisselle", "/curation/lots/lot142_cafe", "/curation/lots/lot143_cuisiniere", "/curation/lots/lot144_chauffe_eau", "/curation/lots/lot145_stethoscope", "/curation/lots/lot146_thermometre", "/curation/lots/lot147_contraception", "/curation/lots/lot148_pansement", "/curation/lots/lot149_preservatif", "/curation/lots/lot150_javel", "/curation/lots/lot151_fer_a_repasser", "/curation/lots/lot152_tissage", "/curation/lots/lot153_crayon", "/curation/lots/lot154_poste", "/curation/lots/lot155_presse_quotidienne", "/curation/lots/lot156_photocopieur", "/curation/lots/lot157_chauffage_central", "/curation/lots/lot158_biere", "/curation/lots/lot159_sodas", "/curation/lots/lot160_couches", "/curation/lots/lot161_monnaie", "/curation/lots/lot162_banque_cheque", "/curation/lots/lot163_code_route", "/curation/lots/lot164_sport", "/curation/lots/lot165_cigarette", "/curation/lots/lot166_cosmetiques", "/curation/lots/lot167_jouets", "/curation/lots/lot168_meuble_kit", "/curation/lots/lot169_tourisme", "/curation/lots/lot170_loterie", "/curation/lots/lot171_gaz_naturel", "/curation/lots/lot172_recyclage", "/curation/lots/lot173_restaurant", "/curation/lots/lot174_chaine_froid", "/curation/lots/lot175_automat", "/curation/lots/lot176_liens", "/curation/lots/lot177_predecesseurs", "/curation/lots/lot178_circulation_sang", "/curation/lots/lot179_theorie_atomique", "/curation/lots/lot180_geometrie_non_euclidienne", "/curation/lots/lot181_incompletude", "/curation/lots/lot182_logarithmes", "/curation/lots/lot183_probabilites", "/curation/lots/lot184_droits_homme", "/curation/lots/lot185_cle_publique", "/curation/lots/lot186_nombres_complexes", "/curation/lots/lot187_quaternions", "/curation/lots/lot188_entropie", "/curation/lots/lot189_temps_geologique", "/curation/lots/lot190_revue_scientifique", "/curation/lots/lot191_brevet", "/curation/lots/lot192_vitesse_lumiere", "/curation/lots/lot193_optique_ondulatoire", "/curation/lots/lot194_pression_atmospherique", "/curation/lots/lot195_loi_ohm", "/curation/lots/lot196_epidemiologie", "/curation/lots/lot197_antisepsie", "/curation/lots/lot198_pathologie_cellulaire", "/curation/lots/lot199_medecine_experimentale", "/curation/lots/lot200_synthese_uree", "/curation/lots/lot201_spectroscopie", "/curation/lots/lot202_benzene", "/curation/lots/lot203_electrolyse", "/curation/lots/lot204_renforts", "/curation/lots/lot205_vulcanisation", "/curation/lots/lot206_froid_absorption", "/curation/lots/lot207_selenium", "/curation/lots/lot208_kepler_optique", "/curation/lots/lot209_carbone_acier", "/curation/lots/lot210_airs_priestley", "/curation/lots/lot211_acides_anhydres", "/curation/lots/lot212_gaz_eclairage", "/curation/lots/lot213_induction", "/curation/lots/lot214_blanchiment_chlore", "/curation/lots/lot215_glaces_coulees", "/curation/lots/lot216_hypocauste", "/curation/lots/lot217_citations", "/curation/lots/lot218_calorimetrie", "/curation/lots/lot219_air_fixe", "/curation/lots/lot220_barometre", "/curation/lots/lot221_froid_evaporation", "/curation/lots/lot222_symbiose_homme_machine", "/curation/lots/lot223_effet_doppler", "/curation/lots/lot224_liquefaction_gaz", "/curation/lots/lot225_acier_creuset", "/curation/lots/lot226_statistique_mortalite", "/curation/lots/lot227_libre_service", "/curation/lots/lot228_scorbut", "/curation/lots/lot229_bec_bunsen", "/curation/lots/lot230_dynamo_auto_excitee", "/curation/lots/lot231_malthus_population", "/curation/lots/lot232_cosmologie_statique", "/curation/lots/lot233_force_centrifuge", "/curation/lots/lot234_electricite_animale", "/curation/lots/lot235_sucre_hepatique", "/curation/lots/lot236_interferences_young", "/curation/lots/lot237_hygiene_publique", "/curation/lots/lot238_schwarzschild_1916", "/curation/lots/lot239_dirac_antielectron", "/curation/lots/lot240_zwicky_amas", "/curation/lots/lot241_tyndall_gaz", "/curation/lots/lot242_brisure_symetrie", "/curation/lots/lot243_resonance_magnetique", "/curation/lots/lot244_liaison_chimique", "/curation/lots/lot245_polycondensation", "/curation/lots/lot246_uree_prout", "/curation/lots/lot247_chimie_agricole", "/curation/lots/lot248_progesterone", "/curation/lots/lot249_immunite_crispr", "/curation/lots/lot250_arn_modifie", "/curation/lots/lot251_carie_miller", "/curation/lots/lot252_nitrure_gallium", "/curation/lots/lot253_ozone_chlore", "/curation/lots/lot254_traite_cafe", "/curation/lots/lot255_chaux_vicat", "/curation/lots/lot256_presse_hydraulique", "/curation/lots/lot257_papier_sans_chiffons", "/curation/lots/lot258_saccheri_paralleles", "/curation/lots/lot259_rapport_metre", "/curation/lots/lot260_revue_medicale", "/curation/lots/lot261_computus", "/curation/lots/lot262_bodin_monnaie", "/curation/lots/lot263_locke_gouvernement", "/curation/lots/lot264_mulcaster_exercices", "/curation/lots/lot265_guide_murray", "/curation/lots/lot266_encyclopedie_sucre", "/curation/lots/lot267_nicotiane", "/curation/lots/lot268_education_frobel", "/curation/lots/lot269_vol_oiseaux", "/curation/lots/lot270_machine_pratt", "/curation/lots/lot271_couture_mecanique", "/curation/lots/lot272_draisienne", "/curation/lots/lot273_catalogue_chippendale", "/curation/lots/lot274_cabinet_aisance", "/curation/lots/lot275_navette_volante", "/curation/lots/lot276_agrafes_judson", "/curation/lots/lot277_signal_ferroviaire", "/curation/lots/lot278_laveuse_vaisselle", "/curation/lots/lot279_petite_poste", "/curation/lots/lot280_assurance_maladie", "/curation/lots/lot281_micrographia", "/curation/lots/lot282_statique_vegetaux", "/curation/lots/lot283_combustion_lavoisier", "/curation/lots/lot284_rotations_faraday", "/curation/lots/lot285_desintegration_beta", "/curation/lots/lot286_electron_dirac", "/curation/lots/lot287_jonction_pn", "/curation/lots/lot288_ondes_hertz", "/curation/lots/lot289_geometrie_descartes", "/curation/lots/lot290_almageste", "/curation/lots/lot291_chronophotographie", "/curation/lots/lot292_chemin_de_fer_liverpool", "/curation/lots/lot293_foyer_franklin", "/curation/lots/lot294_fardier_cugnot", "/curation/lots/lot295_ferment_lactique", "/curation/lots/lot296_microbes_attenues", "/curation/lots/lot297_pansement_gamgee", "/curation/lots/lot298_histoire_vie_mort", "/curation/lots/lot299_aqueducs_frontin", "/curation/lots/lot300_distillation_silliman", "/curation/lots/lot301_serrures_anglaises", "/curation/lots/lot302_citations"]
+LOTS = "/curation/lots"   # lots 05 et suivants, lus dans l'ordre numérique (--lots-dir), comme gen-build et gen-apercu
 EMC2_V3 = "/curation/decision_publication_emc2_PROPOSITION_v3.json"
 EMC2_OK = "/curation/decision_publication_emc2_APPROVED.json"
-TOUTES = "/curation/decision_publication_paquet18_PROPOSITION.json"
+TOUTES = "/curation/decision_publication_paquet19_PROPOSITION.json"
+PAQUET18 = "/curation/decision_publication_paquet18_PROPOSITION.json"
 PAQUET17 = "/curation/decision_publication_paquet17_PROPOSITION.json"
 PAQUET16 = "/curation/decision_publication_paquet16_PROPOSITION.json"
 PAQUET15 = "/curation/decision_publication_paquet15_PROPOSITION.json"
@@ -69,7 +63,7 @@ DATES = "/specs/archives/dates_20261204_proposition.json"
 
 def run(*extra, fixtures=True, mode="preview", recipes=None):
     t = tempfile.mkdtemp()
-    args = ["--recipes", str(recipes or G / "recipes"), "--v2", V2, "--discoveries", DEC, "--discoveries", DEC2, "--discoveries", DEC3, "--discoveries", DEC3B, "--discoveries", DEC3C, "--discoveries", DEC3D, "--discoveries", DEC4, "--discoveries", DEC5, "--discoveries", DEC6, "--discoveries", DEC7, "--discoveries", DEC8, "--discoveries", DEC9, "--discoveries", DEC10, *[a for l in DEC11_13 for a in ("--discoveries", l)], "--mode", mode, "--out", t,
+    args = ["--recipes", str(recipes or G / "recipes"), "--v2", V2, "--discoveries", DEC, "--discoveries", DEC2, "--discoveries", DEC3, "--discoveries", DEC3B, "--discoveries", DEC3C, "--discoveries", DEC3D, "--discoveries", DEC4, "--lots-dir", LOTS, "--mode", mode, "--out", t,
             "--gaps", f"{t}/gaps.txt", *extra]
     if fixtures:
         args += ["--fixtures", str(G / "fixtures/demo_fictive.json")]
@@ -323,6 +317,54 @@ class Build(unittest.TestCase):
             self.assertEqual(run(recipes=r, fixtures=False)[0], 0)        # rien avant 1900 en masse : branche vide, accepté
             Path(r, "x.json").write_text(json.dumps({"id": "x", "title": "x", "target": "C99", "selection": {"kind": "documented_ancestors", "note": "n"}}))
             self.assertEqual(run(recipes=r, fixtures=False)[0], 2)
+
+    def test_lot_non_conforme_au_manifeste_refuse(self):
+        import hashlib
+        d = {"id": "DEC9990", "name": "Essai", "year": 1800, "date_precision": "year", "authors": ["X"], "discipline": "Physique",
+             "summary": "s", "reference": {"title": "t", "url": "https://example.org"}, "maps_to": [], "visibility": "public_candidate"}
+
+        def lot(root, disc, listed, present=("discoveries.json", "links.json")):
+            p = Path(root, "lot999_essai"); p.mkdir()
+            body = {"discoveries.json": json.dumps(disc).encode(), "links.json": b"[]"}
+            for n in present:
+                Path(p, n).write_bytes(body[n])
+            Path(p, "manifest.json").write_text(json.dumps({"sha256": {n: hashlib.sha256(body[n]).hexdigest() for n in listed}}))
+            return str(p)
+        cas = {"conforme": ([d], ("discoveries.json", "links.json"), ("discoveries.json", "links.json"), 0),
+               "fichier listé absent": ([d], ("discoveries.json", "links.json"), ("discoveries.json",), 2),
+               "fichier lu non listé": ([d], ("discoveries.json",), ("discoveries.json", "links.json"), 2),
+               "objet marqué public": ([dict(d, visibility="public")], ("discoveries.json", "links.json"), ("discoveries.json", "links.json"), 2)}
+        for nom, (disc, listed, present, attendu) in cas.items():
+            with self.subTest(nom), tempfile.TemporaryDirectory() as r:
+                self.assertEqual(run("--discoveries", lot(r, disc, listed, present), fixtures=False)[0], attendu)
+
+    def test_recettes_en_double_ou_absentes_de_la_decision_refusees(self):
+        with tempfile.TemporaryDirectory() as r:
+            rec = json.loads((G / "recipes/emc2.json").read_text())
+            Path(r, "a.json").write_text(json.dumps(rec)); Path(r, "b.json").write_text(json.dumps(rec))
+            self.assertEqual(run(recipes=r, fixtures=False)[0], 2)          # même id, même cible
+            Path(r, "b.json").unlink()
+            dec = json.loads(Path(EMC2_OK).read_text()); dec["genealogies"] = ["emc2", "inconnue"]
+            Path(r, "d.json").write_text(json.dumps(dec)); Path(r, "x").mkdir()
+            Path(r, "x", "emc2.json").write_text(json.dumps(rec))
+            self.assertEqual(run("--decision", f"{r}/d.json", mode="publish", fixtures=False, recipes=f"{r}/x")[0], 2)
+
+    def test_controle_du_site_public(self):
+        import shutil
+        import check_public
+        code, _, out = run("--decision", EMC2_OK, mode="publish", fixtures=False)
+        self.assertEqual(code, 0)
+        with tempfile.TemporaryDirectory() as t:
+            for f in ("index.html", "app.js", "style.css"):
+                shutil.copy(G / "site" / f, t)
+            shutil.copytree(out, f"{t}/data", ignore=shutil.ignore_patterns("gaps.txt"))
+            self.assertIsNone(check_public.check(t))
+            m = json.loads(Path(t, "data/manifest.json").read_text())
+            Path(t, "data/manifest.json").write_text(json.dumps(dict(m, trial=True)))
+            self.assertIn("non public", check_public.check(t))              # essai d'une proposition : refusé
+            Path(t, "data/manifest.json").write_text(json.dumps(m))
+            Path(t, "notes.txt").write_text("x")
+            self.assertIn("liste blanche", check_public.check(t))
 
 
 if __name__ == "__main__":
@@ -594,14 +636,15 @@ class Lot04EtApercu(unittest.TestCase):
         self.assertEqual([sans_ajouts_valides(g) for g in d["genealogies"]], [sans_ajouts_valides(g2[g["id"]]) for g in d["genealogies"]])   # paquet 18 n'altère pas le paquet 17
 
     def test_paquet18_approuve_identique_a_la_proposition(self):
-        p, ok = json.loads(Path(TOUTES).read_text()), json.loads(Path(PAQUET18_OK).read_text())
+        p, ok = json.loads(Path(PAQUET18).read_text()), json.loads(Path(PAQUET18_OK).read_text())
         self.assertEqual(ok["status"], "APPROVED")
         for k in ("genealogies", "objects", "wikipedia", "reserves", "verification", "scope_notice", "credit", "license"):
             self.assertEqual(ok[k], p[k], k)
         code, d, _ = run("--decision", PAQUET18_OK, mode="publish", fixtures=False)
         self.assertEqual((code, len(d["genealogies"])), (0, 310))
         _, d2, _ = run("--decision", TOUTES, "--trial", mode="publish", fixtures=False)
-        self.assertEqual(d["genealogies"], d2["genealogies"])
+        g2 = {g["id"]: g for g in d2["genealogies"]}
+        self.assertEqual([sans_ajouts_valides(g) for g in d["genealogies"]], [sans_ajouts_valides(g2[g["id"]]) for g in d["genealogies"]])   # paquet 19 n'altère pas le paquet 18
 
     def test_verification_sur_objet_non_publie_refusee(self):
         dec = json.loads(Path(TOUTES).read_text())
