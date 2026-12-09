@@ -1,0 +1,35 @@
+{
+ "id": "almageste",
+ "title": "L'Almageste de Ptolémée",
+ "kind": "decouverte",
+ "discipline": "Astronomie",
+ "question": "Comment Ptolémée a-t-il pu bâtir l'Almageste sur les catalogues d'étoiles et la géométrie de la sphère de ses prédécesseurs ?",
+ "target": "DEC406",
+ "source_recipe": "GEN-ALMAGESTE-290",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Étoiles fixes et phénomènes",
+   "milestones": [
+    "DEC1652",
+    "DEC1651",
+    "DEC1654",
+    "DEC1655"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Géométrie appliquée au ciel",
+   "milestones": [
+    "DEC019",
+    "DEC1653",
+    "DEC1656"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

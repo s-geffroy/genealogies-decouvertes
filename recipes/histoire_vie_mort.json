@@ -1,0 +1,33 @@
+{
+ "id": "histoire_vie_mort",
+ "title": "Bacon et l'histoire de la vie et de la mort",
+ "kind": "decouverte",
+ "discipline": "Médecine et philosophie naturelle",
+ "question": "Sur quels auteurs Bacon s'appuie-t-il pour étudier la durée de la vie et les moyens de la prolonger ?",
+ "target": "DEC1398",
+ "source_recipe": "GEN-HISTOIRE_VIE_MORT-298",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Les Anciens : longévité et régime",
+   "milestones": [
+    "DEC1684",
+    "DEC1685",
+    "DEC1686"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "La Renaissance : prolonger la vie",
+   "milestones": [
+    "DEC1687",
+    "DEC1688"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

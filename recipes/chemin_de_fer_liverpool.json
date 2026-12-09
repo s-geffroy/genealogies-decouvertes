@@ -1,0 +1,34 @@
+{
+ "id": "chemin_de_fer_liverpool",
+ "title": "Le chemin de fer Liverpool-Manchester",
+ "kind": "invention",
+ "discipline": "Transports",
+ "question": "Comment le Liverpool-Manchester est-il devenu en 1830 la première grande ligne de voyageurs tirée par des locomotives ?",
+ "target": "DEC1105",
+ "source_recipe": "GEN-CHEMIN_DE_FER_LIVERPOOL-292",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Voie et traités techniques",
+   "milestones": [
+    "DEC1658",
+    "DEC1659",
+    "DEC1660"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Traction à vapeur",
+   "milestones": [
+    "DEC385",
+    "DEC1661",
+    "DEC1662"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

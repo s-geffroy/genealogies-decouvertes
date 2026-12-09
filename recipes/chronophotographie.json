@@ -1,0 +1,33 @@
+{
+ "id": "chronophotographie",
+ "title": "La chronophotographie de Marey",
+ "kind": "invention",
+ "discipline": "Photographie et physiologie",
+ "question": "Comment Marey a-t-il pu photographier en série les phases du vol des oiseaux ?",
+ "target": "DEC320",
+ "source_recipe": "GEN-CHRONOPHOTOGRAPHIE-291",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Photographie instantanée",
+   "milestones": [
+    "DEC260",
+    "DEC319",
+    "DEC318"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Analyse et synthèse du mouvement",
+   "milestones": [
+    "DEC1657",
+    "DEC1575"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

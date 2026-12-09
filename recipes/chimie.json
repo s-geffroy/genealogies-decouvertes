@@ -41,6 +41,13 @@
     "DEC120",
     "DEC121"
    ]
+  },
+  {
+   "id": "f5",
+   "label": "Le carbone de l'acier",
+   "milestones": [
+    "DEC639"
+   ]
   }
  ],
  "selection": {

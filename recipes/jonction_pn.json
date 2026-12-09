@@ -1,0 +1,35 @@
+{
+ "id": "jonction_pn",
+ "title": "La théorie des jonctions p-n et le transistor à jonction (Shockley, 1949)",
+ "kind": "invention",
+ "discipline": "Électronique",
+ "question": "Comment Shockley en est-il venu à une théorie de la jonction p-n et à proposer un transistor p-n-p ?",
+ "target": "DEC297",
+ "source_recipe": "GEN-JONCTION_PN-287",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Théorie des semi-conducteurs et du redressement",
+   "milestones": [
+    "DEC201",
+    "DEC1639",
+    "DEC203",
+    "DEC204",
+    "DEC1641"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Jonctions observées dans les matériaux",
+   "milestones": [
+    "DEC895",
+    "DEC1640"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

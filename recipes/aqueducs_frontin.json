@@ -1,0 +1,33 @@
+{
+ "id": "aqueducs_frontin",
+ "title": "Frontin et l'administration des eaux de Rome",
+ "kind": "service",
+ "discipline": "Génie urbain et administration",
+ "question": "De quelles conduites, règles et mesures Frontin a-t-il hérité pour administrer les eaux de Rome ?",
+ "target": "DEC656",
+ "source_recipe": "GEN-AQUEDUCS_FRONTIN-299",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Les grands aqueducs de la République",
+   "milestones": [
+    "DEC1689",
+    "DEC1690"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Agrippa, Auguste et la mesure de l'eau",
+   "milestones": [
+    "DEC1691",
+    "DEC1692",
+    "DEC1693"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur le service."
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "id": "rotations_faraday",
+ "title": "Les rotations électromagnétiques de Faraday",
+ "kind": "decouverte",
+ "discipline": "Physique / électromagnétisme",
+ "question": "Comment Faraday en vient-il en 1821 à faire tourner un fil parcouru par un courant autour d'un aimant ?",
+ "target": "DEC872",
+ "source_recipe": "GEN-ROTATIONS_FARADAY-284",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Piles et appareils voltaïques",
+   "milestones": [
+    "DEC123",
+    "DEC1627"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Le courant agit sur l'aimant : Ørsted et Davy",
+   "milestones": [
+    "DEC124",
+    "DEC1628"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Courants et aimants selon Ampère",
+   "milestones": [
+    "DEC125"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

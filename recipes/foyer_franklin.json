@@ -1,0 +1,34 @@
+{
+ "id": "foyer_franklin",
+ "title": "Le foyer de Pennsylvanie de Franklin",
+ "kind": "invention",
+ "discipline": "Chauffage domestique",
+ "question": "Comment Franklin a-t-il conçu en 1744 un foyer qui chauffe l'air de la pièce sans exposer au froid ?",
+ "target": "DEC946",
+ "source_recipe": "GEN-FOYER_FRANKLIN-293",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Construire le foyer",
+   "milestones": [
+    "DEC953",
+    "DEC1665",
+    "DEC1666",
+    "DEC1667"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Le froid et la santé",
+   "milestones": [
+    "DEC1663",
+    "DEC1664"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

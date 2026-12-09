@@ -1,0 +1,40 @@
+{
+ "id": "distillation_silliman",
+ "title": "La distillation de l'huile de roche par Silliman",
+ "kind": "decouverte",
+ "discipline": "Chimie",
+ "question": "Comment Silliman a-t-il montré que l'huile de roche pouvait être distillée en huile d'éclairage ?",
+ "target": "DEC868",
+ "source_recipe": "GEN-DISTILLATION_SILLIMAN-300",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Le gaz d'éclairage tiré de la houille",
+   "milestones": [
+    "DEC948"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Huiles lampantes tirées des schistes et des houilles",
+   "milestones": [
+    "DEC1696",
+    "DEC866",
+    "DEC867"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Chimie de la paraffine et du naphte",
+   "milestones": [
+    "DEC1694",
+    "DEC1695"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

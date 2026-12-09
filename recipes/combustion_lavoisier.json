@@ -1,0 +1,39 @@
+{
+ "id": "combustion_lavoisier",
+ "title": "La combustion selon Lavoisier",
+ "kind": "decouverte",
+ "discipline": "Chimie",
+ "question": "Comment Lavoisier en vient-il en 1777 à expliquer la combustion par l'air pur plutôt que par le phlogistique ?",
+ "target": "DEC118",
+ "source_recipe": "GEN-COMBUSTION_LAVOISIER-283",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Le phlogistique et la chimie de la calcination",
+   "milestones": [
+    "DEC1624",
+    "DEC1626"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "La matière du feu et sa mesure",
+   "milestones": [
+    "DEC1362",
+    "DEC1625"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Les airs de Priestley",
+   "milestones": [
+    "DEC034"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "id": "electron_dirac",
+ "title": "L'équation relativiste de l'électron (Dirac, 1928)",
+ "kind": "decouverte",
+ "discipline": "Physique quantique",
+ "question": "Comment Dirac en est-il venu à une équation de l'électron à la fois quantique et relativiste, d'où le spin découle sans hypothèse ?",
+ "target": "DEC450",
+ "source_recipe": "GEN-ELECTRON_DIRAC-286",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Le spin de l'électron",
+   "milestones": [
+    "DEC1634",
+    "DEC1638"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Ondes de matière et équation relativiste",
+   "milestones": [
+    "DEC309",
+    "DEC308",
+    "DEC1635",
+    "DEC1636"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "La théorie des transformations",
+   "milestones": [
+    "DEC1637"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

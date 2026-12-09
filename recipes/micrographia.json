@@ -1,0 +1,42 @@
+{
+ "id": "micrographia",
+ "title": "La Micrographia de Hooke",
+ "kind": "decouverte",
+ "discipline": "Biologie / optique",
+ "question": "Comment Hooke en vient-il à observer et dessiner le monde microscopique (dont les cellules du liège) en 1665 ?",
+ "target": "DEC056",
+ "source_recipe": "GEN-MICROGRAPHIA-281",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Lunettes et verres : l'optique instrumentale",
+   "milestones": [
+    "DEC409",
+    "DEC927",
+    "DEC1617"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Air, vide et pression",
+   "milestones": [
+    "DEC110",
+    "DEC112"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Couleurs et premières observations au microscope",
+   "milestones": [
+    "DEC1616",
+    "DEC1618",
+    "DEC1619"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

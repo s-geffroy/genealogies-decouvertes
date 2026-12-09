@@ -550,6 +550,68 @@
    "branches": [
     {
      "id": "f1",
+     "label": "Étoiles fixes et phénomènes",
+     "milestones": [
+      "DEC1651",
+      "DEC1652",
+      "DEC1654",
+      "DEC1655"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Géométrie appliquée au ciel",
+     "milestones": [
+      "DEC019",
+      "DEC1653",
+      "DEC1656"
+     ]
+    }
+   ],
+   "discipline": "Astronomie",
+   "id": "almageste",
+   "kind": "decouverte",
+   "links": [
+    {
+     "evidence": "dependance",
+     "id": "DL1005",
+     "justification": "Ptolémée dit que les écrits d'Hipparque sur les étoiles fixes, dont le Commentaire est le seul conservé, ont servi de matière à son travail (trad. Halma) : « les écrits qu'il a laissés sur les étoiles fixes, et qui ont servi de matière à nos travaux ».",
+     "source": "DEC406",
+     "target": "DEC1654",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL1006",
+     "justification": "Hipparque annonce qu'il va examiner ce qu'Aratos dit dans les Phénomènes : « περὶ δὲ τῶν ὑπὸ Ἀράτου λεγομένων ἐν τοῖς Φαινομένοις νῦν προτέθειμαί σοι γράψαι ».",
+     "source": "DEC1654",
+     "target": "DEC1652",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL1007",
+     "justification": "Géminos cite des vers des Phénomènes à l'appui de son exposé sur le zodiaque : « τούτοις δὲ συμφώνως καὶ ὁ Ἄρατος ἀποφαίνεται λέγων οὕτως ».",
+     "source": "DEC1655",
+     "target": "DEC1652",
+     "type": "PRECEDES"
+    }
+   ],
+   "question": "Comment Ptolémée a-t-il pu bâtir l'Almageste sur les catalogues d'étoiles et la géométrie de la sphère de ses prédécesseurs ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
+   "status": "public",
+   "target": "DEC406",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 150
+   },
+   "title": "L'Almageste de Ptolémée"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
      "label": "Isoler le métal par voie chimique",
      "milestones": [
       "DEC792",
@@ -768,6 +830,82 @@
     "year": 1867
    },
    "title": "Antisepsie chirurgicale"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Les grands aqueducs de la République",
+     "milestones": [
+      "DEC1689",
+      "DEC1690"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Agrippa, Auguste et la mesure de l'eau",
+     "milestones": [
+      "DEC1691",
+      "DEC1692",
+      "DEC1693"
+     ]
+    }
+   ],
+   "discipline": "Génie urbain et administration",
+   "id": "aqueducs_frontin",
+   "kind": "service",
+   "links": [
+    {
+     "evidence": "anteriorite",
+     "id": "DL1051",
+     "justification": "Frontin ouvre l'histoire des aqueducs par l'Appia : « aqua Appia in urbem inducta est ab Appio Claudio Crasso censore »",
+     "source": "DEC656",
+     "target": "DEC1689",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL1052",
+     "justification": "Sur la mission confiée par le Sénat à Marcius : « Priores ductus restituit et tertiam illis salubriorem duxit, cui ab auctore Marciae nomen est. »",
+     "source": "DEC656",
+     "target": "DEC1690",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL1053",
+     "justification": "« Agrippa aedilis post primum consulatum imperatore Caesare Augusto II L. Volcatio cos. ... » ; Frontin rappelle aussi les droits de ceux « qui ex commentariis Agrippae aquas haberent ».",
+     "source": "DEC656",
+     "target": "DEC1691",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL1054",
+     "justification": "Sur l'origine du module « quinaria » : « ut alii, a plumbariis per Vitruvium architectum in usum urbis exclusis prioribus venit »",
+     "source": "DEC656",
+     "target": "DEC1692",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL1055",
+     "justification": "« Idem Augustus in supplementum Marciae, quotiens siccitates egerent auxilio, aliam aquam eiusdem bonitatis opere subterraneo perduxit usque ad Marciae rivum »",
+     "source": "DEC656",
+     "target": "DEC1693",
+     "type": "PRECEDES"
+    }
+   ],
+   "question": "De quelles conduites, règles et mesures Frontin a-t-il hérité pour administrer les eaux de Rome ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur le service.",
+   "status": "public",
+   "target": "DEC656",
+   "target_date": {
+    "kind": "publication",
+    "precision": "approx",
+    "year": 97
+   },
+   "title": "Frontin et l'administration des eaux de Rome"
   },
   {
    "branches": [
@@ -2630,6 +2768,22 @@
      "source": "DEC1366",
      "target": "DEC1362",
      "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL952",
+     "justification": "Sur la nature du feu : « Je répondrai avec Franklin, Boërhaave, & une partie des Philosophes de l'Antiquité, que la matière du feu ou de la lumière, est un fluide très-subtil »",
+     "source": "DEC118",
+     "target": "DEC1362",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL954",
+     "justification": "Lavoisier renvoie à son mémoire sur la respiration : « J'ai fait voir, dans le Mémoire que j'ai lû à la Séance publique de Pâques dernier, que l'air pur, après être entré dans le poumon, en ressortoit en partie dans l'état d'air fixe »",
+     "source": "DEC118",
+     "target": "DEC1364",
+     "type": "PRECEDES"
     }
    ],
    "question": "Comment Lavoisier et Laplace en sont-ils venus à mesurer la chaleur de la combustion et de la respiration ?",
@@ -3384,6 +3538,99 @@
    "branches": [
     {
      "id": "f1",
+     "label": "Voie et traités techniques",
+     "milestones": [
+      "DEC1658",
+      "DEC1659",
+      "DEC1660"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Traction à vapeur",
+     "milestones": [
+      "DEC385",
+      "DEC1661",
+      "DEC1662"
+     ]
+    }
+   ],
+   "discipline": "Transports",
+   "id": "chemin_de_fer_liverpool",
+   "kind": "invention",
+   "links": [
+    {
+     "evidence": "anteriorite",
+     "id": "DL1011",
+     "justification": "Booth situe la ligne après le Stockton-Darlington : « The first public Railway, established by Act of Parliament for the conveyance of general merchandise and passengers, as well as coals, was the Stockton and Darlington ».",
+     "source": "DEC1105",
+     "target": "DEC1660",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL1012",
+     "justification": "Les rails de la ligne suivent le modèle décrit par Wood : « made after Mr. Birkinshaw's pattern, as described in Mr. Nicholas Wood's excellent book on Railways ».",
+     "source": "DEC1105",
+     "target": "DEC1659",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL1013",
+     "justification": "Booth résume le rapport demandé aux ingénieurs : « Messrs. Walker and Rastrick were of opinion that Fixed Engines were preferable, and accordingly recommended their adoption to the Directors ».",
+     "source": "DEC1105",
+     "target": "DEC1661",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL1014",
+     "justification": "Booth rapporte le concours qui a départagé les locomotives : « four Locomotive Steam Engines were on the ground appointed at Rainhill, a level portion of the Railway ».",
+     "source": "DEC1105",
+     "target": "DEC1662",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL1015",
+     "justification": "Adamson donne l'ouvrage de Wood comme référence : « A practical Treatise on Rail-roads, &c. by Nicholas Wood. When the names of those gentlemen are quoted, the above are the works referred to ».",
+     "source": "DEC1660",
+     "target": "DEC1659",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL1016",
+     "justification": "Adamson reprend une proposition du traité de Tredgold : « The suggestion of Mr Tredgold, that the angle formed by the plate and its ledge should be rounded off ».",
+     "source": "DEC1660",
+     "target": "DEC1658",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL1017",
+     "justification": "La revue présente un des juges comme l'auteur du traité : « Nicholas Wood, Esq., of Killingworth, civil engineer, (author of the excellent work on railways) ».",
+     "source": "DEC1662",
+     "target": "DEC1659",
+     "type": "PRECEDES"
+    }
+   ],
+   "question": "Comment le Liverpool-Manchester est-il devenu en 1830 la première grande ligne de voyageurs tirée par des locomotives ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention.",
+   "status": "public",
+   "target": "DEC1105",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1830
+   },
+   "title": "Le chemin de fer Liverpool-Manchester"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
      "label": "Méthodes expérimentales et gaz",
      "milestones": [
       "DEC110",
@@ -3418,6 +3665,13 @@
       "DEC120",
       "DEC121"
      ]
+    },
+    {
+     "id": "f5",
+     "label": "Le carbone de l'acier",
+     "milestones": [
+      "DEC639"
+     ]
     }
    ],
    "id": "chimie",
@@ -3429,6 +3683,14 @@
      "source": "DEC121",
      "target": "DEC006",
      "type": "INFLUENCES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL564",
+     "justification": "Lavoisier cite le mémoire de 1786 : « on sait aujourd'hui, d'après les expériences de MM. Vandermonde, Monge & Berthollet, que le charbon se combine avec le fer ».",
+     "source": "DEC006",
+     "target": "DEC639",
+     "type": "PRECEDES"
     },
     {
      "evidence": "anteriorite",
@@ -3452,6 +3714,14 @@
      "justification": "Black fonde son explication sur Hales : « for Dr. Hales has clearly proved, that alkaline salts contain a large quantity of fixed air, which they emit in great abundance when joined to a pure acid ».",
      "source": "DEC114",
      "target": "DEC113",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL951",
+     "justification": "Pour Lavoisier on ne brûle que dans un seul air, « dans celle que M. Priestley a nommé air déphlogistiqué, & que je nommerai ici air pur »",
+     "source": "DEC118",
+     "target": "DEC034",
      "type": "DEPENDS_ON"
     }
    ],
@@ -3562,6 +3832,82 @@
    "branches": [
     {
      "id": "f1",
+     "label": "Photographie instantanée",
+     "milestones": [
+      "DEC260",
+      "DEC319",
+      "DEC318"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Analyse et synthèse du mouvement",
+     "milestones": [
+      "DEC1657",
+      "DEC1575"
+     ]
+    }
+   ],
+   "discipline": "Photographie et physiologie",
+   "id": "chronophotographie",
+   "kind": "invention",
+   "links": [
+    {
+     "evidence": "influence",
+     "id": "DL085",
+     "justification": "Marey part des « admirables épreuves » de Muybridge, qui a même photographié des pigeons au vol « sur mes instances » ; il veut une série d’attitudes, là où Muybridge n’avait qu’une image.",
+     "source": "DEC318",
+     "target": "DEC320",
+     "type": "INFLUENCES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL086",
+     "justification": "Janssen rappelle que Marey lui a demandé les détails de son revolver photographique, mais écrit : « Je ne sais pas encore dans quelle mesure ces dispositions du revolver ont pu être utilisées par M. Marey ».",
+     "source": "DEC319",
+     "target": "DEC320",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL1008",
+     "justification": "Marey part des photographies instantanées de Muybridge, qui ne donnaient qu'une image de l'oiseau : « Il y a deux ans environ que M. Muybridge, de San-Francisco, a publié d'admirables épreuves de chevaux ».",
+     "source": "DEC320",
+     "target": "DEC318",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL1009",
+     "justification": "Marey construit son fusil sur le principe du revolver de Janssen : « Une méthode que notre confrère M. Janssen a imaginée lors du passage de Vénus sur le Soleil […] m'a semblé remplir, en principe, les conditions voulues ».",
+     "source": "DEC320",
+     "target": "DEC319",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL1010",
+     "justification": "Marey recompose le vol avec l'appareil de Plateau : « En disposant une série de ces images dans un phénakistiscope de Plateau, on reproduit l'aspect de l'oiseau qui vole ».",
+     "source": "DEC320",
+     "target": "DEC1657",
+     "type": "DEPENDS_ON"
+    }
+   ],
+   "question": "Comment Marey a-t-il pu photographier en série les phases du vol des oiseaux ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention.",
+   "status": "public",
+   "target": "DEC320",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1882
+   },
+   "title": "La chronophotographie de Marey"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
      "label": "Le tabac venu d'Amérique",
      "milestones": [
       "DEC1073",
@@ -3656,6 +4002,22 @@
      "source": "DEC317",
      "target": "DEC322",
      "type": "CONTRADICTS"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL1008",
+     "justification": "Marey part des photographies instantanées de Muybridge, qui ne donnaient qu'une image de l'oiseau : « Il y a deux ans environ que M. Muybridge, de San-Francisco, a publié d'admirables épreuves de chevaux ».",
+     "source": "DEC320",
+     "target": "DEC318",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL1009",
+     "justification": "Marey construit son fusil sur le principe du revolver de Janssen : « Une méthode que notre confrère M. Janssen a imaginée lors du passage de Vénus sur le Soleil […] m'a semblé remplir, en principe, les conditions voulues ».",
+     "source": "DEC320",
+     "target": "DEC319",
+     "type": "DEPENDS_ON"
     }
    ],
    "question": "Comment en est-on venu à projeter des images qui bougent ?",
@@ -4255,6 +4617,88 @@
     "year": 1930
    },
    "title": "Code de la route"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Le phlogistique et la chimie de la calcination",
+     "milestones": [
+      "DEC1624",
+      "DEC1626"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "La matière du feu et sa mesure",
+     "milestones": [
+      "DEC1625",
+      "DEC1362"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Les airs de Priestley",
+     "milestones": [
+      "DEC034"
+     ]
+    }
+   ],
+   "discipline": "Chimie",
+   "id": "combustion_lavoisier",
+   "kind": "decouverte",
+   "links": [
+    {
+     "evidence": "anteriorite",
+     "id": "DL949",
+     "justification": "Lavoisier attaque la doctrine du phlogistique : « si l'on demande aux Partisans de la doctrine de Sthal, de prouver l'existence de la matière du feu dans les corps combustibles, ils tombent nécessairement dans un cercle vicieux »",
+     "source": "DEC118",
+     "target": "DEC1624",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL950",
+     "justification": "Lavoisier reprend l'idée de Macquer : « La calcination des métaux est soumise exactement à ces mêmes loix, & c'est avec très-grande raison que M. Macquer l'a considérée comme une combustion lente »",
+     "source": "DEC118",
+     "target": "DEC1626",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL951",
+     "justification": "Pour Lavoisier on ne brûle que dans un seul air, « dans celle que M. Priestley a nommé air déphlogistiqué, & que je nommerai ici air pur »",
+     "source": "DEC118",
+     "target": "DEC034",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL952",
+     "justification": "Sur la nature du feu : « Je répondrai avec Franklin, Boërhaave, & une partie des Philosophes de l'Antiquité, que la matière du feu ou de la lumière, est un fluide très-subtil »",
+     "source": "DEC118",
+     "target": "DEC1362",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL953",
+     "justification": "La chaleur animale est donnée « de 32 degrés […] environ, au thermomètre de M. de Réaumur »",
+     "source": "DEC118",
+     "target": "DEC1625",
+     "type": "PRECEDES"
+    }
+   ],
+   "question": "Comment Lavoisier en vient-il en 1777 à expliquer la combustion par l'air pur plutôt que par le phlogistique ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
+   "status": "public",
+   "target": "DEC118",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1777
+   },
+   "title": "La combustion selon Lavoisier"
   },
   {
    "branches": [
@@ -5131,6 +5575,138 @@
    "branches": [
     {
      "id": "f1",
+     "label": "L'énigme du spectre continu",
+     "milestones": [
+      "DEC577",
+      "DEC1631"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Un noyau sans électrons",
+     "milestones": [
+      "DEC1633",
+      "DEC313"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Créer et détruire des particules",
+     "milestones": [
+      "DEC1629",
+      "DEC1630",
+      "DEC1632"
+     ]
+    },
+    {
+     "id": "f4",
+     "label": "L'électron relativiste de Dirac",
+     "milestones": [
+      "DEC450",
+      "DEC453"
+     ]
+    }
+   ],
+   "discipline": "Physique nucléaire",
+   "id": "desintegration_beta",
+   "kind": "decouverte",
+   "links": [
+    {
+     "evidence": "dependance",
+     "id": "DL962",
+     "justification": "Fermi adopte l'hypothèse de Heisenberg (note : « W. Heisenberg, ZS. f. Phys. 77, 1, 1932 ») : « Es scheint deswegen zweckmäßiger, mit Heisenberg anzunehmen, daß ein Kern nur aus schweren Teilchen, Protonen und Neutronen, besteht. »",
+     "source": "DEC578",
+     "target": "DEC1633",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL963",
+     "justification": "Le formalisme repose sur leur méthode (note : « P. Jordan u. O. Klein, ZS. f. Phys. 45, 751, 1927 ») : « kann am leichtesten mit Hilfe der Dirac-Jordan-Kleinschen Methode der „zweiten Quantelung“ aufgebaut werden ».",
+     "source": "DEC578",
+     "target": "DEC1630",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL964",
+     "justification": "Fermi renvoie à son exposé pour la méthode de calcul : « Für die genaue Beschreibung der Methode, solche Summen auszuführen, vgl. irgendeinen Aufsatz über Strahlungstheorie; etwa: E. Fermi, Rev. Mod. Phys. 4, 87, 1932. »",
+     "source": "DEC578",
+     "target": "DEC1632",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL965",
+     "justification": "Sur la forme mesurée du spectre, Fermi renvoie au traité : « Vgl. z. B. E. Rutherford, B. Ellis u. J. Chadwick, Radiations from Radioactive Substances, Cambridge 1932. Siehe insbesondere S. 407. » (date imprimée « 1932 » dans la note).",
+     "source": "DEC578",
+     "target": "DEC1631",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL966",
+     "justification": "Fermi distingue sa création d'électrons de celle des paires, interprétée selon Dirac : « falls man das Positron als Diracsches „Loch“ interpretiert ».",
+     "source": "DEC578",
+     "target": "DEC453",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL967",
+     "justification": "Jordan et Klein suivent Dirac (note : « P. A. M. Dirac, Proc. Roy. Soc. London (A) 114, 243, 1927 ») : « Wir schließen uns hierbei einer Arbeit von Dirac an ».",
+     "source": "DEC1630",
+     "target": "DEC1629",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL968",
+     "justification": "« It was not until in 1927 that Dirac succeeded in constructing a quantum theory of radiation […] In this article we shall develop the general formulas of Dirac's theory ».",
+     "source": "DEC1632",
+     "target": "DEC1629",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL969",
+     "justification": "« In the second part of this work Dirac's relativistic wave equation of the electron will be discussed in relation to the theory of radiation. »",
+     "source": "DEC1632",
+     "target": "DEC450",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL970",
+     "justification": "Heisenberg part du neutron (note : « J. Chadwick, Nature 129, 312, 1932 ») : « Durch die Versuche von Curie und Joliot und deren Interpretation durch Chadwick hat es sich herausgestellt, daß […] das Neutron, eine wichtige Rolle spielt. »",
+     "source": "DEC1633",
+     "target": "DEC313",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL971",
+     "justification": "Le traité fonde sa conclusion sur la calorimétrie du radium E (note : « Ellis and Wooster, Proc. Roy. Soc. A, 117, 109, 1927 ») : « Ellis and Wooster have recently carried this out for radium E ».",
+     "source": "DEC1631",
+     "target": "DEC577",
+     "type": "DEPENDS_ON"
+    }
+   ],
+   "question": "Comment Fermi en est-il venu à décrire l'émission des rayons bêta comme la création d'un électron et d'un neutrino ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
+   "status": "public",
+   "target": "DEC578",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1934
+   },
+   "title": "La théorie de Fermi de la désintégration bêta (1934)"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
      "label": "L'équation de Dirac et la mer d'électrons",
      "milestones": [
       "DEC1450",
@@ -5251,6 +5827,48 @@
     "year": 1931
    },
    "title": "Dirac et la prédiction de l'anti-électron"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Le gaz d'éclairage tiré de la houille",
+     "milestones": [
+      "DEC948"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Huiles lampantes tirées des schistes et des houilles",
+     "milestones": [
+      "DEC1696",
+      "DEC866",
+      "DEC867"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Chimie de la paraffine et du naphte",
+     "milestones": [
+      "DEC1694",
+      "DEC1695"
+     ]
+    }
+   ],
+   "discipline": "Chimie",
+   "id": "distillation_silliman",
+   "kind": "decouverte",
+   "links": [],
+   "question": "Comment Silliman a-t-il montré que l'huile de roche pouvait être distillée en huile d'éclairage ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
+   "status": "public",
+   "target": "DEC868",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1855
+   },
+   "title": "La distillation de l'huile de roche par Silliman"
   },
   {
    "branches": [
@@ -6196,6 +6814,138 @@
    "branches": [
     {
      "id": "f1",
+     "label": "Le spin de l'électron",
+     "milestones": [
+      "DEC1634",
+      "DEC1638"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Ondes de matière et équation relativiste",
+     "milestones": [
+      "DEC309",
+      "DEC1635",
+      "DEC308",
+      "DEC1636"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "La théorie des transformations",
+     "milestones": [
+      "DEC1637"
+     ]
+    }
+   ],
+   "discipline": "Physique quantique",
+   "id": "electron_dirac",
+   "kind": "decouverte",
+   "links": [
+    {
+     "evidence": "dependance",
+     "id": "DL081",
+     "justification": "Schrödinger cite la thèse de de Broglie (Annales de Physique, 1925).",
+     "source": "DEC308",
+     "target": "DEC309",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL972",
+     "justification": "« To meet the difficulty, Goudsmit and Uhlenbeck have introduced the idea of an electron with a spin angular momentum of half a quantum and a magnetic moment of one Bohr magneton ».",
+     "source": "DEC450",
+     "target": "DEC1634",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL973",
+     "justification": "Dirac cite Pauli (« Z. f. Physik, vol. 43, p. 601 (1927) ») et reprend ses matrices : « We make use of the matrices […] which Pauli introduced to describe the three components of spin angular momentum ».",
+     "source": "DEC450",
+     "target": "DEC1638",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL974",
+     "justification": "Dirac discute l'équation qu'il veut dépasser (note « Gordon, Z. f. Physik, vol. 40, p. 117 (1926) ») : « It has been suggested by Gordon that the operator of the wave equation of the quantum theory should be obtained from this F ».",
+     "source": "DEC450",
+     "target": "DEC1635",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL975",
+     "justification": "Note « Klein, Z. f. Physik, vol. 41, p. 407 (1927) » : « Gordon, and also independently Klein, from considerations of the conservation theorems, make the assumption that […] ».",
+     "source": "DEC450",
+     "target": "DEC1636",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL976",
+     "justification": "Dirac exige l'accord avec la théorie des transformations (note « Jordan, Z. f. Physik, vol. 40, p. 809 (1927) ») : « The general interpretation of non-relativity quantum mechanics is based on the transformation theory ».",
+     "source": "DEC450",
+     "target": "DEC1637",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL977",
+     "justification": "« Die zuerst von Goudsmit und Uhlenbeck zur Erklärung der Komplexstruktur der Spektren und ihrer anomalen Zeemaneffekte herangezogene Hypothese ».",
+     "source": "DEC1638",
+     "target": "DEC1634",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL978",
+     "justification": "Pauli procède « gestützt auf die allgemeine Dirac-Jordansche Transformationstheorie ».",
+     "source": "DEC1638",
+     "target": "DEC1637",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL979",
+     "justification": "Gordon cite « E. Schrödinger, Ann. d. Phys. 79, 361, 1926 » et annonce : « Hier soll dasselbe Problem nach Schrödinger behandelt werden. »",
+     "source": "DEC1635",
+     "target": "DEC308",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL980",
+     "justification": "« Auf diesem Wege ist es dann Schrödinger gelungen, eine allgemeine Wellenmechanik zu entwickeln. »",
+     "source": "DEC1636",
+     "target": "DEC308",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL981",
+     "justification": "« Den ersten Schritt in diese Richtung verdanken wir de Broglie, der die Bewegung eines Teilchens mit der Ausbreitung von Wellen in einem dispergierenden Medium verglichen hat ».",
+     "source": "DEC1636",
+     "target": "DEC309",
+     "type": "PRECEDES"
+    }
+   ],
+   "question": "Comment Dirac en est-il venu à une équation de l'électron à la fois quantique et relativiste, d'où le spin découle sans hypothèse ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
+   "status": "public",
+   "target": "DEC450",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1928
+   },
+   "title": "L'équation relativiste de l'électron (Dirac, 1928)"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
      "label": "Mathématiques",
      "milestones": [
       "DEC019",
@@ -7117,6 +7867,59 @@
    "branches": [
     {
      "id": "f1",
+     "label": "La force de la vapeur",
+     "milestones": [
+      "DEC184",
+      "DEC186",
+      "DEC1668"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Les machines à feu",
+     "milestones": [
+      "DEC187",
+      "DEC188",
+      "DEC1669"
+     ]
+    }
+   ],
+   "discipline": "Transports et machines à vapeur",
+   "id": "fardier_cugnot",
+   "kind": "invention",
+   "links": [
+    {
+     "evidence": "anteriorite",
+     "id": "DL1022",
+     "justification": "Bélidor attribue à Savery la première machine à feu construite : « on ne peut disputer à M. Saveri d'avoir fait exécuter ces sortes de machines pour la première fois dans la Grande-Bretagne ».",
+     "source": "DEC1669",
+     "target": "DEC187",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL1023",
+     "justification": "Bélidor nomme Newcomen comme celui qui a perfectionné la machine : « il est aussi fait mention de M. Newcomen, comme ayant beaucoup contribué à la mettre dans la perfection où elle est à présent ».",
+     "source": "DEC1669",
+     "target": "DEC188",
+     "type": "PRECEDES"
+    }
+   ],
+   "question": "De quelles machines à feu le fardier de Cugnot, premier véhicule mû par la vapeur (1769), est-il l'héritier ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention.",
+   "status": "public",
+   "target": "DEC384",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1769
+   },
+   "title": "Le fardier à vapeur de Cugnot"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
      "label": "Le fer chauffé au feu, au charbon ou au gaz",
      "milestones": [
       "DEC993",
@@ -7156,6 +7959,115 @@
     "year": 1881
    },
    "title": "Fer à repasser électrique"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "L'acide lactique, de Scheele à Gay-Lussac",
+     "milestones": [
+      "DEC1670",
+      "DEC1672"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Ferments azotés et théories chimiques de la fermentation",
+     "milestones": [
+      "DEC1671",
+      "DEC1673",
+      "DEC1674",
+      "DEC1675"
+     ]
+    }
+   ],
+   "discipline": "Chimie et microbiologie",
+   "id": "ferment_lactique",
+   "kind": "decouverte",
+   "links": [
+    {
+     "evidence": "anteriorite",
+     "id": "DL1024",
+     "justification": "Pasteur expose la théorie de Liebig pour la combattre : « Les faits paraissent donc très-favorables aux idées de M. Liebig. A ses yeux, le ferment est une substance excessivement altérable qui se décompose »",
+     "source": "DEC1035",
+     "target": "DEC1674",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL1025",
+     "justification": "Dans le mémoire complet, Pasteur cite aussi la théorie de contact de Berzelius : « Pour Berzelius, l'acte chimique de la fermentation rentre dans les actions de contact. »",
+     "source": "DEC1035",
+     "target": "DEC1673",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL1026",
+     "justification": "Pasteur renvoie à « les pages qui traitent de la fermentation et des ferments dans le bel ouvrage que M. Gerhardt a laissé en mourant »",
+     "source": "DEC1035",
+     "target": "DEC1675",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL1027",
+     "justification": "L'historique du mémoire s'ouvre sur Scheele : « L'acide lactique a été découvert par Scheele en 1780 dans le petit-lait aigri. »",
+     "source": "DEC1035",
+     "target": "DEC1670",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL1028",
+     "justification": "Historique du mémoire : « La composition de l'acide lactique fut établie par MM. Pelouze et J. Gay-Lussac en 1833 » (note : Annales, 2e série, t. LII, p. 410).",
+     "source": "DEC1035",
+     "target": "DEC1672",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL1029",
+     "justification": "Pasteur rappelle qu'on a pu, « imitant celles de M. Colin sur la fermentation alcoolique, faire fermenter lactiquement le sucre à l'aide de toutes les matières plastiques azotées »",
+     "source": "DEC1035",
+     "target": "DEC1671",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL1030",
+     "justification": "« Les principaux travaux publiés sur l'acide lactique, depuis la découverte que Schéele en a fait en 1780, sont dus à MM. Braconnot et Berzélius. »",
+     "source": "DEC1672",
+     "target": "DEC1670",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL1031",
+     "justification": "Liebig s'appuie sur Colin : le ferment « verwandelt den Sauerstoff der umgebenden Luft in Kohlensäure und entwickelt noch Kohlensäure aus seiner eigenen Masse (Colin) »",
+     "source": "DEC1674",
+     "target": "DEC1671",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL1032",
+     "justification": "Gerhardt discute l'explication de « Berzélius entre autres », qui attribue au ferment « une force catalytique qui le rendrait apte à agir par sa seule présence »",
+     "source": "DEC1675",
+     "target": "DEC1673",
+     "type": "PRECEDES"
+    }
+   ],
+   "question": "Comment Pasteur en est-il venu à voir dans la fermentation lactique l'œuvre d'une levure vivante ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
+   "status": "public",
+   "target": "DEC1035",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1857
+   },
+   "title": "Le ferment lactique, un être organisé"
   },
   {
    "branches": [
@@ -7482,6 +8394,75 @@
     "year": 1673
    },
    "title": "Force centrifuge"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Construire le foyer",
+     "milestones": [
+      "DEC953",
+      "DEC1665",
+      "DEC1666",
+      "DEC1667"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Le froid et la santé",
+     "milestones": [
+      "DEC1663",
+      "DEC1664"
+     ]
+    }
+   ],
+   "discipline": "Chauffage domestique",
+   "id": "foyer_franklin",
+   "kind": "invention",
+   "links": [
+    {
+     "evidence": "dependance",
+     "id": "DL1018",
+     "justification": "Franklin part des cheminées à cavités chauffantes de Gauger, qu'il juge ingénieuses mais imparfaites : « the Sieur Gauger gives us, in his Book entitled, La Mechanique de Feu, publish'd 1709, seven different Constructions ».",
+     "source": "DEC946",
+     "target": "DEC1665",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL1019",
+     "justification": "Franklin s'appuie sur Clare contre les courants d'air : « M. Clare, F.R.S. in his Treatise of The Motion of Fluids, says, page 246 ».",
+     "source": "DEC946",
+     "target": "DEC1667",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL1020",
+     "justification": "Franklin invoque Boerhaave : « The great Dr. Boerhaave, whose Authority alone might be sufficient, in his Aphorisms mentions, as one antecedent Cause of Pleurisies, a cold Air driven violently through some narrow Passage ».",
+     "source": "DEC946",
+     "target": "DEC1664",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL1021",
+     "justification": "Franklin cite Boyle à propos des étuves du Nord : « Mr. Boyle, in his Experiments and Observations upon Cold, Shaw's Abridgment, Vol. i. p. 684, says ».",
+     "source": "DEC946",
+     "target": "DEC1663",
+     "type": "PRECEDES"
+    }
+   ],
+   "question": "Comment Franklin a-t-il conçu en 1744 un foyer qui chauffe l'air de la pièce sans exposer au froid ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention.",
+   "status": "public",
+   "target": "DEC946",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1744
+   },
+   "title": "Le foyer de Pennsylvanie de Franklin"
   },
   {
    "branches": [
@@ -7868,6 +8849,99 @@
     "year": 2001
    },
    "title": "Génome humain"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "La géométrie grecque et le problème de Pappus",
+     "milestones": [
+      "DEC019",
+      "DEC1648",
+      "DEC1649"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "L'algèbre des équations",
+     "milestones": [
+      "DEC1650",
+      "DEC1054",
+      "DEC1209"
+     ]
+    }
+   ],
+   "discipline": "Mathématiques",
+   "id": "geometrie_descartes",
+   "kind": "decouverte",
+   "links": [
+    {
+     "evidence": "dependance",
+     "id": "DL1000",
+     "justification": "Pappus résume la préface des Coniques puis la discute : « Et haec quidem Apollonius. Quem autem dicit in tertio libro locum ad tres, & quatuor lineas ab Euclide perfectum non esse… ».",
+     "source": "DEC1649",
+     "target": "DEC1648",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL1001",
+     "justification": "Cardan ouvre l'Ars magna sur l'origine de l'art : « Haec ars olim a Mahomete, Mosis Arabis filio initium sumpsit », dont il reprend les démonstrations (« praeter tres Mahometis »).",
+     "source": "DEC1209",
+     "target": "DEC1650",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL1002",
+     "justification": "Cardan démontre une règle « ſecundum doctrinam 47ae primi elemen. Euclidis » (Éléments, I, 47).",
+     "source": "DEC1209",
+     "target": "DEC019",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL1003",
+     "justification": "Cardan dit avoir désespéré de trouver une règle générale, « Deceptus enim ego verbis Lucae Paccioli, qui ultra sua capitula, generale aliud esse posse negat ».",
+     "source": "DEC1209",
+     "target": "DEC1054",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL997",
+     "justification": "Descartes prend le problème de Pappus comme exemple de sa méthode : « ce que Pappus a mis au commencement de ſon ſeptieſme liure, […] il parle enfin d'vne queſtion, qu'il dit que ny Euclide, ny Apollonius, ny aucun autre n'auoient ſceu entierement reſoudre », citant « la version Latine ».",
+     "source": "DEC020",
+     "target": "DEC1649",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL998",
+     "justification": "Descartes cite le passage de Pappus sur Apollonius : « Quem autem dicit (Apollonius) in tertio libro locum ad tres, & quatuor lineas ab Euclide perfectum non eſſe, neque ipſe perficere poterat ».",
+     "source": "DEC020",
+     "target": "DEC1648",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL999",
+     "justification": "Pour les équations cubiques : « la règle dont Cardan attribue l'invention à un nommé Scipio Ferreus, nous apprend que la racine eſt […] ».",
+     "source": "DEC020",
+     "target": "DEC1209",
+     "type": "PRECEDES"
+    }
+   ],
+   "question": "Comment Descartes en est-il venu à résoudre les problèmes de géométrie par le calcul algébrique ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
+   "status": "public",
+   "target": "DEC020",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1637
+   },
+   "title": "La Géométrie de Descartes (1637)"
   },
   {
    "branches": [
@@ -8329,7 +9403,8 @@
      "label": "Géométrie",
      "milestones": [
       "DEC019",
-      "DEC090"
+      "DEC090",
+      "DEC1648"
      ]
     },
     {
@@ -8365,6 +9440,14 @@
    "discipline": "Physique",
    "id": "gravitation",
    "links": [
+    {
+     "evidence": "dependance",
+     "id": "DL1004",
+     "justification": "Newton s'appuie sur les Coniques : « erit (per Prop. 17 & 18 Lib. III Apollonii) rectangulum POK ad rectangulum AQB in data ratione », puis conclut : « Problematis veterum de quatuor lineis ab Euclide incaepti & ab Apollonio continuati non calculus, sed compositio Geometrica […] exhibetur ».",
+     "source": "DEC023",
+     "target": "DEC1648",
+     "type": "DEPENDS_ON"
+    },
     {
      "evidence": "anteriorite",
      "id": "DL347",
@@ -8403,6 +9486,14 @@
      "justification": "Dans la deuxième journée, Salviati parle expressément du livre de Copernic : « quale studio abbiano fatto nel libro del Copernico, ho trovato pochissimi che appena l'abbiano veduto »",
      "source": "DEC022",
      "target": "DEC146",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL998",
+     "justification": "Descartes cite le passage de Pappus sur Apollonius : « Quem autem dicit (Apollonius) in tertio libro locum ad tres, & quatuor lineas ab Euclide perfectum non eſſe, neque ipſe perficere poterat ».",
+     "source": "DEC020",
+     "target": "DEC1648",
      "type": "PRECEDES"
     }
    ],
@@ -8882,6 +9973,66 @@
     "year": 1964
    },
    "title": "Boson de Higgs"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Les Anciens : longévité et régime",
+     "milestones": [
+      "DEC1684",
+      "DEC1685",
+      "DEC1686"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "La Renaissance : prolonger la vie",
+     "milestones": [
+      "DEC1687",
+      "DEC1688"
+     ]
+    }
+   ],
+   "discipline": "Médecine et philosophie naturelle",
+   "id": "histoire_vie_mort",
+   "kind": "decouverte",
+   "links": [
+    {
+     "evidence": "anteriorite",
+     "id": "DL1048",
+     "justification": "« Illud interim Celsi, medici non solum docti, verum etiam prudentis, non contemnendum est ; qui varietatem et alternationem diaetae jubet »",
+     "source": "DEC1398",
+     "target": "DEC1686",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL1049",
+     "justification": "« Non inepte ait Ficinus, senes debere ad confortationem spirituum suorum, acta pueritiae suae et adolescentiae saepe recordari et ruminare. »",
+     "source": "DEC1398",
+     "target": "DEC1687",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL1050",
+     "justification": "« At maxime memorabile est illud de Cornaro Veneto, qui ... coepit primum metiri cibum et potum ad certum pondus, in curam sanitatis »",
+     "source": "DEC1398",
+     "target": "DEC1688",
+     "type": "PRECEDES"
+    }
+   ],
+   "question": "Sur quels auteurs Bacon s'appuie-t-il pour étudier la durée de la vie et les moyens de la prolonger ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
+   "status": "public",
+   "target": "DEC1398",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1623
+   },
+   "title": "Bacon et l'histoire de la vie et de la mort"
   },
   {
    "branches": [
@@ -10057,6 +11208,108 @@
     "year": 1968
    },
    "title": "Jeu vidéo"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Théorie des semi-conducteurs et du redressement",
+     "milestones": [
+      "DEC1639",
+      "DEC201",
+      "DEC203",
+      "DEC204",
+      "DEC1641"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Jonctions observées dans les matériaux",
+     "milestones": [
+      "DEC895",
+      "DEC1640"
+     ]
+    }
+   ],
+   "discipline": "Électronique",
+   "id": "jonction_pn",
+   "kind": "invention",
+   "links": [
+    {
+     "evidence": "anteriorite",
+     "id": "DL982",
+     "justification": "« P-n junctions were investigated before the war at Bell Telephone Laboratories by R. S. Ohl. »",
+     "source": "DEC297",
+     "target": "DEC895",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL983",
+     "justification": "« For a review of work on silicon and germanium during the war see H. C. Torrey and C. A. Whitmer, Crystal Rectifiers, McGraw-Hill Book Company, Inc., New York (1948). »",
+     "source": "DEC297",
+     "target": "DEC1641",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL984",
+     "justification": "« Similar junctions occur in lead sulfide according to L. Sosnowski, J. Starkiewicz and O. Simpson, Nature 159, 818 (1947) ».",
+     "source": "DEC297",
+     "target": "DEC1640",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL985",
+     "justification": "« Potential distributions in rectifying junctions between semiconductors and metals have been discussed by many authors, in particular N. F. Mott, Proc. Roy. Soc. 171A, 27 (1939) ».",
+     "source": "DEC297",
+     "target": "DEC204",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL986",
+     "justification": "Note 7 : « W. Schottky Zeits. f. Physik 113, 367 (1939) » ; pour la transition abrupte : « the potential in the space-charge layer will be of the parabolic type discussed by Schottky ».",
+     "source": "DEC297",
+     "target": "DEC203",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL987",
+     "justification": "« This is a theoretical rectification formula giving the maximum rectification for carriers of charge q » (note 9 : « C. Wagner, Phys. Zeits. 32, 641-645 (1931) »).",
+     "source": "DEC297",
+     "target": "DEC1639",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL988",
+     "justification": "Pour la statistique des électrons et des trous (note « A. H. Wilson, Proc. Roy. Soc., A133, 458 (1931) ») : « Wilson's treatment is followed here. »",
+     "source": "DEC1641",
+     "target": "DEC201",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL989",
+     "justification": "« The defects of the tunnel theory led Mott in 1939 to propose a thick-barrier theory » (note « N. F. Mott, Proc. Roy. Soc A171, 27 (1939) »).",
+     "source": "DEC1641",
+     "target": "DEC204",
+     "type": "PRECEDES"
+    }
+   ],
+   "question": "Comment Shockley en est-il venu à une théorie de la jonction p-n et à proposer un transistor p-n-p ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention.",
+   "status": "public",
+   "target": "DEC297",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1949
+   },
+   "title": "La théorie des jonctions p-n et le transistor à jonction (Shockley, 1949)"
   },
   {
    "branches": [
@@ -11872,6 +13125,239 @@
    "branches": [
     {
      "id": "f1",
+     "label": "La vaccine de Jenner",
+     "milestones": [
+      "DEC189"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Des ferments aux microbes : les travaux de Pasteur",
+     "milestones": [
+      "DEC1035",
+      "DEC1676",
+      "DEC1678",
+      "DEC1679"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "La bactéridie du charbon",
+     "milestones": [
+      "DEC1677",
+      "DEC083"
+     ]
+    }
+   ],
+   "discipline": "Microbiologie et médecine",
+   "id": "microbes_attenues",
+   "kind": "decouverte",
+   "links": [
+    {
+     "evidence": "dependance",
+     "id": "DL030",
+     "justification": "Pasteur dit lui-même étendre la notion de vaccination de Jenner à ses microbes atténués : « I have given to vaccination an extension which science, I hope, will accept as a homage paid to […] Jenner ».",
+     "source": "DEC194",
+     "target": "DEC189",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL1033",
+     "justification": "Pasteur part de ses recherches sur le choléra des poules : « permit me to recall the results of my investigations of chicken-cholera. It is through this inquiry that new and highly-important principles have been introduced »",
+     "source": "DEC194",
+     "target": "DEC1679",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL1034",
+     "justification": "Pasteur rappelle son mémoire de 1857 : Lister « declared that my publication in 1857, on milk-fermentation, had inspired him with his first ideas on his valuable surgical method »",
+     "source": "DEC194",
+     "target": "DEC1035",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL1035",
+     "justification": "« Dr. Davaine, declared that his labors upon charbon (splenic fever or malignant pustule) had been suggested by my studies on butyric fermentation »",
+     "source": "DEC194",
+     "target": "DEC1677",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL1036",
+     "justification": "Pasteur cite « my studies on butyric fermentation and the vibrion which is characteristic of it », à l'origine des travaux de Davaine sur le charbon.",
+     "source": "DEC194",
+     "target": "DEC1676",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL1037",
+     "justification": "Sur la formation des corpuscules-germes : « as I have represented it formerly in one of the plates of my work on the diseases of silk-worms »",
+     "source": "DEC194",
+     "target": "DEC1678",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL1038",
+     "justification": "« lorsque Jenner démontra l'efficacité de la vaccine, le peuple des campagnes ... savait que la picote des vaches, ou cow-pox, préservait de la variole »",
+     "source": "DEC1679",
+     "target": "DEC189",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL1039",
+     "justification": "« Le Dr Davaine (1863) s'efforça de mettre en évidence les fonctions de la bactéridie du charbon, qu'il avait aperçue dès l'année 1850 »",
+     "source": "DEC1679",
+     "target": "DEC1677",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL1040",
+     "justification": "« le Dr Koch (1876), par la méthode des cultures, obtint les corpuscules-germes de la bactéridie »",
+     "source": "DEC1679",
+     "target": "DEC083",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL1041",
+     "justification": "Pasteur rappelle que sa méthode de culture pure date de ses travaux sur les ferments : « Je rappellerai une des premières applications que j'en ai faites (1857-1858) »",
+     "source": "DEC1679",
+     "target": "DEC1035",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "influence",
+     "id": "DL1042",
+     "justification": "« M. Pasteur ... publia son remarquable travail sur le ferment butyrique ... je fus amené à examiner si des corpuscules analogues ... n'y joueraient pas de même le rôle d'un ferment »",
+     "source": "DEC1677",
+     "target": "DEC1676",
+     "type": "INFLUENCES"
+    }
+   ],
+   "question": "Comment Pasteur a-t-il étendu la vaccination de Jenner aux microbes atténués par la culture ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
+   "status": "public",
+   "target": "DEC194",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1881
+   },
+   "title": "La vaccination par des microbes atténués"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Lunettes et verres : l'optique instrumentale",
+     "milestones": [
+      "DEC409",
+      "DEC927",
+      "DEC1617"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Air, vide et pression",
+     "milestones": [
+      "DEC110",
+      "DEC112"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Couleurs et premières observations au microscope",
+     "milestones": [
+      "DEC1616",
+      "DEC1618",
+      "DEC1619"
+     ]
+    }
+   ],
+   "discipline": "Biologie / optique",
+   "id": "micrographia",
+   "kind": "decouverte",
+   "links": [
+    {
+     "evidence": "anteriorite",
+     "id": "DL937",
+     "justification": "Hooke compte plus d'étoiles dans les Pléiades que Galilée : « the deservedly famous Galileo, having publisht a Picture of this Asterisme, was able, it seems, with his Glass to discover no more then thirty six »",
+     "source": "DEC056",
+     "target": "DEC409",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL938",
+     "justification": "Hooke discute la théorie cartésienne des couleurs : « (according to Des Cartes his Principles in the fifth Section of the eighth Chapter of his Meteors) »",
+     "source": "DEC056",
+     "target": "DEC1616",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL939",
+     "justification": "Hooke décrit une tache de la Lune « taken notice of, both by the Excellent Hevelius, and called Mons Olympus »",
+     "source": "DEC056",
+     "target": "DEC1617",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL940",
+     "justification": "Hooke s'appuie sur la variation de l'air avec l'altitude, « clear enough evinc'd from the late improvement of the Torricellian Experiment, which has been tryed at the tops and feet of Mountains »",
+     "source": "DEC056",
+     "target": "DEC110",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL941",
+     "justification": "Hooke reprend les mesures de Boyle : « by the most accurate tryals of the most illustrious and incomparable Mr. Boyle, published in his deservedly famous Pneumatick Book » et « the hypothesis of the reciprocal proportion of the Elaters to the Extensions »",
+     "source": "DEC056",
+     "target": "DEC112",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL942",
+     "justification": "Hooke invoque « all the experiments about the changes and mixings of colours related in the Treatise of Colours, published by the Incomparable Mr. Boyle »",
+     "source": "DEC056",
+     "target": "DEC1618",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL943",
+     "justification": "Hooke renvoie aux observations de Power sur les anguillules du vinaigre : « many excellent ones already publish'd by the ingenious, Doctor Power, among his Microscopical Observations »",
+     "source": "DEC056",
+     "target": "DEC1619",
+     "type": "PRECEDES"
+    }
+   ],
+   "question": "Comment Hooke en vient-il à observer et dessiner le monde microscopique (dont les cellules du liège) en 1665 ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
+   "status": "public",
+   "target": "DEC056",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1665
+   },
+   "title": "La Micrographia de Hooke"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
      "label": "Faisceaux d’électrons",
      "milestones": [
       "DEC211",
@@ -12594,6 +14080,14 @@
      "source": "DEC1216",
      "target": "DEC1211",
      "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL999",
+     "justification": "Pour les équations cubiques : « la règle dont Cardan attribue l'invention à un nommé Scipio Ferreus, nous apprend que la racine eſt […] ».",
+     "source": "DEC020",
+     "target": "DEC1209",
+     "type": "PRECEDES"
     }
    ],
    "question": "Comment les racines de nombres négatifs sont-elles devenues des nombres à part entière ?",
@@ -12850,6 +14344,106 @@
     "year": 2016
    },
    "title": "Ondes gravitationnelles"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "La vitesse de l'électricité dans les fils",
+     "milestones": [
+      "DEC1642",
+      "DEC1646"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "La décharge oscillante",
+     "milestones": [
+      "DEC1643",
+      "DEC1644",
+      "DEC1647"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Les théories électrodynamiques",
+     "milestones": [
+      "C04",
+      "DEC1645"
+     ]
+    }
+   ],
+   "discipline": "Électromagnétisme",
+   "id": "ondes_hertz",
+   "kind": "decouverte",
+   "links": [
+    {
+     "evidence": "dependance",
+     "id": "DL990",
+     "justification": "Hertz reprend la période calculée dans son mémoire précédent : « 1,4 hundertmilliontel Secunde » (note : « Vgl. H. Hertz, Wied. Ann. 31. p. 444. 1887 »).",
+     "source": "DEC214",
+     "target": "DEC1647",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL991",
+     "justification": "« Nach einer sehr guten Methode haben Fizeau und Gounelle im Jahre 1850 diese Geschwindigkeit in Eisendrähten 100000 km/sec, in Kupferdrähten 180 000 km/sec gefunden. »",
+     "source": "DEC214",
+     "target": "DEC1642",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL992",
+     "justification": "« W. Siemens hat im Jahre 1875 mit Hülfe von Flaschenentladungen Geschwindigkeiten von 200 000—260 000 km/sec in Eisendrähten gefunden » (note : « W. Siemens, Pogg. Ann. 157. p. 309. 1876 »).",
+     "source": "DEC214",
+     "target": "DEC1646",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL993",
+     "justification": "« Etwa hundertmal schneller erfolgen die Schwingungen oscillirender Flaschenentladungen, wie sie Feddersen beobachtete. »",
+     "source": "DEC1647",
+     "target": "DEC1644",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL994",
+     "justification": "« Die Theorie der electrischen Schwingungen, welche durch Sir W. Thomson, v. Helmholtz und Kirchhoff entwickelt worden ist, hat sich bewährt » : Hertz s'en sert pour calculer la période.",
+     "source": "DEC1647",
+     "target": "DEC1643",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL995",
+     "justification": "Hertz emploie « die allgemeinste, mit den bisherigen Erfahrungen verträgliche Formel, wie sie durch v. Helmholtz aufgestellt ist » (note : « v. Helmholtz, Abhandlungen. 1. p. 567 »).",
+     "source": "DEC1647",
+     "target": "DEC1645",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL996",
+     "justification": "Feddersen tient pour établie « die unter Umständen oscillatorische Bewegung der Elektricität, wie sie den theoretischen Betrachtungen von Helmholtz, Thomson, Kirchhoff entspricht ».",
+     "source": "DEC1644",
+     "target": "DEC1643",
+     "type": "PRECEDES"
+    }
+   ],
+   "question": "Comment Hertz en est-il venu à mesurer la propagation à vitesse finie des actions électrodynamiques dans l'air ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
+   "status": "public",
+   "target": "DEC214",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1888
+   },
+   "title": "Hertz montre que l'action électrodynamique se propage à vitesse finie (1888)"
   },
   {
    "branches": [
@@ -13137,6 +14731,14 @@
      "source": "DEC894",
      "target": "DEC893",
      "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL982",
+     "justification": "« P-n junctions were investigated before the war at Bell Telephone Laboratories by R. S. Ohl. »",
+     "source": "DEC297",
+     "target": "DEC895",
+     "type": "PRECEDES"
     }
    ],
    "question": "Comment en est-on venu à tirer du courant électrique de la lumière du Soleil ?",
@@ -13193,6 +14795,88 @@
     "year": 1925
    },
    "title": "Pansement adhésif"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Laisser la plaie sèche : croûte et coton",
+     "milestones": [
+      "DEC1273",
+      "DEC1680"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Antiseptiques : acide phénique",
+     "milestones": [
+      "DEC1681",
+      "DEC1682"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Les pansements secs de Gamgee",
+     "milestones": [
+      "DEC1683"
+     ]
+    }
+   ],
+   "discipline": "Chirurgie",
+   "id": "pansement_gamgee",
+   "kind": "invention",
+   "links": [
+    {
+     "evidence": "anteriorite",
+     "id": "DL1043",
+     "justification": "Gamgee cite Hunter sur la guérison sous la croûte : « John Hunter, after calling attention to the healing of small wounds without any dressing, by blood coagulating and drying into a scab » (note : Hunter's Works, Palmer's Ed., p. 429).",
+     "source": "DEC1683",
+     "target": "DEC1273",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL1044",
+     "justification": "Dans l'histoire du coton en chirurgie : « Matthias Mayor. He was enthusiastic in praising the merits of cotton wool for surgical purposes »",
+     "source": "DEC1683",
+     "target": "DEC1680",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL1045",
+     "justification": "Gamgee traduit Déclat : l'acide phénique « was first introduced to the profession as a parasiticide (phenic acid) by Lemaire and Declat » (note : Nouvelles applications de l'acide phénique, 1865, p. 21).",
+     "source": "DEC1683",
+     "target": "DEC1681",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL1046",
+     "justification": "« my friend Professor Lister published the first of his series of papers on a new method of treating compound fracture, abscess, &c. » (note : Lancet, 1867, vol. I, p. 326).",
+     "source": "DEC1683",
+     "target": "DEC1682",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL1047",
+     "justification": "Lister renvoie à Hunter sur la croûte qui protège la plaie : « See Works of J. Hunter, edited by Palmer, vol. i., p. 429. »",
+     "source": "DEC1682",
+     "target": "DEC1273",
+     "type": "PRECEDES"
+    }
+   ],
+   "question": "Comment Gamgee en est-il venu aux compresses de coton et de gaze rendues absorbantes ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention.",
+   "status": "public",
+   "target": "DEC982",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1880
+   },
+   "title": "Les compresses absorbantes de coton et de gaze"
   },
   {
    "branches": [
@@ -15889,12 +17573,27 @@
      "milestones": [
       "DEC1538"
      ]
+    },
+    {
+     "id": "f4",
+     "label": "La circulation du sang",
+     "milestones": [
+      "DEC348"
+     ]
     }
    ],
    "discipline": "Médecine, édition scientifique",
    "id": "revue_medicale",
    "kind": "service",
    "links": [
+    {
+     "evidence": "anteriorite",
+     "id": "DL1063",
+     "justification": "Dans le vol. I des Medical Essays (art. XII, essai de George Martine sur la respiration), Harvey est cité avec renvoi au De motu cordis : « yet Dr. Harvey (c) has well observed, That the Pulse and Respiration do sometimes suffer Changes of Frequency » ; note « (c) De Mot. Cord. Proœm. ». Réserve : la citation est dans un article du volume, non dans la préface.",
+     "source": "DEC1239",
+     "target": "DEC348",
+     "type": "PRECEDES"
+    },
     {
      "evidence": "anteriorite",
      "id": "DL470",
@@ -16062,6 +17761,112 @@
     "year": 1752
    },
    "title": "La revue scientifique et la sélection des articles"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Piles et appareils voltaïques",
+     "milestones": [
+      "DEC123",
+      "DEC1627"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Le courant agit sur l'aimant : Ørsted et Davy",
+     "milestones": [
+      "DEC124",
+      "DEC1628"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Courants et aimants selon Ampère",
+     "milestones": [
+      "DEC125"
+     ]
+    }
+   ],
+   "discipline": "Physique / électromagnétisme",
+   "id": "rotations_faraday",
+   "kind": "decouverte",
+   "links": [
+    {
+     "evidence": "anteriorite",
+     "id": "DL271",
+     "justification": "Faraday situe ses observations par rapport à celles d'Ørsted sur l'aiguille et le fil : « exactly opposite to that pointed out by Oersted for the reason before-mentioned ».",
+     "source": "DEC872",
+     "target": "DEC124",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL272",
+     "justification": "Faraday s'appuie sur la loi d'Ampère des courants parallèles : « M. Ampere has shewn that two similar connecting wires [...] attract each other ».",
+     "source": "DEC872",
+     "target": "DEC125",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL955",
+     "justification": "Faraday travaille avec l'appareil de Hare : « The apparatus used was that invented by Dr. Hare of Philadelphia, and called by him a calorimotor »",
+     "source": "DEC872",
+     "target": "DEC1627",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL956",
+     "justification": "« Two similar wires, Ampere has shewn, attract each other ; and Sir H. Davy has shewn that the filings adhering to them attract from one to another on the same side »",
+     "source": "DEC872",
+     "target": "DEC1628",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL957",
+     "justification": "« I found, in repeating the experiments of M. Oersted with a voltaic apparatus of one hundred pair of plates »",
+     "source": "DEC1628",
+     "target": "DEC124",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL958",
+     "justification": "« Since I have perused M. Ampere's elaborate treatise on the electro-magnetic phenomena, I have passed the electrical shock along a spiral wire »",
+     "source": "DEC1628",
+     "target": "DEC125",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL959",
+     "justification": "Davy rappelle « the chemical and electrical phenomena exhibited by the wonderful combination of Volta »",
+     "source": "DEC1628",
+     "target": "DEC123",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL960",
+     "justification": "« Volta, considering the changes consequent to his contrivance as the effect of a movement in the electric fluid, called the process electro-motion, and the plates producing it electro-motors »",
+     "source": "DEC1627",
+     "target": "DEC123",
+     "type": "PRECEDES"
+    }
+   ],
+   "question": "Comment Faraday en vient-il en 1821 à faire tourner un fil parcouru par un courant autour d'un aimant ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
+   "status": "public",
+   "target": "DEC872",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1821
+   },
+   "title": "Les rotations électromagnétiques de Faraday"
   },
   {
    "branches": [
@@ -16416,12 +18221,27 @@
       "DEC1408",
       "DEC1409"
      ]
+    },
+    {
+     "id": "f4",
+     "label": "Les Medical Essays d'Édimbourg",
+     "milestones": [
+      "DEC1239"
+     ]
     }
    ],
    "discipline": "Médecine / Nutrition",
    "id": "scorbut",
    "kind": "decouverte",
    "links": [
+    {
+     "evidence": "anteriorite",
+     "id": "DL1064",
+     "justification": "Lind renvoie au premier volume des Medical Essays d'Édimbourg à propos du remède de Plummer : « or Dr Plummer's medicine (e) » ; note « (e) Vid. Medical Essays, vol. 1. » (l'index porte aussi « Medical essays (Edin.) 259 »).",
+     "source": "DEC391",
+     "target": "DEC1239",
+     "type": "PRECEDES"
+    },
     {
      "evidence": "anteriorite",
      "id": "DL664",
@@ -16674,6 +18494,123 @@
     "year": 1865
    },
    "title": "Serrure"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "La serrure égyptienne à goupilles",
+     "milestones": [
+      "DEC1697",
+      "DEC1698",
+      "DEC1699"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Clés et verrous antiques",
+     "milestones": [
+      "DEC904"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Les serrures de sûreté anglaises",
+     "milestones": [
+      "DEC905",
+      "DEC906",
+      "DEC907",
+      "DEC1700"
+     ]
+    }
+   ],
+   "discipline": "Techniques / serrurerie",
+   "id": "serrures_anglaises",
+   "kind": "invention",
+   "links": [
+    {
+     "evidence": "anteriorite",
+     "id": "DL1056",
+     "justification": "John Chubb attribue à Eton la description de la serrure égyptienne : « This lock was described by Eton, in his \"Survey of the Turkish Empire,\" published in 1798 ».",
+     "source": "DEC1700",
+     "target": "DEC1697",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL1057",
+     "justification": "Chubb cite ensuite Denon : « a further account of it was given by M. Denon, in his great work on that country ».",
+     "source": "DEC1700",
+     "target": "DEC1698",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL1058",
+     "justification": "Chubb cite (via Parkhurst) le passage de l'Odyssée : « the testimony of Homer, where he says (Odyssey, xxi.), that Penelope, wanting to open a wardrobe, took a brass key, very crooked ».",
+     "source": "DEC1700",
+     "target": "DEC904",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL1059",
+     "justification": "Chubb décrit la serrure de Barron : « Mr. Barron patented his very useful and secure lock » (il la date de 1774, la fiche DEC905 retient 1778).",
+     "source": "DEC1700",
+     "target": "DEC905",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL1060",
+     "justification": "Chubb décrit la serrure de Bramah d'après son brevet : « Mr. Bramah, in the year 1784, patented the lock which bears his name, and is so celebrated ».",
+     "source": "DEC1700",
+     "target": "DEC906",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL1061",
+     "justification": "Chubb présente sa serrure comme l'aboutissement du brevet de 1818 : « The original patent for Chubb's lock was taken out in the year 1818, by Jeremiah Chubb; this has been improved upon by the successive patents ».",
+     "source": "DEC1700",
+     "target": "DEC907",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL283",
+     "justification": "Le récit de Hobbs rapporte qu'il a crocheté une serrure à détecteur de Chubb : « Mr. Hobbs picked one of Chubb's patent detector-locks in their presence in a few minutes ».",
+     "source": "DEC908",
+     "target": "DEC907",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL284",
+     "justification": "Hobbs relève le défi de la serrure de Bramah : « a reward of two hundred guineas would be given to any person who should succeed in picking that lock. This challenge was accepted by Mr. Hobbs ».",
+     "source": "DEC908",
+     "target": "DEC906",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL378",
+     "justification": "Le traité de Hobbs (référence du jalon Hobbs) nomme le brevet de Barron : « Mr. Barron, by his invention, patented 31st October, 1778, rendered it absolutely necessary that a limit should be put to the height ».",
+     "source": "DEC908",
+     "target": "DEC905",
+     "type": "PRECEDES"
+    }
+   ],
+   "question": "Comment les serrures dites incrochetables, de la serrure égyptienne à Bramah et Chubb, en sont-elles venues à l'épreuve de Hobbs en 1851 ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention.",
+   "status": "public",
+   "target": "DEC908",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1851
+   },
+   "title": "Hobbs et les serrures réputées incrochetables"
   },
   {
    "branches": [
@@ -17039,6 +18976,89 @@
     "year": 2008
    },
    "title": "Spotify"
+  },
+  {
+   "branches": [
+    {
+     "id": "f1",
+     "label": "Anatomie et transpiration des plantes",
+     "milestones": [
+      "DEC1621",
+      "DEC371",
+      "DEC1622"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "Air, combustion et attraction des particules",
+     "milestones": [
+      "DEC1620",
+      "DEC1255"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "Physiologie animale quantitative",
+     "milestones": [
+      "DEC1623"
+     ]
+    }
+   ],
+   "discipline": "Physiologie végétale / chimie des gaz",
+   "id": "statique_vegetaux",
+   "kind": "decouverte",
+   "links": [
+    {
+     "evidence": "anteriorite",
+     "id": "DL944",
+     "justification": "Hales situe ses recherches après celles de Grew et Malpighi : « Dr. Grew and Malpighi were the first, who … did nearly at the same time, unknown to each other, engage in a very diligent and thorough inquiry into the structure of the vessels of Plants »",
+     "source": "DEC113",
+     "target": "DEC1621",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "dependance",
+     "id": "DL945",
+     "justification": "Hales confirme l'opinion de Grew et cite son livre : « this observation corroborates Dr. Grew's and Malpighi's opinion, that they are air vessels » ; « Grew's Anatomy of Plants. p. 127. »",
+     "source": "DEC113",
+     "target": "DEC371",
+     "type": "DEPENDS_ON"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL946",
+     "justification": "Hales arrête son expérience sur la menthe, « Dr. Woodward having long since, from several curious experiments and observations, given an account in the Philosophical Transactions, of the plentiful perspirations of this plant »",
+     "source": "DEC113",
+     "target": "DEC1622",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL947",
+     "justification": "Hales compare sa mesure de l'air diminué par une chandelle à celle de Mayow : « Dr. Mayow, found the bulk of the air lessened by […] part, but does not mention the size of the glass vessel … De Sp. Nitro-aereo. p. 101. »",
+     "source": "DEC113",
+     "target": "DEC1620",
+     "type": "PRECEDES"
+    },
+    {
+     "evidence": "anteriorite",
+     "id": "DL948",
+     "justification": "Hales reprend la mesure des poumons : « Dr. James Keill in his Tentamina Medico-physica, p. 80. found to be equal to 226 cubick inches »",
+     "source": "DEC113",
+     "target": "DEC1623",
+     "type": "PRECEDES"
+    }
+   ],
+   "question": "Comment Hales en vient-il à mesurer la sève des plantes et à recueillir l'air dégagé des corps en 1727 ?",
+   "selection_note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte.",
+   "status": "public",
+   "target": "DEC113",
+   "target_date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1727
+   },
+   "title": "La Statique des végétaux de Hales"
   },
   {
    "branches": [
@@ -37250,6 +39270,92 @@
    "status": "public",
    "summary": "La loi du 8 avril 1876 réécrit le titre VIII de la Gewerbeordnung : par statut local, une commune peut créer des caisses de secours et obliger compagnons, aides et ouvriers de fabrique de plus de seize ans à y adhérer."
   },
+  "DEC1616": {
+   "authors": [
+    "René Descartes"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1637
+   },
+   "discipline": "Biologie / optique",
+   "id": "DEC1616",
+   "label": "Descartes, Les Météores : couleurs et arc-en-ciel",
+   "reference": {
+    "locator": "Les Météores, discours VIII « De l'arc-en-ciel », p. 250 et suiv.",
+    "title": "R. Descartes, Discours de la méthode… Plus la Dioptrique, les Météores et la Géométrie, Leyde, Jan Maire, 1637",
+    "url": "https://archive.org/details/discoursdelamet00desca"
+   },
+   "short": "Descartes",
+   "status": "public",
+   "summary": "Dans Les Météores, essai joint au Discours de la méthode, Descartes explique l'arc-en-ciel et les couleurs par la rotation des « globules » de la matière subtile.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Discours_de_la_m%C3%A9thode"
+  },
+  "DEC1617": {
+   "authors": [
+    "Johannes Hevelius"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1647
+   },
+   "discipline": "Biologie / optique",
+   "id": "DEC1617",
+   "label": "Hevelius, Selenographia : la carte de la Lune",
+   "reference": {
+    "locator": "nomenclature des taches lunaires, p. 256 (« M. Olympus »)",
+    "title": "J. Hevelius, Selenographia, sive Lunae descriptio, Gdańsk, 1647",
+    "url": "https://archive.org/details/johannisheveliis00heve"
+   },
+   "short": "Hevelius",
+   "status": "public",
+   "summary": "Hevelius publie un atlas de la Lune observée à la lunette, avec une nomenclature de ses taches et reliefs (dont un « Mons Olympus »).",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Johannes_Hevelius"
+  },
+  "DEC1618": {
+   "authors": [
+    "Robert Boyle"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1664
+   },
+   "discipline": "Biologie / optique",
+   "id": "DEC1618",
+   "label": "Boyle, Experiments and Considerations touching Colours",
+   "reference": {
+    "locator": "page de titre et ensemble",
+    "title": "R. Boyle, Experiments and Considerations touching Colours, Londres, 1664",
+    "url": "https://archive.org/details/bim_early-english-books-1641-1700_experiments-and-consider_boyle-robert_1664"
+   },
+   "short": "Boyle",
+   "status": "public",
+   "summary": "Boyle rassemble des expériences sur la production et les changements de couleurs des corps, mélanges et liqueurs."
+  },
+  "DEC1619": {
+   "authors": [
+    "Henry Power"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1664
+   },
+   "discipline": "Biologie / optique",
+   "id": "DEC1619",
+   "label": "Power, Experimental Philosophy : observations microscopiques",
+   "reference": {
+    "locator": "livre I, observations microscopiques (yeux de mouche, « Eels » du vinaigre)",
+    "title": "H. Power, Experimental Philosophy, in three books: containing new experiments microscopical, mercurial, magnetical, Londres, 1664",
+    "url": "https://archive.org/details/b30331171_0002"
+   },
+   "short": "Power",
+   "status": "public",
+   "summary": "Le médecin Henry Power publie, sans planches, une série d'observations au microscope (yeux de mouche, anguillules du vinaigre…), suivies d'expériences sur le mercure et l'aimant."
+  },
   "DEC162": {
    "authors": [
     "Gottlob Frege"
@@ -37270,6 +39376,221 @@
    "status": "public",
    "summary": "Propose un langage formel pour exprimer et déduire des jugements.",
    "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC1620": {
+   "authors": [
+    "John Mayow"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1674
+   },
+   "discipline": "Physiologie végétale / chimie des gaz",
+   "id": "DEC1620",
+   "label": "Mayow : la flamme et l'esprit nitro-aérien",
+   "reference": {
+    "locator": "De spiritu nitro-aereo, chap. VII, p. 99-101 (chandelle sous la cucurbite)",
+    "title": "J. Mayow, Tractatus quinque medico-physici, Oxford, 1674 (De sal-nitro et spiritu nitro-aereo)",
+    "url": "https://archive.org/details/b30331894"
+   },
+   "short": "Mayow",
+   "status": "public",
+   "summary": "Mayow montre qu'une chandelle brûlant sous une cloche renversée sur l'eau diminue le volume de l'air, qu'il attribue à la consommation d'un « esprit nitro-aérien ».",
+   "wikipedia": "https://fr.wikipedia.org/wiki/John_Mayow"
+  },
+  "DEC1621": {
+   "authors": [
+    "Marcello Malpighi"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1675
+   },
+   "discipline": "Physiologie végétale / chimie des gaz",
+   "id": "DEC1621",
+   "label": "Malpighi, Anatome plantarum : les trachées des plantes",
+   "reference": {
+    "locator": "Anatomes plantarum idea (tracheae)",
+    "title": "M. Malpighi, Anatome plantarum, Londres, J. Martyn, 1675",
+    "url": "https://archive.org/details/anatomeplantarum00malpuoft"
+   },
+   "short": "Malpighi",
+   "status": "public",
+   "summary": "Malpighi décrit au microscope la structure des plantes, dont les vaisseaux spiralés qu'il nomme trachées et tient pour des conduits d'air.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Marcello_Malpighi"
+  },
+  "DEC1622": {
+   "authors": [
+    "John Woodward"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1699
+   },
+   "discipline": "Physiologie végétale / chimie des gaz",
+   "id": "DEC1622",
+   "label": "Woodward : ce que la menthe boit et transpire",
+   "reference": {
+    "locator": "p. 193-206 ; brins de menthe p. 199 et suiv.",
+    "title": "J. Woodward, « Some thoughts and experiments concerning vegetation », Philosophical Transactions 21 (1699)",
+    "url": "https://doi.org/10.1098/rstl.1699.0040"
+   },
+   "short": "Woodward",
+   "status": "public",
+   "summary": "Woodward cultive des brins de menthe dans différentes eaux et pèse l'eau absorbée et transpirée, montrant que la plante en rejette la plus grande partie."
+  },
+  "DEC1623": {
+   "authors": [
+    "James Keill"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1718
+   },
+   "discipline": "Physiologie végétale / chimie des gaz",
+   "id": "DEC1623",
+   "label": "Keill, Tentamina medico-physica : surface des poumons",
+   "reference": {
+    "locator": "p. 80 (volume des poumons, 226 pouces cubes)",
+    "title": "J. Keill, Tentamina medico-physica, Londres, Strahan & Innys, 1718",
+    "url": "https://archive.org/details/b30537289"
+   },
+   "short": "Keill",
+   "status": "public",
+   "summary": "Le médecin James Keill applique le calcul newtonien à l'économie animale et estime le volume et la surface des poumons."
+  },
+  "DEC1624": {
+   "authors": [
+    "Georg Ernst Stahl"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1718
+   },
+   "discipline": "Chimie",
+   "id": "DEC1624",
+   "label": "Stahl nomme le « phlogiston », principe du brûlable",
+   "reference": {
+    "locator": "§ sur le nom du principe : « mit dem Griechischen Namen phlogiston, zu Teutsch brennlich, beleget »",
+    "title": "G. E. Stahl, Zufällige Gedancken und nützliche Bedencken über den Streit von dem so genannten Sulphure, Halle, 1718",
+    "url": "https://archive.org/details/gestahlszufallig00stah"
+   },
+   "short": "Stahl",
+   "status": "public",
+   "summary": "Dans sa dispute sur le soufre, Stahl appelle « phlogiston » le principe inflammable que contiendraient les métaux, le soufre et tous les combustibles.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Phlogistique"
+  },
+  "DEC1625": {
+   "authors": [
+    "René-Antoine Ferchault de Réaumur"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1730
+   },
+   "discipline": "Chimie",
+   "id": "DEC1625",
+   "label": "Réaumur : des thermomètres aux degrés comparables",
+   "reference": {
+    "locator": "Mémoires 1730, p. 452 et suiv.",
+    "title": "R.-A. F. de Réaumur, « Règles pour construire des thermomètres dont les degrés soient comparables… », Mémoires de l'Académie royale des sciences, 1730",
+    "url": "https://archive.org/details/histoiredelacad30laca"
+   },
+   "short": "Réaumur",
+   "status": "public",
+   "summary": "Réaumur donne des règles pour construire des thermomètres à esprit-de-vin dont les degrés soient comparables d'un instrument à l'autre.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Degr%C3%A9_R%C3%A9aumur"
+  },
+  "DEC1626": {
+   "authors": [
+    "Pierre-Joseph Macquer"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1766
+   },
+   "discipline": "Chimie",
+   "id": "DEC1626",
+   "label": "Macquer : la calcination des métaux est une combustion",
+   "reference": {
+    "locator": "article « Calcination »",
+    "title": "P.-J. Macquer, Dictionnaire de chymie, t. I, Paris, Lacombe, 1766",
+    "url": "https://archive.org/details/dictionnairedech01macq_0"
+   },
+   "short": "Macquer",
+   "status": "public",
+   "summary": "Dans son Dictionnaire de chymie, Macquer distingue la calcination qui chasse un principe volatil de celle des métaux, qu'il tient pour une vraie combustion exigeant l'air libre.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Pierre_Joseph_Macquer"
+  },
+  "DEC1627": {
+   "authors": [
+    "Robert Hare"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1819
+   },
+   "discipline": "Physique / électromagnétisme",
+   "id": "DEC1627",
+   "label": "Hare, le calorimoteur : une seule grande paire de plaques",
+   "reference": {
+    "locator": "titre et p. 3-9 (Wollaston, Davy, Volta)",
+    "title": "R. Hare, A New Theory of Galvanism… by means of the Calorimotor, Philadelphie, M. Carey and Son, 1819",
+    "url": "https://archive.org/details/2563059R.nlm.nih.gov"
+   },
+   "short": "Hare",
+   "status": "public",
+   "summary": "Hare décrit le calorimoteur, pile faite d'une seule paire de très grandes plaques qui produit beaucoup de chaleur, et en tire une nouvelle théorie du galvanisme."
+  },
+  "DEC1628": {
+   "authors": [
+    "Humphry Davy"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1820
+   },
+   "discipline": "Physique / électromagnétisme",
+   "id": "DEC1628",
+   "label": "Davy : le fil conducteur devient un aimant",
+   "reference": {
+    "locator": "lettre à Wollaston, lue le 16 novembre 1820 ; p. 7 et suiv.",
+    "title": "H. Davy, « On the magnetic phenomena produced by electricity », Philosophical Transactions 111 (1821), lu le 16 novembre 1820",
+    "url": "https://archive.org/details/philtrans04082908"
+   },
+   "short": "Davy",
+   "status": "public",
+   "summary": "Répétant l'expérience d'Ørsted avec une grande pile, Davy montre que le fil traversé par le courant attire la limaille de fer et aimante l'acier, proportionnellement à la quantité d'électricité."
+  },
+  "DEC1629": {
+   "authors": [
+    "Paul A. M. Dirac"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1927
+   },
+   "discipline": "Physique nucléaire",
+   "id": "DEC1629",
+   "label": "Théorie quantique de l'émission et de l'absorption du rayonnement",
+   "reference": {
+    "locator": "p. 243 (§ 1, Introduction and Summary)",
+    "title": "P. A. M. Dirac, « The quantum theory of the emission and absorption of radiation », Proc. Roy. Soc. London A 114 (1927), p. 243-265",
+    "url": "https://archive.org/details/in.ernet.dli.2015.27085"
+   },
+   "short": "Dirac",
+   "status": "public",
+   "summary": "Dirac traite l'atome et le champ de rayonnement comme un seul système quantique : les quanta de lumière y sont créés et absorbés, ce qui donne les lois d'émission et d'absorption."
   },
   "DEC163": {
    "authors": [
@@ -37293,6 +39614,220 @@
    "summary": "Développe un système logique destiné aux fondements des mathématiques.",
    "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
   },
+  "DEC1630": {
+   "authors": [
+    "Pascual Jordan",
+    "Oskar Klein"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1927
+   },
+   "discipline": "Physique nucléaire",
+   "id": "DEC1630",
+   "label": "Jordan et Klein : la « quantification » des ondes de matière",
+   "reference": {
+    "locator": "p. 751-752",
+    "title": "P. Jordan, O. Klein, « Zum Mehrkörperproblem der Quantentheorie », Zeitschrift für Physik 45 (1927), p. 751-765",
+    "url": "https://archive.org/details/zeitschrift-fuer-physik-a-atoms-and-nuclei_1927_45"
+   },
+   "short": "Jordan, Klein",
+   "status": "public",
+   "summary": "Prolongeant Dirac, Jordan et Klein traitent un système de particules chargées en « quantifiant » les ondes de de Broglie dans l'espace : c'est la méthode dite de seconde quantification."
+  },
+  "DEC1631": {
+   "authors": [
+    "Ernest Rutherford",
+    "James Chadwick",
+    "Charles D. Ellis"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1930
+   },
+   "discipline": "Physique nucléaire",
+   "id": "DEC1631",
+   "label": "Rutherford, Chadwick, Ellis : le spectre continu des rayons bêta",
+   "reference": {
+    "locator": "§ 93, p. 402-404",
+    "title": "E. Rutherford, J. Chadwick, C. D. Ellis, Radiations from Radioactive Substances, Cambridge University Press, 1930",
+    "url": "https://archive.org/details/in.ernet.dli.2015.52239"
+   },
+   "short": "Rutherford et al.",
+   "status": "public",
+   "summary": "Le traité de Cambridge sur les rayonnements radioactifs conclut que, dans une désintégration bêta, le noyau peut émettre une énergie variant dans de larges limites, résultat « curieux » encore sans interprétation."
+  },
+  "DEC1632": {
+   "authors": [
+    "Enrico Fermi"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1932
+   },
+   "discipline": "Physique nucléaire",
+   "id": "DEC1632",
+   "label": "Fermi : exposé de la théorie quantique du rayonnement",
+   "reference": {
+    "locator": "article n° 67, Introduction et Part I, § 1",
+    "title": "E. Fermi, « Quantum theory of radiation », Reviews of Modern Physics 4 (1932), p. 87-132, repris dans E. Fermi, Collected Papers (Note e Memorie), vol. I, 1962 (éd. Oxford Book Co., 1960)",
+    "url": "https://archive.org/details/in.ernet.dli.2015.464325"
+   },
+   "short": "Fermi",
+   "status": "public",
+   "summary": "Fermi expose de façon systématique la théorie du rayonnement de Dirac (atome et champ formant un seul système) puis l'équation relativiste de l'électron dans ce cadre."
+  },
+  "DEC1633": {
+   "authors": [
+    "Werner Heisenberg"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1932
+   },
+   "discipline": "Physique nucléaire",
+   "id": "DEC1633",
+   "label": "Heisenberg : des noyaux faits de protons et de neutrons",
+   "reference": {
+    "locator": "p. 1-2",
+    "title": "W. Heisenberg, « Über den Bau der Atomkerne. I », Zeitschrift für Physik 77 (1932), p. 1-11",
+    "url": "https://archive.org/details/sim_zeitschrift-fuer-physik-a-atoms-and-nuclei_1932_77"
+   },
+   "short": "Heisenberg",
+   "status": "public",
+   "summary": "Après la découverte du neutron, Heisenberg examine l'hypothèse de noyaux faits seulement de protons et de neutrons, sans électrons, et traite neutron et proton comme deux états d'une même particule lourde."
+  },
+  "DEC1634": {
+   "authors": [
+    "George E. Uhlenbeck",
+    "Samuel Goudsmit"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1925
+   },
+   "discipline": "Physique quantique",
+   "id": "DEC1634",
+   "label": "Uhlenbeck et Goudsmit : l'électron tourne sur lui-même",
+   "reference": {
+    "locator": "p. 953-954, § 5",
+    "title": "G. E. Uhlenbeck, S. Goudsmit, « Ersetzung der Hypothese vom unmechanischen Zwang durch eine Forderung bezüglich des inneren Verhaltens jedes einzelnen Elektrons », Die Naturwissenschaften 13 (1925), n° 47, p. 953-954",
+    "url": "https://archive.org/details/sim_naturwissenschaften_1925-11-20_13_47"
+   },
+   "short": "Uhlenbeck, Goudsmit",
+   "status": "public",
+   "summary": "Pour expliquer la structure des spectres, Uhlenbeck et Goudsmit attribuent à chaque électron une rotation propre, avec un rapport magnétique double de celui du mouvement orbital."
+  },
+  "DEC1635": {
+   "authors": [
+    "Walter Gordon"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1926
+   },
+   "discipline": "Physique quantique",
+   "id": "DEC1635",
+   "label": "Gordon : une équation d'onde relativiste pour l'effet Compton",
+   "reference": {
+    "locator": "p. 117-118",
+    "title": "W. Gordon, « Der Comptoneffekt nach der Schrödingerschen Theorie », Zeitschrift für Physik 40 (1926-1927), p. 117-133",
+    "url": "https://archive.org/details/zeitschrift-fuer-physik-a-atoms-and-nuclei_1927_40"
+   },
+   "short": "Gordon",
+   "status": "public",
+   "summary": "Gordon calcule l'effet Compton par la méthode de Schrödinger en partant de la relation relativiste entre énergie et impulsion de l'électron, ce qui donne une équation d'onde du second ordre."
+  },
+  "DEC1636": {
+   "authors": [
+    "Oskar Klein"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1927
+   },
+   "discipline": "Physique quantique",
+   "id": "DEC1636",
+   "label": "Klein : densité et courant relativistes en mécanique ondulatoire",
+   "reference": {
+    "locator": "p. 407 (résumé et introduction)",
+    "title": "O. Klein, « Elektrodynamik und Wellenmechanik vom Standpunkt des Korrespondenzprinzips », Zeitschrift für Physik 41 (1927), p. 407 et suiv.",
+    "url": "https://archive.org/details/zeitschrift-fuer-physik-a-atoms-and-nuclei_1927_41"
+   },
+   "short": "Klein",
+   "status": "public",
+   "summary": "Klein établit des expressions relativistes de la densité électrique et du courant de la mécanique ondulatoire et les relie à l'électrodynamique classique par le principe de correspondance."
+  },
+  "DEC1637": {
+   "authors": [
+    "Pascual Jordan"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1927
+   },
+   "discipline": "Physique quantique",
+   "id": "DEC1637",
+   "label": "Jordan : une théorie générale des transformations",
+   "reference": {
+    "locator": "p. 809 (résumé, § 1)",
+    "title": "P. Jordan, « Über eine neue Begründung der Quantenmechanik », Zeitschrift für Physik 40 (1927), p. 809 et suiv.",
+    "url": "https://archive.org/details/zeitschrift-fuer-physik-a-atoms-and-nuclei_1927_40"
+   },
+   "short": "Jordan",
+   "status": "public",
+   "summary": "Jordan montre que matrices, ondes de Schrödinger et q-nombres de Dirac sont des cas particuliers d'une théorie formelle plus générale, fondée sur des postulats statistiques."
+  },
+  "DEC1638": {
+   "authors": [
+    "Wolfgang Pauli"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1927
+   },
+   "discipline": "Physique quantique",
+   "id": "DEC1638",
+   "label": "Pauli : le spin dans la mécanique quantique, matrices de Pauli",
+   "reference": {
+    "locator": "p. 601-602 (résumé, § 1)",
+    "title": "W. Pauli jr., « Zur Quantenmechanik des magnetischen Elektrons », Zeitschrift für Physik 43 (1927), p. 601-623",
+    "url": "https://archive.org/details/zeitschrift-fuer-physik-a-atoms-and-nuclei_1927_43"
+   },
+   "short": "Pauli",
+   "status": "public",
+   "summary": "Pauli intègre le moment propre de l'électron à la mécanique de Schrödinger en ajoutant une variable à deux valeurs : la fonction d'onde se dédouble en deux composantes, traitées par des matrices."
+  },
+  "DEC1639": {
+   "authors": [
+    "Carl Wagner"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1931
+   },
+   "discipline": "Électronique",
+   "id": "DEC1639",
+   "label": "Wagner : théorie de l'effet redresseur des semi-conducteurs",
+   "reference": {
+    "locator": "p. 641, § 1",
+    "title": "C. Wagner, « Theorie der Gleichrichterwirkung », Physikalische Zeitschrift 32 (1931), n° 16, p. 641-645",
+    "url": "https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1931-08-15_16"
+   },
+   "short": "Wagner",
+   "status": "public",
+   "summary": "Wagner relie la conduction électronique de semi-conducteurs comme Cu₂O ou CuI à de légers écarts de composition et en tire une théorie de l'effet redresseur, en partant d'une proposition de Schottky."
+  },
   "DEC164": {
    "authors": [
     "David Hilbert",
@@ -37313,6 +39848,223 @@
    },
    "status": "public",
    "summary": "Expose le problème de décision dans le cadre de la logique théorique.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC1640": {
+   "authors": [
+    "L. Sosnowski",
+    "J. Starkiewicz",
+    "O. Simpson"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1947
+   },
+   "discipline": "Électronique",
+   "id": "DEC1640",
+   "label": "Redressement par une jonction p-n dans le sulfure de plomb",
+   "reference": {
+    "locator": "p. 818-819",
+    "title": "L. Sosnowski, J. Starkiewicz, O. Simpson, « Lead sulphide photoconductive cells », Nature 159 (14 juin 1947), p. 818-819",
+    "url": "https://archive.org/details/sim_nature-uk_1947-06-14_159_4050"
+   },
+   "short": "Sosnowski et al.",
+   "status": "public",
+   "summary": "En étudiant les cellules photoconductrices au sulfure de plomb, les auteurs postulent des régions où domine un excès de plomb et d'autres où dominent les centres d'oxygène, pour expliquer redressement et effet photovoltaïque."
+  },
+  "DEC1641": {
+   "authors": [
+    "Henry C. Torrey",
+    "Charles A. Whitmer"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1948
+   },
+   "discipline": "Électronique",
+   "id": "DEC1641",
+   "label": "Torrey et Whitmer : le bilan de guerre des redresseurs à cristal",
+   "reference": {
+    "locator": "Sec. 4·3, p. 49-50 et p. 78-79",
+    "title": "H. C. Torrey, C. A. Whitmer, Crystal Rectifiers (MIT Radiation Laboratory Series, 15), New York, McGraw-Hill, 1948",
+    "url": "https://archive.org/details/in.ernet.dli.2015.13257"
+   },
+   "short": "Torrey, Whitmer",
+   "status": "public",
+   "summary": "Volume du MIT Radiation Laboratory qui fait le bilan des travaux de guerre sur les redresseurs au silicium et au germanium : statistique des porteurs selon Wilson, théories de la barrière de Mott et de Schottky."
+  },
+  "DEC1642": {
+   "authors": [
+    "Hippolyte Fizeau",
+    "Eugène Gounelle"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1850
+   },
+   "discipline": "Électromagnétisme",
+   "id": "DEC1642",
+   "label": "Fizeau et Gounelle mesurent la vitesse de l'électricité dans les fils",
+   "reference": {
+    "locator": "p. 158",
+    "title": "H. Fizeau, E. Gounelle, « Untersuchung über die Fortpflanzungsgeschwindigkeit der Elektricität », Annalen der Physik und Chemie 80 (1850), p. 158 et suiv. (trad. de Comptes rendus 30, p. 437)",
+    "url": "https://archive.org/details/sim_annalen-der-physik_1850_80_5"
+   },
+   "short": "Fizeau, Gounelle",
+   "status": "public",
+   "summary": "Fizeau et Gounelle mesurent la vitesse de propagation de l'électricité le long de fils télégraphiques, après les tentatives contradictoires de Wheatstone et de Walker.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC1643": {
+   "authors": [
+    "William Thomson (Lord Kelvin)"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1853
+   },
+   "discipline": "Électromagnétisme",
+   "id": "DEC1643",
+   "label": "W. Thomson : la décharge d'un condensateur peut être oscillante",
+   "reference": {
+    "locator": "p. 393-394, 400-401",
+    "title": "W. Thomson, « On transient electric currents », Philosophical Magazine, 4e série, 5 (juin 1853), p. 393-405",
+    "url": "https://archive.org/details/londonedinburghd05lond"
+   },
+   "short": "W. Thomson",
+   "status": "public",
+   "summary": "Thomson calcule le mouvement de l'électricité quand un conducteur chargé se décharge à travers un fil, et montre que, selon la capacité, la résistance et l'induction, la décharge peut devenir oscillante."
+  },
+  "DEC1644": {
+   "authors": [
+    "Berend Wilhelm Feddersen"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1862
+   },
+   "discipline": "Électromagnétisme",
+   "id": "DEC1644",
+   "label": "L'étincelle de décharge de la bouteille de Leyde est oscillante",
+   "reference": {
+    "locator": "p. 132-133, 170",
+    "title": "W. Feddersen, « Ueber die elektrische Flaschenentladung », Annalen der Physik und Chemie 116 (1862), p. 132-171",
+    "url": "https://archive.org/details/sim_annalen-der-physik_1862_116_5"
+   },
+   "short": "Feddersen",
+   "status": "public",
+   "summary": "Avec un miroir tournant et la photographie, Feddersen décompose l'étincelle de la bouteille de Leyde et confirme le mouvement oscillant de l'électricité prévu par la théorie."
+  },
+  "DEC1645": {
+   "authors": [
+    "Hermann von Helmholtz"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1870
+   },
+   "discipline": "Électromagnétisme",
+   "id": "DEC1645",
+   "label": "Helmholtz : les équations du mouvement de l'électricité",
+   "reference": {
+    "locator": "t. I, n° XXXII, p. 545-546 (début) ; p. 567",
+    "title": "H. Helmholtz, « Ueber die Bewegungsgleichungen der Elektricität für ruhende leitende Körper », Journal für die reine und angewandte Mathematik 72 (1870), p. 57-129, repris dans Wissenschaftliche Abhandlungen, t. I, Leipzig, 1882, n° XXXII",
+    "url": "https://archive.org/details/wissenschaftlic00helmgoog"
+   },
+   "short": "Helmholtz",
+   "status": "public",
+   "summary": "Helmholtz compare les théories électrodynamiques de Weber, Neumann et Maxwell dans une formule générale du potentiel comportant une constante k inconnue, et étudie la propagation des perturbations électriques dans les conducteurs."
+  },
+  "DEC1646": {
+   "authors": [
+    "Werner Siemens"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1875
+   },
+   "discipline": "Électromagnétisme",
+   "id": "DEC1646",
+   "label": "W. Siemens mesure la vitesse de l'électricité dans des fils suspendus",
+   "reference": {
+    "locator": "p. 309",
+    "title": "W. Siemens, « Messung der Fortpflanzungsgeschwindigkeit der Elektricität in suspendirten Drähten », Annalen der Physik und Chemie 157 (1876), p. 309 et suiv. (Monatsberichte der Berliner Akademie, déc. 1875)",
+    "url": "https://archive.org/details/sim_annalen-der-physik_1876_157_2"
+   },
+   "short": "W. Siemens",
+   "status": "public",
+   "summary": "Siemens réalise une mesure directe de la vitesse de propagation de l'électricité dans des fils télégraphiques suspendus, suivant une méthode qu'il avait proposée dès 1845."
+  },
+  "DEC1647": {
+   "authors": [
+    "Heinrich Hertz"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1887
+   },
+   "discipline": "Électromagnétisme",
+   "id": "DEC1647",
+   "label": "Hertz : oscillations électriques très rapides et résonance",
+   "reference": {
+    "locator": "p. 421-422 ; § 5, p. 444-445",
+    "title": "H. Hertz, « Ueber sehr schnelle electrische Schwingungen », Annalen der Physik und Chemie, N. F. 31 (1887), p. 421-448",
+    "url": "https://archive.org/details/sim_annalen-der-physik_1887_31_7"
+   },
+   "short": "Hertz",
+   "status": "public",
+   "summary": "Hertz produit dans des conducteurs ouverts des oscillations environ cent fois plus rapides que celles de Feddersen et détecte leur action à distance sur un circuit secondaire accordé."
+  },
+  "DEC1648": {
+   "authors": [
+    "Apollonius de Perge"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "approx",
+    "year": -200
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC1648",
+   "label": "Apollonius : les Coniques et le lieu à trois et quatre droites",
+   "reference": {
+    "locator": "Livre I, lettre-préface à Eudème, p. 4-5",
+    "title": "Apollonius de Perge, Coniques, livre I, préface, dans Apollonii Pergaei quae graece exstant, éd. et trad. latine J. L. Heiberg, t. I, Leipzig, Teubner, 1891",
+    "url": "https://archive.org/details/apolloniipergaei01apoluoft"
+   },
+   "short": "Apollonius",
+   "status": "public",
+   "summary": "Apollonius expose la génération et les propriétés des sections coniques ; il annonce que son livre III permet de composer le lieu à trois et quatre droites, qu'Euclide n'avait traité qu'en partie.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC1649": {
+   "authors": [
+    "Pappus d'Alexandrie"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "approx",
+    "year": 320
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC1649",
+   "label": "Pappus : la Collection mathématique et le problème des anciens",
+   "reference": {
+    "locator": "Livre VII, préface, p. 251",
+    "title": "Pappi Alexandrini Mathematicae collectiones, a Federico Commandino in latinum conversae, Bologne, H. de Duccijs, 1660 (trad. latine de Commandino, 1re éd. 1588)",
+    "url": "https://archive.org/details/bub_gb_KCvY8DKof7AC"
+   },
+   "short": "Pappus",
+   "status": "public",
+   "summary": "Au livre VII de sa Collection, Pappus passe en revue les ouvrages d'analyse des géomètres grecs et pose le problème du lieu à trois, quatre lignes ou davantage, qu'Euclide et Apollonius n'avaient pas achevé.",
    "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
   },
   "DEC165": {
@@ -37336,6 +40088,225 @@
    "summary": "Établit les limites de complétude de systèmes formels suffisamment expressifs.",
    "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
   },
+  "DEC1650": {
+   "authors": [
+    "Muhammad ibn Mûsâ al-Khwârizmî"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "approx",
+    "year": 825
+   },
+   "discipline": "Mathématiques",
+   "id": "DEC1650",
+   "label": "Al-Khwârizmî : le calcul par restauration et comparaison (al-jabr)",
+   "reference": {
+    "locator": "préface de l'auteur, p. 3-5 (trad. anglaise)",
+    "title": "F. Rosen (éd. et trad.), The Algebra of Mohammed ben Musa, Londres, Oriental Translation Fund, 1831 (texte arabe et traduction anglaise)",
+    "url": "https://archive.org/details/algebramohammed00rosegoog"
+   },
+   "short": "Al-Khwârizmî",
+   "status": "public",
+   "summary": "Sous le calife al-Ma'mûn, al-Khwârizmî compose un court traité du calcul « par complétion et réduction » pour les héritages, le commerce et l'arpentage : c'est l'ouvrage fondateur de l'algèbre.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC1651": {
+   "authors": [
+    "Euclide"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "approx",
+    "year": -300
+   },
+   "discipline": "Astronomie",
+   "id": "DEC1651",
+   "label": "Les Phénomènes d'Euclide : la sphère des étoiles fixes",
+   "reference": {
+    "locator": "Phaenomena, préface, p. 2-4",
+    "title": "Euclidis opera omnia, vol. VIII : Phaenomena (éd. Menge, Teubner 1916)",
+    "url": "https://archive.org/details/euclidisoperaomn08eucluoft"
+   },
+   "short": "Euclide",
+   "status": "public",
+   "summary": "Euclide pose que les étoiles fixes tournent ensemble sur des cercles parallèles autour d'un pôle, et en tire des théorèmes de géométrie de la sphère céleste.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Euclide"
+  },
+  "DEC1652": {
+   "authors": [
+    "Aratos de Soles"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "approx",
+    "year": -275
+   },
+   "discipline": "Astronomie",
+   "id": "DEC1652",
+   "label": "Les Phénomènes d'Aratos : les constellations en vers",
+   "reference": {
+    "locator": "v. 1-12 et suivants",
+    "title": "Ἄρατος, Φαινόμενα (Wikisource grec, texte Mair, Loeb)",
+    "url": "https://el.wikisource.org/wiki/%CE%A6%CE%B1%CE%B9%CE%BD%CF%8C%CE%BC%CE%B5%CE%BD%CE%B1"
+   },
+   "short": "Aratos",
+   "status": "public",
+   "summary": "Poème décrivant les constellations, leurs levers et couchers, d'après le traité d'Eudoxe ; il servit longtemps de manuel du ciel.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Aratos%20de%20Soles"
+  },
+  "DEC1653": {
+   "authors": [
+    "Aristarque de Samos"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "approx",
+    "year": -270
+   },
+   "discipline": "Astronomie",
+   "id": "DEC1653",
+   "label": "Aristarque mesure les distances du Soleil et de la Lune",
+   "reference": {
+    "locator": "Hypothèses, p. 352-353",
+    "title": "Aristarque, Περὶ μεγεθῶν καὶ ἀποστημάτων ἡλίου καὶ σελήνης, dans T. L. Heath, Aristarchus of Samos (1913)",
+    "url": "https://archive.org/details/aristarchusofsam00heatuoft"
+   },
+   "short": "Aristarque",
+   "status": "public",
+   "summary": "À partir de la Lune à demi éclairée et de la largeur de l'ombre terrestre, Aristarque démontre que le Soleil est 18 à 20 fois plus loin que la Lune.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Aristarque%20de%20Samos"
+  },
+  "DEC1654": {
+   "authors": [
+    "Hipparque"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "approx",
+    "year": -140
+   },
+   "discipline": "Astronomie",
+   "id": "DEC1654",
+   "label": "Hipparque corrige les Phénomènes d'Aratos et d'Eudoxe",
+   "reference": {
+    "locator": "Livre I, ch. 1, p. 2-4",
+    "title": "Hipparchi in Arati et Eudoxi Phaenomena commentariorum libri tres (éd. Manitius, 1894)",
+    "url": "https://archive.org/details/hipparchoutonara00hipp"
+   },
+   "short": "Hipparque",
+   "status": "public",
+   "summary": "Seul ouvrage conservé d'Hipparque : il relève les erreurs d'Aratos et d'Eudoxe et donne les levers et couchers réels des étoiles fixes.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Hipparque"
+  },
+  "DEC1655": {
+   "authors": [
+    "Géminos"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "approx",
+    "year": -50
+   },
+   "discipline": "Astronomie",
+   "id": "DEC1655",
+   "label": "Géminos : introduction aux phénomènes célestes",
+   "reference": {
+    "locator": "ch. III, p. 38 ; ch. VII, p. 88",
+    "title": "Gemini Elementa astronomiae (éd. Manitius, Teubner 1898)",
+    "url": "https://archive.org/details/geminoueisagoget00gemi"
+   },
+   "short": "Géminos",
+   "status": "public",
+   "summary": "Manuel d'astronomie grecque : zodiaque, constellations, cercles de la sphère, durée des jours ; il cite Aratos et suit Hipparque pour certaines constellations.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Geminos"
+  },
+  "DEC1656": {
+   "authors": [
+    "Ménélaos d'Alexandrie"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "approx",
+    "year": 100
+   },
+   "discipline": "Astronomie",
+   "id": "DEC1656",
+   "label": "Les Sphériques de Ménélaos : triangles tracés sur la sphère",
+   "reference": {
+    "locator": "Livre I, prop. 1",
+    "title": "Menelai Sphaericorum libri III (trad. latine d'après l'arabe et l'hébreu, éd. Halley, Oxford 1758)",
+    "url": "https://archive.org/details/menelaisphaeric00costgoog"
+   },
+   "short": "Ménélaos",
+   "status": "public",
+   "summary": "Traité de géométrie des triangles formés par des arcs de grands cercles sur la sphère, outil de l'astronomie de position ; le grec est perdu.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/M%C3%A9n%C3%A9laos%20d%27Alexandrie"
+  },
+  "DEC1657": {
+   "authors": [
+    "Joseph Plateau"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1833
+   },
+   "discipline": "Photographie et physiologie",
+   "id": "DEC1657",
+   "label": "Plateau explique l'illusion du phénakistiscope",
+   "reference": {
+    "locator": "p. 304 et suivantes",
+    "title": "J. Plateau, « Des illusions d'optique sur lesquelles se fonde le petit appareil appelé récemment phénakisticope », Annales de chimie et de physique, t. 53 (1833)",
+    "url": "https://archive.org/details/s3id13208220"
+   },
+   "short": "Plateau",
+   "status": "public",
+   "summary": "Plateau expose les illusions d'optique du phénakistiscope, disque tournant dont les dessins successifs, vus par des fentes, donnent l'impression du mouvement.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Ph%C3%A9nakistiscope"
+  },
+  "DEC1658": {
+   "authors": [
+    "Thomas Tredgold"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1825
+   },
+   "discipline": "Transports",
+   "id": "DEC1658",
+   "label": "Tredgold : traité des chemins de fer et des voitures",
+   "reference": {
+    "locator": "table des matières (rails à rebord et rails saillants, p. 29-36 ; locomotives, p. 56)",
+    "title": "Thomas Tredgold, A Practical Treatise on Rail-roads and Carriages (Londres, 1825)",
+    "url": "https://archive.org/details/apracticaltreat01tredgoog"
+   },
+   "short": "Tredgold",
+   "status": "public",
+   "summary": "Tredgold calcule la force nécessaire pour mouvoir des voitures sur rails, compare rails à rebord et rails saillants, et estime le travail des locomotives."
+  },
+  "DEC1659": {
+   "authors": [
+    "Nicholas Wood"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1825
+   },
+   "discipline": "Transports",
+   "id": "DEC1659",
+   "label": "Wood : traité pratique des chemins de fer",
+   "reference": {
+    "locator": "p. 65-66 (rails en fer malléable, brevet Birkinshaw)",
+    "title": "Nicholas Wood, A Practical Treatise on Rail-roads, and Interior Communication in General (Londres, 1825)",
+    "url": "https://archive.org/details/apracticaltreat01woodgoog"
+   },
+   "short": "N. Wood",
+   "status": "public",
+   "summary": "Wood rend compte d'expériences sur les frottements, les locomotives et les rails ; il recommande le rail en fer laminé breveté par Birkinshaw."
+  },
   "DEC166": {
    "authors": [
     "Alonzo Church"
@@ -37356,6 +40327,225 @@
    "status": "public",
    "summary": "Formalise la calculabilité et démontre un problème indécidable ; résultat parallèle à Turing.",
    "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC1660": {
+   "authors": [
+    "James Adamson"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1826
+   },
+   "discipline": "Transports",
+   "id": "DEC1660",
+   "label": "Le chemin de fer de Stockton à Darlington et ses locomotives",
+   "reference": {
+    "locator": "p. 33-35",
+    "title": "J. Adamson, Sketches of our Information as to Rail-roads… with an Account of the Stockton and Darlington Rail-way (1826)",
+    "url": "https://archive.org/details/sketchesofourinf00adam"
+   },
+   "short": "Adamson",
+   "status": "public",
+   "summary": "Adamson décrit la ligne ouverte en 1825 : plans inclinés tirés par machines fixes, puis traction par chevaux ou locomotives jusqu'à Stockton, rails en fer laminé.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Chemin%20de%20fer%20de%20Stockton%20et%20Darlington"
+  },
+  "DEC1661": {
+   "authors": [
+    "James Walker",
+    "John Urpeth Rastrick"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1829
+   },
+   "discipline": "Transports",
+   "id": "DEC1661",
+   "label": "Walker compare machines fixes et locomotives",
+   "reference": {
+    "locator": "signé « Limehouse, 7th March, 1829 »",
+    "title": "James Walker, Report to the Directors of the Liverpool and Manchester Railway on the Comparative Merits of Locomotive and Fixed Engines (réimpr. Philadelphie, 1831)",
+    "url": "https://archive.org/details/reporttodirecto01bootgoog"
+   },
+   "short": "Walker",
+   "status": "public",
+   "summary": "Chargé par la compagnie d'étudier les lignes du Nord, Walker juge les machines fixes à câble plus avantageuses que les locomotives pour le Liverpool-Manchester.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/James%20Walker%20%28ing%C3%A9nieur%29"
+  },
+  "DEC1662": {
+   "authors": [
+    "Mechanics' Magazine"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1829
+   },
+   "discipline": "Transports",
+   "id": "DEC1662",
+   "label": "Le concours de locomotives de Rainhill",
+   "reference": {
+    "locator": "n° du 10 octobre 1829, p. 114 et suivantes",
+    "title": "« Grand mechanical competition », The Mechanics' Magazine, vol. 12, 10 octobre 1829",
+    "url": "https://archive.org/details/mechanicsmagazi16unkngoog"
+   },
+   "short": "Mechanics' Magazine",
+   "status": "public",
+   "summary": "La revue relate le concours d'octobre 1829 : la Novelty, la Sans Pareil, la Rocket de Robert Stephenson et d'autres machines courent sur la ligne près de Rainhill.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Concours%20de%20Rainhill"
+  },
+  "DEC1663": {
+   "authors": [
+    "Robert Boyle"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1665
+   },
+   "discipline": "Chauffage domestique",
+   "id": "DEC1663",
+   "label": "Boyle : histoire expérimentale du froid",
+   "reference": {
+    "locator": "p. 592-593 (Moscovites et Livoniens)",
+    "title": "Robert Boyle, New Experiments and Observations Touching Cold (Londres, 1665)",
+    "url": "https://archive.org/details/b30334457"
+   },
+   "short": "Boyle",
+   "status": "public",
+   "summary": "Boyle rassemble expériences et témoignages sur le froid, dont l'habitude des Moscovites et des Livoniens de passer d'une étuve chaude à l'eau glacée sans dommage.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Robert%20Boyle"
+  },
+  "DEC1664": {
+   "authors": [
+    "Herman Boerhaave"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1709
+   },
+   "discipline": "Chauffage domestique",
+   "id": "DEC1664",
+   "label": "Boerhaave : l'air froid soufflé par des fentes cause la pleurésie",
+   "reference": {
+    "locator": "aphorisme 881, p. 207",
+    "title": "H. Boerhaave, Aphorismi de cognoscendis et curandis morbis (Leyde, 1709)",
+    "url": "https://archive.org/details/b30771109_0002"
+   },
+   "short": "Boerhaave",
+   "status": "public",
+   "summary": "Parmi les causes de la pleurésie, Boerhaave range l'air froid poussé avec violence par des fentes étroites sur un corps échauffé par le travail ou le feu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Herman%20Boerhaave"
+  },
+  "DEC1665": {
+   "authors": [
+    "Nicolas Gauger"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1713
+   },
+   "discipline": "Chauffage domestique",
+   "id": "DEC1665",
+   "label": "Gauger : des cheminées à plaques creuses qui chauffent l'air",
+   "reference": {
+    "locator": "préface et approbation de Varignon (13 juin 1713)",
+    "title": "N. Gauger, La Méchanique du feu, ou l'art d'en augmenter les effets & d'en diminuer la dépense (Amsterdam, 1714 ; approbation du 13 juin 1713)",
+    "url": "https://archive.org/details/b32997656"
+   },
+   "short": "Gauger",
+   "status": "public",
+   "summary": "Gauger propose des cheminées dont le fond, les jambages et l'âtre sont garnis de plaques creuses : l'air extérieur s'y réchauffe avant d'entrer dans la pièce."
+  },
+  "DEC1666": {
+   "authors": [
+    "John Theophilus Desaguliers"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1734
+   },
+   "discipline": "Chauffage domestique",
+   "id": "DEC1666",
+   "label": "Desaguliers : Cours de philosophie expérimentale",
+   "reference": {
+    "locator": "page de titre et premières leçons",
+    "title": "J. T. Desaguliers, A Course of Experimental Philosophy, vol. 1 (Londres, 1734)",
+    "url": "https://archive.org/details/bim_eighteenth-century_a-course-of-experimental_desaguliers-john-theoph_1734_1"
+   },
+   "short": "Desaguliers",
+   "status": "public",
+   "summary": "Premier volume du cours de physique expérimentale de Desaguliers, consacré surtout à la mécanique et aux machines, démontrées par des expériences.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Jean-Th%C3%A9ophile%20D%C3%A9saguliers"
+  },
+  "DEC1667": {
+   "authors": [
+    "Martin Clare"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1735
+   },
+   "discipline": "Chauffage domestique",
+   "id": "DEC1667",
+   "label": "Clare : le mouvement de l'air et le tirage des cheminées",
+   "reference": {
+    "locator": "passage sur les cheminées (« 'tis more prejudicial to Health, to sit near a Window or Door »)",
+    "title": "Martin Clare, The Motion of Fluids, Natural and Artificial (Londres, 1735)",
+    "url": "https://archive.org/details/bim_eighteenth-century_the-motion-of-fluids_clare-martin_1735"
+   },
+   "short": "M. Clare",
+   "status": "public",
+   "summary": "Clare explique par des expériences le mouvement de l'air et de l'eau ; il montre qu'une cheminée tire mal faute d'arrivée d'air et que l'air froid entre par les fentes."
+  },
+  "DEC1668": {
+   "authors": [
+    "Denis Papin"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1690
+   },
+   "discipline": "Transports et machines à vapeur",
+   "id": "DEC1668",
+   "label": "Papin : un piston poussé par la vapeur d'eau",
+   "reference": {
+    "locator": "p. 410 et suivantes",
+    "title": "D. Papin, « Nova methodus ad vires motrices validissimas levi pretio comparandas », Acta eruditorum (Leipzig, août 1690)",
+    "url": "https://archive.org/details/s1id13206560"
+   },
+   "short": "Papin",
+   "status": "public",
+   "summary": "Papin propose de chauffer un peu d'eau sous un piston : la vapeur le soulève, puis se condense en refroidissant et la pression de l'air le fait redescendre. Il envisage d'en tirer la force de lancer des boulets ou de mouvoir des navires.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Denis%20Papin"
+  },
+  "DEC1669": {
+   "authors": [
+    "Bernard Forest de Bélidor"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1739
+   },
+   "discipline": "Transports et machines à vapeur",
+   "id": "DEC1669",
+   "label": "Bélidor décrit les machines mues par l'action du feu",
+   "reference": {
+    "locator": "Livre IV, ch. III, §1275-1281, p. 308-311",
+    "title": "Bélidor, Architecture hydraulique, t. II (Paris, Jombert, 1739)",
+    "url": "https://archive.org/details/architecturehydr22beli"
+   },
+   "short": "Bélidor",
+   "status": "public",
+   "summary": "Le commissaire d'artillerie Bélidor retrace l'origine des machines à feu (Papin, Amontons, Savery, Newcomen) et décrit en détail la machine anglaise à élever l'eau.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Bernard%20Forest%20de%20B%C3%A9lidor"
   },
   "DEC167": {
    "authors": [
@@ -37378,6 +40568,220 @@
    "summary": "Étudie la courbure intrinsèque des surfaces.",
    "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
   },
+  "DEC1670": {
+   "authors": [
+    "Carl Wilhelm Scheele"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1780
+   },
+   "discipline": "Chimie et microbiologie",
+   "id": "DEC1670",
+   "label": "Scheele isole l'acide du lait aigri",
+   "reference": {
+    "locator": "essai XVII, sect. I et VIII-IX, p. 195-201",
+    "title": "C. W. Scheele, « On milk and its acid » (1780), dans The chemical essays of Charles-William Scheele, trad. anglaise, essai XVII",
+    "url": "https://archive.org/details/chemicalessaysof00scheuoft"
+   },
+   "short": "Scheele",
+   "status": "public",
+   "summary": "Scheele étudie le lait et le petit-lait aigri ; il en sépare un acide propre, l'acide du lait (acide lactique), purifié par la chaux, l'acide oxalique et l'alcool.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Acide_lactique"
+  },
+  "DEC1671": {
+   "authors": [
+    "Colin"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1825
+   },
+   "discipline": "Chimie et microbiologie",
+   "id": "DEC1671",
+   "label": "Colin : viande, fromage, blanc d'œuf font fermenter le sucre",
+   "reference": {
+    "locator": "p. 128-135",
+    "title": "Colin, « Mémoire sur la fermentation du sucre », Annales de chimie et de physique, t. 28, 1825",
+    "url": "https://archive.org/details/s3id13207960"
+   },
+   "short": "Colin",
+   "status": "public",
+   "summary": "Colin montre que des matières azotées très diverses (gluten, viande, blanc d'œuf, fromage, urine, colle de poisson) peuvent jouer le rôle de ferment et changer le sucre en alcool."
+  },
+  "DEC1672": {
+   "authors": [
+    "J. Gay-Lussac",
+    "J. Pelouze"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1833
+   },
+   "discipline": "Chimie et microbiologie",
+   "id": "DEC1672",
+   "label": "Gay-Lussac et Pelouze : la composition de l'acide lactique",
+   "reference": {
+    "locator": "p. 410-411",
+    "title": "J. Gay-Lussac et J. Pelouze, « Sur l'acide lactique », Annales de chimie et de physique, t. 52, 1833",
+    "url": "https://archive.org/details/s3id13208210"
+   },
+   "short": "Gay-Lussac, Pelouze",
+   "status": "public",
+   "summary": "Après les travaux de Scheele, Braconnot et Berzelius, Gay-Lussac et Pelouze préparent de grandes quantités d'acide lactique à partir de jus de betterave fermenté et en établissent la composition."
+  },
+  "DEC1673": {
+   "authors": [
+    "Jöns Jacob Berzelius"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1836
+   },
+   "discipline": "Chimie et microbiologie",
+   "id": "DEC1673",
+   "label": "Berzelius nomme la force catalytique",
+   "reference": {
+    "locator": "p. 243-245",
+    "title": "J. J. Berzelius, Jahres-Bericht über die Fortschritte der Chemie und Mineralogie, 15e année, 1836",
+    "url": "https://archive.org/details/jahresberichtbe01vetegoog"
+   },
+   "short": "Berzelius",
+   "status": "public",
+   "summary": "Berzelius réunit des cas où un corps provoque une transformation par sa seule présence, sans y prendre part, et nomme ce pouvoir « force catalytique » ; il l'étend aux processus des êtres vivants.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Catalyse"
+  },
+  "DEC1674": {
+   "authors": [
+    "Justus Liebig"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1839
+   },
+   "discipline": "Chimie et microbiologie",
+   "id": "DEC1674",
+   "label": "Liebig : le ferment est un corps en décomposition",
+   "reference": {
+    "locator": "p. 106 et 131-132",
+    "title": "J. Liebig, « Ueber die Erscheinungen der Gährung, Fäulniss und Verwesung, und ihre Ursachen », Annalen der Physik und Chemie, t. 48, 1839",
+    "url": "https://archive.org/details/sim_annalen-der-physik_1839_48_9"
+   },
+   "short": "Liebig",
+   "status": "public",
+   "summary": "Pour Liebig, le ferment n'agit pas comme être vivant : c'est une matière azotée en pourriture qui communique son ébranlement chimique au sucre."
+  },
+  "DEC1675": {
+   "authors": [
+    "Charles Gerhardt"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1856
+   },
+   "discipline": "Chimie et microbiologie",
+   "id": "DEC1675",
+   "label": "Gerhardt : les ferments dans le Traité de chimie organique",
+   "reference": {
+    "locator": "§ 344 « Ferments », p. 538-540",
+    "title": "C. Gerhardt, Traité de chimie organique, t. IV, Paris, Didot, 1856",
+    "url": "https://archive.org/details/traitdechimieor03gerhgoog"
+   },
+   "short": "Gerhardt",
+   "status": "public",
+   "summary": "Dans le dernier tome de son traité, Gerhardt expose les fermentations comme des décompositions transmises par une matière azotée qui s'altère, en suivant Liebig contre la « force catalytique » de Berzelius."
+  },
+  "DEC1676": {
+   "authors": [
+    "Louis Pasteur"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1861
+   },
+   "discipline": "Microbiologie et médecine",
+   "id": "DEC1676",
+   "label": "Pasteur : le ferment butyrique est un infusoire vivant sans air",
+   "reference": {
+    "locator": "p. 344-345",
+    "title": "L. Pasteur, « Animalcules infusoires vivant sans gaz oxygène libre et déterminant des fermentations », Comptes rendus, t. 52, 25 février 1861",
+    "url": "https://archive.org/details/comptes-rendus-lacademie-des-sciences-vie-academique_1861-02-25_52_8"
+   },
+   "short": "Pasteur",
+   "status": "public",
+   "summary": "En cherchant l'origine de l'acide butyrique dans la fermentation lactique, Pasteur découvre que son ferment est formé de petites baguettes mobiles qui vivent sans oxygène libre."
+  },
+  "DEC1677": {
+   "authors": [
+    "C. Davaine"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1863
+   },
+   "discipline": "Microbiologie et médecine",
+   "id": "DEC1677",
+   "label": "Davaine : les bactéries du sang dans le charbon",
+   "reference": {
+    "locator": "p. 220-221",
+    "title": "C. Davaine, « Recherches sur les infusoires du sang dans la maladie connue sous le nom de sang de rate », Comptes rendus, t. 57, 27 juillet 1863",
+    "url": "https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1863-07-27_57_4"
+   },
+   "short": "Davaine",
+   "status": "public",
+   "summary": "Davaine retrouve dans le sang des moutons morts de « sang de rate » (charbon) les petits corps filiformes vus en 1850 avec Rayer, et se demande s'ils agissent comme un ferment dans le sang."
+  },
+  "DEC1678": {
+   "authors": [
+    "Louis Pasteur"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1870
+   },
+   "discipline": "Microbiologie et médecine",
+   "id": "DEC1678",
+   "label": "Pasteur : les maladies des vers à soie",
+   "reference": {
+    "locator": "avant-propos ; note précédant le mémoire de M. de Lachadenède",
+    "title": "L. Pasteur, Études sur la maladie des vers à soie, Paris, Gauthier-Villars, 1870, t. II",
+    "url": "https://archive.org/details/tudessurlamalad00pastgoog"
+   },
+   "short": "Pasteur",
+   "status": "public",
+   "summary": "Pasteur réunit ses rapports et notes sur l'épizootie des vers à soie : la maladie des corpuscules (pébrine) et la flacherie, signalée par un ferment « en chapelet de grains » dans l'intestin du ver."
+  },
+  "DEC1679": {
+   "authors": [
+    "Louis Pasteur"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1880
+   },
+   "discipline": "Microbiologie et médecine",
+   "id": "DEC1679",
+   "label": "Pasteur : le microbe du choléra des poules cultivé en bouillon",
+   "reference": {
+    "locator": "p. 239-241",
+    "title": "L. Pasteur, « Sur les maladies virulentes, et en particulier sur la maladie appelée vulgairement choléra des poules », Comptes rendus, t. 90, 1880",
+    "url": "https://archive.org/details/comptesrendusheb90acad"
+   },
+   "short": "Pasteur",
+   "status": "public",
+   "summary": "Pasteur cultive à l'état pur le microbe du choléra des poules dans du bouillon de poule et pose la question de la non-récidive des maladies virulentes, point de départ de l'atténuation."
+  },
   "DEC168": {
    "authors": [
     "Elwin Bruno Christoffel"
@@ -37398,6 +40802,218 @@
    "status": "public",
    "summary": "Développe des outils de transformation des expressions différentielles quadratiques.",
    "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC1680": {
+   "authors": [
+    "Mathias Mayor"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1838
+   },
+   "discipline": "Chirurgie",
+   "id": "DEC1680",
+   "label": "Mayor : le coton vaut mieux que la charpie",
+   "reference": {
+    "locator": "art. III « Avantages qu'a le coton sur la charpie », p. 59-60",
+    "title": "M. Mayor, Bandages et appareils à pansements, ou nouveau système de déligation chirurgicale, Paris, Baillière, 1838, t. I",
+    "url": "https://archive.org/details/b22007684_0001"
+   },
+   "short": "Mayor",
+   "status": "public",
+   "summary": "Le chirurgien lausannois Mathias Mayor plaide pour le coton contre la charpie dans les pansements : plus blanc, plus fin, élastique, léger et bon marché, il reste pourtant proscrit par préjugé."
+  },
+  "DEC1681": {
+   "authors": [
+    "Gilbert Déclat"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1865
+   },
+   "discipline": "Chirurgie",
+   "id": "DEC1681",
+   "label": "Déclat : l'acide phénique contre la gangrène des plaies",
+   "reference": {
+    "locator": "« Action antigangreneuse de l'acide phénique », p. 21-22",
+    "title": "G. Déclat, Nouvelles applications de l'acide phénique en médecine et en chirurgie, Paris, Delahaye, 1865",
+    "url": "https://archive.org/details/b21945056"
+   },
+   "short": "Déclat",
+   "status": "public",
+   "summary": "Déclat rapporte ses emplois de l'acide phénique en médecine et en chirurgie, notamment pour arrêter la gangrène et l'odeur de plaies étendues (cas du 30 novembre 1861)."
+  },
+  "DEC1682": {
+   "authors": [
+    "Joseph Lister"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1867
+   },
+   "discipline": "Chirurgie",
+   "id": "DEC1682",
+   "label": "Lister : traiter la fracture ouverte à l'acide phénique",
+   "reference": {
+    "locator": "p. 326-327",
+    "title": "J. Lister, « On a new method of treating compound fracture, abscess, etc. », The Lancet, 16 mars 1867 (vol. 89, p. 326-329)",
+    "url": "https://archive.org/details/sim_the-lancet_1867-03-16_2272"
+   },
+   "short": "Lister",
+   "status": "public",
+   "summary": "Premier article de la série de Lister dans le Lancet : appliqué sur la plaie d'une fracture ouverte, l'acide phénique forme avec le sang une croûte antiseptique qui empêche la putréfaction."
+  },
+  "DEC1683": {
+   "authors": [
+    "Sampson Gamgee"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1878
+   },
+   "discipline": "Chirurgie",
+   "id": "DEC1683",
+   "label": "Gamgee : pansements secs et rares, étoupe et coton",
+   "reference": {
+    "locator": "leçon V, p. 85-90",
+    "title": "S. Gamgee, On the treatment of wounds: clinical lectures, Londres, Churchill, 1878",
+    "url": "https://archive.org/details/ontreatmentofwou00gamg"
+   },
+   "short": "Gamgee",
+   "status": "public",
+   "summary": "Dans ses leçons cliniques, Gamgee prône des pansements secs, peu fréquents et compressifs, à l'étoupe goudronnée (oakum) et au coton, sous des sacs de mousseline."
+  },
+  "DEC1684": {
+   "authors": [
+    "Platon"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "approx",
+    "year": -375
+   },
+   "discipline": "Médecine et philosophie naturelle",
+   "id": "DEC1684",
+   "label": "Platon : Hérodicos fait durer sa vie par le régime",
+   "reference": {
+    "locator": "III, 406a-b",
+    "title": "Platon, République, livre III, éd. J. Burnet (Platonis Opera, 1903), Perseus",
+    "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0167:book=3:section=406a"
+   },
+   "short": "Platon",
+   "status": "public",
+   "summary": "Dans la République, Platon raconte qu'Hérodicos, maître de gymnastique devenu malade, mêla gymnastique et médecine et, suivant un régime minutieux toute sa vie, atteignit la vieillesse."
+  },
+  "DEC1685": {
+   "authors": [
+    "Aristote"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "approx",
+    "year": -350
+   },
+   "discipline": "Médecine et philosophie naturelle",
+   "id": "DEC1685",
+   "label": "Aristote : pourquoi certains êtres vivent longtemps",
+   "reference": {
+    "locator": "ch. 6",
+    "title": "Aristote, De la longueur et de la brièveté de la vie, trad. anglaise « On Longevity and Shortness of Life », Wikisource",
+    "url": "https://en.wikisource.org/wiki/On_Longevity_and_Shortness_of_Life"
+   },
+   "short": "Aristote",
+   "status": "public",
+   "summary": "Dans son petit traité sur la longueur et la brièveté de la vie, Aristote explique la longévité des arbres par le renouvellement continuel de leurs pousses et de leurs racines, que les animaux n'ont pas.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
+  },
+  "DEC1686": {
+   "authors": [
+    "A. Cornelius Celsus"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "approx",
+    "year": 30
+   },
+   "discipline": "Médecine et philosophie naturelle",
+   "id": "DEC1686",
+   "label": "Celse : l'homme sain doit varier son genre de vie",
+   "reference": {
+    "locator": "I, 1",
+    "title": "A. Cornelius Celsus, De medicina, livre I, éd. Loeb 1935, LacusCurtius",
+    "url": "https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Celsus/1*.html"
+   },
+   "short": "Celse",
+   "status": "public",
+   "summary": "Au début de son traité de médecine, Celse conseille à l'homme en bonne santé de varier ses activités, son régime et son repos : la paresse amène une vieillesse précoce, l'exercice une longue jeunesse."
+  },
+  "DEC1687": {
+   "authors": [
+    "Marsile Ficin"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1489
+   },
+   "discipline": "Médecine et philosophie naturelle",
+   "id": "DEC1687",
+   "label": "Ficin : De vita, prolonger la vie des lettrés",
+   "reference": {
+    "locator": "livre II (De vita producenda), ch. 8",
+    "title": "M. Ficin, De vita libri tres (1489), éd. de 1560",
+    "url": "https://archive.org/details/bub_gb_buTQ-hAMvw0C"
+   },
+   "short": "Ficin",
+   "status": "public",
+   "summary": "Le livre II du De vita de Marsile Ficin est consacré à la prolongation de la vie : régime, remèdes et conseils pour les vieillards, comme de revenir aux jeux et habitudes de l'enfance."
+  },
+  "DEC1688": {
+   "authors": [
+    "Luigi Cornaro"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1558
+   },
+   "discipline": "Médecine et philosophie naturelle",
+   "id": "DEC1688",
+   "label": "Cornaro : la vie sobre, manger et boire au poids",
+   "reference": {
+    "locator": "Trattato della vita sobria, passage sur les douze onces de nourriture",
+    "title": "L. Cornaro, Discorsi della vita sobria (1re éd. 1558), éd. de Venise, 1591",
+    "url": "https://archive.org/details/bub_gb_iCMiiFzJNcoC"
+   },
+   "short": "Cornaro",
+   "status": "public",
+   "summary": "Le noble vénitien Luigi Cornaro raconte comment, en pesant chaque jour son pain, sa viande et son vin, il a recouvré la santé et vécu vieux ; il en fait une règle de vie."
+  },
+  "DEC1689": {
+   "authors": [
+    "Appius Claudius Caecus"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "approx",
+    "year": -312
+   },
+   "discipline": "Génie urbain et administration",
+   "id": "DEC1689",
+   "label": "Appius Claudius amène la première eau à Rome",
+   "reference": {
+    "locator": "IX, 29",
+    "title": "Tite-Live, Ab urbe condita, livre IX, The Latin Library",
+    "url": "https://www.thelatinlibrary.com/livy/liv.9.shtml"
+   },
+   "short": "Appius Claudius",
+   "status": "public",
+   "summary": "Censeur, Appius Claudius fait construire la voie Appienne et conduit dans Rome la première eau amenée par aqueduc, l'aqua Appia.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Aqua_Appia"
   },
   "DEC169": {
    "authors": [
@@ -37421,6 +41037,223 @@
    "summary": "Expose le calcul différentiel absolu, fondement des outils tensoriels de la relativité générale.",
    "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu."
   },
+  "DEC1690": {
+   "authors": [
+    "Q. Marcius Rex"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "approx",
+    "year": -144
+   },
+   "discipline": "Génie urbain et administration",
+   "id": "DEC1690",
+   "label": "Marcius Rex répare les aqueducs et amène l'eau Marcia",
+   "reference": {
+    "locator": "XXXVI, 121",
+    "title": "Pline l'Ancien, Histoire naturelle, livre XXXVI, LacusCurtius",
+    "url": "https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Pliny_the_Elder/36*.html"
+   },
+   "short": "Q. Marcius Rex",
+   "status": "public",
+   "summary": "Chargé par le Sénat de réparer les conduites de l'Appia, de l'Anio et de la Tepula, le préteur Marcius Rex amène par des galeries percées dans les montagnes une eau nouvelle qui porte son nom.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Aqua_Marcia"
+  },
+  "DEC1691": {
+   "authors": [
+    "M. Agrippa"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "approx",
+    "year": -33
+   },
+   "discipline": "Génie urbain et administration",
+   "id": "DEC1691",
+   "label": "Agrippa, édile, réorganise les eaux de Rome",
+   "reference": {
+    "locator": "XXXVI, 121",
+    "title": "Pline l'Ancien, Histoire naturelle, livre XXXVI, LacusCurtius",
+    "url": "https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Pliny_the_Elder/36*.html"
+   },
+   "short": "Agrippa",
+   "status": "public",
+   "summary": "Pendant son édilité, Agrippa ajoute l'eau Virgo, répare les autres conduites et crée en un an 700 bassins, 500 fontaines et 130 châteaux d'eau."
+  },
+  "DEC1692": {
+   "authors": [
+    "Vitruve"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "approx",
+    "year": -25
+   },
+   "discipline": "Génie urbain et administration",
+   "id": "DEC1692",
+   "label": "Vitruve : château d'eau et tuyaux de plomb calibrés",
+   "reference": {
+    "locator": "VIII, 6, 1-4",
+    "title": "Vitruve, De architectura, livre VIII, LacusCurtius",
+    "url": "https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Vitruvius/8*.html"
+   },
+   "short": "Vitruve",
+   "status": "public",
+   "summary": "Au livre VIII de son traité, Vitruve décrit l'arrivée de l'eau dans un château d'eau divisé en trois bassins (fontaines publiques, bains, maisons privées) et les calibres des tuyaux de plomb, nommés d'après la largeur de la lame."
+  },
+  "DEC1693": {
+   "authors": [
+    "Auguste"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "approx",
+    "year": 14
+   },
+   "discipline": "Génie urbain et administration",
+   "id": "DEC1693",
+   "label": "Auguste répare les conduites et double l'eau Marcia",
+   "reference": {
+    "locator": "ch. 20",
+    "title": "Auguste, Res gestae divi Augusti, The Latin Library",
+    "url": "https://www.thelatinlibrary.com/resgestae.html"
+   },
+   "short": "Auguste",
+   "status": "public",
+   "summary": "Dans le récit de ses actes, Auguste rappelle qu'il a réparé en plusieurs endroits les conduites d'eau ruinées par l'âge et doublé l'eau Marcia par une nouvelle source."
+  },
+  "DEC1694": {
+   "authors": [
+    "Karl von Reichenbach"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1832
+   },
+   "discipline": "Chimie",
+   "id": "DEC1694",
+   "label": "Reichenbach : la paraffine résiste à l'acide sulfurique",
+   "reference": {
+    "locator": "S. 295-297, lettre datée « Blansko, den 1. Aug. 1832 » : « umgekehrt das Paraffin aus diesen Torturen wasserklar, rein und ohne sichtbaren Mengeverlust hervorgeht »",
+    "title": "Einige Bemerkungen über das Paraffin (Neues Jahrbuch der Chemie und Physik, 5. Bd. / Journal für Chemie und Physik, Halle, 1832)",
+    "url": "https://archive.org/details/bub_gb_gLg5AAAAcAAJ"
+   },
+   "short": "Reichenbach",
+   "status": "public",
+   "summary": "Répondant à l'analyse de Gay-Lussac, Reichenbach décrit la paraffine qu'il a découverte et montre qu'après une dizaine de traitements à l'acide sulfurique fumant elle ressort pure et intacte.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Paraffine"
+  },
+  "DEC1695": {
+   "authors": [
+    "Benjamin Silliman"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1833
+   },
+   "discipline": "Chimie",
+   "id": "DEC1695",
+   "label": "Silliman père distille l'huile de Seneca en naphte",
+   "reference": {
+    "locator": "p. 97-102, en part. p. 100 : « I have frequently distilled it in a glass retort, and the naptha which collects in the receiver is of a light straw color » ; article signé « Editor »",
+    "title": "Notice of a Fountain of Petroleum, called the Oil Spring (American Journal of Science and Arts, vol. 23, 1833, art. XV)",
+    "url": "https://archive.org/details/sim_american-journal-of-science_1833-01_23"
+   },
+   "short": "Silliman père",
+   "status": "public",
+   "summary": "Décrivant la source de pétrole de l'Oil Spring (État de New York), l'éditeur de l'American Journal of Science rapporte qu'il distille souvent cette « Seneca oil » en cornue de verre et en tire un naphte clair.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Benjamin_Silliman"
+  },
+  "DEC1696": {
+   "authors": [
+    "Selligue"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "approx",
+    "year": 1840
+   },
+   "discipline": "Chimie",
+   "id": "DEC1696",
+   "label": "Selligue tire huiles et gaz d'éclairage des schistes d'Autun",
+   "reference": {
+    "locator": "S. 138 et suiv. : « Hr. Selligue benuzt zur Leuchtgasbereitung die Oehle, welche man bei der Destillation des bituminösen Schiefers erhält » ; année retenue : publication de la traduction (date exacte du rapport original non vérifiée)",
+    "title": "Bericht der HHrn. Thenard, d'Arcet und Dumas über Selligue's neues Verfahren Leuchtgas zu bereiten (Polytechnisches Journal, Bd. 77, 1840, Nr. XXXIV, trad. des Comptes rendus no 22)",
+    "url": "https://dingler.bbaw.de/articles/ar077034.html"
+   },
+   "short": "Selligue",
+   "status": "public",
+   "summary": "Le rapport de Thenard, d'Arcet et Dumas décrit les usines de Selligue qui distillent les schistes bitumineux d'Autun en huiles légères (pour le gaz d'éclairage), huiles lampantes, matière à paraffine et goudron.",
+   "verification": "Référence identifiée par sa notice ou son résumé ; texte original non relu.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Huile_de_schiste"
+  },
+  "DEC1697": {
+   "authors": [
+    "William Eton"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1798
+   },
+   "discipline": "Techniques / serrurerie",
+   "id": "DEC1697",
+   "label": "Eton décrit la serrure turque en bois à goupilles",
+   "reference": {
+    "locator": "chap. VI, p. 224-225 : « Nothing can be more clumsy than the door-locks in Turkey, but their mechanism to prevent picking is admirable »",
+    "title": "William Eton, A survey of the Turkish empire (Londres, 1798)",
+    "url": "https://archive.org/details/asurveyturkishe00etongoog"
+   },
+   "short": "Eton",
+   "status": "public",
+   "summary": "Eton décrit les serrures de bois des portes turques : une clé garnie de chevilles soulève des goupilles qui tombent par leur poids dans le pêne ; mécanisme qu'il juge admirable contre le crochetage."
+  },
+  "DEC1698": {
+   "authors": [
+    "Vivant Denon"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1802
+   },
+   "discipline": "Techniques / serrurerie",
+   "id": "DEC1698",
+   "label": "Denon retrouve la serrure égyptienne en bois à Karnak",
+   "reference": {
+    "locator": "p. 307 : « une porte de temple, laquelle avoit deux battants, et se fermoit avec la même serrure en bois dont on se sert encore actuellement »",
+    "title": "Vivant Denon, Voyage dans la Basse et la Haute Égypte, t. I (Londres, 1802, « imprimé sur l'édition originale de Paris »)",
+    "url": "https://archive.org/details/voyagedanslabas01denogoog"
+   },
+   "short": "Denon",
+   "status": "public",
+   "summary": "Denon remarque à Karnak un bas-relief de porte de temple fermée par la même serrure de bois qu'en usage dans l'Égypte de son temps, et en donne l'image.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/Dominique_Vivant_Denon"
+  },
+  "DEC1699": {
+   "authors": [
+    "John Gardner Wilkinson"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1837
+   },
+   "discipline": "Techniques / serrurerie",
+   "id": "DEC1699",
+   "label": "Wilkinson : serrures de bois des portes de l'Égypte ancienne",
+   "reference": {
+    "locator": "chap. V, p. 111-113 : « if they were really locks, it is probable they were upon the principle of those now used in Egypt, which are of wood »",
+    "title": "J. G. Wilkinson, Manners and customs of the ancient Egyptians, vol. II (Londres, J. Murray, 1837)",
+    "url": "https://archive.org/details/mannerscustoms02wilk"
+   },
+   "short": "Wilkinson",
+   "status": "public",
+   "summary": "D'après les tombes et les peintures, Wilkinson décrit des serrures de bois au milieu des portes à deux battants, probablement du même principe à goupilles que les serrures égyptiennes modernes, et des clés de fer à dents.",
+   "wikipedia": "https://fr.wikipedia.org/wiki/John_Gardner_Wilkinson"
+  },
   "DEC170": {
    "authors": [
     "Hermann Minkowski"
@@ -37440,6 +41273,27 @@
    },
    "status": "public",
    "summary": "Présente une formulation géométrique unifiée de l’espace et du temps."
+  },
+  "DEC1700": {
+   "authors": [
+    "John Chubb"
+   ],
+   "date": {
+    "kind": "publication",
+    "precision": "year",
+    "year": 1850
+   },
+   "discipline": "Techniques / serrurerie",
+   "id": "DEC1700",
+   "label": "John Chubb : histoire et construction des serrures et des clés",
+   "reference": {
+    "locator": "séance du 9 avril 1850, p. 310-322 : « the three principal locks, which are well known and generally appreciated, namely, Barron's, Bramah's, and Chubb's »",
+    "title": "John Chubb, « On the Construction of Locks and Keys », Minutes of Proceedings of the Institution of Civil Engineers, vol. IX (1850), no 832",
+    "url": "https://archive.org/details/minutesproceedi01manbgoog"
+   },
+   "short": "John Chubb",
+   "status": "public",
+   "summary": "Devant l'Institution of Civil Engineers, John Chubb retrace l'histoire des serrures (égyptienne, homérique) puis décrit les trois serrures de référence : Barron, Bramah et Chubb à détecteur."
   },
   "DEC171": {
    "authors": [

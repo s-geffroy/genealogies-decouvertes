@@ -1,0 +1,42 @@
+{
+ "id": "serrures_anglaises",
+ "title": "Hobbs et les serrures réputées incrochetables",
+ "kind": "invention",
+ "discipline": "Techniques / serrurerie",
+ "question": "Comment les serrures dites incrochetables, de la serrure égyptienne à Bramah et Chubb, en sont-elles venues à l'épreuve de Hobbs en 1851 ?",
+ "target": "DEC908",
+ "source_recipe": "GEN-SERRURES_ANGLAISES-301",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "La serrure égyptienne à goupilles",
+   "milestones": [
+    "DEC1697",
+    "DEC1698",
+    "DEC1699"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Clés et verrous antiques",
+   "milestones": [
+    "DEC904"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Les serrures de sûreté anglaises",
+   "milestones": [
+    "DEC905",
+    "DEC906",
+    "DEC907",
+    "DEC1700"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

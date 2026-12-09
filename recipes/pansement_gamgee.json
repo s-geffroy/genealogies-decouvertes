@@ -1,0 +1,39 @@
+{
+ "id": "pansement_gamgee",
+ "title": "Les compresses absorbantes de coton et de gaze",
+ "kind": "invention",
+ "discipline": "Chirurgie",
+ "question": "Comment Gamgee en est-il venu aux compresses de coton et de gaze rendues absorbantes ?",
+ "target": "DEC982",
+ "source_recipe": "GEN-PANSEMENT_GAMGEE-297",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Laisser la plaie sèche : croûte et coton",
+   "milestones": [
+    "DEC1273",
+    "DEC1680"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Antiseptiques : acide phénique",
+   "milestones": [
+    "DEC1681",
+    "DEC1682"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Les pansements secs de Gamgee",
+   "milestones": [
+    "DEC1683"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "id": "geometrie_descartes",
+ "title": "La Géométrie de Descartes (1637)",
+ "kind": "decouverte",
+ "discipline": "Mathématiques",
+ "question": "Comment Descartes en est-il venu à résoudre les problèmes de géométrie par le calcul algébrique ?",
+ "target": "DEC020",
+ "source_recipe": "GEN-GEOMETRIE_DESCARTES-289",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "La géométrie grecque et le problème de Pappus",
+   "milestones": [
+    "DEC019",
+    "DEC1648",
+    "DEC1649"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "L'algèbre des équations",
+   "milestones": [
+    "DEC1650",
+    "DEC1054",
+    "DEC1209"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

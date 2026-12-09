@@ -30,6 +30,13 @@
     "DEC1408",
     "DEC1409"
    ]
+  },
+  {
+   "id": "f4",
+   "label": "Les Medical Essays d'Édimbourg",
+   "milestones": [
+    "DEC1239"
+   ]
   }
  ],
  "status": "candidat",

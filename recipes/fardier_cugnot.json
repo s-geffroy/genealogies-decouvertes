@@ -1,0 +1,34 @@
+{
+ "id": "fardier_cugnot",
+ "title": "Le fardier à vapeur de Cugnot",
+ "kind": "invention",
+ "discipline": "Transports et machines à vapeur",
+ "question": "De quelles machines à feu le fardier de Cugnot, premier véhicule mû par la vapeur (1769), est-il l'héritier ?",
+ "target": "DEC384",
+ "source_recipe": "GEN-FARDIER_CUGNOT-294",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "La force de la vapeur",
+   "milestones": [
+    "DEC184",
+    "DEC186",
+    "DEC1668"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Les machines à feu",
+   "milestones": [
+    "DEC187",
+    "DEC188",
+    "DEC1669"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur l’invention."
+ }
+}

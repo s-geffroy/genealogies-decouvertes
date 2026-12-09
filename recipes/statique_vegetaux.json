@@ -1,0 +1,40 @@
+{
+ "id": "statique_vegetaux",
+ "title": "La Statique des végétaux de Hales",
+ "kind": "decouverte",
+ "discipline": "Physiologie végétale / chimie des gaz",
+ "question": "Comment Hales en vient-il à mesurer la sève des plantes et à recueillir l'air dégagé des corps en 1727 ?",
+ "target": "DEC113",
+ "source_recipe": "GEN-STATIQUE_VEGETAUX-282",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "Anatomie et transpiration des plantes",
+   "milestones": [
+    "DEC1621",
+    "DEC371",
+    "DEC1622"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Air, combustion et attraction des particules",
+   "milestones": [
+    "DEC1620",
+    "DEC1255"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Physiologie animale quantitative",
+   "milestones": [
+    "DEC1623"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

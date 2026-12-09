@@ -1,0 +1,41 @@
+{
+ "id": "ondes_hertz",
+ "title": "Hertz montre que l'action électrodynamique se propage à vitesse finie (1888)",
+ "kind": "decouverte",
+ "discipline": "Électromagnétisme",
+ "question": "Comment Hertz en est-il venu à mesurer la propagation à vitesse finie des actions électrodynamiques dans l'air ?",
+ "target": "DEC214",
+ "source_recipe": "GEN-ONDES_HERTZ-288",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "La vitesse de l'électricité dans les fils",
+   "milestones": [
+    "DEC1642",
+    "DEC1646"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "La décharge oscillante",
+   "milestones": [
+    "DEC1643",
+    "DEC1644",
+    "DEC1647"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "Les théories électrodynamiques",
+   "milestones": [
+    "C04",
+    "DEC1645"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}

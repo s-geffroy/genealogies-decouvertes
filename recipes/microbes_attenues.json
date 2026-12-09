@@ -1,0 +1,41 @@
+{
+ "id": "microbes_attenues",
+ "title": "La vaccination par des microbes atténués",
+ "kind": "decouverte",
+ "discipline": "Microbiologie et médecine",
+ "question": "Comment Pasteur a-t-il étendu la vaccination de Jenner aux microbes atténués par la culture ?",
+ "target": "DEC194",
+ "source_recipe": "GEN-MICROBES_ATTENUES-296",
+ "branches": [
+  {
+   "id": "f1",
+   "label": "La vaccine de Jenner",
+   "milestones": [
+    "DEC189"
+   ]
+  },
+  {
+   "id": "f2",
+   "label": "Des ferments aux microbes : les travaux de Pasteur",
+   "milestones": [
+    "DEC1035",
+    "DEC1676",
+    "DEC1678",
+    "DEC1679"
+   ]
+  },
+  {
+   "id": "f3",
+   "label": "La bactéridie du charbon",
+   "milestones": [
+    "DEC1677",
+    "DEC083"
+   ]
+  }
+ ],
+ "status": "candidat",
+ "selection": {
+  "kind": "explicit",
+  "note": "Sélection éditoriale explicite : aperçu partiel, pas une généalogie complète. Une famille regroupe des travaux antérieurs ; elle ne prouve pas leur influence sur la découverte."
+ }
+}
